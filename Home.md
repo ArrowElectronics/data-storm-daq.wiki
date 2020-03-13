@@ -1,0 +1,50 @@
+# Arrow Data Storm DAQ Platforms featuring technology from Analog Devices & Intel PSG
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/wiki_intro_9371.png" width="800" />
+
+# Table of Contents
+1. [Introduction](#introduction)
+2. [Platforms](#platforms)
+3. [IIO Oscilloscope&trade;](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)
+
+4. [IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)
+5. [LibIIO&trade;](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio)
+6. [Terms of Use](#terms-of-use)
+
+## Introduction
+Arrow Data Storm DAQ Platforms include example designs for high performance Analog to Digital (ADC) and Digital to Analog (DAC) converters.
+
+These converters offer the flexibility of ... 
+
+Arrow Electronics&trade; has used production ready FPGA _System on Modules_ (SOM) in these platforms. They meet stringent industrial requirements and  can be used in end-user custom products. _SOMs_ reduce design complexity, enhance time to market, and in some cases, can lower total cost of ownership (_TCO_).
+
+A platform is typically comprised of:
+* SoC FPGA SOM
+* Carrier card with FMC HPC connector
+* ADI&reg; FMC converter board
+
+Example designs include:
+* FPGA HDL code 
+* Linux operating system
+* Custom IIO Linux device drivers  
+* IIO Oscilloscope&trade;, a Linux user space application 
+
+Each platform is provided with a unique _Quick Start Guide_, ensuring a good out-of-box experience. Complete example design source code is provided in repositories. This includes source for Linux and FPGA HDL code. 
+
+All examples are based on original content provided by Analog Devices&reg; and Intel PSG&reg;. 
+
+## Platforms
+The following platforms are available
+
+* [AD40xx/ADAQ40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki)
+
+
+  
+#### [Next- XXXX](https://github.com/ArrowElectronics/data-storm-daq/wiki)
+#### [Return to Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)
+#### [Return to Top of Page](https://github.com/ArrowElectronics/data-storm-daq/wiki)
+  
+<br><br>  
+
+<table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
+<a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
