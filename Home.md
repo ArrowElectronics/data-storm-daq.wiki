@@ -12,11 +12,30 @@
 6. [Terms of Use](#terms-of-use)
 
 ## Introduction
-Arrow Data Storm DAQ Platforms include example designs for high performance Analog to Digital (ADC) and Digital to Analog (DAC) converters.
+This document describes the No-OS software used to control the AD4003 part and includes an example of how to initialize a AD4003 part.
 
-These converters offer the flexibility of ... 
 
-Arrow Electronics&trade; has used production ready FPGA _System on Modules_ (SOM) in these platforms. They meet stringent industrial requirements and  can be used in end-user custom products. _SOMs_ reduce design complexity, enhance time to market, and in some cases, can lower total cost of ownership (_TCO_).
+The [AD4003&trade;](https://www.analog.com/en/products/ad4003.html)/[AD4007&trade;](https://www.analog.com/en/products/ad4007.html)/[AD4011&trade;](https://www.analog.com/en/products/ad4011.html)/[AD4020&trade;](https://www.analog.com/en/products/ad4020.html) are low noise, low power, high speed, 18-bit, precision successive approximation register (SAR) analog-to-digital converters (ADCs). The AD4003&trade;, adi>AD4007&trade;, and adi>AD4011&trade; offer 2 MSPS, 1 MSPS, and 500 kSPS throughputs, respectively. They incorporate ease of use features that reduce signal chain power consumption, reduce signal chain complexity, and enable higher channel density. The high-Z mode, coupled with a long acquisition phase, eliminates the need for a dedicated high power, high speed ADC driver, thus broadening the range of low power precision amplifiers that can drive these ADCs directly while still achieving optimum performance. The input span compression feature enables the ADC driver amplifier and the ADC to operate off common supply rails without the need for a negative supply while preserving the full ADC code range. The low serial peripheral interface (SPI) clock rate requirement reduces the digital input/output power consumption, broadens processor options, and simplifies the task of sending data across digital isolation. 
+
+The [ADAQ4003&trade;](https://www.analog.com/en/products/adaq4003.html) is an 18/20-bit precision data acquisition sub-system SiP design on a laminate that includes the AD4003&trade; ADC with a fully differential driver the [ADA4945&trade;](https://www.analog.com/en/products/ada4945-1.html), a reference buffer (the [ADA4807&trade;](https://www.analog.com/en/products/ada4807-1.html)), a precision resistor iPassive network on a separate die along with discrete capacitors and resistors. The device solves many design challenges for a wide range of applications similar to AD400x, yet it still provides the flexibility. It offers over 75% area savings compared to discrete design (i.e. Increased channel density and reduced signal chain BOM) and reduces TTM.
+
+### Applications
+  * Automatic test equipment
+  * Machine automation
+  * Medical equipment
+  * Battery-powered equipment
+  * Precision data acquisition systems 
+
+### Supported Devices
+  * [AD4003&trade;](https://www.analog.com/en/products/ad4003.html)
+  * [AD4007&trade;](https://www.analog.com/en/products/ad4007.html)
+  * [AD4011&trade;](https://www.analog.com/en/products/ad4011.html)
+  * [AD4020&trade;](https://www.analog.com/en/products/ad4020.html)
+  * [ADAQ4003&trade;](https://www.analog.com/en/products/adaq4003.html)
+
+
+### Evaluation Boards
+  * [EVAL-AD400x-FMCZ&trade;](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad400x-fmcz.html)
 
 A platform is typically comprised of:
 * SoC FPGA SOM
