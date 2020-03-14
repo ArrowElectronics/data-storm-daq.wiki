@@ -35,7 +35,7 @@ The [ADAQ4003&trade;](https://www.analog.com/en/products/adaq4003.html) is an 18
 
 
 ### Evaluation Boards
-  * [EVAL-AD400x-FMCZ&trade;](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad400x-fmcz.html)
+  * [EVAL-AD400x-FMCZ&trade;](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD400x-FMCZ.html#eb-overview)
 
 A platform is typically comprised of:
 * SoC FPGA SOM
