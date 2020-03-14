@@ -89,7 +89,7 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 
 The EVAL-AD400x-FMCZ&reg; FMC card features the [AD4003]&reg; 18-bit 2MSPS ADC Converter. 
  
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADRV9371_TB_n.PNG" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ.png" width="900" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" /> [AD4003]&reg; - Easy Drive, Differential SAR ADC
 
@@ -102,7 +102,7 @@ The develpment boardcomes with:
 The block diagram of the EVAL-AD400x-FMCZ&reg; Eval board (below) shows the major components.  
 
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/adrv9371_bd.PNG" width="400" hspace="40"/>  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_bd.png" width="400" hspace="40"/>  
   
 <br><br>  
   
