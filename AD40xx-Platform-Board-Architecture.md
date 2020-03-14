@@ -104,11 +104,11 @@ Full descriptions of these products are available in their respective data sheet
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_2.png" valign="middle" /> [ADR4550]&reg; -  High precision buffered band gap 5.0 V reference
 
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_3.png" valign="middle" />  [ADA4807-1]&reg; - Reference buffer
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_3.png" valign="middle" /> [ADA4807-1]&reg; - Reference buffer
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_4.png" valign="middle" /> [ADA4807-1]&reg; - Common-mode buffer
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_5.png" valign="middle" />  [ADA4807-1]&reg; - Signal conditioning circuit with two op amps
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_5.png" valign="middle" /> [ADA4807-1]&reg; - Signal conditioning circuit with two op amps
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_6.png" valign="middle" />   Power Supply circuits
 
@@ -130,8 +130,9 @@ The block diagram of the EVAL-AD400x-FMCZ&reg; Eval board (below) shows the majo
 
 [**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/ADRV9371-Platform-Architecture)
 
+
+
 [AD4003]: <https://www.analog.com/en/products/ad4003.html>
+[ADR4550]: <https://www.analog.com/en/products/adr4550.html>
+[ADA4807-1]: <https://www.analog.com/en/products/ada4807-1.html>
 
-[ADR4550] : <https://www.analog.com/en/products/adr4550.html>
-
-[ADA4807-1] : <https://www.analog.com/en/products/ada4807-1.html>
