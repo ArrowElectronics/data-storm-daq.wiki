@@ -18,7 +18,7 @@ In addition this Guide instructs the user how to use the example design to verif
 __[Next- Prepare and Install the SD Card](https://github.com/ArrowElectronics/data_storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD4003))__  
 <br>
 
-__[Return to AD40XX Platform User Guide](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/AD40XX-Platform-User-Guide)__
+__[Return to AD40XX Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)__
 
 
 
