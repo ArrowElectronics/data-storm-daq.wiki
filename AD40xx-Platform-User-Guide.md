@@ -1,3 +1,9 @@
 ## Introduction
 
-The AD40XX Platform is a complete development platform for applications that require high-performance ADC/DAC using a serial SPI interface.
+The AD40XX Platform is a complete development platform for applications that require 18-bit to 20-bit ADC with sampling rates of 1-2MSPS using a serial SPI interface connected to an FPGA.
+
+## Table of Contents
+1. [Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)
+2. [Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
+3. [Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)
+
