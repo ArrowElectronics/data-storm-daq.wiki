@@ -87,11 +87,30 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 
 ## [Analog Devices AD400x Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD400x-FMCZ.html)
 
-The EVAL-AD400x-FMCZ&reg; FMC card features the [AD4003]&reg; 18-bit 2MSPS ADC Converter. 
- 
+The AD4000/AD4001/AD4002/AD4003/AD4020 family of evaluation boards enable quick, simplified evaluation of the AD4000 family of 16-/18-/20-bit, precision successive approximation register (SAR) analog-to-digital converters (ADCs). The AD4000/AD4001/AD4002/AD4003/AD4020 are low power, 16-bit/18-bit/20-bit, precision SAR ADCs that offer high performance with throughputs up to 2 MSPS (1.8 MSPS for the AD4020). The evaluation board demonstrates the performance of the AD4000/AD4001/AD4002/AD4003/AD4020 family of ADCs and provides a simplified interface for a variety of system applications.
+
+The EVAL-AD4000FMCZ/EVAL-AD4001FMCZ/EVAL-AD4002FMCZ/EVAL-AD4003FMCZ/EVAL-AD4020FMCZ evaluation boards, accessible from the [EVAL-AD400x-FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD400x-FMCZ.html) product page, are ideal for use with a field-programmable gate array (FPGA) mezzanine card (FMC) low pin count (LPC) connector.
+
+On-board components include a high precision buffered band gap 5.0 V reference ([ADR4550]), a reference buffer ([ADA4807-1]), a common-mode buffer ([ADA4807-1]), a signal conditioning circuit with two op amps ([ADA4807-1]), and a power supply to derive the necessary voltage levels to supply all voltage needs.
+
+The EVAL-AD4000FMCZ, EVAL-AD4001FMCZ, EVAL-AD4002FMCZ, EVAL-AD4003FMCZ, and EVAL-AD4020FMCZ are populated with the AD4000, AD4001, AD4002, AD4003, and AD4020, respectively. However, these boards can be used to evaluate the performance of the AD4004, AD4005, AD4006, AD4007, AD4008, AD4010, AD4011, AD4021, and AD4022 by limiting the sample rate in the evaluation software to the maximum sample rate of the specific ADC. For example, the AD4000 on the EVAL-AD4000FMCZ can be used to evaluate the performance of the AD4004 if the sample rate is limited to 1 MSPS. See the data sheet of each product for the corresponding evaluation board.
+
+Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
+
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ.png" width="900" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" /> [AD4003]&reg; - Easy Drive, Differential SAR ADC
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_2.png" valign="middle" /> [ADR4550]&reg; -  High precision buffered band gap 5.0 V reference
+
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_3.png" valign="middle" />  [ADA4807-1]&reg; - Reference buffer
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_4.png" valign="middle" /> [ADA4807-1]&reg; - Common-mode buffer
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_5.png" valign="middle" />  [ADA4807-1]&reg; - Signal conditioning circuit with two op amps
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_6.png" valign="middle" />   Power Supply circuits
 
 
 The develpment boardcomes with:
@@ -112,3 +131,7 @@ The block diagram of the EVAL-AD400x-FMCZ&reg; Eval board (below) shows the majo
 [**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/ADRV9371-Platform-Architecture)
 
 [AD4003]: <https://www.analog.com/en/products/ad4003.html>
+
+[ADR4550] : <https://www.analog.com/en/products/adr4550.html>
+
+[ADA4807-1] : <https://www.analog.com/en/products/ada4807-1.html>
