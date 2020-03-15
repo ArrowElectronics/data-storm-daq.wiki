@@ -1,4 +1,4 @@
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ad9371_platform.PNG" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/image_coming_soon.png" width="900" />
 
 # Table of Contents
 1. [Board architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Board-Architecture)
