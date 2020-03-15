@@ -18,13 +18,13 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 
 ## [Trenz Cyclone-V SoC Development Kit (P/N: )](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) 
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/A10S_DK_n.png" width="700" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/image_coming_soon.png" width="700" hspace="40"/>
 
 The Trenz Cyclone-V SoC Development Kit is comprised of ...
 
 The major components of the Trenz Cyclone-V SoC Development Kit are identified by numbers:
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" />  [MitySOM-A10S&reg;](#critical-link-mitysom-a10s-system-on-module)
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" />  [Cyclone-V SoC]
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_2.png" valign="middle" />  Ethernet RJ-45 interface
 
@@ -81,7 +81,7 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
  - 2 On-Board Temperature Sensors
  - Power, Reset and Clock Management
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/A10S_SOM_bd.PNG" width="700" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_c5soc_bd.png" width="700" hspace="40"/>
 
 <br><br>
 
@@ -97,7 +97,7 @@ The EVAL-AD4000FMCZ, EVAL-AD4001FMCZ, EVAL-AD4002FMCZ, EVAL-AD4003FMCZ, and EVAL
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ.png" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_n.png" width="900" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" /> [AD4003]&reg; - Easy Drive, Differential SAR ADC
 
@@ -113,7 +113,7 @@ Full descriptions of these products are available in their respective data sheet
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_6.png" valign="middle" />   Power Supply circuits
 
 
-The develpment boardcomes with:
+The develpment board comes with:
 * Two 8GB SD cards:
     - One for Linux driver and IIO Scope (AD-FMC-SDCARD)
     - One for Windows-based GUI (AD400x&reg;-SDCARD)
@@ -135,4 +135,5 @@ The block diagram of the EVAL-AD400x-FMCZ&reg; Eval board (below) shows the majo
 [AD4003]: <https://www.analog.com/en/products/ad4003.html>
 [ADR4550]: <https://www.analog.com/en/products/adr4550.html>
 [ADA4807-1]: <https://www.analog.com/en/products/ada4807-1.html>
+[Cyclone-V SoC]: <https://www.intel.com/content/www/us/en/products/programmable/soc/cyclone-v.html>
 
