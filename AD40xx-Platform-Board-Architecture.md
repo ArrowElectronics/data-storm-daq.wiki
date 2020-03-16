@@ -2,7 +2,7 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/image_coming_soon.png" width="800" hspace="40"/>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data-storm-daq-dk-bd_n.png" width="800" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data-storm-daq-dk-bd_n.png" width="800"/>
 
 The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD400x-FMCZ board connects via an FMC interface.
 
