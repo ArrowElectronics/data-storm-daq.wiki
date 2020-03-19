@@ -12,7 +12,7 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 # Table of Contents
 
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit](#trenz-cyclone-vs-development-kit)
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-vs-development-kit)
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD400x-FMCZ Development Board](#analog-devices-ad400x-fmcz-development-board)  
   
@@ -21,27 +21,70 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 <br><br>
 
 
-## [Trenz Cyclone-V SoC Development Kit (P/N: )](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) 
+## [Trenz Cyclone-V SoC Development Kit (P/N: TEI0022 )](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/image_coming_soon.png" width="700" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/Trenz-TEI0022_n.png" width="700" hspace="40"/>
 
 The Trenz Cyclone-V SoC Development Kit is comprised of ...
 
 The major components of the Trenz Cyclone-V SoC Development Kit are identified by numbers:
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" />  [Cyclone-V SoC]
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_2.png" valign="middle" />  Ethernet RJ-45 interface
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_2.png" valign="middle" />  FPGA DDR3
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_3.png" valign="middle" />  USB-OTG interface
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_3.png" valign="middle" />  HPS DDR3
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_4.png" valign="middle" />  USB-serial interface
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_4.png" valign="middle" />  FMC LPC Connector
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_5.png" valign="middle" />  FMC loopback interfaces supporting gigabit transceivers, LVDS and single-ended I/Os
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_5.png" valign="middle" />  PMOD x4
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_6.png" valign="middle" />  PCIe x8 edge connector (optional). Dev kit with this option P/N: 80-001181
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_6.png" valign="middle" />  microSD Card Connector
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_7.png" valign="middle" />  Power management
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_7.png" valign="middle" />  Ethernet PHY
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_8.png" valign="middle" />  RJ-45 Ethernet Connector
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_9.png" valign="middle" />  USB PHY
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_10.png" valign="middle" />  USB HUB
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_11.png" valign="middle" />  dual USB-A Connector
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_12.png" valign="middle" />  HDMI Transmitter
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_13.png" valign="middle" />  HDMI Connector
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_14.png" valign="middle" />  Intel MAX10-
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_15.png" valign="middle" />  micro-USB to UART Interface
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_16.png" valign="middle" />  USB to JTAG and UART
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_17.png" valign="middle" />  micro-USB to JTAG and UART Connector
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_18.png" valign="middle" />  SMA Connector
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_19.png" valign="middle" />  Push Button
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_20.png" valign="middle" />  LED
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_21.png" valign="middle" />  4-bit DIP Switch
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_22.png" valign="middle" />  12 VDC Power Jack
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_23.png" valign="middle" />  Clock Generator
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_24.png" valign="middle" />  Programmable Clock Generator
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_25.png" valign="middle" />  QSPI for HPS
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_26.png" valign="middle" />  QSPI for FPGA
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_27.png" valign="middle" />  Temperature Sensor
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_28.png" valign="middle" />  EEPROM
+
 
 <br><br>
 
@@ -140,5 +183,5 @@ The block diagram of the EVAL-AD400x-FMCZ&reg; Eval board (below) shows the majo
 [AD4003]: <https://www.analog.com/en/products/ad4003.html>
 [ADR4550]: <https://www.analog.com/en/products/adr4550.html>
 [ADA4807-1]: <https://www.analog.com/en/products/ada4807-1.html>
-[Cyclone-V SoC]: <https://www.intel.com/content/www/us/en/products/programmable/soc/cyclone-v.html>
+[Intel Cyclone-V SoC]: <https://www.intel.com/content/www/us/en/products/programmable/soc/cyclone-v.html>
 
