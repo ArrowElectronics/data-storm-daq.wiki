@@ -25,7 +25,8 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/Trenz-TEI0022_n.png" width="700" hspace="40"/>
 
-The Trenz Cyclone-V SoC Development Kit is comprised of ...
+The Trenz Electronics TEI0022 SoC Development Kit is based on the Intel Cyclone V SoC FPGA. It features, 1GB DDR3 each for the HPS and FPGA, 32MB QSPI memory each for the HPS and FPGA, Ethernet, and Power.
+For details, visit the Trenz Electronics [Technical Reference Manual](https://wiki.trenz-electronic.de/display/PD/TEI0022+TRM) Wiki page.
 
 The major components of the Trenz Cyclone-V SoC Development Kit are identified by numbers:
 
