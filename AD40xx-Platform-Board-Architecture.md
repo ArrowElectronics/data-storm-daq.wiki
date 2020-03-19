@@ -12,9 +12,9 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 # Table of Contents
 
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-vs-development-kit)
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-vs-development-kit)
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD400x-FMCZ Development Board](#analog-devices-ad400x-fmcz-development-board)  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD400x-FMCZ Development Board](#analog-devices-ad400x-fmcz-development-board)  
   
 
 
@@ -29,68 +29,68 @@ The Trenz Cyclone-V SoC Development Kit is comprised of ...
 
 The major components of the Trenz Cyclone-V SoC Development Kit are identified by numbers:
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_2.png" valign="middle" />  FPGA DDR3
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  FPGA DDR3
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_3.png" valign="middle" />  HPS DDR3
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" />  HPS DDR3
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_4.png" valign="middle" />  FMC LPC Connector
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" />  FMC LPC Connector
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_5.png" valign="middle" />  PMOD x4
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" />  PMOD x4
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_6.png" valign="middle" />  microSD Card Connector
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" />  microSD Card Connector
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_7.png" valign="middle" />  Ethernet PHY
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" />  Ethernet PHY
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_8.png" valign="middle" />  RJ-45 Ethernet Connector
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" />  RJ-45 Ethernet Connector
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_9.png" valign="middle" />  USB PHY
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" />  USB PHY
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_10.png" valign="middle" />  USB HUB
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_10.png" valign="middle" />  USB HUB
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_11.png" valign="middle" />  dual USB-A Connector
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_11.png" valign="middle" />  dual USB-A Connector
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_12.png" valign="middle" />  HDMI Transmitter
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_13.png" valign="middle" />  HDMI Connector
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_14.png" valign="middle" />  Intel MAX10-
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_14.png" valign="middle" />  Intel MAX10-
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_15.png" valign="middle" />  micro-USB to UART Interface
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_15.png" valign="middle" />  micro-USB to UART Interface
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_16.png" valign="middle" />  USB to JTAG and UART
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_16.png" valign="middle" />  USB to JTAG and UART
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_17.png" valign="middle" />  micro-USB to JTAG and UART Connector
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_17.png" valign="middle" />  micro-USB to JTAG and UART Connector
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_18.png" valign="middle" />  SMA Connector
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_18.png" valign="middle" />  SMA Connector
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_19.png" valign="middle" />  Push Button
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_19.png" valign="middle" />  Push Button
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_20.png" valign="middle" />  LED
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_20.png" valign="middle" />  LED
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_21.png" valign="middle" />  4-bit DIP Switch
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_21.png" valign="middle" />  4-bit DIP Switch
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_22.png" valign="middle" />  12 VDC Power Jack
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_22.png" valign="middle" />  12 VDC Power Jack
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_23.png" valign="middle" />  Clock Generator
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_23.png" valign="middle" />  Clock Generator
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_24.png" valign="middle" />  Programmable Clock Generator
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_24.png" valign="middle" />  Programmable Clock Generator
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_25.png" valign="middle" />  QSPI for HPS
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_25.png" valign="middle" />  QSPI for HPS
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_26.png" valign="middle" />  QSPI for FPGA
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_26.png" valign="middle" />  QSPI for FPGA
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_27.png" valign="middle" />  Temperature Sensor
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_27.png" valign="middle" />  Temperature Sensor
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_28.png" valign="middle" />  EEPROM
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_28.png" valign="middle" />  EEPROM
 
 
 <br><br>
 
 
   
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone V SoC&reg;](https://www.intel.com/content/www/us/en/products/programmable/soc/cyclone-v.html)
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone V SoC&reg;](https://www.intel.com/content/www/us/en/products/programmable/soc/cyclone-v.html)
   - SX Processor:
     -	Single or Dual ARM Cortex&reg; A9 MPU
     -	Up to 925 MHz max clock speed
@@ -108,21 +108,21 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
     - Up to 288 User FPGA I/O pins
     - 1 Hard Memory Controller (LPDDR2, DDR2, DDR3)
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_2.png" valign="middle" />  Bank 1: Up to 1GB DDR3 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  Bank 1: Up to 1GB DDR3 
       - 32-bits wide
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_3.png" valign="middle" />  Bank 2: Up to 1GB DDR3
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" />  Bank 2: Up to 1GB DDR3
       - 32-bits wide
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_4.png" valign="middle" />  JTAG connector on-module
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" />  JTAG connector on-module
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_5.png" valign="middle" />  On board MicroSD Card Interface (bottom side)
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" />  On board MicroSD Card Interface (bottom side)
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_6.png" valign="middle" />  Optional eMMC
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" />  Optional eMMC
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_7.png" valign="middle" />  Hirose 144-pin Board-to-Board Connector
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" />  Hirose 144-pin Board-to-Board Connector
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_8.png" valign="middle" />  FMC (HPC) Board-to-Board Connector
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" />  FMC (HPC) Board-to-Board Connector
  - Integrated Power Management
  - On Board USB 2.0 PHY
  - On Board RTC
@@ -147,18 +147,18 @@ Full descriptions of these products are available in their respective data sheet
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_n.png" width="900" hspace="40"/>
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_1.png" valign="middle" /> [AD4003]&reg; - Easy Drive, Differential SAR ADC
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD4003]&reg; - Easy Drive, Differential SAR ADC
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_2.png" valign="middle" /> [ADR4550]&reg; -  High precision buffered band gap 5.0 V reference
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [ADR4550]&reg; -  High precision buffered band gap 5.0 V reference
 
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_3.png" valign="middle" /> [ADA4807-1]&reg; - Reference buffer
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADA4807-1]&reg; - Reference buffer
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_4.png" valign="middle" /> [ADA4807-1]&reg; - Common-mode buffer
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [ADA4807-1]&reg; - Common-mode buffer
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_5.png" valign="middle" /> [ADA4807-1]&reg; - Signal conditioning circuit with two op amps
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> [ADA4807-1]&reg; - Signal conditioning circuit with two op amps
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_6.png" valign="middle" />   Power Supply circuits
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" />   Power Supply circuits
 
 
 The develpment board comes with:
