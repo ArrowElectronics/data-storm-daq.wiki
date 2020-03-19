@@ -51,9 +51,9 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_11.png" valign="middle" />  dual USB-A Connector
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_12.png" valign="middle" />  HDMI Transmitter
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_12.png" valign="middle" />  HDMI Transmitter
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_13.png" valign="middle" />  HDMI Connector
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_13.png" valign="middle" />  HDMI Connector
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_14.png" valign="middle" />  Intel MAX10-
 
