@@ -31,6 +31,22 @@ For details, visit the Trenz Electronics [Technical Reference Manual](https://wi
 The major components of the Trenz Cyclone-V SoC Development Kit are identified by numbers:
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
+  - SX Processor:
+    -	Single or Dual ARM Cortex&reg; A9 MPU
+    -	Up to 925 MHz max clock speed
+    -	32KB L1 Program Cache (per core)
+    -	32KB L1 Data Cache (per core)
+    -	512 KB L2 Cache (shared)
+    -	181 HPS I/O pins
+    -   1 Hard Memory Controller (LPDDR2, DDR2, DDR3)
+  - FPGA Fabric:
+    - Up to 110K Logic Elements (LE)
+    - Up to 5.5Mb M10K Memory
+    - Up to 621Kb MLAB Memory
+    - Up To 112 Variable Precision DSP blocks 
+    - Up to 224 18x18 multipliers 
+    - Up to 288 User FPGA I/O pins
+    - 1 Hard Memory Controller (LPDDR2, DDR2, DDR3)
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  FPGA DDR3
 
@@ -90,45 +106,7 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 <br><br>
 
 
-  
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone V SoC&reg;](https://www.intel.com/content/www/us/en/products/programmable/soc/cyclone-v.html)
-  - SX Processor:
-    -	Single or Dual ARM Cortex&reg; A9 MPU
-    -	Up to 925 MHz max clock speed
-    -	32KB L1 Program Cache (per core)
-    -	32KB L1 Data Cache (per core)
-    -	512 KB L2 Cache (shared)
-    -	181 HPS I/O pins
-    -   1 Hard Memory Controller (LPDDR2, DDR2, DDR3)
-  - FPGA Fabric:
-    - Up to 110K Logic Elements (LE)
-    - Up to 5.5Mb M10K Memory
-    - Up to 621Kb MLAB Memory
-    - Up To 112 Variable Precision DSP blocks 
-    - Up to 224 18x18 multipliers 
-    - Up to 288 User FPGA I/O pins
-    - 1 Hard Memory Controller (LPDDR2, DDR2, DDR3)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  Bank 1: Up to 1GB DDR3 
-      - 32-bits wide
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" />  Bank 2: Up to 1GB DDR3
-      - 32-bits wide
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" />  JTAG connector on-module
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" />  On board MicroSD Card Interface (bottom side)
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" />  Optional eMMC
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" />  Hirose 144-pin Board-to-Board Connector
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" />  FMC (HPC) Board-to-Board Connector
- - Integrated Power Management
- - On Board USB 2.0 PHY
- - On Board RTC
- - 2 On-Board Temperature Sensors
- - Power, Reset and Clock Management
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_c5soc_bd.png" width="700" hspace="40"/>
 
