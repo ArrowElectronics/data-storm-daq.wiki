@@ -5,7 +5,7 @@
 # Table of Contents
 1. [Introduction](#introduction)
 2. [Developer resources](#developer-resources)
-3. [Reference designs](#referece-designs)
+3. [Reference designs](#reference-designs)
 4. [IIO Oscilloscope&trade;](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)
 
 5. [IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)
