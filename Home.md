@@ -4,12 +4,13 @@
 
 # Table of Contents
 1. [Introduction](#introduction)
-2. [Platforms](#platforms)
-3. [IIO Oscilloscope&trade;](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)
+2. [Developer resources](#developer-resources)
+3. [Reference designs](#referece-designs)
+4. [IIO Oscilloscope&trade;](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)
 
-4. [IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)
-5. [LibIIO&trade;](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio)
-6. [Terms of Use](#terms-of-use)
+5. [IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)
+6. [LibIIO&trade;](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio)
+7. [Terms of Use](#terms-of-use)
 
 ## Introduction
 This document describes the No-OS software used to control the AD4003 part and includes an example of how to initialize a AD4003 part.
@@ -52,7 +53,7 @@ Each platform is provided with a unique _Quick Start Guide_, ensuring a good out
 
 All examples are based on original content provided by Analog Devices&reg; and Intel PSG&reg;. 
 
-## Platforms
+## Reference designs
 The following platforms are available
 
 * [AD40xx/ADAQ40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)
