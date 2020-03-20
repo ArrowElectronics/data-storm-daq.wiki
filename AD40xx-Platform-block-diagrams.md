@@ -89,12 +89,14 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD4000FMCZ_bd.png" width="500" />
 
-The EVAL-AD4000FMCZ/EVAL-AD4001FMCZ/EVAL-AD4002FMCZ/EVAL-AD4003FMCZ/EVAL-AD4020FMCZ evaluation boards support the [AD4000BRMZ], [AD4001BRMZ], [AD4002BRMZ], [AD4003BRMZ], and [AD4020BRMZ](http://www.analog.com/AD4020?doc=UG-1042.pdf) devices.
 The [EVAL-AD400xFMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad400x-fmcz.html) is a family of boards.
 
+The EVAL-AD4000FMCZ/EVAL-AD4001FMCZ/EVAL-AD4002FMCZ/EVAL-AD4003FMCZ/EVAL-AD4020FMCZ evaluation boards support the [AD4000BRMZ], [AD4001BRMZ], [AD4002BRMZ], [AD4003BRMZ], and [AD4020BRMZ] devices.
 
-[AD4000BRMZ](https://www.analog.com/en/products/ad4000.html?doc=UG-1042.pdf) 
-[AD4001BRMZ](https://www.analog.com/en/products/ad4001.html?doc=UG-1042.pdf) 
-[AD4002BRMZ](https://www.analog.com/en/products/ad4002.html?doc=UG-1042.pdf)
-[AD4003BRMZ](https://www.analog.com/en/products/ad4003.html?doc=UG-1042.pdf)
-[AD4020BRMZ](https://www.analog.com/en/products/ad4020.html?doc=UG-1042.pdf) 
+
+
+[AD4000BRMZ]: <https://www.analog.com/en/products/ad4000.html?doc=UG-1042.pdf> 
+[AD4001BRMZ]: <https://www.analog.com/en/products/ad4001.html?doc=UG-1042.pdf> 
+[AD4002BRMZ]: <https://www.analog.com/en/products/ad4002.html?doc=UG-1042.pdf>
+[AD4003BRMZ]: <https://www.analog.com/en/products/ad4003.html?doc=UG-1042.pdf>
+[AD4020BRMZ]: <https://www.analog.com/en/products/ad4020.html?doc=UG-1042.pdf> 
