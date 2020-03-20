@@ -58,9 +58,9 @@ All examples are based on original content provided by Analog Devices&reg; and I
 
 Developers who are creating a design need many documents to get the necessary information to build a design.
 
-1. Board Block Diagrams
-2. Board Schematics
-3. FMC Pinout
+1. [Board Block Diagrams](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-block-diagrams)
+2. [Board Schematics](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-schematics)
+3. [FMC Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-fmc-pinout)
 4. [TEI0022 Technical Reference Manual](https://wiki.trenz-electronic.de/display/PD/TEI0022+TRM)
 
 <br><br>
