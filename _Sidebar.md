@@ -1,4 +1,4 @@
-[Arrow Data Storm DAQ Platforms](https://github.com/ArrowElectronics/data-storm-daq/wiki)
+[Arrow Data Storm DAQ Development Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki)
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Introduction](#introduction)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Platforms](https://github.com/ArrowElectronics/data-storm-daq/wiki#platforms)<br>
