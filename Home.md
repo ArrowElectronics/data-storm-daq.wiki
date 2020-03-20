@@ -1,6 +1,7 @@
 # Arrow Data Storm DAQ Development Platform featuring technology from Analog Devices & Intel PSG
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/image_coming_soon.png" width="800" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/CycloneV-AD40xx.jpg" width="800" />
+
 
 # Table of Contents
 1. [Introduction](#introduction)
