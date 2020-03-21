@@ -1,7 +1,10 @@
-## FMC Pin Assignment
+## COnnector Pin Assignments
 
 <br><br>
 ### Trenz-TEI0022-02 FMC Pinout
+
+<br><br>
+### Trenz-TEI0022-02 PMOD Pinout
 
 <br><br>
 ### EVAL-AD400XFMCZ FMC Pinout
