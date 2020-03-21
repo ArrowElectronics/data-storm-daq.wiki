@@ -87,7 +87,7 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 <br><br>
 ### Analog Devices AD400x Block Diagram
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD4000FMCZ_bd.png" width="500" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_bd.png" hspace="40" width="500" />
 
 The [EVAL-AD400xFMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad400x-fmcz.html) is a family of boards.
 
