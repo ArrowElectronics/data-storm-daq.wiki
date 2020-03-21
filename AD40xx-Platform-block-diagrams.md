@@ -96,7 +96,7 @@ The EVAL-AD4000FMCZ/EVAL-AD4001FMCZ/EVAL-AD4002FMCZ/EVAL-AD4003FMCZ/EVAL-AD4020F
 On-board components include a high precision buffered band gap 5.0 V reference ([ADR4550]), a reference buffer ([ADA4807-1]), a common-mode buffer ([ADA4807-1]), a signal conditioning circuit with two op amps ([ADA4807-1]), and a power supply to derive the necessary voltage levels to supply all voltage needs.
 
 <br><br>
-#### [Return to Board Block Diagrams Page](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-block-diagrams)
+#### [Return to Board Block Diagrams Page](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-block-diagrams#board-block-diagrams)
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)
 
 [AD4000BRMZ]: <https://www.analog.com/en/products/ad4000.html?doc=UG-1042.pdf> 
