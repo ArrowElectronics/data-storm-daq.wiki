@@ -1,4 +1,4 @@
-## COnnector Pin Assignments
+## Connector Pin Assignments
 
 <br><br>
 ### Trenz-TEI0022-02 FMC Pinout
