@@ -147,11 +147,30 @@ The develpment board comes with:
     - One for Linux driver and IIO Scope (AD-FMC-SDCARD)
     - One for Windows-based GUI (AD400x&reg;-SDCARD)
 
+### Analog Devices AD400x Block Diagram
+
 The block diagram of the EVAL-AD400x-FMCZ&reg; Eval board (below) shows the major components.  
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_bd.png" hspace="40" width="500" />
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_bd.png" width="400" hspace="40"/>  
-  
+The [EVAL-AD400xFMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad400x-fmcz.html) is a family of boards.
+
+The EVAL-AD4000FMCZ/EVAL-AD4001FMCZ/EVAL-AD4002FMCZ/EVAL-AD4003FMCZ/EVAL-AD4020FMCZ evaluation boards support the [AD4000BRMZ], [AD4001BRMZ], [AD4002BRMZ], [AD4003BRMZ], and [AD4020BRMZ] devices respectively. However, these boards can be used to evaluate the performance of the AD4004, AD4005, AD4006, AD4007, AD4008, AD4010, AD4011, AD4021, and AD4022 by limiting the sample rate in the evaluation software to the maximum sample rate of the specific ADC. For example, the AD4000 on the EVAL-AD4000FMCZ can be used to evaluate the performance of the AD4004 if the sample rate is limited to 1 MSPS. See the data sheet of each product for the corresponding evaluation board.
+
+On-board components include a high precision buffered band gap 5.0 V reference ([ADR4550]), a reference buffer ([ADA4807-1]), a common-mode buffer ([ADA4807-1]), a signal conditioning circuit with two op amps ([ADA4807-1]), and a power supply to derive the necessary voltage levels to supply all voltage needs.
+
+<br><br>
+#### [Return to Board Block Diagrams Page](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-block-diagrams#board-block-diagrams)
+#### [Return to Developer Resources Page](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)
+
+[AD4000BRMZ]: <https://www.analog.com/en/products/ad4000.html?doc=UG-1042.pdf> 
+[AD4001BRMZ]: <https://www.analog.com/en/products/ad4001.html?doc=UG-1042.pdf> 
+[AD4002BRMZ]: <https://www.analog.com/en/products/ad4002.html?doc=UG-1042.pdf>
+[AD4003BRMZ]: <https://www.analog.com/en/products/ad4003.html?doc=UG-1042.pdf>
+[AD4020BRMZ]: <https://www.analog.com/en/products/ad4020.html?doc=UG-1042.pdf> 
+[ADR4550]: <https://www.analog.com/en/products/adr4550.html>
+[ADA4807-1]: <https://www.analog.com/en/products/ada4807-1.html>
+
 <br><br>  
   
 [**Return to Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Board-Architecture#table-of-contents)  
