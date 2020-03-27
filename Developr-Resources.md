@@ -14,5 +14,4 @@ Developers who are creating a design using the Trenz TEI0022 board can get hardw
 
 <br><br>  
 
-#### [Return to Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)
-#### [Return to Top of Page](https://github.com/ArrowElectronics/data-storm-daq/wiki)
+#### [Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)
