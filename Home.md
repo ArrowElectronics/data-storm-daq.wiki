@@ -5,7 +5,7 @@
 
 # Table of Contents
 1. [Introduction](#introduction)
-2. [Developer Resources](#developer-resources)
+2. [Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources)
 3. [Reference Designs](#reference-designs)
 4. [IIO Oscilloscope&trade;](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)
 
@@ -53,15 +53,6 @@ Example designs include:
 Each platform is provided with a unique _Quick Start Guide_, ensuring a good out-of-box experience. Complete example design source code is provided in repositories. This includes source for Linux and FPGA HDL code. 
 
 All examples are based on original content provided by Analog Devices&reg; and Intel PSG&reg;. 
-
-## Developer Resources
-
-Developers who are creating a design need many documents to get the necessary information to build a design.
-
-1. [Board Block Diagrams](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-block-diagrams)
-2. [Board Schematics](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-schematics)
-3. [Connector Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-fmc-pinout)
-4. [TEI0022 Technical Reference Manual](https://wiki.trenz-electronic.de/display/PD/TEI0022+TRM)
 
 <br><br>
 ## Reference Designs
