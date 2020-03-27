@@ -1,0 +1,9 @@
+# Developer Resources
+
+Developers who are creating a design using the Trenz TEI0022 board can get hardware and software information here.
+
+1. [Board Block Diagrams](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-block-diagrams)
+2. [Board Schematics](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-schematics)
+3. [Connector Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-fmc-pinout)
+4. [TEI0022 Technical Reference Manual](https://wiki.trenz-electronic.de/display/PD/TEI0022+TRM)
+
