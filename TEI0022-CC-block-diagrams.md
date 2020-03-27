@@ -3,7 +3,7 @@
 The Trenz TEI0022 board contains 2 FPGA devices and many peripheral devices. The Primary FPGA is the Cyclone V SoC and the MAX10 FPGA has a support role in monitoring power rails, reading push buttons, driving LED's, and optionally configuring the Cyclone V SoC.
 
 <p align="center">
-<a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_bd.png">
+<a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_bd.png" class="imageHref imageSimple imageSimple_none " data-orig-width'"1000" data-orig-height="800">
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_bd.png" width="800" hspace="40"/></a></p>
 
 The major components of the Trenz Cyclone-V SoC Development Kit are identified by numbers:
