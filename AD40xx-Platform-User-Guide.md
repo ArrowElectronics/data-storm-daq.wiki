@@ -12,3 +12,5 @@ The AD40XX Platform is a complete development platform for applications that req
 <br>  
   
 __[Return to Arrow Data Storm DAQ Platforms Home](https://github.com/ArrowElectronics/data-storm-daq/wiki#arrow-high-speed-converter-platforms-featuring-technology-from-analog-devices--intel-psg)__
+
+__[Return to Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
