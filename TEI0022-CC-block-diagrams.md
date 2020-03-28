@@ -85,3 +85,4 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 <br><br>
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources)
 
+[Intel Cyclone-V SoC]: <https://www.intel.com/content/www/us/en/products/programmable/soc/cyclone-v.html>
