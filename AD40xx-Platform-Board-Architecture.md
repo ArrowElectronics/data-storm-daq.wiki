@@ -161,12 +161,12 @@ On-board components include a high precision buffered band gap 5.0 V reference (
 
 <br><br>  
   
-[**Return to Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Board-Architecture#table-of-contents)  
+[**Return to AD49XX Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Board-Architecture#table-of-contents)  
   
 
-[**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
+[**Return to AD40XX Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
 
-
+__[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
 
 [AD4003]: <https://www.analog.com/en/products/ad4003.html>
 [ADR4550]: <https://www.analog.com/en/products/adr4550.html>
