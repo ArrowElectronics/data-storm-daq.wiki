@@ -97,6 +97,67 @@ This board has a single LPC FMC Connector.
 <br><br>
 ## PMOD Pinout
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/pmod_connectors.png" width="500" hspace="40" />
+
+| Pmod P1 Pin | Signal Schematic Name | FPGA Pin |
+| --- | --- | --- |
+| 1 | P0_IO1 | Pin AD9 | 
+| 2 | P0_IO2 | Pin AD11 | 
+| 3 | P0_IO3 | Pin AD12 | 
+| 4 | P0_IO4 | Pin AC12 | 
+| 5 | GND | |
+| 6 | 3.3V | |
+| 7 | P0_IO5 | Pin AC9 | 
+| 8 | P0_IO6 | Pin AD10 | 
+| 9 | P0_IO7 | Pin AA12 | 
+| 10 | P0_IO8 | Pin AB12 | 
+| 11 | GND | |
+| 12 | 3.3V | |
+
+| Pmod P2 Pin | Signal Schematic Name | FPGA Pin |
+| --- | --- | --- |
+| 1 | P1_IO1 | Pin AG2 | 
+| 2 | P1_IO2 | Pin AF4 | 
+| 3 | P1_IO3 | Pin AF8 | 
+| 4 | P1_IO4 | Pin AD7 | 
+| 5 | GND | |
+| 6 | 3.3V | |
+| 7 | P1_IO5 | Pin AG1 | 
+| 8 | P1_IO6 | Pin AF5 | 
+| 9 | P1_IO7 | Pin AE7 | 
+| 10 | P1_IO8 | Pin AE9 | 
+| 11 | GND | |
+| 12 | 3.3V | |
+
+| Pmod P3 Pin | Signal Schematic Name | FPGA Pin |
+| --- | --- | --- |
+| 1 | P2_IO1 | Pin AH5 | 
+| 2 | P2_IO2 | Pin AH3 | 
+| 3 | P2_IO3 | Pin AJ2 | 
+| 4 | P2_IO4 | Pin AG3 | 
+| 5 | GND | |
+| 6 | 3.3V | |
+| 7 | P2_IO5 | Pin AG5 | 
+| 8 | P2_IO6 | Pin AH4 | 
+| 9 | P2_IO7 | Pin AH2 | 
+| 10 | P2_IO8 | Pin AJ1 | 
+| 11 | GND | |
+| 12 | 3.3V | |
+
+| Pmod P4 Pin | Signal Schematic Name | FPGA Pin |
+| --- | --- | --- |
+| 1 | P3_IO1 | Pin AE12 | 
+| 2 | P3_IO2 | Pin AF9 | 
+| 3 | P3_IO3 | Pin AG8 | 
+| 4 | P3_IO4 | Pin AG6 | 
+| 5 | GND | |
+| 6 | 3.3V | |
+| 7 | P3_IO5 | Pin AE11 | 
+| 8 | P3_IO6 | Pin AF10 | 
+| 9 | P3_IO7 | Pin AG7 | 
+| 10 | P3_IO8 | Pin AF |
+| 11 | GND | |
+| 12 | 3.3V | |
 
 <br><br>
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources)
