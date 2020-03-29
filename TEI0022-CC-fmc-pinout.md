@@ -160,4 +160,68 @@ This board has a single LPC FMC Connector.
 | 12 | 3.3V | |
 
 <br><br>
+## SMA Connectors
+
+There are 7 SMA connectors on this board. J7, J10, and J18 are assembly options.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/sma.png" width="200" hspace="40" />
+
+| SMA Connector | Signal Name | Connected to |
+| --- | --- | --- |
+| J7 | SMA_CLK_OUT_p | Clock Generator U3, Pin 22 |
+| J10 | SMA_CLK_OUT_n | Clock Generator U3, Pin 21 |
+| J8 | TRIGGER_OUTPUT | Cyclone V U10, Pin AE29	|
+| J9 | TRIGGER_INPUT | Cyclone V U10, Pin AA26	|
+| J15 | EXT_CLK_INPUT | Cyclone V U10, Pin Y26	|
+| J17 | CLK_INPUT | Cyclone V U10, Pin AD29 |	
+| J18 | SMA_CLK_IN | Clock Generator U3, Pin 1 |
+
+<br><br>
+## Fan Connector
+
+The TEI0022 board offers a FAN connector for cooling the FPGA device. Depending on the assembly 5 V or 12 V are usable. By default, it is wired for +12V operation.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/fan_con.png" width="400" hspace="40" />
+
+
+| Connector | Signal Name | Connected to |
+| --- | --- | --- |
+|2-Pin FAN Connector J16, 5 V or 12 V power supply depending on R270/271 with BTS4141N High Side Switch U55 | FAN_EN, (High Side Switch U55, Pin 3) | Intel MAX10 U41, Pin D13 |
+
+<br><br>
+## Micro USB (JTAG) Connector
+
+According to the JTAGEN and JTAGSEL[1..0] pins the management controller Intel MAX10 (U41), the Intel Cyclone V HPS (U10), the Intel Cyclone V FPGA (U10) or the FMC (J4) can be accessed via the micro USB B connector J13.
+
+<br><br>
+## Micro USB (UART) Connector
+
+A UART connection between the USB B connector J5 and the Intel Cyclone HPS U10 is possible via the FT234XD (U30) chip.
+
+<br><br>
+## USB Connectors
+
+On the TEI0022 board there are up to four USB 2.0 Hi-Speed ports available (J2, J12).
+
+<br><br>
+## HDMI Connector
+
+The TEI0022 provides an HDMI Connector J11.
+
+<br><br>
+## SD Card Connector
+
+SD Card connector J3 is connected to the Intel Cyclone V U10.
+
+<br><br>
+## RJ-45 Connector
+
+The board TEI0022 provides an ethernet interface via the RJ45 connector J1.
+
+<br><br>
+## I2C Connector
+
+The TEI0022 provides three independent I2C busses. One bus is used to connect the FMC I2C with the Intel Cyclone V HPS. The second bus is used to connect the HDMI device to the Intel Cyclone V FPGA. The third bus is used to handle the other on-board I2C devices. Via assembly option, it is possible to connect bus two to bus three.
+
+<br><br>
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources)
