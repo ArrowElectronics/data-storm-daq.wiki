@@ -101,61 +101,61 @@ This board has a single LPC FMC Connector.
 
 | Pmod P1 Pin | Signal Schematic Name | FPGA Pin |
 | --- | --- | --- |
-| 1 | P0_IO1 | Pin AD9 | 
-| 2 | P0_IO2 | Pin AD11 | 
-| 3 | P0_IO3 | Pin AD12 | 
-| 4 | P0_IO4 | Pin AC12 | 
+| 1 | P0_IO1 | AD9 | 
+| 2 | P0_IO2 | AD11 | 
+| 3 | P0_IO3 | AD12 | 
+| 4 | P0_IO4 | AC12 | 
 | 5 | GND | |
 | 6 | 3.3V | |
-| 7 | P0_IO5 | Pin AC9 | 
-| 8 | P0_IO6 | Pin AD10 | 
-| 9 | P0_IO7 | Pin AA12 | 
-| 10 | P0_IO8 | Pin AB12 | 
+| 7 | P0_IO5 | AC9 | 
+| 8 | P0_IO6 | AD10 | 
+| 9 | P0_IO7 | AA12 | 
+| 10 | P0_IO8 | AB12 | 
 | 11 | GND | |
 | 12 | 3.3V | |
 
 | Pmod P2 Pin | Signal Schematic Name | FPGA Pin |
 | --- | --- | --- |
-| 1 | P1_IO1 | Pin AG2 | 
-| 2 | P1_IO2 | Pin AF4 | 
-| 3 | P1_IO3 | Pin AF8 | 
-| 4 | P1_IO4 | Pin AD7 | 
+| 1 | P1_IO1 | AG2 | 
+| 2 | P1_IO2 | AF4 | 
+| 3 | P1_IO3 | AF8 | 
+| 4 | P1_IO4 | AD7 | 
 | 5 | GND | |
 | 6 | 3.3V | |
-| 7 | P1_IO5 | Pin AG1 | 
-| 8 | P1_IO6 | Pin AF5 | 
-| 9 | P1_IO7 | Pin AE7 | 
-| 10 | P1_IO8 | Pin AE9 | 
+| 7 | P1_IO5 | AG1 | 
+| 8 | P1_IO6 | AF5 | 
+| 9 | P1_IO7 | AE7 | 
+| 10 | P1_IO8 | AE9 | 
 | 11 | GND | |
 | 12 | 3.3V | |
 
 | Pmod P3 Pin | Signal Schematic Name | FPGA Pin |
 | --- | --- | --- |
-| 1 | P2_IO1 | Pin AH5 | 
-| 2 | P2_IO2 | Pin AH3 | 
-| 3 | P2_IO3 | Pin AJ2 | 
-| 4 | P2_IO4 | Pin AG3 | 
+| 1 | P2_IO1 | AH5 | 
+| 2 | P2_IO2 | AH3 | 
+| 3 | P2_IO3 | AJ2 | 
+| 4 | P2_IO4 | AG3 | 
 | 5 | GND | |
 | 6 | 3.3V | |
-| 7 | P2_IO5 | Pin AG5 | 
-| 8 | P2_IO6 | Pin AH4 | 
-| 9 | P2_IO7 | Pin AH2 | 
-| 10 | P2_IO8 | Pin AJ1 | 
+| 7 | P2_IO5 | AG5 | 
+| 8 | P2_IO6 | AH4 | 
+| 9 | P2_IO7 | AH2 | 
+| 10 | P2_IO8 | AJ1 | 
 | 11 | GND | |
 | 12 | 3.3V | |
 
 | Pmod P4 Pin | Signal Schematic Name | FPGA Pin |
 | --- | --- | --- |
-| 1 | P3_IO1 | Pin AE12 | 
-| 2 | P3_IO2 | Pin AF9 | 
-| 3 | P3_IO3 | Pin AG8 | 
-| 4 | P3_IO4 | Pin AG6 | 
+| 1 | P3_IO1 | AE12 | 
+| 2 | P3_IO2 | AF9 | 
+| 3 | P3_IO3 | AG8 | 
+| 4 | P3_IO4 | AG6 | 
 | 5 | GND | |
 | 6 | 3.3V | |
-| 7 | P3_IO5 | Pin AE11 | 
-| 8 | P3_IO6 | Pin AF10 | 
-| 9 | P3_IO7 | Pin AG7 | 
-| 10 | P3_IO8 | Pin AF |
+| 7 | P3_IO5 | AE11 | 
+| 8 | P3_IO6 | AF10 | 
+| 9 | P3_IO7 | AG7 | 
+| 10 | P3_IO8 | AF |
 | 11 | GND | |
 | 12 | 3.3V | |
 
