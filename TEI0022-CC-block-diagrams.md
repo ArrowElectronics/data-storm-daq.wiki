@@ -4,7 +4,7 @@ The Trenz TEI0022 board contains 2 FPGA devices and many peripheral devices. The
 
 <p>
 <a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_bd.png" rel="noflow" >
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_bd.png" target="_blank">
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_bd.png">
 </a>
 </p>
 
