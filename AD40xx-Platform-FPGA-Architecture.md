@@ -12,18 +12,18 @@ The core component of the SPI Engine framework is a lean but powerful fully-prog
 
 ### Sub-modules  
 
-  * [Execution Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture/SPI-Engine/Execution-Module) Main module which processes a SPI engine command stream and implements the SPI bus interface logic
+  * [Execution Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Execution-Module): &nbsp;&nbsp;Main module which processes a SPI engine command stream and implements the SPI bus interface logic
 
- * [[.:spi_engine:engine|Execution Module]]: Main module which processes a SPI engine command stream and implements the SPI bus interface logic
-  * [[.:spi_engine:axi|AXI Interface Module]]: Memory mapped software accessible interface to a SPI Engine command stream and/or offload cores
-  * [[.:spi_engine:offload|Offload Module]]: Stores a SPI Engine command stream, execution is triggered by an external event
-  * [[.:spi_engine:interconnect|Interconnect Module]]: Connects multiple SPI Engine command streams to a SPI Engine execution module
+  * [AXI Interface Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-AXI-Interface-Module): &nbsp;&nbsp;Memory mapped software accessible interface to a SPI Engine command stream and/or offload cores  
+
+  * [Offload Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Offload-Module): &nbsp;&nbsp;Stores a SPI Engine command stream, execution is triggered by an external event
+  * [Interconnect Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Interconnect-Module): &nbsp;&nbsp;Connects multiple SPI Engine command streams to a SPI Engine execution module
 
 ### Interfaces  
 
-  * [[.:spi_engine:spi_engine_control_interface|SPI Engine Control Interface]]: SPI Engine command stream
-  * [[.:spi_engine:spi_engine_offload_control_interface|SPI Engine Offload Control Interface]]: Program the command stream stored in a offload module
-  * [[.:spi_engine:spi_bus_interface|SPI Bus Interface]]: Low-level SPI bus interface
+  * [SPI Engine Control Interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Control-Interface): &nbsp;&nbsp;SPI Engine command stream
+  * [SPI Engine Offload Control Interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Offload-Control-Interface): &nbsp;&nbsp;Program the command stream stored in a offload module
+  * [SPI Bus Interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-SPI-Bus-Interface): &nbsp;&nbsp;Low-level SPI bus interface
 
 ### Software  
 
