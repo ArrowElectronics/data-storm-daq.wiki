@@ -37,7 +37,7 @@ The core component of the *SPI Engine* framework is a lean but powerful fully-pr
 
 This list contains cores that are not part of the core *SPI Engine* framework but make use of its interfaces and are intend to be used together with the *SPI Engine* framework.
 
-  * [[util_sigma_delta_spi|Sigma-Delta SPI Util]]: Helper module for interfacing ADCs from the Analog Devices Sigma-Delta family
+  * [Sigma-Delta SPI Util](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-Sigma-Delta-SPI-Util): &nbsp;&nbsp;Helper module for interfacing ADCs from the Analog Devices Sigma-Delta family
 
 ### Examples  
 
