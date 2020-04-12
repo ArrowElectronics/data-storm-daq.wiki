@@ -28,10 +28,13 @@ The core component of the *SPI Engine* framework is a lean but powerful fully-pr
 ### Software  
 
   * [Linux Driver](https://github.com/ArrowElectronics/data-storm-daq/wiki/linux-drivers-spi-engine): &nbsp;&nbsp; Linux driver for the SPI Engine framework
-  * [No-OS bare-metal Driver](https://github.com/ArrowElectronics/data-storm-daq/wiki/uc-drivers-spi-engine)  
-  * [SPI Engine Compiler](https://github.com/ArrowElectronics/data-storm-daq/wiki/linux-drivers-spi-engine): &nbsp;&nbsp; Compiler for generating SPI Engine bytecode
+  * No-OS Bare-Metal Driver  
+  * SPI Engine Compiler  
   * [SPI Engine Instruction Format](https://github.com/ArrowElectronics/data-storm-daq/wiki/spi-engine-instruction-format): &nbsp;&nbsp; Overview of the SPI Engine Instruction format
-
+<!--  
+* [No-OS bare-metal Driver](https://github.com/ArrowElectronics/data-storm-daq/wiki/uc-drivers-spi-engine)  
+* [SPI Engine Compiler](https://github.com/ArrowElectronics/data-storm-daq/wiki/linux-drivers-spi-engine): &nbsp;&nbsp; Compiler for generating SPI Engine bytecode
+-->
 
 ### Related IP Cores  
 
@@ -40,16 +43,24 @@ This list contains cores that are not part of the core *SPI Engine* framework bu
   * [Sigma-Delta SPI Util](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-Sigma-Delta-SPI-Util): &nbsp;&nbsp;Helper module for interfacing ADCs from the Analog Devices Sigma-Delta family
 
 ### Examples  
-
-  * [[resources:eval:user-guides:eval-cn0363-pmdz|CN0363]] - Colorimeter application using the [[adi>AD7175-2&reg;]] Sigma-Delta ADC
-  * [[resources:eval:user-guides:adaq7980-sdz]] - A 16-bit ADC subsystem with four common signal processing and conditioning blocks.
-  * [[resources:tools-software:uc-drivers:ad5766]] - 16-channel, 16-/12-bit, voltage output Digital-to-Analog Converters (DAC)
-  * [[resources:eval:user-guides:ad7768-1]] - The AD7768-1&reg; is a low power, high performance, Σ-Δ analog-to-digital converter (ADC).
-  * [[https://github.com/analogdevicesinc/hdl/tree/ad40xx/projects/ad40xx_fmc|AD40xx-FMC]] - Evaluation Board for the AD4000&reg; Series 16-/18-/20-Bit Precision SAR ADCs
+<!--  
+CN0363 is an eval kit with a Xilinx FPGA.  Are we offering one with an Intel PSG FPGA?  Should we mention this at all if not?
+Also, the link to the AD7175-2 has information on xilinx
+Same question for the others that mention xilinx below
+-->  
+  * [CN0363&reg;](https://github.com/ArrowElectronics/data-storm-daq/wiki/EVAL-User-Guides-CN0363) - Colorimeter application using the [AD7175-2&reg;](http://www.analog.com/AD7175-2) Sigma-Delta ADC
+  * [ADAQ7980-SDZ&reg;](https://github.com/ArrowElectronics/data-storm-daq/wiki/EVAL-User-Guides-ADAQ7980-SDZ) - A 16-bit ADC subsystem with four common signal processing and conditioning blocks.
+  * [AD5766&reg;](https://github.com/ArrowElectronics/data-storm-daq/wiki/uc-drivers-AD5766) - 16-channel, 16-/12-bit, voltage output Digital-to-Analog Converters (DAC)
+  * [AD7768-1&reg;](https://github.com/ArrowElectronics/data-storm-daq/wiki/EVAL-User-Guides-AD7768) - The AD7768-1&reg; is a low power, high performance, Σ-Δ analog-to-digital converter (ADC).
+  * AD40xx-FMC - Evaluation Board for the AD4000&reg; Series 16-/18-/20-Bit Precision SAR ADCs
 
 ### Additional Documents 
 
+  * Presentation:  SPI Engine Design Philosophy (coming soon)
+<!--  
   * {{:resources:fpga:peripherals:spi-engine3.pdf|Presentation: SPI Engine Design Philosophy}}
+-->  
+
 <br><br>
 
 ### Data Path
