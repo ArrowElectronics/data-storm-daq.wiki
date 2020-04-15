@@ -193,6 +193,16 @@ The TEI0022 board offers a FAN connector for cooling the FPGA device. Depending 
 
 According to the JTAGEN and JTAGSEL[1..0] pins the management controller Intel MAX10 (U41), the Intel Cyclone V HPS (U10), the Intel Cyclone V FPGA (U10) or the FMC (J4) can be accessed via the micro USB B connector J13.
 
+| JTAGSEL0 | JTAGSEL1 | JTAGEN | Note |
+| --- | --- | --- | --- |
+| X | X | ON | Intel MAX10 |
+| ON | ON | OFF | Intel Cyclone V HPS|
+| ON | OFF | OFF | Intel Cyclone V FPGA|
+| OFF | ON | OFF | FMC |
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/jtag_connections.png" width="600" hspace="40" />
+
+
 <br><br>
 ## Micro USB (UART) Connector
 
@@ -222,6 +232,16 @@ The board TEI0022 provides an ethernet interface via the RJ45 connector J1.
 ## I2C Connector
 
 The TEI0022 provides three independent I2C busses. One bus is used to connect the FMC I2C with the Intel Cyclone V HPS. The second bus is used to connect the HDMI device to the Intel Cyclone V FPGA. The third bus is used to handle the other on-board I2C devices. Via assembly option, it is possible to connect bus two to bus three.
+
+| __Bus__ | __I2C Device__ | __Designator__ | __I2C Address__ | __Schematic Names of I2C Bus Lines__ | __Notes__ |
+| --- | --- | --- | --- | --- | --- |
+| HPS I2C | Temperature Sensor | U16 | 0x4A | HPS_I2C_SCL/HPS_I2C_SDA | 3.3V Ref. Voltage |
+| HPS I2C | Programmable Clock Generator | U3| 0x70 | HPS_I2C_SCL/HPS_I2C_SDA | 3.3V Ref. Voltage |
+| HPS I2C | EEPROM | U38| 0x50 | HPS_I2C_SCL/HPS_I2C_SDA | 3.3V Ref. Voltage |
+| HDMII2C | HDMI | U23 | 0x72 | HDMI_I2C_SCL/HDMI_I2C_SDA | 3.3V Ref. Voltage |
+| HPS FMC I2C| FMC | J4| 0x50 | FMC_SCL/FMC_SDA | 3.3V Ref. Voltage |
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/i2c.png" width="600" hspace="40" />
 
 <br><br>
 #### [Return to Developer Resources Page](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources)
