@@ -1,14 +1,19 @@
-## ***Under Construction***
-====== SPI Engine Execution FPGA Peripheral ======
+## ***Under Construction***  
 
-{{ :resources:fpga:peripherals:spi_engine:spi_engine_execution.png|}}
+## SPI Engine Execution FPGA Peripheral  
 
-The SPI Engine Execution peripheral forms the heart of the SPI Engine framework. It is responsible for handling a SPI Engine control stream and translates it into low-level SPI bus transactions.
+<p>The SPI Engine Execution peripheral forms the heart of the SPI Engine framework. It is responsible for handling a SPI Engine control stream and translates it into low-level SPI bus transactions.
 
-===== Files =====
+<a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution.png" >
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution.png" width="200" align="right" valign="top"></a>
+</p>  
+<br><br><br><br><br>  
 
-^ Name ^ Description ^
-| [[github>hdl?master/library/spi_engine/spi_engine_execution/spi_engine_execution.v|spi_engine_execution.v]] | Verilog source for the peripheral. |
+## Files  
+
+ 
+| Name | Description |
+| (https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi_engine_execution.v) | Verilog source for the peripheral. |
 | [[github>hdl?master/library/spi_engine/spi_engine_execution/spi_engine_execution_ip.tcl|spi_engine_execution_ip.tcl]] | TCL script to generate the Vivado IP-integrator project for the peripheral. |
 
 ===== Configuration Parameters =====
