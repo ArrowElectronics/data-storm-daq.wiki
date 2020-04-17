@@ -42,18 +42,6 @@ This list contains cores that are not part of the core *SPI Engine* framework bu
 
   * [Sigma-Delta SPI Util](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-Sigma-Delta-SPI-Util): &nbsp;&nbsp;Helper module for interfacing ADCs from the Analog Devices Sigma-Delta family
 
-### Examples  
-<!--  
-CN0363 is an eval kit with a Xilinx FPGA.  Are we offering one with an Intel PSG FPGA?  Should we mention this at all if not?
-Also, the link to the AD7175-2 has information on xilinx
-Same question for the others that mention xilinx below
--->  
-  * [CN0363&reg;](https://github.com/ArrowElectronics/data-storm-daq/wiki/EVAL-User-Guides-CN0363) - Colorimeter application using the [AD7175-2&reg;](http://www.analog.com/AD7175-2) Sigma-Delta ADC
-  * [ADAQ7980-SDZ&reg;](https://github.com/ArrowElectronics/data-storm-daq/wiki/EVAL-User-Guides-ADAQ7980-SDZ) - A 16-bit ADC subsystem with four common signal processing and conditioning blocks.
-  * [AD5766&reg;](https://github.com/ArrowElectronics/data-storm-daq/wiki/uc-drivers-AD5766) - 16-channel, 16-/12-bit, voltage output Digital-to-Analog Converters (DAC)
-  * [AD7768-1&reg;](https://github.com/ArrowElectronics/data-storm-daq/wiki/EVAL-User-Guides-AD7768) - The AD7768-1&reg; is a low power, high performance, Σ-Δ analog-to-digital converter (ADC).
-  * AD40xx-FMC - Evaluation Board for the AD4000&reg; Series 16-/18-/20-Bit Precision SAR ADCs
-
 ### Additional Documents 
 
   * Presentation:  SPI Engine Design Philosophy (coming soon)
