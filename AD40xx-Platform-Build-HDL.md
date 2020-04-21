@@ -18,12 +18,12 @@ This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*)
 
 - Open the NIOS II Command Shell.
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/Nios_II_command_shell_select.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/Nios_II_command_shell_select.png" width="700" />  
   
 <br><br>  
 The shell will look something like this:  
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/NiosIICmdSh.PNG" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/NiosIICmdSh.PNG" width="700" /> 
  
 
 ### 2 - Clone the Critical Link HDL repository  
@@ -58,10 +58,10 @@ The build can take a significant period of time to complete. Open and regularly 
   
 <br>  
 
-**[Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/AD40xx-Platform-Build-Linux-&-the-Devicetree)**
+**[Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-Linux-&-the-Devicetree)**
 
-**[Return to Build the Example Design](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/AD40xx-Platform-Build-the-Example-Design)**  
-**[Return to AD40xx Platform User Guide](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/AD40xx-Platform-User-Guide)**  
+**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)**  
+**[Return to AD40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)**  
 
 
 
