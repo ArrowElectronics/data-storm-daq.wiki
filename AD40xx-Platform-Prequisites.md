@@ -28,5 +28,5 @@ You should see the Ubuntu 64-bit VM in the image below:
 
 __[Next - Build HDL](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/AD40xx-Platform-Build-HDL)__
 
-__[Return to Build the Example Design](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/Ad40xx-Platform-Build-the-Example-Design)__  
-__[Return to Ad40xx Platform User Guide](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/Ad40xx-Platform-User-Guide)__  
+__[Return to Build the Example Design](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/AD40xx-Platform-Build-the-Example-Design)__  
+__[Return to Ad40xx Platform User Guide](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/AD40xx-Platform-User-Guide)__  
