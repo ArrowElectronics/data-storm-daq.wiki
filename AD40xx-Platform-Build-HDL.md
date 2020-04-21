@@ -1,6 +1,6 @@
 # Introduction
 
-This section describes how to download the HDL design from the Critical Link github repository. The designs can be built by using *make* in a *shell* (**Nios II&trade; command shell** is preferred, as it is installed with the Quartus&reg; download, and has access to its environment). The following steps describe how to do this.  A specific example would be
+This section describes how to download the HDL design from the github repository. The designs can be built by using *make* in a *shell* (**Nios II&trade; command shell** is preferred, as it is installed with the Quartus&reg; download, and has access to its environment). The following steps describe how to do this.  A specific example would be
 
 	$ make ad40xx_fmc.tei0022
 	
@@ -53,7 +53,7 @@ The shell will look something like this:
 
         $ make ad40xxx.tei0022  
   
-The build can take a significant period of time to complete. Open and regularly refresh the AD40xxx_mitysom_a10s_quartus.txt file in a text editor to monitor progress. This is located in the hdl/projects/AD40xxx/mitysom_a10s subdirectory.
+The build can take a significant period of time to complete. Open and regularly refresh the AD40xx_fmc_tei0022_quartus.txt file in a text editor to monitor progress. This is located in the hdl/projects/AD40xxx/mitysom_a10s subdirectory.
 
   
 <br>  
