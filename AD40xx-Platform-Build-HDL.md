@@ -10,7 +10,7 @@ This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*)
   
 ### Follow these steps to...    
 -  [launch a shell](#1---launch-a-shell)  
--  [obtain a clone of the Critical Link HDL repository](#2---clone-the-critical-link-hdl-repository) 
+-  [obtain a clone of the HDL repository](#2---clone-the-hdl-repository) 
 -  [execute the build](#3---execute-the-build)  
 
   
@@ -18,15 +18,15 @@ This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*)
 
 - Open the NIOS II Command Shell.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/Nios_II_command_shell_select.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/Nios_II_command_shell_select.png" width="700" />  
   
 <br><br>  
 The shell will look something like this:  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/NiosIICmdSh.PNG" width="700" /> 
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/NiosIICmdSh.PNG" width="700" /> 
  
 
-### 2 - Clone the Critical Link HDL repository  
+### 2 - Clone the HDL repository  
 - create and navigate to a selected directory where the project will be stored  
   
         $ cd <path to AD40xx project location on your machine>

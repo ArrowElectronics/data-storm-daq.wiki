@@ -22,7 +22,7 @@ A Virtual Machine (_VM_) running a Linux OS, is required when building the kerne
     2. Navigate to the unzipped \"*Ubuntu 64-bit.vmx*\" file and double-click it.
 4. Click \"*Play virtual machine*\". You will be asked about copying or moving it, select \"*I Copied it*\"
 You should see the Ubuntu 64-bit VM in the image below:
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/Ubuntu.png" width="700" hspace="40"/> 
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/Ubuntu.png" width="700" hspace="40"/> 
   
 <br><br>  
 
