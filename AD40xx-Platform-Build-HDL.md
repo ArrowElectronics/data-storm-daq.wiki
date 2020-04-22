@@ -29,9 +29,9 @@ The shell will look something like this:
 ### 2 - Clone the HDL repository  
 - create and navigate to a selected directory where the project will be stored  
   
-        $ cd <path to AD40xx project location on your machine>
-        $ mkdir <AD40xx projectname>
-        $ cd <AD40xx projectname>  
+        $ cd <path to ad40xx_fmc project location on your machine>
+        $ mkdir <ad40xx_fmc projectname>
+        $ cd <ad40xx_fmc projectname>  
  
   
 - exec the clone command  
@@ -51,9 +51,9 @@ The shell will look something like this:
 
 ### 3 - Execute the build  
 
-        $ make ad40xxx.tei0022  
+        $ make ad40xx_fmc.tei0022  
   
-The build can take a significant period of time to complete. Open and regularly refresh the AD40xx_fmc_tei0022_quartus.txt file in a text editor to monitor progress. This is located in the hdl/projects/AD40xxx/mitysom_a10s subdirectory.
+The build can take a significant period of time to complete. Open and regularly refresh the ad40xx_fmc_tei0022_quartus.txt file in a text editor to monitor progress. This is located in the hdl/projects/ad40xx_fmc/tei0022 subdirectory.
 
   
 <br>  
