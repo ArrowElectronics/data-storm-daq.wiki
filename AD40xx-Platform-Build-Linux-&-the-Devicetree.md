@@ -30,7 +30,7 @@
   
 7. Build the device tree blob  
 
-        $ make make socfpga_cyclone5_tei0022_ad4020.dtb 
+        $ make socfpga_cyclone5_tei0022_ad4020.dtb 
 
 ## Build with user Linux Host  
 ### a - Setting up the tool chain  
