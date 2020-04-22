@@ -44,10 +44,8 @@ This list contains cores that are not part of the core *SPI Engine* framework bu
 
 ### Additional Documents 
 
-  * Presentation:  SPI Engine Design Philosophy (coming soon)
-<!--  
-  * {{:resources:fpga:peripherals:spi-engine3.pdf|Presentation: SPI Engine Design Philosophy}}
--->  
+  * Presentation: <a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi-engine3.pdf" download>SPI Engine Design Philosophy</a>  
+
 
 <br><br>
 
