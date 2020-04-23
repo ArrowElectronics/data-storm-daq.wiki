@@ -24,20 +24,23 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff.png" width="400" hspace="50" /> 
 
-5. Specify the rbf file  
+5. Generate the Preloader 
 
-        uboot will read the FPFA image Raw Binary File (RBF) from the FAT partition of the SD card. Enter the filename 
-        exactly as shown in the image below - adrv9371x_mitysom_a10s.rbf. 
-        Select "Generate" to create the uboot project. Select "Exit" to close bsp-editor.
+        Select "Generate" to create the Preloader project. Select "Exit" to close bsp-editor.
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/bsp-editor-rbf.png" width="400" hspace="50" />  
+6. Build Preloader
 
-6. Build uboot
-
-        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/uboot_bsp
+        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/spl_bsp
         $ make  
   
-7. uboot_w_dtb-mkpimage.bin is located in the uboot_bsp directory 
+7. preloader-mkpimage.bin is located in the spl_bsp directory 
+
+8. Build uboot
+
+        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/spl_bsp/
+        $ make uboot
+  
+9. u-boot.img is located in the spl_bsp/uboot-socfpga directory
   
 ## Build with user Linux Host  
 ### a - Setting up the tool chain  
@@ -65,24 +68,27 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 4. Reference the Preloader settings directory  
 
-        Navigate to the hdl project hps_isw_handoff sub directory. Select "Open", then select "OK". 
-        
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/hps_isw_handoff.png" width="400" hspace="50"/> 
+        Navigate to the hdl project hps_isw_handoff sub directory. Select "Open", then select "OK".
 
-5. Specify the rbf file  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff.png" width="400" hspace="50" /> 
 
-        uboot will read the FPFA image Raw Binary File (RBF) from the FAT partition of the SD card. Enter the filename 
-        exactly as shown in the image below - adrv9371x_mitysom_a10s.rbf. 
-        Select "Generate" to create the uboot project. Select "Exit" to close bsp-editor.
+5. Generate the Preloader 
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/bsp-editor-rbf.png" width="400" hspace="50"/> 
-  
-6. Build uboot
+        Select "Generate" to create the Preloader project. Select "Exit" to close bsp-editor.
 
-        $ cd <hdl repository>/hdl/project/adrv9371x/mitysom_a10s/software/uboot_bsp
+6. Build Preloader
+
+        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/spl_bsp
         $ make  
   
-7. uboot_w_dtb-mkpimage.bin is located in the uboot_bsp directory 
+7. preloader-mkpimage.bin is located in the spl_bsp directory 
+
+8. Build uboot
+
+        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/spl_bsp/
+        $ make uboot
+  
+9. u-boot.img is located in the spl_bsp/uboot-socfpga directory
   
 <br><br>
 
