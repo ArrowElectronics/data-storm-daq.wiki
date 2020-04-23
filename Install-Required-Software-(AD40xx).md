@@ -11,4 +11,9 @@ IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloa
 https://github.com/analogdevicesinc/iio-oscilloscope/releases (Download and install v0.11)
 
 <br><br>
+
+
+__[Next- Run the Demonstration](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-(AD40xx))__ <br>
+__[Prev- Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx))__ <br>  
+
 __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
