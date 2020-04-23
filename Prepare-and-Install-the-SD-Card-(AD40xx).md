@@ -51,8 +51,8 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/win32diskimager.jpg" hspace="40"/>
 
-<br><br>  
-
-
 <br><br>
+
 __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
+__[Next- Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/wiki/Install-Required-Hardware-(AD40xx))__  
+<br>
