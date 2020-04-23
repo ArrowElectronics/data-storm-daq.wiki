@@ -23,7 +23,7 @@ In the previous sections methods are described to build the FPGA image, the Linu
 
 3. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ $ sudo dd if=preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
+        $ sudo dd if=preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
 
 4. Navigate to the uboot image folder
 
@@ -31,7 +31,7 @@ In the previous sections methods are described to build the FPGA image, the Linu
  
 5. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ $ sudo dd if=u-boot.img of=/dev/sdx3 bs=64k seek=4 
+        $ sudo dd if=u-boot.img of=/dev/sdx3 bs=64k seek=4 
 
 6. Use _sync_ utility to flush the changes to the SD card.  
   
@@ -59,7 +59,7 @@ In the previous sections methods are described to build the FPGA image, the Linu
 
 1. Insert the SD card into the host computer
 
-2. Open a File browser such as 'Files' in Ubuntu or 'Windows Explorer' in Windows. Navigate to the SD card FAT partition in the browser.
+2. Open a File browser such as 'Files' in Ubuntu or 'Windows Explorer' in Windows. Navigate to the output_files folder in the SD card FAT partition in the browser.
 
 3. Open a second File browser. Navigate to the FPGA image folder
 
