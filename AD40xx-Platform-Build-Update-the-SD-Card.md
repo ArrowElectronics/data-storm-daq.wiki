@@ -1,13 +1,13 @@
-In the previous sections methods are described to build the FPGA image, the Linux kernel, the Linux devicetree and finally the uboot image. These files must be copied to the SD card in order for the system to boot. The following steps describe how to implement this. The instructions below assume that a partitioned SD card is being used. The easiest way to achieve this is to copy the complete SD card image as described [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD40xx)).
+In the previous sections methods are described to build the FPGA image, the Linux kernel, the Linux devicetree and finally the Preloader and uboot images. These files must be copied to the SD card in order for the system to boot. The following steps describe how to implement this. The instructions below assume that a partitioned SD card is being used. The easiest way to achieve this is to copy the complete SD card image as described [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD40xx)).
 
 # Table of Contents
 
-1. [Copy the uboot image to the SD card](#copy-the-uboot-image-to-the-sd-card)
+1. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
 2. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
 3. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
 4. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
 
-## Copy the uboot image to the SD card
+## Copy the Preloader and uboot images to the SD card
 
  Note: This must be done on a Linux host.
 
@@ -15,21 +15,29 @@ In the previous sections methods are described to build the FPGA image, the Linu
 
 1. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where 'x' represents the actual letter (a,b,c,d etc)  
   
-        $ cat /proc/partitions  
+        $ cat /proc/partitions
 
-2. Navigate to the uboot image folder
+2. Navigate to the Preloader image folder
 
-        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022/software/spl
- 
-3. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
+        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022/software/spl_bsp	
+
+3. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ $ sudo dd if=uboot_w_dtb-mkpimage.bin of=/dev/sdx3 bs=64k seek=0  
+        $ $ sudo dd if=preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
 
-5. Use _sync_ utility to flush the changes to the SD card.  
+4. Navigate to the uboot image folder
+
+        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022/software/spl_bsp/uoot-socfpga
+ 
+5. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
+  
+        $ $ sudo dd if=u-boot.img of=/dev/sdx3 bs=64k seek=4 
+
+6. Use _sync_ utility to flush the changes to the SD card.  
   
         $ sudo sync  
 
-6. Eject the mounted drive before removing the SD card media. 
+7. Eject the mounted drive before removing the SD card media. 
 
 ## Copy the FPGA image to the SD card
 
@@ -43,7 +51,7 @@ In the previous sections methods are described to build the FPGA image, the Linu
 
 3. Convert the FPGA image file to the RBF format
 
-        $ quartus_cpf -c -o bitstream_compression=on adrv9371x_mitysom_a10s.sof adrv9371x_mitysom_a10s.rbf
+        $ quartus_cpf -c -o bitstream_compression=on ad40xx_fmc_tei0022_timing.sof soc_system.rbf
 
 ### Copy the RBF file to the SD card
 
@@ -57,7 +65,7 @@ In the previous sections methods are described to build the FPGA image, the Linu
 
         $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022
 
-4. Drop and drag the adrv9371x_mitysom_a10s.rbf file to the FAT partition of the SD card. 
+4. Drop and drag the soc_system.rbf file into the output_files folder of the FAT partition of the SD card. 
 
 5. Eject the mounted drive before removing the SD card media if using a Linux host.
 
