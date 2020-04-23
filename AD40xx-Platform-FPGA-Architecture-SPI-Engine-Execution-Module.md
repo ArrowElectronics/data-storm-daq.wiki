@@ -9,23 +9,32 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution.png" width="200"  valign="top" align="right" ></a>
 </td></tr>
 </table>
+
+### Files  
+
+| Name | Description |  
+|:-----|:-------------|
+| [spi_engine_execution.v][1] | Verilog source for the peripheral. |  
+| [spi_engine_execution_ip.tcl][2] | TCL script to generate the Quartus Prime&reg; IP-integrator project for the peripheral. |
+      
+[1]: <https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi_engine_execution.v>  
+[2]: <https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi_engine_execution_ip.tcl>  
+  
 <br>  
 
-## Files  
+### Configuration Parameters  
 
- 
-| Name | Description |
-| (https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi_engine_execution.v) | Verilog source for the peripheral. |
-| [[github>hdl?master/library/spi_engine/spi_engine_execution/spi_engine_execution_ip.tcl|spi_engine_execution_ip.tcl]] | TCL script to generate the Vivado IP-integrator project for the peripheral. |
+| Name | Description | Default |  
+|:----|:----------|:------|  
+| NUM_CS | Number of chip-select signals for the SPI bus (min: 1, max: 8) | 1 |
+| DEFAULT_SPI_CFG | Reset configuration value for the [SPI Configuration Register][3] | 0 |
+| DEFAULT_CLK_DIV | Reset configuration value for the [prescaler clock divider register][4] | 0 |
+| DATA_WIDTH | Data width of the parallel data stream. Will define the transaction's granularity. Supported values: 8/16/24/32 | 8 |
+| NUM_OF_SDI | Number of multiple SDI lines, (min: 1, max: 8) | 1 |
 
-===== Configuration Parameters =====
+[3]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#spi-configuration-register>
+[4]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#prescaler-configuration-register>  
 
-^ Name ^ Description ^ Default ^
-| ''NUM_CS'' | Number of chip-select signals for the SPI bus (min: 1, max: 8) | 1 |
-| ''DEFAULT_SPI_CFG'' | Reset configuration value for the [[.:instruction_format#spi_configuration_register|SPI configuration register]] | 0 |
-| ''DEFAULT_CLK_DIV'' | Reset configuration value for the [[.:instruction_format#prescaler_configuration_register|prescaler clock divider register]] | 0 |
-| ''DATA_WIDTH'' | Data width of the parallel data stream. Will define the transaction's granularity. Supported values: 8/16/24/32| 8 |
-| ''NUM_OF_SDI'' | Number of multiple SDI lines, (min: 1, max: 8) | 1 |
 
 ===== Signal and Interface Pins =====
 
