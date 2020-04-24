@@ -3,11 +3,11 @@
 # Table of Contents
 
 1. [Run the demonstration locally](#software-for-local-iio-oscilloscope-access)
-2. [Run the demonstration  via ethernet](#run-the-demonstration-via-ethernet)
+2. [Run the demonstration via ethernet](#run-the-demonstration-via-ethernet)
 
 ## Run the demonstration locally
 
-## Run the demonstration  via ethernet
+## Run the demonstration via ethernet
 
 ### Define the host PC IP address
 
