@@ -13,6 +13,14 @@ IIO Oscilloscope will be automatically launched on the system desktop. No config
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
 
+### Enable voltage0 ADC channel
+
+Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0.png" width="700" hspace="40"/><br>
+
+### Run the time based capture
+
 ## Run the demonstration via ethernet
 
 ### Define the host PC IP address
