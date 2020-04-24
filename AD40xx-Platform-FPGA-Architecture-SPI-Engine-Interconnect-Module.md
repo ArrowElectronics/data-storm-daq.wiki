@@ -4,19 +4,23 @@
 # SPI Engine Interconnect FPGA Peripheral  
   
 <a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_interconnect.png" >
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_interconnect.png" width="200"  valign="top" align="right" >  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_interconnect.png" width="200"  valign="top" align="right" ></a>  
 
-The SPI Engine Interconnect module allows connecting multiple [[SPI Engine Control Interface]] masters to a single [[SPI Engine Control Interface]] slave. This enables multiple command stream generators to connect to a single [[engine|SPI Engine Execution module]] and consequential give them access to the same SPI bus. The interconnect modules take care of properly arbitrating between the different command streams.
+The SPI Engine Interconnect module allows connecting multiple [SPI Engine Control Interface][1] masters to a single [SPI Engine Control Interface][1] slave. This enables multiple command stream generators to connect to a single [SPI Engine Execution module][2] and consequential give them access to the same SPI bus. The interconnect modules take care of properly arbitrating between the different command streams.
+
+[1]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Control-Interface>  
+[2]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Execution-Module>  
 
 Combining multiple command stream generators in a design and connecting them to a single execution module allows for the creation of flexible and efficient designs using standard components.
 
-===== Files =====
+## Files  
 
-^ Name ^ Description ^
+| Name | Description |
+|:----|:----|
 | [[github>hdl?master/library/spi_engine/spi_engine_interconnect/spi_engine_interconnect.v|spi_engine_interconnect.v]] | Verilog source for the peripheral. |
 | [[github>hdl?master/library/spi_engine/spi_engine_interconnect/spi_engine_interconnect_ip.tcl|spi_engine_interconnect_ip.tcl]] | TCL script to generate the Vivado IP-integrator project for the peripheral. |
 
-===== Configuration Parameters =====
+## Configuration Parameters  
 
 ^ Name ^ Description ^ Default ^
 | ''DATA_WIDTH'' | Data width of the parallel SDI/SDO data interfaces. | 8 |
