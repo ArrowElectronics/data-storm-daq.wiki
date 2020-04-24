@@ -19,6 +19,26 @@ Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check bo
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0.png" width="700" hspace="40"/><br>
 
+### Capture Time Domain Signals
+
+Press the Capture / Stop button to begin the capture process.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_time_capture.png" width="700" hspace="40"/><br>
+
+### Capture Frequency Domain Signals
+
+Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture.png" width="700" hspace="40"/><br>
+
+### Enable Frequency Markers
+
+Right click in the IIO Oscilloscope plot area. Select a marker option. Press the Capture / Stop button to begin the capture process with markers.
+
+Note the information in the Marker window.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers.png" width="700" hspace="40"/><br>
+
 ### Run the time based capture
 
 ## Run the demonstration via ethernet
