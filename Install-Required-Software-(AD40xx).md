@@ -7,10 +7,8 @@
 
 ## Software for local IIO Oscilloscope access
 
-There are a few software components which need to be installed in order to run this demo successfully:
-
-1. [IIO Oscilloscope&trade;](#iio-oscilloscope)
-2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/)  
+There are no additional software components which need to be installed in order to run this demo locally on the Data Storm DAQ. IIO Oscilloscope is included as a local package.
+ 
 
 ## Software for remote IIO Oscilloscope access via ethernet
 
