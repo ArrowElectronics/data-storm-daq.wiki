@@ -15,7 +15,7 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 In addition this Guide instructs the user how to use the example design to verify interoperability between the FPGA and the AD4003&trade;. This is done by using the _IIO Oscilloscope&trade;_ application to generate outbound DAC waveforms that are looped back to the ADC and displayed in time or frequency domains.  
 <br>  
 
-__[Next- Prepare and Install the SD Card](https://github.com/ArrowElectronics/data_storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD40xx))__  
+__[Next- Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD40xx))__  
 <br>
 
 __[Return to AD40XX Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)__
