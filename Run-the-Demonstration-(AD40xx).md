@@ -11,7 +11,7 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 IIO Oscilloscope will be automatically launched on the system desktop. No configuration is required.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
 
 ## Run the demonstration via ethernet
 
