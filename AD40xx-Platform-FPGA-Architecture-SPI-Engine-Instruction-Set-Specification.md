@@ -1,5 +1,3 @@
-# ***Under Construction***  
-
 # SPI Engine Instruction Set Specification  
 
 
@@ -31,9 +29,9 @@ The transfer instructions perform a low-level *SPI* transfer. It will generate *
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | 0| 0| 0| 1| 0| 0| t| t| s| s| s| s| s| s| s| s|
 
-The chip-select instruction updates the value of the chip-select output signal of the *SPI Engine* execution module.
+The *chip-select instruction* updates the value of the chip-select output signal of the *SPI Engine* execution module.
 
-Before and after the update is performed the execution module is paused for the specified delay. The length of the delay depends on the module clock frequency, the setting of the prescaler register and the t parameter of the instruction. delay = t * (div + 1) / f_clk. This delay is inserted before and after the update of the chip-select signal, so the total execution time of the chip-select instruction is twice the delay.
+Before and after the update is performed the execution module is paused for the specified delay. The length of the delay depends on the module clock frequency, the setting of the prescaler register and the *t* parameter of the instruction. **delay = t * (div + 1) / f_clk**. This delay is inserted before and after the update of the chip-select signal, so the total execution time of the chip-select instruction is twice the delay.
 
 | Name | Value | Description |  
 |:----|:-----|:-----|  
@@ -48,7 +46,7 @@ Before and after the update is performed the execution module is paused for the 
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|  
 | 0 | 0 | 1 | 0 | 0 | 0 | r | r | v | v | v | v | v | v | v | v |
 
-The configuration writes instruction updates a [configuration register](#configuration-registers) of the SPI Engine execution module with a new value.  
+The *configuration-write instruction* updates a [configuration register](#configuration-registers) of the *SPI Engine* execution module with a new value.  
 
 <table>
 <tr><th> Name </th><th> Value </th><th> Description </th></tr>
@@ -67,7 +65,7 @@ The configuration writes instruction updates a [configuration register](#configu
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | n | n | n | n | n | n | n | n |
 
-The synchronize instruction generates a synchronization event on the SYNC output stream. This can be used to monitor the progress of the command stream. The synchronize instruction is also used by the [SPI Engine Interconnect](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Interconnect-Module) module to identify the end of a transaction and re-start the arbitration process.
+The *synchronize instruction* generates a synchronization event on the *SYNC* output stream. This can be used to monitor the progress of the command stream. The *synchronize instruction* is also used by the [SPI Engine Interconnect](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Interconnect-Module) module to identify the end of a transaction and re-start the arbitration process.
 
 | Name | Value | Description |  
 |:----:|:----:|:---------:|
@@ -81,7 +79,10 @@ The synchronize instruction generates a synchronization event on the SYNC output
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | 0| 0| 1| 1| 0| 0| 0| 1 | t| t| t| t| t| t| t| t|
 
-The sleep instruction stops the execution of the command stream for the specified amount of time. The time is based on the external clock frequency the configuration value of the prescaler register and the time parameter of the instruction. sleep_time = (t + 1) * ((div + 1) * 2) / f_clk.
+The *sleep instruction* stops the execution of the command stream for the specified amount of time. The time is based on the external clock frequency the configuration value of the *prescaler register* and the time parameter of the instruction.  
+  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **sleep_time = (t + 1) * ((div + 1) * 2) / f_clk** 
+<br>
 
 | Name | Value | Description |
 |:----:|:----:|:-----:|
@@ -91,30 +92,41 @@ The sleep instruction stops the execution of the command stream for the specifie
 
 ## Configuration Registers  
 
-The SPI Engine execution module has a set of 8-bit configuration registers which can be used to dynamically modify the behavior of the module at runtime.
+The *SPI Engine* execution module has a set of 8-bit configuration registers which can be used to dynamically modify the behavior of the module at runtime.
 
 ### SPI Configuration Register  
 
-The SPI configuration register configures various aspects of the low-level SPI bus behavior.
+The *SPI configuration register* configures various aspects of the low-level SPI bus behavior.
 
-| Bits | Name | Description |
-|:----|:----|:------------|
-|  [7:3] | reserved | Must always be 0. |
-|  [2] | three_wire | Configures the output of the three_wire pin. |
-|  [1] | CPOL | Configures the polarity of the SCLK signal. When 0, the idle state of the SCLK signal is low. When 1, the idle state of the SCLK signal is high. |
-|  [0] | CPHA | Configures the phase of the SCLK signal. When 0, data is updated on the leading edge and sampled on the trailing edge. When 1, data is is sampled on the leading edge and updated on the trailing edge. |
+<table>
+<tr><th>Bits</th><th>Name</th><th>Description</th></tr>
+<tr><td>[7:3]</td><td> reserved </td><td> Must always be <i>0</i></td></tr>
+<tr><td>[2]</td><td>three_wire</td><td>Configures the output of the the <i>three_wire</i> pin</td></tr>
+<tr><td>[1]</td><td>CPOL</td><td>Configures the polarity of the <i>SCLK</i> signal<br>   
+When <i>0</i>, the idle state of the <i>SCLK</i> signal is low<br>
+When <i>1</i>, the idle state of the <i>SCLK</i> signal is <i>high</i></td></tr>
+<tr><td>[0]</td><td>CPHA</td><td>Configures the phase of the <i>SCLK</i> signal.<br>
+When <i>0</i>, data is updated on the leading edge and sampled on the trailing edge<br>
+When <i>1</i>, data is is sampled on the leading edge and updated on the trailing edge.</td></tr>
+</table>  
 
 <br>  
 
 ### Prescaler Configuration Register  
 
-The prescaler configuration register configures the divider that is applied to the module clock when generating the SCLK signal and other internal control signals used by the sleep and chip-select commands.
+The *prescaler configuration register* configures the divider that is applied to the module clock when generating the *SCLK* signal and other internal control signals used by the *sleep* and *chip-select* commands.
 
 | Bits | Name | Description |
 |:----:|:----:|:----|
 | [7:0] | div | Prescaler clock divider |
 
-The frequency of the SCLK signal is derived from the module clock frequency using the following formula: f_sclk = f_clk / ((div + 1) * 2). If no prescaler block is present div is 0.
+The frequency of the *SCLK* signal is derived from the module clock frequency using the following formula:  
+  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**f_sclk = f_clk / ((div + 1) * 2)**   
+    
+
+  
+If no *prescaler* block is present **div** is *0*.
   
 <br>  
 
