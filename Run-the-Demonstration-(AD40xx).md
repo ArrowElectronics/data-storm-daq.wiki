@@ -7,7 +7,11 @@
 
 ## Run the demonstration locally
 
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
+
+IIO Oscilloscope will be automatically launched on the system desktop. No configuration is required.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="500" hspace="40"/><br>
 
 ## Run the demonstration via ethernet
 
