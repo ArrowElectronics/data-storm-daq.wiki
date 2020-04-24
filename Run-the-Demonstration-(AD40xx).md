@@ -2,10 +2,12 @@
 
 # Table of Contents
 
-1. [Run the demonstration locally](#software-for-local-iio-oscilloscope-access)
+1. [Run the demonstration locally](#run-the-demonstration-locally)
 2. [Run the demonstration via ethernet](#run-the-demonstration-via-ethernet)
 
 ## Run the demonstration locally
+
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx/configuration-for-local-iio-oscilloscope-access)) hardware configuration
 
 ## Run the demonstration via ethernet
 
