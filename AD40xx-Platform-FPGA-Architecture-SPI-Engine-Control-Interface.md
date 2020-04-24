@@ -1,5 +1,3 @@
-# ***Under Construction***  
-
 ## SPI Engine Control Interface  
 
 
