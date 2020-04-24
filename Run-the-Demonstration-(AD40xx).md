@@ -1,5 +1,14 @@
 ## Run the Demonstration
 
+# Table of Contents
+
+1. [Run the demonstration locally](#software-for-local-iio-oscilloscope-access)
+2. [Run the demonstration  via ethernet](#run-the-demonstration-via-ethernet)
+
+## Run the demonstration locally
+
+## Run the demonstration  via ethernet
+
 ### Define the host PC IP address
 
 A wired point to point connection between the host PC and the embedded target is required. Use the DHCP server utility to setup the host and target IP addresses. The target should be powered up for at least 30 seconds before the DHCP server utility is launched.
