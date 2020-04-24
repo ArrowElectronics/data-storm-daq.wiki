@@ -7,7 +7,7 @@
 
 ## Run the demonstration locally
 
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)/configuration-for-local-iio-oscilloscope-access) hardware configuration
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration
 
 ## Run the demonstration via ethernet
 
