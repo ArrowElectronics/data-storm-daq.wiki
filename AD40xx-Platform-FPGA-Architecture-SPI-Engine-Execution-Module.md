@@ -1,4 +1,5 @@
 ## SPI Engine Execution FPGA Peripheral  
+<!--  
 <table>
 <tr><td valign="top">
 <p>The SPI Engine Execution peripheral forms the heart of the SPI Engine framework.<br> It is responsible for handling a SPI Engine control stream and translates it into low-level SPI bus transactions.</p>
@@ -7,9 +8,14 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution.png" width="200"  valign="top" align="right" ></a>
 </td></tr>
 </table>
+-->  
+<p>The SPI Engine Execution peripheral forms the heart of the SPI Engine framework.  It is responsible for handling a SPI Engine control stream and translates it into low-level SPI bus transactions.
+<a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution.png" >
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution.png" width="200"  align="top" hspace="500"></a></p>  
+<br><br>
+  
 
 ### Files  
-
 | Name | Description |  
 |:-----|:-------------|
 | [spi_engine_execution.v][1] | Verilog source for the peripheral. |  
