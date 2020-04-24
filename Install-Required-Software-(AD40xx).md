@@ -2,17 +2,17 @@
 
 # Table of Contents
 
-1. [Configuration for local IIO Oscilloscope access](#configuration-for-local-iio-oscilloscope-access)
-2. [Configuration for remote IIO Oscilloscope access via ethernet](#configuration-for-remote-iio-oscilloscope-access-via-ethernet)
+1. [Software for local IIO Oscilloscope access](#software-for-local-iio-oscilloscope-access)
+2. [Software for remote IIO Oscilloscope access via ethernet](#software-for-remote-iio-oscilloscope-access-via-ethernet)
 
-## Configuration for local IIO Oscilloscope access
+## Software for local IIO Oscilloscope access
 
 There are a few software components which need to be installed in order to run this demo successfully:
 
 1. [IIO Oscilloscope&trade;](#iio-oscilloscope)
 2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/)  
 
-## Configuration for remote IIO Oscilloscope access via ethernet
+## Software for remote IIO Oscilloscope access via ethernet
 
 There are a few software components which need to be installed in order to run this demo successfully:
 
