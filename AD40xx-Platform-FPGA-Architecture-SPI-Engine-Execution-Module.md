@@ -11,7 +11,7 @@
 -->  
 <p>The SPI Engine Execution peripheral forms the heart of the SPI Engine framework.  It is responsible for handling a SPI Engine control stream and translates it into low-level SPI bus transactions.
 <a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution.png" >
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution.png" width="200"  align="top" hspace="500"></a></p>  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution.png" width="200"  align="middle" hspace="500"></a></p>  
 <br><br>
   
 
