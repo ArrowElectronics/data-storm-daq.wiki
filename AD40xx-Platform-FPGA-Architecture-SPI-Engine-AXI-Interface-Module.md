@@ -1,8 +1,12 @@
 # ***Under Construction***
 ## AXI SPI Engine FPGA Peripheral  
+<br>  
 
-{{ :resources:fpga:peripherals:spi_engine:spi_engine_axi.png|}}
-
+<a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_axi.png" >
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_axi.png" hspace="100">
+</a>  
+<br><br><br>  
+  
 The AXI SPI Engine peripheral allows asynchronous interrupt-driven memory-mapped access to a SPI Engine Control Interface. This is typically used in combination with a software program to dynamically generate SPI transactions.
 
 The peripheral has also support for providing memory-mapped access to one or more [[offload|SPI Engine Offload]] cores and change its content dynamically at runtime.
