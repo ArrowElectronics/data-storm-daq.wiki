@@ -5,15 +5,20 @@
 Follow the steps in the order shown below.
 
 1. [Configuration for local IIO Oscilloscope access](#configuration-for-local-iio-oscilloscope-access)
-2. [Configuration for remote IIO Oscilloscope access via ethernet](configuration-for-remote-iio-oscilloscope-access-via-ethernet)
-
-## Configuration for local IIO Oscilloscope access
-
+2. [Configuration for remote IIO Oscilloscope access via ethernet](#configuration-for-remote-iio-oscilloscope-access-via-ethernet)
 
 The ADRV9371&reg; Evaluation Platform is comprised of three (3) components:
 * Analog Devices [ADRV9371-W/PCBZ]&reg; data converter board
 * Critical Link [MitySOM-A10S&reg; development kit] p/n: 80-001201 (includes MitySOM-A10S SOM p/n: 80-001124, Fansink, Ethernet cable, and AC/DC 12V@5A Power Supply)
 * (2) 9" [RG316 SMA RF Cable]
+
+## Configuration for local IIO Oscilloscope access
+
+
+
+
+
+## Configuration for remote IIO Oscilloscope access via ethernet
 
 ### Assemble the Hardware
 
@@ -91,9 +96,6 @@ The ADRV9371&reg; Evaluation Platform is comprised of three (3) components:
 
 * #### Slide the **POWER** switch ![5](https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dot_5.png) to the **ON** position.  
 -->  
-
-
-## Configuration for remote IIO Oscilloscope access via ethernet
   
 <br><br>  
 __[Next- Install Required Software](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/Install-Required-Software-(ADRV9371))__
