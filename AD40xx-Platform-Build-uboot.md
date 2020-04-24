@@ -37,7 +37,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 8. Build uboot
 
-        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/spl_bsp/uboot-socfpga
+        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/spl_bsp
         $ make uboot
   
 9. u-boot.img is located in the spl_bsp/uboot-socfpga directory
