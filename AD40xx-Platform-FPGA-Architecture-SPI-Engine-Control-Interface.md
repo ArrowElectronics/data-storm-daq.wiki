@@ -3,21 +3,25 @@
 ## SPI Engine Control Interface  
 
 
-The SPI Engine Control Interface is used to exchange data between different cores within the SPI Engine framework. It is used to exchange the commands and synchronization points as well as the SPI bus transmit and receive data.
+The *SPI Engine Control Interface* is used to exchange data between different cores within the *SPI Engine framework*. It is used to exchange the commands and synchronization points as well as the SPI bus transmit and receive data.
 
 The interface consists of four streams:
-  * The CMD stream which carries the SPI Engine commands. (Master to Slave)
-  * The SDO stream which carries the to be transmitted data for the SPI bus. (Master to Slave)
-  * The SDI stream which carries the received data from the SPI bus. (Slave to Master)
-  * The SYNC stream which carries the synchronization events. (Slave to Master)
+  * The _CMD_ stream which carries the _SPI Engine_ commands. (_Master_ to _Slave_)
+  * The _SDO_ stream which carries the to be transmitted data for the _SPI_ bus. (_Master_ to _Slave_)
+  * The _SDI_ stream which carries the received data from the _SPI_ bus. (_Slave_ to _Master_)
+  * The _SYNC_ stream which carries the synchronization events. (_Slave_ to _Master_)
 
-Each of the streams has a valid, ready and data signal. They follow the handshaking protocol as defined by the AXI standard. Meaning the master asserts valid when the data on the data signal is valid and the slave asserts ready when it is able to accept new data. If both valid and ready are asserted at the same time the data has been transmitted from the master to the slave.
+Each of the streams has a _valid_, _ready_ and _data_ signal. They follow the handshaking protocol as defined by the _AXI_ standard. Meaning the _master_ asserts _valid_ when the data on the data signal is valid and the _slave_ asserts _ready_ when it is able to accept new data. If both _valid_ and _ready_ are asserted at the same time the data has been transmitted from the master to the slave.
 
-===== Files =====
+## Files 
 
-^ Name ^ Description ^
-| [[github>hdl?master/library/spi_engine/interfaces/spi_engine_ctrl_rtl.xml|spi_engine_ctrl_rtl.xml]] | Interface definition file |
-===== Signal Pins =====
+| Name | Description |
+|:----:|:-----:|
+| [spi_engine_ctrl_rtl.xml][7] | Interface definition file |  
+  
+[7]: <https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi_engine_ctrl_rtl.xml>
+
+## Signal Pins  
 
 ^ ^ Name ^ Direction (Master) ^ Description ^
 | | ''cmd_ready'' | Input | Ready signal of the CMD stream |
