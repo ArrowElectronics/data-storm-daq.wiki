@@ -1,25 +1,29 @@
 # ***Under Construction***  
 
-## SPI Engine Instruction Set Specification  
+# SPI Engine Instruction Set Specification  
 
 
-The SPI Engine instruction set is a simple 16-bit instruction set of which 12-bit is currently allocated (bits 15,14,11,10 are always 0).
+The *SPI Engine* instruction set is a simple 16-bit instruction set, of which 12-bits are currently allocated (bits 15,14,11,10 are always 0).
 
-### Instructions  
+## Instructions  
 
-#### Transfer Instruction  
+### Transfer Instruction  
 
 |15|14|13|12|11|10|9|8|7|6|5|4|3|2|1|0|
 |:---:|:---:|:---:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | 0| 0| 0| 0| 0| 0| r| w| n| n| n| n| n| n| n| n|
+  
 
-The transfer instructions perform a low-level SPI transfer. It will generate SCLK transitions for the specified amount of cycles according to the SPI configuration register. If the r bit is set the SDI pin will be sampled and stored in the shift register at the end of each word the data is output on the SDI_DATA stream. If the w bit is set the SDO pin will be updated with the data received from the SDO_DATA stream. If the w bit is set the sdo_t signal will also be set to 0 for the duration of the transfer. If the SDI_DATA stream is not able to accept data or the SDO_DATA stream is not able to provide data the execution is stalled at the end/start of the transfer until data is accepted/becomes available.
+The transfer instructions perform a low-level *SPI* transfer. It will generate *SCLK* transitions for the specified amount of cycles according to the *SPI* configuration register. If the **r** bit is set, the *SDI* pin will be sampled and stored in the shift register; at the end of each word data is output on the *SDI_DATA* stream. If the **w** bit is set, the *SDO* pin will be updated with the data received from the *SDO_DATA* stream. If the **w** bit is set the **sdo_t** signal will also be set to *0* for the duration of the transfer. If the *SDI_DATA* stream is not able to accept data or the *SDO_DATA* stream is not able to provide data, the execution is stalled at the end/start of the transfer until data is accepted/becomes available.
+  
 
 | Bits | Name | Description |  
 |:----|:-----|:-----|  
-| r | Read | If set to 1 data will be read from the SDI pin during and the read words will be available on the SDI_DATA interface. |
-| w | Write | If set to 1 data will be taken from the SDO_DATA interface and output on the SDO pin. |
-| n | Length | n + 1 number of words will be transferred. |
+| r | Read | If set to *1*, data will be read from the SDI pin and the read words will be available on the SDI_DATA interface. |
+| w | Write | If set to *1*, data will be taken from the SDO_DATA interface and output on the SDO pin. |
+| n | Length | *n + 1* number of words will be transferred. |
+  
+<br>  
 
 ### Chip-select Instruction  
 
@@ -27,14 +31,16 @@ The transfer instructions perform a low-level SPI transfer. It will generate SCL
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | 0| 0| 0| 1| 0| 0| t| t| s| s| s| s| s| s| s| s|
 
-The chip-select instruction updates the value chip-select output signal of the SPI Engine execution module.
+The chip-select instruction updates the value of the chip-select output signal of the *SPI Engine* execution module.
 
 Before and after the update is performed the execution module is paused for the specified delay. The length of the delay depends on the module clock frequency, the setting of the prescaler register and the t parameter of the instruction. delay = t * (div + 1) / f_clk. This delay is inserted before and after the update of the chip-select signal, so the total execution time of the chip-select instruction is twice the delay.
 
-| Name | Description |  
-|:----|:-----|  
+| Name | Value | Description |  
+|:----|:-----|:-----|  
 | t | Delay | Delay before and after setting the new configuration. |
 | s | Chip-select | The new chip-select configuration. |
+  
+<br>  
 
 ### Configuration Write Instruction  
 
@@ -42,11 +48,17 @@ Before and after the update is performed the execution module is paused for the 
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|  
 | 0| 0| 1| 0 | 0| 0| r| r| v| v| v| v| v| v| v| v|
 
-The configuration writes instruction updates a [[#configuration_registers|configuration register]] of the SPI Engine execution module with a new value.
+The configuration writes instruction updates a [configuration register](#configuration-registers) of the SPI Engine execution module with a new value.
 
-| Name | Description |
-|:----:|:-----------:|
-| r | Register | Configuration register address. 2'b00 = [[#prescaler_configuration_register|prescaler configuration register]], 2'b01 = [[##spi_configuration_register|SPI configuration register]], 2'b10 = [[##dynamic_transfer_length_register|Dynamic transfer length register]]  |
+<table>
+<th>Name</th><th>Value</th><th>Description</th>
+<tr><td>r</td><td>Register</td><td>Configuration register address.<br>2'b00 = [prescaler configuration register](#prescaler-configuration-register)<br>2'b01 = <a href[SPI configuration register](#spi-configuration-register)<br>2'b10 = [Dynamic transfer length register](#dynamic-transfer-length-register)</td></tr>
+<tr><td>v</td><td>Value</td><td>New value for the configuration register</td></tr>
+</table>  
+  
+| Name | Value | Description |
+|:----:|:----|:-----------|
+| r | Register | Configuration register address. 2'b00 = [prescaler configuration register](#prescaler-configuration-register), 2'b01 = [SPI configuration register](#spi-configuration-register), 2'b10 = [Dynamic transfer length register](#dynamic-transfer-length-register)  |
 | v | Value | New value for the configuration register. |
 
 ### Synchronize Instruction  
