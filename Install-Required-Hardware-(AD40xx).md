@@ -2,8 +2,6 @@
 
 # Table of Contents
 
-Follow the steps in the order shown below.
-
 1. [Configuration for local IIO Oscilloscope access](#configuration-for-local-iio-oscilloscope-access)
 2. [Configuration for remote IIO Oscilloscope access via ethernet](#configuration-for-remote-iio-oscilloscope-access-via-ethernet)
 
@@ -14,13 +12,17 @@ The ADRV9371&reg; Evaluation Platform is comprised of three (3) components:
 
 ## Configuration for local IIO Oscilloscope access
 
+### Assemble the Hardware
 
+Follow the steps in the order shown below.
 
 
 
 ## Configuration for remote IIO Oscilloscope access via ethernet
 
 ### Assemble the Hardware
+
+Follow the steps in the order shown below.
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/kit_assembled.png" width="800" hspace="40"/>
 
