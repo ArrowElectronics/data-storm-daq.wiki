@@ -46,32 +46,34 @@ Before and after the update is performed the execution module is paused for the 
 
 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |  
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|  
-| 0| 0| 1| 0 | 0| 0| r| r| v| v| v| v| v| v| v| v|
+| 0 | 0 | 1 | 0 | 0 | 0 | r | r | v | v | v | v | v | v | v | v |
 
-The configuration writes instruction updates a [configuration register](#configuration-registers) of the SPI Engine execution module with a new value.
+The configuration writes instruction updates a [configuration register](#configuration-registers) of the SPI Engine execution module with a new value.  
 
 <table>
-<th>Name</th><th>Value</th><th>Description</th>
-<tr><td>r</td><td>Register</td><td>Configuration register address.<br>2'b00 = [prescaler configuration register](#prescaler-configuration-register)<br>2'b01 = <a href[SPI configuration register](#spi-configuration-register)<br>2'b10 = [Dynamic transfer length register](#dynamic-transfer-length-register)</td></tr>
-<tr><td>v</td><td>Value</td><td>New value for the configuration register</td></tr>
+<tr><th> Name </th><th> Value </th><th> Description </th></tr>
+<tr><td> r </td><td> Register </td><td> Configuration register address: <br>
+2'b00 = <i><a href="https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#prescaler-configuration-register">prescaler configuration register</a></i><br>
+2'b01 = <i><a href="https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#spi-configuration-register">SPI configuration register</a></i><br>
+2'b10 = <i><a href="https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#dynamic-transfer-length-register">Dynamic transfer length register</a></i></td>
+</tr>
+<tr><td> v </td><td> Value </td><td> New value for the configuration register </td></tr>
 </table>  
-  
-| Name | Value | Description |
-|:----:|:----|:-----------|
-| r | Register | Configuration register address. 2'b00 = [prescaler configuration register](#prescaler-configuration-register), 2'b01 = [SPI configuration register](#spi-configuration-register), 2'b10 = [Dynamic transfer length register](#dynamic-transfer-length-register)  |
-| v | Value | New value for the configuration register. |
+<br>  
 
 ### Synchronize Instruction  
 
 | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |  
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
-| 0| 0| 1| 1| 0| 0| 0| 0| n| n| n| n| n| n| n| n|
+| 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | n | n | n | n | n | n | n | n |
 
-The synchronize instruction generates a synchronization event on the SYNC output stream. This can be used to monitor the progress of the command stream. The synchronize instruction is also used by the [[.:interconnect|SPI Engine Interconnect]] module to identify the end of a transaction and re-start the arbitration process.
+The synchronize instruction generates a synchronization event on the SYNC output stream. This can be used to monitor the progress of the command stream. The synchronize instruction is also used by the [SPI Engine Interconnect](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Interconnect-Module) module to identify the end of a transaction and re-start the arbitration process.
 
-| Name | Description |  
-|:----:|:---------:|
+| Name | Value | Description |  
+|:----:|:----:|:---------:|
 | n | id | Value of the generated synchronization event. |
+  
+<br>  
 
 ### Sleep Instruction  
 
@@ -81,9 +83,11 @@ The synchronize instruction generates a synchronization event on the SYNC output
 
 The sleep instruction stops the execution of the command stream for the specified amount of time. The time is based on the external clock frequency the configuration value of the prescaler register and the time parameter of the instruction. sleep_time = (t + 1) * ((div + 1) * 2) / f_clk.
 
-| Name | Description |
-|:----:|:----:|
+| Name | Value | Description |
+|:----:|:----:|:-----:|
 | t | Time | The amount of time to wait. |
+  
+<br><br>  
 
 ## Configuration Registers  
 
@@ -94,11 +98,13 @@ The SPI Engine execution module has a set of 8-bit configuration registers which
 The SPI configuration register configures various aspects of the low-level SPI bus behavior.
 
 | Bits | Name | Description |
-|:----:|:----:|:------------|
+|:----|:----|:------------|
 |  [7:3] | reserved | Must always be 0. |
 |  [2] | three_wire | Configures the output of the three_wire pin. |
 |  [1] | CPOL | Configures the polarity of the SCLK signal. When 0, the idle state of the SCLK signal is low. When 1, the idle state of the SCLK signal is high. |
 |  [0] | CPHA | Configures the phase of the SCLK signal. When 0, data is updated on the leading edge and sampled on the trailing edge. When 1, data is is sampled on the leading edge and updated on the trailing edge. |
+
+<br>  
 
 ### Prescaler Configuration Register  
 
@@ -109,6 +115,8 @@ The prescaler configuration register configures the divider that is applied to t
 | [7:0] | div | Prescaler clock divider |
 
 The frequency of the SCLK signal is derived from the module clock frequency using the following formula: f_sclk = f_clk / ((div + 1) * 2). If no prescaler block is present div is 0.
+  
+<br>  
 
 ### Dynamic Transfer Length Register  
 
@@ -117,6 +125,8 @@ The dynamic transfer length register sets the length (in bits) of a transfer. By
 | Bits | Name | Description |
 |:----:|:----:|:----|
 | [7:0] | div | Dynamic transfer length |
+
+<br>  
 
 ## More Information  
   * [SPI Engine Framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)
