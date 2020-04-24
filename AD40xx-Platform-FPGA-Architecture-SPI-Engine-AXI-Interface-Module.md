@@ -1,5 +1,5 @@
 # ***Under Construction***
-====== AXI SPI Engine FPGA Peripheral ======
+## AXI SPI Engine FPGA Peripheral  
 
 {{ :resources:fpga:peripherals:spi_engine:spi_engine_axi.png|}}
 
