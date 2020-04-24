@@ -1,9 +1,32 @@
 ## Install Required Software (AD40xx)
 
+# Table of Contents
+
+1. [Configuration for local IIO Oscilloscope access](#configuration-for-local-iio-oscilloscope-access)
+2. [Configuration for remote IIO Oscilloscope access via ethernet](#configuration-for-remote-iio-oscilloscope-access-via-ethernet)
+
+## Configuration for local IIO Oscilloscope access
+
 There are a few software components which need to be installed in order to run this demo successfully:
 
 1. [IIO Oscilloscope&trade;](#iio-oscilloscope)
 2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/)  
+
+## Configuration for remote IIO Oscilloscope access via ethernet
+
+There are a few software components which need to be installed in order to run this demo successfully:
+
+1. [DHCP Server](#dhcp-server)
+2. [IIO Oscilloscope&trade;](#iio-oscilloscope)
+3. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/) 
+
+## DHCP Server
+
+The Host computer is connected via ethernet directly to the target board. A DHCP server facility is provided to set up IP addresses for both the host and the target. The host is hard wired to 192.168.0.1 and the target is allocated 192.168.0.2
+When using the IIO Oscilloscope&trade; application or any other User Space application designate the target address as 192.168.0.2
+
+* Acquire [dhcp_server.7z](https://s3.amazonaws.com/arrow_sjk/dhcp_server.7z).
+* Unzip the file.
 
 ## IIO Oscilloscope&trade;
 
