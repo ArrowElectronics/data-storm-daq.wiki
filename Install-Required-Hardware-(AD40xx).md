@@ -5,12 +5,14 @@
 1. [Configuration for local IIO Oscilloscope access](#configuration-for-local-iio-oscilloscope-access)
 2. [Configuration for remote IIO Oscilloscope access via ethernet](#configuration-for-remote-iio-oscilloscope-access-via-ethernet)
 
-The ADRV9371&reg; Evaluation Platform is comprised of three (3) components:
+
+
+## Configuration for local IIO Oscilloscope access
+
+The AD40xx&reg; Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [ADRV9371-W/PCBZ]&reg; data converter board
 * Critical Link [MitySOM-A10S&reg; development kit] p/n: 80-001201 (includes MitySOM-A10S SOM p/n: 80-001124, Fansink, Ethernet cable, and AC/DC 12V@5A Power Supply)
 * (2) 9" [RG316 SMA RF Cable]
-
-## Configuration for local IIO Oscilloscope access
 
 ### Assemble the Hardware
 
@@ -19,6 +21,11 @@ Follow the steps in the order shown below.
 
 
 ## Configuration for remote IIO Oscilloscope access via ethernet
+
+The AD40xx&reg; Evaluation Platform in this configuration is comprised of the following components:
+* Analog Devices [ADRV9371-W/PCBZ]&reg; data converter board
+* Critical Link [MitySOM-A10S&reg; development kit] p/n: 80-001201 (includes MitySOM-A10S SOM p/n: 80-001124, Fansink, Ethernet cable, and AC/DC 12V@5A Power Supply)
+* (2) 9" [RG316 SMA RF Cable]
 
 ### Assemble the Hardware
 
