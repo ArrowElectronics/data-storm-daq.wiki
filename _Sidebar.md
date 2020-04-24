@@ -7,5 +7,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[LibIIO](https://github.com/ArrowElectronics/data-storm-daq/wiki/libiio)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Terms of Use](#terms-of-use)<br>
 <br>
-[AD4003 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD4003-Platform-Quick-Start-Guide)<br>
+[AD40xx Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)<br>
 
