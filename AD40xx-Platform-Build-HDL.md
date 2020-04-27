@@ -23,7 +23,7 @@ This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*)
 <br><br>  
 The shell will look something like this:  
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/NiosIICmdSh_18p1.PNG" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/NiosIICmdSh_18p1.PNG" width="700" /> 
  
 
 ### 2 - Clone the HDL repository  
