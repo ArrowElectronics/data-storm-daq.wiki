@@ -18,7 +18,7 @@ This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*)
 
 - Open the NIOS II Command Shell from the Quartus 18.1 release.
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/Nios_II_command_shell_select.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/Nios_II_command_shell_select_18p1.png" width="600" />  
   
 <br><br>  
 The shell will look something like this:  
