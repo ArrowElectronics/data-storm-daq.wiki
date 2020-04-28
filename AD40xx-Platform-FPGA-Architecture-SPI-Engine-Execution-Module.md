@@ -20,10 +20,15 @@
 |:-----|:-------------|
 | [spi_engine_execution.v][1] | Verilog source for the peripheral. |  
 | [spi_engine_execution_ip.tcl][2] | TCL script to generate the Quartus Prime&reg; IP-integrator project for the peripheral. |
+| [spi_engine_execution_v1_0_hw.tcl][3] | TCL script to generate Platform Designer project |
 
 <!-- Reference links to help with table formatting -->      
-[1]: <https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi_engine_execution.v>  
-[2]: <https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi_engine_execution_ip.tcl>  
+[1]: 
+ <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_execution/spi_engine_execution.v>
+
+[2]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_execution/spi_engine_execution_ip.tcl>  
+
+[3]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_execution/spi_engine_execution_v1_0_hw.tcl>  
   
 <br>  
 
@@ -32,14 +37,14 @@
 | Name | Description | Default |  
 |:----|:----------|:------|  
 | NUM_CS | Number of chip-select signals for the SPI bus (min: 1, max: 8) | 1 |
-| DEFAULT_SPI_CFG | Reset configuration value for the [SPI Configuration Register][3] | 0 |
-| DEFAULT_CLK_DIV | Reset configuration value for the [prescaler clock divider register][4] | 0 |
+| DEFAULT_SPI_CFG | Reset configuration value for the [SPI Configuration Register][4] | 0 |
+| DEFAULT_CLK_DIV | Reset configuration value for the [prescaler clock divider register][5] | 0 |
 | DATA_WIDTH | Data width of the parallel data stream. Will define the transaction's granularity. Supported values: 8/16/24/32 | 8 |
 | NUM_OF_SDI | Number of multiple SDI lines, (min: 1, max: 8) | 1 |
 
 <!-- Reference links to help with table formatting -->
-[3]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#spi-configuration-register>
-[4]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#prescaler-configuration-register>  
+[4]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#spi-configuration-register>
+[5]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#prescaler-configuration-register>  
   
 <br>  
 
@@ -51,12 +56,12 @@
 | clk | Clock | All other signals are synchronous to this clock. |
 | resetn | Synchronous active-low reset | Resets the internal state machine of the core. |
 | active | Output | Indicates whether the peripheral is currently active and processing commands. |
-| ctrl | [SPI Engine Control Interface][5] slave | SPI Engine Control stream that contains commands and data for the execution module. |
-| spi | [SPI bus interface][6] master | Low-level SPI bus interface that is controlled by peripheral. |
+| ctrl | [SPI Engine Control Interface][6] slave | SPI Engine Control stream that contains commands and data for the execution module. |
+| spi | [SPI bus interface][7] master | Low-level SPI bus interface that is controlled by peripheral. |
 
 <!-- Reference links to help with table formatting-->
-[5]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Control-Interface>  
-[6]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-SPI-Bus-Interface>  
+[6]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Control-Interface>  
+[7]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-SPI-Bus-Interface>  
   
 <br>  
 
@@ -77,6 +82,5 @@ The module has an optional programmable *pre-scaler* register that can be used t
 
   
 
-## More Information  
-
-**[SPI Engine Framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)**
+<br><br>
+**[Return to AD40XX Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)**
