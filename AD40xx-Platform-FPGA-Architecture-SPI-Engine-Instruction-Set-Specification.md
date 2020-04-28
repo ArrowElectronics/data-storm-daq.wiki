@@ -140,5 +140,6 @@ The dynamic transfer length register sets the length (in bits) of a transfer. By
 
 <br>  
 
-## More Information  
-  * [SPI Engine Framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)
+<br><br>  
+**[Back to SPI Engine Execution Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Execution-Module)**  
+**[Return to AD40XX Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)**  
