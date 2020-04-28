@@ -15,11 +15,17 @@ Combining multiple command stream generators in a design and connecting them to 
 
 | Name | Description |
 |:----|:----|
-| [spi_engine_interconnect.v][4] | Verilog source for the peripheral. |
-| [spi_engine_interconnect_ip.tcl][5] | TCL script to generate the Vivado IP-integrator project for the peripheral. |
+| [spi_engine_interconnect.v][spi_ic] | Verilog source for the peripheral. |
+| [spi_engine_interconnect_ip.tcl][spi_ic_ip] | TCL script to generate the Quartus Prime IP-integrator project for the peripheral. |
+| [spi_engine_interconnect_v1_0_hw.tcl][spi_hw] | TCL script to generate Platform Designer project |
 
-[4]: <https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi_engine_interconnect.v>
-[5]: <https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi_engine_interconnect_ip.tcl>  
+  
+[spi_ic]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_interconnect/spi_engine_interconnect.v>
+
+[spi_ic_ip]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_interconnect/spi_engine_interconnect_ip.tcl>  
+
+[spi_hw]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_interconnect/spi_engine_interconnect_v1_0_hw.tcl>   
+ 
 <br>  
 
 ## Configuration Parameters  
@@ -48,6 +54,6 @@ Combining multiple command stream generators in a design and connecting them to 
 
 The *SPI Engine Interconnect* module has multiple [SPI Engine Control Interface][1] *slave* ports and a single [SPI Engine Control Interface][1] *master* port. It can be used to connect multiple command stream generators to a single command execution engine. Arbitration between the streams is done on a priority basis, streams with a lower index have higher priority. This means if commands are present on two streams arbitration will be granted to the one with the lower index. Once arbitration has been granted the port it was granted to stays in control until it sends a *SYNC* command. When the interconnect module sees a *SYNC* command arbitration will be re-evaluated after the SYNC command has been completed. This makes sure that once a *SPI* transaction consisting of multiple commands has been started it is able to complete without being interrupted by a higher priority stream.
 
-## More Information  
-
-  **[SPI Engine Framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)**
+<br><br>  
+**[Back to Instruction Set Specification](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification)**  
+**[Return to AD40XX Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)**
