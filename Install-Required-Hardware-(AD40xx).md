@@ -31,7 +31,7 @@ The AD40xx&reg; Evaluation Platform in this configuration is comprised of the fo
 
 Follow the steps in the order shown below.
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/kit_assembled.png" width="800" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="1000" hspace="40"/>
 
 * #### Install the included Fansink (if not installed already)
 
