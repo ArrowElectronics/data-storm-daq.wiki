@@ -59,7 +59,9 @@ The peripheral has also support for providing memory-mapped access to one or mor
 <summary>
 <i>click to expand register map</i>
 </summary>
-
+  
+<br>
+<i>click on table to use arrow keys for scrolling left or right</i>
  
 
 <table>
