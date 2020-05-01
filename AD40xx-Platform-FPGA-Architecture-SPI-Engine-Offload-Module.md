@@ -14,11 +14,10 @@ The _SPI Engine Offload_ peripheral enables storing a _SPI Engine_ command and _
 | Name | Description |
 |:---|:-----|
 | [spi_engine_offload.v][1] | Verilog source for the peripheral. |
-| [spi_engine_offload_hw.tcl][3] | TCL script to generate _Platform Designer_ IP for the peripheral|
+| [spi_engine_offload_hw.tcl][2] | TCL script to generate _Platform Designer_ IP for the peripheral|
 
 [1]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_offload/spi_engine_offload.v>  
-[2]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_offload/spi_engine_offload_ip.tcl>  
-[3]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_offload/spi_engine_offload_hw.tcl>
+[2]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_offload/spi_engine_offload_hw.tcl>
 
 
 ## Configuration Parameters  
