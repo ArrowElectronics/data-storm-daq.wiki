@@ -10,6 +10,7 @@ The interface consists of four streams:
   * The _SYNC_ stream which carries the synchronization events. (_Slave_ to _Master_)
 
 Each of the streams has a _valid_, _ready_ and _data_ signal. They follow the handshaking protocol as defined by the _AMBA AXI_ standard. Meaning the _master_ asserts _valid_ when the data on the data signal is valid and the _slave_ asserts _ready_ when it is able to accept new data. If both _valid_ and _ready_ are asserted at the same time the data has been transmitted from the master to the slave.
+<br>  
 
 ## Files 
 
@@ -18,6 +19,8 @@ Each of the streams has a _valid_, _ready_ and _data_ signal. They follow the ha
 | [spi_engine_ctrl_rtl.xml][7] | Interface definition file |  
   
 [7]: <https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi_engine_ctrl_rtl.xml>
+
+<br>  
 
 ## Signal Pins  
 
