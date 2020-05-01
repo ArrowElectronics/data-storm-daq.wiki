@@ -1,15 +1,15 @@
 ## SPI Engine Control Interface  
 
 
-The *SPI Engine Control Interface* is used to exchange data between different cores within the *SPI Engine framework*. It is used to exchange the commands and synchronization points as well as the SPI bus transmit and receive data.
+The *SPI Engine Control Interface* is used to exchange data between different cores within the *SPI Engine framework*. It is used to exchange the commands and synchronization points as well as the SPI bus *transmit* and *receive* data.
 
 The interface consists of four streams:
   * The _CMD_ stream which carries the _SPI Engine_ commands. (_Master_ to _Slave_)
-  * The _SDO_ stream which carries the to be transmitted data for the _SPI_ bus. (_Master_ to _Slave_)
+  * The _SDO_ stream which carries the transmit data for the _SPI_ bus. (_Master_ to _Slave_)
   * The _SDI_ stream which carries the received data from the _SPI_ bus. (_Slave_ to _Master_)
   * The _SYNC_ stream which carries the synchronization events. (_Slave_ to _Master_)
 
-Each of the streams has a _valid_, _ready_ and _data_ signal. They follow the handshaking protocol as defined by the _AXI_ standard. Meaning the _master_ asserts _valid_ when the data on the data signal is valid and the _slave_ asserts _ready_ when it is able to accept new data. If both _valid_ and _ready_ are asserted at the same time the data has been transmitted from the master to the slave.
+Each of the streams has a _valid_, _ready_ and _data_ signal. They follow the handshaking protocol as defined by the _AMBA AXI_ standard. Meaning the _master_ asserts _valid_ when the data on the data signal is valid and the _slave_ asserts _ready_ when it is able to accept new data. If both _valid_ and _ready_ are asserted at the same time the data has been transmitted from the master to the slave.
 
 ## Files 
 
@@ -28,13 +28,14 @@ Each of the streams has a _valid_, _ready_ and _data_ signal. They follow the ha
 |  [15:0] | cmd_data | Output | Data signal of the CMD stream |
 | | sdo_ready | Input | Ready signal of the SDO stream |
 | | sdo_valid | Output | Valid signal of the SDO stream |
-|  [DATA_WIDTH-1:0] | ''sdo_data'' | Output | Data signal of the SDO stream |
+|  [DATA_WIDTH-1:0] | sdo_data | Output | Data signal of the SDO stream |
 | | sdi_ready | Output | Ready signal of the SDI stream |
 | | sdi_valid | Input | Valid signal of the SDI stream |
-|  [(NUM_OF_SDI*DATA_WIDTH-1):0] | ''sdi_data'' | Input | Data signal of the SDI stream |
+|  [(NUM_OF_SDI*DATA_WIDTH-1):0] | sdi_data | Input | Data signal of the SDI stream |
 | | sync_ready | Output | Ready signal of the SYNC stream |
 | | sync_valid | Input | Valid signal of the SYNC stream |
 |  [7:0] | sync_data | Input | Data signal of the sync stream |
 
-## More Information 
-  * [[.|SPI Engine Framework]]
+<br><br>
+
+[**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
