@@ -59,60 +59,42 @@ The peripheral has also support for providing memory-mapped access to one or mor
 <i>click to expand register map</i>
 </summary>
 
-### SPI Engine (axi_spi_engine) 
+ 
 
-| Address | Bits | Name | Type | Default | Description |
-|:--------|:-----|:-----|:-----|:--------|:------------|
-|        |DWORD  | BYTE |:::   |:::      |             |
-| 0x00 | 0x0000 | VERSION ||Version of the peripheral. Follows semantic versioning. Current version 1.00.71. |
-| | |[31:16] |VERSION_MAJOR |RO |0x01 | |
-|::: |::: |[15:8] |VERSION_MINOR |RO |0x00 | |
-|::: |::: |[7:0] |VERSION_PATCH |RO |0x71 | |
-^0x01 ^0x0004 ^PERIPHERAL_ID ^^^^ ^
-| | |[31:0] |PERIPHERAL_ID |RO |''ID'' |Value of the ID configuration parameter. In case of multiple instances, each instance will have a unique ID. |
-^0x02 ^0x0008 ^SCRATCH ^^^^ ^
-| | |[31:0] |SCRATCH |RW |0x00000000 |Scratch register useful for debug. |
-^0x03 ^0x000c ^DATA_WIDTH ^^^^ ^
-| | |[31:0] |DATA_WIDTH |RO |0x00000008 |Data width of the SDI/SDO parallel interface. It is equal with the maximum supported transfer length in bits. |
-^0x10 ^0x0040 ^ENABLE ^^^^ ^
-| | |[31:0] |ENABLE |RW |0x00000001 |Enable register. If the enable bit is set to 1 the internal state of the peripheral is reset. For proper operation, the bit needs to be set to 0. |
-^0x20 ^0x0080 ^IRQ_MASK ^^^^ ^
-| | |[0] |CMD_ALMOST_EMPTY |RW |0x00 |If set to 0 the CMD_ALMOST_EMPTY interrupt is masked. |
-|::: |::: |[1] |SDO_ALMOST_EMPTY |RW |0x00 |If set to 0 the SDO_ALMOST_EMPTY interrupt is masked. |
-|::: |::: |[2] |SDI_ALMOST_FULL |RW |0x00 |If set to 0 the SDI_ALMOST_FULL interrupt is masked. |
-|::: |::: |[3] |SYNC_EVENT |RW |0x00 |If set to 0 the SYNC_EVENT interrupt is masked. |
-^0x21 ^0x0084 ^IRQ_PENDING ^^^^ ^
-| | |[31:0] |IRQ_PENDING |RW1C |0x00000000 |Pending IRQs with mask. |
-^0x22 ^0x0088 ^IRQ_SOURCE ^^^^ ^
-| | |[31:0] |IRQ_SOURCE |RO |0x00000000 |Pending IRQs without mask. |
-^0x30 ^0x00c0 ^SYNC_ID ^^^^ ^
-| | |[31:0] |SYNC_ID |RO |0x00000000 |Last synchronization event ID received from the SPI engine control interface. |
-^0x34 ^0x00d0 ^CMD_FIFO_ROOM ^^^^ ^
-| | |[31:0] |CMD_FIFO_ROOM |RO |0x???????? |Number of free entries in the command FIFO. The reset value of the CMD_FIFO_ROOM register depends on the setting of the CMD_FIFO_ADDRESS_WIDTH parameter. |
-^0x35 ^0x00d4 ^SDO_FIFO_ROOM ^^^^ ^
-| | |[31:0] |SDO_FIFO_ROOM |RO |0x???????? |Number of free entries in the serial-data-out FIFO. The reset value of the SDO_FIFO_ROOM register depends on the setting of the SDO_FIFO_ADDRESS_WIDTH parameter. |
-^0x36 ^0x00d8 ^SDI_FIFO_LEVEL ^^^^ ^
-| | |[31:0] |SDI_FIFO_LEVEL |RO |0x00000000 |Number of valid entries in the serial-data-in FIFO. |
-^0x38 ^0x00e0 ^CMD_FIFO ^^^^ ^
-| | |[31:0] |CMD_FIFO |WO |0x????????? |Command FIFO register. Writing to this register inserts an entry into the command FIFO. Writing to this register when the command FIFO is full has no effect and the written entry is discarded. Reading from this register always returns 0x00000000. |
-^0x39 ^0x00e4 ^SDO_FIFO ^^^^ ^
-| | |[31:0] |SDO_FIFO |WO |0x????????? |SDO FIFO register. Writing to this register inserts an entry into the SDO FIFO. Writing to this register when the SDO FIFO is full has no effect and the written entry is discarded. Reading from this register always returns 0x00000000. |
-^0x3a ^0x00e8 ^SDI_FIFO ^^^^ ^
-| | |[31:0] |SDI_FIFO |RO |0x????????? |SDI FIFO register. Reading from this register removes the first entry from the SDI FIFO. Reading this register when the SDI FIFO is empty will return undefined data. Writing to it has no effect. |
-^0x3c ^0x00f0 ^SDI_FIFO_PEEK ^^^^ ^
-| | |[31:0] |SDI_FIFO_PEEK |RO |0x????????? |SDI FIFO peek register. Reading from this register returns the first entry from the SDI FIFO, but without removing it from the FIFO. Reading this register when the SDI FIFO is empty will return undefined data. Writing to it has no effect. |
-^0x40 ^0x0100 ^OFFLOAD0_EN ^^^^ ^
-| | |[31:0] |OFFLOAD0_EN |RW |0x00000000 |Set this bit to enable the offload module. |
-^0x41 ^0x0104 ^OFFLOAD0_STATUS ^^^^ ^
-| | |[31:0] |OFFLOAD0_STATUS |RO |0x00000000 |Offload status register. |
-^0x42 ^0x0108 ^OFFLOAD0_MEM_RESET ^^^^ ^
-| | |[31:0] |OFFLOAD0_MEM_RESET |WO |0x00000000 |Reset the memory of the offload module. |
-^0x44 ^0x0110 ^OFFLOAD0_CDM_FIFO ^^^^ ^
-| | |[31:0] |OFFLOAD0_CDM_FIFO |WO |0x???????? |Offload command FIFO register. Writing to this register inserts an entry into the command FIFO of the offload module. Writing to this register when the command FIFO is full has no effect and the written entry is discarded. Reading from this register always returns 0x00000000. |
-^0x45 ^0x0114 ^OFFLOAD0_SDO_FIFO ^^^^ ^
-| | |[31:0] |OFFLOAD0_SDO_FIFO |WO |0x???????? |Offload SDO FIFO register. Writing to this register inserts an entry into the offload SDO FIFO. Writing to this register when the SDO FIFO is full has no effect and the written entry is discarded. Reading from this register always returns 0x00000000. |
-^0x48 ^0x0120 ^PULSE_GEN_PERIOD ^^^^ ^
-| | |[31:0] |PULSE_GEN_PERIOD |RW |0x00000000 |Output register for pulse generation period. Can be configured from software. |
+### SPI Engine (axi_spi_engine) 
+<table>
+<tr><th colspan="2">Address</th><th rowspan="2">Register</th><th rowspan="2">Bits</th><th rowspan="2">Name</th><th rowspan="2">Type</th><th rowspan="2">Default</th><th rowspan="2">Description</th></tr>
+<tr><th>DWORD</th><th>BYTE</th></tr>
+<tr><th rowspan="3">0x00</th><th rowspan="3">0x0000</th><th rowspan="3">VERSION</th><td>[31:16]</td><td>VERSION_MAJOR</td><td>RO</td><td>0x01</td><td rowspan="3">Version of the peripheral.  Follows semantic version.  Current version 1.00.71</td></tr>
+<tr><td>[15:0]</td><td>VERSION_MINOR</td><td>RO</td><td>0x00</td></tr>
+<tr><td>[7:0]</td><td>VERSION_PATCH</td><td>RO</td><td>0x71</td></tr>
+<tr><th>0x01</th><th>0x0004</th><th>PERIPHERAL_ID</th><td>[31:0]</td><td>PERIPHERAL_ID</td><td>RO</td><td>ID</td><td>Value of the ID configuration parameter. In case of multiple instances, each instance will have a unique ID</td></tr>
+<tr><th>0x02</th><th>0x0008</th><th>SCRATCH</th><td>[31:0]</td><td>SCRATCH</td><td>RW</td><td>0x00000000</td><td>Scratch register useful for debug</td></tr>
+<tr><th>0x03</th><th>0x000c</th><th>DATA_WIDTH</th><td>[31:0]</td><td>DATA_WIDTH</td><td>RO</td><td>0x00000008</td><td>Data width fo the SDI/SDO parallel interface. It is equal to the max supported transfer length in bits</td></tr>
+<tr><th>0x10</th><th>0x0040</th><th>ENABLE</th><td>[31:0]</td><td>ENABLE</td><td>RW</td><td>0x00000001</td><td>Enable register. If the enable bit is set to <i>1</i> the internal state of the peripheral is reset. <b>For proper operation, the bit needs to be set to <i>0</i></b>.</td></tr>
+<tr><th rowspan="4">0x20</th><th rowspan="4">0x0080</th><th rowspan="4">IRQ_MASK</th><td>[0]</td><td>CMD_ALMOST_EMPTY</td><td>RW</td><td>0x0</td><td>If set to <i>0</i> the CMD_ALMOST_EMPTY interrupt is masked.</td></tr>
+<tr><td>[1]</td><td>SDO_ALMOST_EMPTY</td><td>RW</td><td>0x0</td><td>If set to <i>0</i> the SDO_ALMOST_EMPTY interrupt is masked.</td></tr>
+<tr><td>[2]</td><td>SDI_ALMOST_FULL</td><td>RW</td><td>0x0</td><td>If set to <i>0</i> the SDI_ALMOST_EMPTY interrupt is masked.</td></tr>
+<tr><td>[3]</td><td>SYNC_EVENT</td><td>RW</td><td>0x0</td><td>If set to <i>0</i> the SYNC_EVENT interrupt is masked.</td></tr>
+<tr><th>0x21</th><th>0x0084</th><th>IRQ_PENDING</th><td>[31:0]</td><td>IRQ_PENDING</td><td>RW1C</td><td>0x00000000</td><td>Pending IRQs with mask.</td></tr>
+<tr><th>0x22</th><th>0x0088</th><th>IRQ_SOURCE</th><td>[31:0]</td><td>IRQ_SOURCE</td><td>RO</td><td>0x00000000</td><td>Pending IRQs without mask.</td></tr>
+<tr><th>0x30</th><th>0x00c0</th><th>SYNC_ID</th><td>[31:0]</td><td>SYNC_ID</td><td>RO</td><td>0x00000000</td><td>Last synchronization event ID received from the SPI Engine control interface.</td></tr>
+<tr><th>0x34</th><th>0x00d0</th><th>CMD_FIFO_ROOM</th><td>[31:0]</td><td>CMD_FIFO_ROOM</td><td>RO</td><td>0x????????</td><td>Number of free entries in the command FIFO. The reset value of the CMD_FIFO_ROOM register depends on the setting of the CMD_FIFO_ADDRESS_WIDTH parameter.</td></tr>
+<tr><th>0x35</th><th>0x00d4</th><th>SDO_FIFO_ROOM </th><td>[31:0]</td><td>SDO_FIFO_ROOM</td><td>RO</td><td>0x????????</td><td>Number of free entries in the serial-data-out FIFO. The reset value of the SDO_FIFO_ROOM register depends on the setting of the SDO_FIFO_ADDRESS_WIDTH parameter.</td></tr>
+<tr><th>0x36</th><th>0x00d8</th><th>SDO_FIFO_LEVEL </th><td>[31:0]</td><td>SDO_FIFO_LEVEL</td><td>RO</td><td>0x????????</td><td>Number of valid entries in the serial-data-out FIFO.</td></tr>
+<tr><th>0x38</th><th>0x00e0</th><th>CMD_FIFO</th><td>[31:0]</td><td>CMD_FIFO</td><td>WO</td><td>0x????????</td><td>Command FIFO register. Writing to this register inserts an entry into the command FIFO. Writing to this register when the command FIFO is full has no effect and the written entry is discarded. Reading from this register always returns <i>0x00000000</i>.</td></tr>
+<tr><th>0x39</th><th>0x00e4 </th><th>SDO_FIFO </th><td>[31:0]</td><td>SDO_FIFO</td><td>WO</td><td>0x????????</td><td>SDO FIFO register. Writing to this register inserts an entry into the SDO FIFO. Writing to this register when the SDO FIFO is full has no effect and the written entry is discarded. Reading from this register always returns <i>0x00000000</i>.</td></tr>
+<tr><th>0x3a</th><th>0x00e8 </th><th>SDI_FIFO </th><td>[31:0]</td><td>SDI_FIFO</td><td>RO</td><td>0x????????</td><td>SDI FIFO register. Reading from this register removes the first entry from the SDI FIFO. Reading this register when the SDI FIFO is empty will return undefined data. Writing to it has no effect.</td></tr>
+<tr><th>0x3c</th><th>0x00f0 </th><th>SDI_FIFO_PEEK </th><td>[31:0]</td><td>SDI_FIFO_PEEK</td><td>RO</td><td>0x????????</td><td>SDI FIFO peek register. Reading from this register returns the first entry from the SDI FIFO, but without removing it from the FIFO. Reading this register when the SDI FIFO is empty will return undefined data. Writing to it has no effect.</td></tr>
+<tr><th>0x40</th><th>0x0100 </th><th>OFFLOAD0_EN </th><td>[31:0]</td><td>OFFLOAD0_EN </td><td>RW</td><td>0x00000000</td><td>Set this bit to enable the offload module.</td></tr>
+<tr><th>0x41</th><th>0x0104 </th><th>OFFLOAD0_STATUS </th><td>[31:0]</td><td>OFFLOAD0_STATUS </td><td>RO</td><td>0x00000000</td><td>Offload status register.</td></tr>
+<tr><th>0x42</th><th>0x0108 </th><th>OFFLOAD0_MEM_RESET </th><td>[31:0]</td><td>OFFLOAD0_MEM_RESET </td><td>WO</td><td>0x00000000</td><td>Resets the memory of the offload module.</td></tr>
+<tr><th>0x44</th><th>0x0110 </th><th>OFFLOAD0_CDM_FIFO </th><td>[31:0]</td><td>OFFLOAD0_CDM_FIFO </td><td>WO</td><td>0x????????</td><td>Offload command FIFO register. Writing to this register inserts an entry into the command FIFO of the offload module. Writing to this register when the command FIFO is full has no effect and the written entry is discarded. Reading from this register always returns <i>0x00000000</i>.</td></tr>
+<tr><th>0x45</th><th>0x0114 </th><th>OFFLOAD0_SDO_FIFO </th><td>[31:0]</td><td>OFFLOAD0_SDO_FIFO </td><td>WO</td><td>0x????????</td><td>Offload SDO FIFO register. Writing to this register inserts an entry into the offload SDO FIFO. Writing to this register when the SDO FIFO is full has no effect and the written entry is discarded. Reading from this register always returns <i>0x00000000</i>.</td></tr>
+<tr><th>0x48</th><th>0x0120 </th><th>PULSE_GEN_PERIOD </th><td>[31:0]</td><td>PULSE_GEN_PERIOD  </td><td>RW</td><td>0x00000000</td><td>Output register for pulse generation period. Can be configured from software.</td></tr>
+</table>
+
+
 </details>  
 
 | Access Type|Name|Description|
