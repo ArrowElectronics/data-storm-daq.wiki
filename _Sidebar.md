@@ -1,7 +1,7 @@
 [Arrow Data Storm DAQ Development Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki)
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Introduction](#introduction)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developer-Resources)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[IIO Oscilloscope](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[IIO](https://github.com/ArrowElectronics/data-storm-daq/wiki/iio)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[LibIIO](https://github.com/ArrowElectronics/data-storm-daq/wiki/libiio)<br>
