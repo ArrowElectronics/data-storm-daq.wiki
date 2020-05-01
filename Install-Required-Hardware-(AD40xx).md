@@ -9,29 +9,40 @@
 
 ## Configuration for local IIO Oscilloscope access
 
-The AD40xx&reg; Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [ADRV9371-W/PCBZ]&reg; data converter board
-* Critical Link [MitySOM-A10S&reg; development kit] p/n: 80-001201 (includes MitySOM-A10S SOM p/n: 80-001124, Fansink, Ethernet cable, and AC/DC 12V@5A Power Supply)
-* (2) 9" [RG316 SMA RF Cable]
-
-### Assemble the Hardware
-
-Follow the steps in the order shown below.
-
-
-
-## Configuration for remote IIO Oscilloscope access via ethernet
-
-The AD40xx&reg; Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [ADRV9371-W/PCBZ]&reg; data converter board
-* Critical Link [MitySOM-A10S&reg; development kit] p/n: 80-001201 (includes MitySOM-A10S SOM p/n: 80-001124, Fansink, Ethernet cable, and AC/DC 12V@5A Power Supply)
-* (2) 9" [RG316 SMA RF Cable]
+The AD40xx Evaluation Platform in this configuration is comprised of the following components:
+* Analog Devices [EVAL-AD400x-FMCZ] data converter board
+* Trenz [TEI0022 Development Board] Intel&reg; Cyclone&reg; V SoC 
+* Signal Generator with differential output capability
+* Two (2) [BNC to SMA] Cables
+* Monitor with HDMI input
+* HDMI cable
+* Keyboard and Mouse with USB connectors
+* AC-DC 12V power adapter
 
 ### Assemble the Hardware
 
 Follow the steps in the order shown below.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="1000" hspace="40"/>
+
+
+## Configuration for remote IIO Oscilloscope access via ethernet
+
+The AD40xx&reg; Evaluation Platform in this configuration is comprised of the following components:
+The AD40xx Evaluation Platform in this configuration is comprised of the following components:
+* Analog Devices [EVAL-AD400x-FMCZ] data converter board
+* Trenz [TEI0022 Development Board] Intel&reg; Cyclone&reg; V SoC 
+* Computer with IIO Oscilloscope installed
+* Ethernet Cable
+* Signal Generator with differential output capability
+* Two (2) [BNC to SMA] Cables
+* AC-DC 12V power adapter
+
+### Assemble the Hardware
+
+Follow the steps in the order shown below.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Ext.png" width="1000" hspace="40"/>
 
 * #### Install the included Fansink (if not installed already)
 
@@ -111,10 +122,9 @@ __[Next- Install Required Software](https://github.com/ArrowElectronics/data-sto
 <br>  
 __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
 
-[ADRV9371-W/PCBZ]: <https://www.arrow.com/en/products/adrv9371-wpcbz/analog-devices>
-[MitySOM-A10S&reg; development kit]: <https://www.arrow.com/en/products/80-001201/critical-link>
-[RG316 SMA RF Cable]: <https://www.arrow.com/en/products/135101-01-m0.25/amphenol-rf>
+[EVAL-AD400x-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD400x-FMCZ.html>
+[TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
 
-
+[BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
 
 
