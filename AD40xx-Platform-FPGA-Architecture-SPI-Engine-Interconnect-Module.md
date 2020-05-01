@@ -57,4 +57,6 @@ The *SPI Engine Interconnect* module has multiple [SPI Engine Control Interface]
 <br><br>  
 **[Back to Instruction Set Specification](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification)**  
 
-**[Return to AD40XX Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)**
+**[Return to AD40XX Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)**  
+
+[**Return to AD40XX Platform Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)  
