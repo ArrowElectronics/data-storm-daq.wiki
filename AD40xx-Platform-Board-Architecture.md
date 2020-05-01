@@ -31,6 +31,9 @@ For details, visit the Trenz Electronics [Technical Reference Manual](https://wi
 
 The major components of the Trenz Cyclone-V SoC Development Kit are identified by numbers:
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_dk_n.png" width="1000" hspace="40"/>
+
+
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
   - SX Processor:
     -	Single or Dual ARM Cortex&reg; A9 MPU
