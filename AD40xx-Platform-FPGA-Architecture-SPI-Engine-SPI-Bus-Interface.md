@@ -54,4 +54,8 @@ assign spi_sdi = spi_three_wire ? phy_mosi : phy_miso;
 
 <br><br>
 
-**Back to [SPI Engine Framework Architecture]( https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)**
+**[Back to SPI Engine Framework Architecture]( https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)**
+
+[**Back to AD40XX Platform FPGA Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)  
+
+[**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)  
