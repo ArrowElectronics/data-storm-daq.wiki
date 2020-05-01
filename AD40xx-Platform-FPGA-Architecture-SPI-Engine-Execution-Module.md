@@ -19,8 +19,7 @@
 | Name | Description |  
 |:-----|:-------------|
 | [spi_engine_execution.v][1] | Verilog source for the peripheral. |  
-| [spi_engine_execution_ip.tcl][2] | TCL script to generate the Quartus Prime&reg; IP-integrator project for the peripheral. |
-| [spi_engine_execution_v1_0_hw.tcl][3] | TCL script to generate Platform Designer project |
+| [spi_engine_execution_v1_0_hw.tcl][3] | TCL script to generate _Platform Designer_ IP |
 
 <!-- Reference links to help with table formatting -->      
 [1]: 
