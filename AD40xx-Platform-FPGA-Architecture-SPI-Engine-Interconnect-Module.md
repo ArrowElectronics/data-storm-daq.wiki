@@ -16,8 +16,7 @@ Combining multiple command stream generators in a design and connecting them to 
 | Name | Description |
 |:----|:----|
 | [spi_engine_interconnect.v][spi_ic] | Verilog source for the peripheral. |
-| [spi_engine_interconnect_ip.tcl][spi_ic_ip] | TCL script to generate the Quartus Prime IP-integrator project for the peripheral. |
-| [spi_engine_interconnect_v1_0_hw.tcl][spi_hw] | TCL script to generate Platform Designer project |
+| [spi_engine_interconnect_v1_0_hw.tcl][spi_hw] | TCL script to generate _Platform Designer_ IP |
 
   
 [spi_ic]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_interconnect/spi_engine_interconnect.v>
