@@ -32,7 +32,7 @@ The core component of the *SPI Engine* framework is a lean but powerful fully-pr
   * [Linux Driver](https://github.com/ArrowElectronics/data-storm-daq/wiki/linux-drivers-spi-engine): &nbsp;&nbsp; Linux driver for the _SPI Engine_ framework
   * [No-OS Bare-Metal Driver](https://github.com/analogdevicesinc/no-OS/tree/master/ad400x-fmcz)
   * SPI Engine Compiler  
-  * [SPI Engine Instruction Format](https://github.com/ArrowElectronics/data-storm-daq/wiki/spi-engine-instruction-format): &nbsp;&nbsp; Overview of the SPI Engine Instruction format
+  * [SPI Engine Instruction Format](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification): &nbsp;&nbsp; Overview of the SPI Engine Instruction format
 <!--  
 * [No-OS bare-metal Driver](https://github.com/ArrowElectronics/data-storm-daq/wiki/uc-drivers-spi-engine)  
 * [SPI Engine Compiler](https://github.com/ArrowElectronics/data-storm-daq/wiki/linux-drivers-spi-engine): &nbsp;&nbsp; Compiler for generating SPI Engine bytecode
