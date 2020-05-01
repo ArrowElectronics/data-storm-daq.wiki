@@ -13,7 +13,7 @@
 
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD400x-FMCZ] data converter board
-* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes AC-DC power supply) 
+* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
 * Signal Generator with differential output capability
 * Two (2) [BNC to SMA] Cables
 * Monitor with HDMI input
@@ -29,7 +29,7 @@ Follow the steps in the order shown below.
 2. Attach the monitor to the TEI0022 using an HDMI cable
 3. Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
 3. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
-4. Connect the DC end of the AC-DC power supply to the TEI0022
+4. Connect the power supply to the TEI0022
 5. Plug the AC-DC adapter into an AC outlet
 
 
@@ -41,7 +41,7 @@ Follow the steps in the order shown below.
 The AD40xx&reg; Evaluation Platform in this configuration is comprised of the following components:
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD400x-FMCZ] data converter board
-* Trenz Intel Cyclone V SoC [TEI0022 Development Board] (includes AC-DC power supply)
+* Trenz Intel Cyclone V SoC [TEI0022 Development Board] (includes 12VDC power supply)
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
 * Signal Generator with differential output capability
@@ -54,7 +54,7 @@ Follow the steps in the order shown below.
 1. Insert the EVAL-AD400x-FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
 2. Attach PC via ethernet cable
 3. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
-4. Connect the DC end of the AC-DC power supply to the TEI0022
+4. Connect the power supply to the TEI0022
 5. Plug the AC-DC adapter into an AC outlet
 
 
