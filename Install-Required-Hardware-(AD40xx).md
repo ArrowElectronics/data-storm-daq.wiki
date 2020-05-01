@@ -11,7 +11,7 @@
 
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD400x-FMCZ] data converter board
-* Trenz [TEI0022 Development Board] Intel&reg; Cyclone&reg; V SoC 
+* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] 
 * Signal Generator with differential output capability
 * Two (2) [BNC to SMA] Cables
 * Monitor with HDMI input
@@ -31,7 +31,7 @@ Follow the steps in the order shown below.
 The AD40xx&reg; Evaluation Platform in this configuration is comprised of the following components:
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD400x-FMCZ] data converter board
-* Trenz [TEI0022 Development Board] Intel&reg; Cyclone&reg; V SoC 
+* Trenz Intel Cyclone V SoC [TEI0022 Development Board] 
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
 * Signal Generator with differential output capability
