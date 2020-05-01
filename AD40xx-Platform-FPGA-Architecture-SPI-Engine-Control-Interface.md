@@ -41,6 +41,8 @@ Each of the streams has a _valid_, _ready_ and _data_ signal. They follow the ha
 
 <br><br>
 
+
+[**Back to AD40XX Platform FPGA Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)  
+
 [**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)  
 
-[**Back to AD40XX Platform FPGA Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)
