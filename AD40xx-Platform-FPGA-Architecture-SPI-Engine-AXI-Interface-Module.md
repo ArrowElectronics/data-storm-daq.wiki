@@ -15,7 +15,7 @@ The peripheral has also support for providing memory-mapped access to one or mor
 | Name | Description |  
 |:---|:----|  
 | [axi_spi_engine.v][1] | Verilog source for the peripheral. |
-| [axi_spi_engine_ip.tcl][2] | TCL script to generate the Vivado IP-integrator project for the peripheral. |
+| [axi_spi_engine_ip.tcl][2] | TCL script to generate the _Quartus Prime_ Platform Designer project for the peripheral. |
 
 <!-- Reference style links for table above-->  
 [1]:  <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/axi_spi_engine/axi_spi_engine.v>  
