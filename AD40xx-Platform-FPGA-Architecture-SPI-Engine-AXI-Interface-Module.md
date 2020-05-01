@@ -122,7 +122,7 @@ Data can be removed from the _SDI FIFO_ by reading from the `SDI_FIFO` register.
 
 If the peripheral is disabled by setting the `ENABLE` register to _0_, any data stored in the FIFOs is discarded and the state of the FIFO is reset.  
 
-### Synchronization Events  
+#### Synchronization Events  
 
 Synchronization events can be used to notify the software application about the progress of the command stream. An application can insert a `SYNC` instruction at any point in the command stream. If the execution module reaches the `SYNC` instruction it will generate an event on the _SYNC_ stream. When this event is received by the _AXI SPI Engine_ peripheral it will update the `SYNC_ID` register with the received event ID and will assert the `SYNC_EVENT` interrupt.
 
@@ -130,25 +130,30 @@ Typically the `SYNC` instruction should be inserted after the last instruction i
 
 It is recommended that synchronization IDs are generated in a monotonic incrementing or decrementing manner. This makes it possible to easily check if an event has completed by checking if it is less or equal (incrementing IDs) or more or equal (decrementing IDs) to the ID of the last completed event.
 
-### Interrupts 
+#### Interrupts 
 
-The _SPI Engine AXI_ peripheral has 4 internal interrupts: One for each of the FIFOs which are asserted when the FIFO level falls bellow the _almost empty_ level (for the command or SDO FIFO) or rises above the _almost full_ level (for the SDI FIFO). And one interrupt which is asserted when a new synchronization event arrives. The peripheral has 1 external interrupt which is supposed to be connected to the upstream interrupt controller. The external interrupt is a logical OR-operation over the internal interrupts, meaning if at least one of the internal interrupts is asserted the external interrupt is asserted and only if all internal interrupts are de-asserted the external interrupt is de-asserted. In addition, each interrupt has a mask bit which can be used to stop the propagation of the internal interrupt to the external interrupt. If an interrupt is masked it will count towards the external interrupt state as if it were not asserted. The mask bits can be modified by writing to the IRQ_MASK register. The raw interrupt status can be read from the IRQ_SOURCE register and the combined state of the IRQ_MASK and raw interrupt state can be read from the IRQ_PENDING register.
+The _SPI Engine AXI_ peripheral has 4 internal interrupts: One for each of the FIFOs which are asserted when the FIFO level falls bellow the _almost empty_ level (for the command or SDO FIFO) or rises above the _almost full_ level (for the SDI FIFO); and one interrupt which is asserted when a new synchronization event arrives. The peripheral has 1 external interrupt which is supposed to be connected to the upstream interrupt controller. The external interrupt is a logical _OR_-operation over the internal interrupts, meaning if at least one of the internal interrupts is asserted the external interrupt is asserted, and only if all internal interrupts are de-asserted the external interrupt is de-asserted. In addition, each interrupt has a mask bit which can be used to stop the propagation of the internal interrupt to the external interrupt. If an interrupt is masked it will count towards the external interrupt state as if it were not asserted. The mask bits can be modified by writing to the `IRQ_MASK` register. The raw interrupt status can be read from the `IRQ_SOURCE` register and the combined state of the `IRQ_MASK` and raw interrupt state can be read from the `IRQ_PENDING` register.
 
 <code>
 IRQ_PENDING = IRQ_SOURCE & IRQ_MASK;
 IRQ = |IRQ_PENDING;
 </code>
+<br><br>  
 
-=== FIFO Threshold Interrupts ===
+#### FIFO Threshold Interrupts  
 
-The FIFO threshold interrupts can be used by software for flow control of the command, SDI and SDO streams. If an application wants to send more data than what fits into the FIFO can write samples into the FIFO until it is full then suspend operation wait for the almost empty interrupt and continue writing data to the FIFO. Similarly, when the application wants to read more data than what fits into FIFO it should listen for the almost full interrupt and read data from the FIFO when it occurs.
+The FIFO threshold interrupts can be used by software for flow control of the _command_, _SDI_ and _SDO_ streams. If an application wants to send more data than the FIFO can hold, the application can write samples into the FIFO until it is full, then suspend the operation and wait for the _almost empty_ interrupt, and then continue writing data to the FIFO. Similarly, when the application wants to read more data than the FIFO can hold, it should listen for the _almost full_ interrupt and read data from the FIFO when it occurs.
 
 The FIFO threshold interrupt is asserted when then FIFO level rises above the watermark and is automatically de-asserted when the level drops below the watermark.
 
-=== SYNC_EVENT Interrupt ===
+#### SYNC_EVENT Interrupt  
 
-The SYNC_EVENT interrupt is asserted when a new sync event is received from the sync stream. An application that generated a SYNC instruction on the command stream can use this interrupt to be notified when the sync instruction has been completed. To de-assert, the SYNC_EVENT interrupt the reception of the interrupt needs to be acknowledged by the application by writing a 1 to the SYNC_EVENT bit in the IRQ_PENDING register.
+The `SYNC_EVENT` interrupt is asserted when a new sync event is received from the sync stream. An application that generated a `SYNC` instruction on the command stream can use this interrupt to be notified when the sync instruction has been completed. To de-assert, the `SYNC_EVENT` interrupt the reception of the interrupt needs to be acknowledged by the application by writing a _1_ to the `SYNC_EVENT` bit in the `IRQ_PENDING` register.
 
 
-===== More Information =====
-  * [[.|SPI Engine Framework]]
+<br><br>
+
+
+[**Back to AD40XX Platform FPGA Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)  
+
+[**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)  
