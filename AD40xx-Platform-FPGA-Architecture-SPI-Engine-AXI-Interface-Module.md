@@ -51,6 +51,7 @@ The peripheral has also support for providing memory-mapped access to one or mor
 <br>  
 
 ## Register Map  
+### SPI Engine (axi_spi_engine) 
 <!-- 
 {{page>:resources:fpga:docs:hdl:regmap##SPI Engine (axi_spi_engine)&nofooter&noeditbtn}}
 --> 
@@ -61,7 +62,6 @@ The peripheral has also support for providing memory-mapped access to one or mor
 
  
 
-### SPI Engine (axi_spi_engine) 
 <table>
 <tr><th colspan="2">Address</th><th rowspan="2">Register</th><th rowspan="2">Bits</th><th rowspan="2">Name</th><th rowspan="2">Type</th><th rowspan="2">Default</th><th rowspan="2">Description</th></tr>
 <tr><th>DWORD</th><th>BYTE</th></tr>
@@ -94,8 +94,8 @@ The peripheral has also support for providing memory-mapped access to one or mor
 <tr><th>0x48</th><th>0x0120 </th><th>PULSE_GEN_PERIOD </th><td>[31:0]</td><td>PULSE_GEN_PERIOD  </td><td>RW</td><td>0x00000000</td><td>Output register for pulse generation period. Can be configured from software.</td></tr>
 </table>
 
-
 </details>  
+
 
 | Access Type|Name|Description|
 |:----|:----|:----|
@@ -106,32 +106,33 @@ The peripheral has also support for providing memory-mapped access to one or mor
 
 <br>  
 
-### Theory of Operation  
+## Theory of Operation  
 
-Typically a software application running on a CPU will be able to execute much faster than the SPI engine command will be processed. In order to allow the software to execute other tasks while the SPI engine is busy processing commands the AXI SPI Engine peripheral offers interrupt-driven notification which can be used to notify the software when a SPI command has been executed. In order to reduce the necessary context switches the AXI SPI Engine peripheral incorporates FIFOs to buffer the command as well as the data streams.
+Typically a software application running on a CPU will be able to execute much faster than the _SPI Engine_ command will be processed. In order to allow the software to execute other tasks while the _SPI Engine_ is busy processing commands, the _AXI SPI Engine_ peripheral offers interrupt-driven notification which can be used to notify the software when a SPI command has been executed. In order to reduce the necessary context switches, the _AXI SPI Engine_ peripheral incorporates FIFOs to buffer the command as well as the data streams.
 
-==== FIFOs ====
+### FIFOs  
 
-The AXI SPI Engine peripheral has three FIFOs, one for each of the command, SDO and SDI streams. The size of the FIFOs can be configured by setting the CMD_FIFO_ADDRESS_WIDTH, SDO_FIFO_ADDRESS_WIDTH and SDI_FIFO_ADDRESS_WIDTH parameters.
+The _AXI SPI Engine_ peripheral has three FIFOs, one for each of the _command_, _SDO_ and _SDI_ streams. The size of the FIFOs can be configured by setting the `CMD_FIFO_ADDRESS_WIDTH`, `SDO_FIFO_ADDRESS_WIDTH` and `SDI_FIFO_ADDRESS_WIDTH` parameters.
 
-One end of the FIFOs are connected to a memory-mapped register and can be accessed via the AXI-Lite interface. The other end is directly connected to the matching stream of the [[SPI Engine Control interface]].
+One end of the FIFOs are connected to a memory-mapped register and can be accessed via the AXI-Lite interface. The other end is directly connected to the matching stream of the [SPI Engine Control interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Control-Interface)
 
-Data can be inserted into the command FIFO by writing to the CMD_FIFO register and new data can be inserted into the SDO_FIFO register. If an application attempts to write to a FIFO while the FIFO is already full the data is discarded and the state of the FIFO remains unmodified. The number of empty entries in the command and SDO FIFO can be queried by reading the CMD_FIFO_ROOM or SDO_FIFO_ROOM register.
+Data can be inserted into the command FIFO by writing to the `CMD_FIFO` register and new data can be inserted into the `SDO_FIFO` register. If an application attempts to write to a FIFO while the FIFO is already full, the data is discarded and the state of the FIFO remains unmodified. The number of empty entries in the _command FIFO_ and _SDO FIFO_ can be queried by reading the `CMD_FIFO_ROOM` or `SDO_FIFO_ROOM` register.
 
-Data can be removed from the SDI FIFO by reading from the SDI_FIFO register. If an application attempts to read data while the FIFO is empty undefined data is returned and the state of the FIFO remains unmodified. It is possible to read the first entry in the SDI FIFO without removing it by reading from the SDI_FIFO_PEEK register. The number of valid entries in the SDI FIFO register can be queried by reading the SDI_FIFO_LEVEL register.
+Data can be removed from the _SDI FIFO_ by reading from the `SDI_FIFO` register. If an application attempts to read data while the FIFO is empty undefined data is returned and the state of the FIFO remains unmodified. It is possible to read the first entry in the SDI FIFO without removing it by reading from the `SDI_FIFO_PEEK` register. The number of valid entries in the SDI FIFO register can be queried by reading the `SDI_FIFO_LEVEL` register.
 
-If the peripheral is disabled by setting the ENABLE register to 0 any data stored in the FIFOs is discarded and the state of the FIFO is reset.
-==== Synchronization Events ====
+If the peripheral is disabled by setting the `ENABLE` register to _0_, any data stored in the FIFOs is discarded and the state of the FIFO is reset.  
 
-Synchronization events can be used to notify the software application about the progress of the command stream. An application can insert a SYNC instruction at any point in the command stream. If the execution module reaches the SYNC instruction it will generate an event on the SYNC stream. When this event is received by the AXI SPI Engine peripheral it will update the SYNC_ID register with the received event ID and will assert the SYNC_EVENT interrupt.
+### Synchronization Events  
 
-Typically the SYNC instruction should be inserted after the last instruction in a SPI transaction. This will allow the application to be notified about the completion of the transaction and allows it to do further processing based on the result of the transaction.
+Synchronization events can be used to notify the software application about the progress of the command stream. An application can insert a `SYNC` instruction at any point in the command stream. If the execution module reaches the `SYNC` instruction it will generate an event on the _SYNC_ stream. When this event is received by the _AXI SPI Engine_ peripheral it will update the `SYNC_ID` register with the received event ID and will assert the `SYNC_EVENT` interrupt.
+
+Typically the `SYNC` instruction should be inserted after the last instruction in a SPI transaction. This will allow the application to be notified about the completion of the transaction and allows it to do further processing based on the result of the transaction.
 
 It is recommended that synchronization IDs are generated in a monotonic incrementing or decrementing manner. This makes it possible to easily check if an event has completed by checking if it is less or equal (incrementing IDs) or more or equal (decrementing IDs) to the ID of the last completed event.
 
-==== Interrupts ====
+### Interrupts 
 
-The SPI Engine AXI peripheral has 4 internal interrupts. One for each of the FIFOs which are asserted when the FIFO level falls bellow the almost empty level (for the command or SDO FIFO) or rises above the almost full level (for the SDI FIFO). And one interrupt which is asserted when a new synchronization event arrives. The peripheral has 1 external interrupt which is supposed to be connected to the upstream interrupt controller. The external interrupt is a logical OR-operation over the internal interrupts, meaning if at least one of the internal interrupts is asserted the external interrupt is asserted and only if all internal interrupts are de-asserted the external interrupt is de-asserted. In addition, each interrupt has a mask bit which can be used to stop the propagation of the internal interrupt to the external interrupt. If an interrupt is masked it will count towards the external interrupt state as if it were not asserted. The mask bits can be modified by writing to the IRQ_MASK register. The raw interrupt status can be read from the IRQ_SOURCE register and the combined state of the IRQ_MASK and raw interrupt state can be read from the IRQ_PENDING register.
+The _SPI Engine AXI_ peripheral has 4 internal interrupts: One for each of the FIFOs which are asserted when the FIFO level falls bellow the _almost empty_ level (for the command or SDO FIFO) or rises above the _almost full_ level (for the SDI FIFO). And one interrupt which is asserted when a new synchronization event arrives. The peripheral has 1 external interrupt which is supposed to be connected to the upstream interrupt controller. The external interrupt is a logical OR-operation over the internal interrupts, meaning if at least one of the internal interrupts is asserted the external interrupt is asserted and only if all internal interrupts are de-asserted the external interrupt is de-asserted. In addition, each interrupt has a mask bit which can be used to stop the propagation of the internal interrupt to the external interrupt. If an interrupt is masked it will count towards the external interrupt state as if it were not asserted. The mask bits can be modified by writing to the IRQ_MASK register. The raw interrupt status can be read from the IRQ_SOURCE register and the combined state of the IRQ_MASK and raw interrupt state can be read from the IRQ_PENDING register.
 
 <code>
 IRQ_PENDING = IRQ_SOURCE & IRQ_MASK;
