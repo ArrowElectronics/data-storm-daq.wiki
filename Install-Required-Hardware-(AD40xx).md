@@ -19,7 +19,7 @@ The AD40xx Evaluation Platform in this configuration is comprised of the followi
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
-* AC-DC 12V power adapter
+* AC-DC 12V@3A power adapter
 
 ### Assemble the Hardware
 
@@ -46,7 +46,7 @@ The AD40xx Evaluation Platform in this configuration is comprised of the followi
 * Ethernet Cable
 * Signal Generator with differential output capability
 * Two (2) [BNC to SMA] Cables
-* AC-DC 12V power adapter
+* AC-DC 12V@3A power adapter
 
 ### Assemble the Hardware
 
