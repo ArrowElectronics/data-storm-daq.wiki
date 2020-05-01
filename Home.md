@@ -5,7 +5,7 @@
 
 # Table of Contents
 1. [Introduction](#introduction)
-2. [Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources)
+2. [Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developer-Resources)
 3. [Reference Designs](#reference-designs)
 4. [IIO Oscilloscope&trade;](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)
 
