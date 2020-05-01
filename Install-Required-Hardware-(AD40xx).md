@@ -23,6 +23,13 @@ The AD40xx Evaluation Platform in this configuration is comprised of the followi
 
 Follow the steps in the order shown below.
 
+1. Insert the EVAL-AD400x-FMCZ FMC connector in to the FMC mating connector on the Trenz TEI0022 board
+2. Attach the monitor to the TEI0022 using an HDMI cable
+3. Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
+3. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
+4. Connect the DC end of the AC-DC power supply to the TEI0022
+5. Plug the AC-DC adapter into an AC outlet
+
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="1000" hspace="40"/>
 
 
@@ -41,17 +48,18 @@ The AD40xx Evaluation Platform in this configuration is comprised of the followi
 ### Assemble the Hardware
 
 Follow the steps in the order shown below.
-
+1. Insert the EVAL-AD400x-FMCZ FMC connector in to the FMC mating connector on the Trenz TEI0022 board
+2. Attach PC via ethernet cable
+3. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
+4. Connect the DC end of the AC-DC power supply to the TEI0022
+5. Plug the AC-DC adapter into an AC outlet
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Ext.png" width="1000" hspace="40"/>
 
-* #### Install the included Fansink (if not installed already)
-
-1. Remove the backing from the underside of the heatsink to expose the thermal pad.
-2. Position the fansink on the Arria-10&reg; with the 2-clip side closest to J3, the fan header. Make sure the 2-clip feet are under the FPGA.
-
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/Fansink_2-clip.png" width="200" hspace="40"/>
-
-3. Insert the 2-tab side of the provided fansink tool into the available slots on the clip and pull the handle up while pressing the clip down until it clicks under the FPGA.
+1. Insert the EVAL-AD400x-FMCZ FMC connector in to the FMC mating connector on the Trenz TEI0022 board
+2. Attach PC via ethernet cable
+3. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
+4. Connect the DC end of the AC-DC power supply to the TEI0022
+5. Plug the AC-DC adapter into an AC outlet
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/Fansink_1-clip.png" width="200" hspace="40"/>
 
