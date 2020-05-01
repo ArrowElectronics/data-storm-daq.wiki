@@ -4,6 +4,8 @@ The kit is configured to allow the user to receive data in the Cyclone V SoC&tra
 
 ### ***Under construction***  
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_fpga_bd.png" width="900" />
+
 ## SPI Engine
 
 *SPI Engine* is a highly flexible and powerful SPI controller framework.  It consists of multiple sub-modules which communicate over well-defined interfaces.  This allows a high degree of flexibility and re-usability, while at the same time staying highly customizable and easily extensible. 
