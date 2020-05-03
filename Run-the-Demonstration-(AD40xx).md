@@ -68,6 +68,7 @@ A wired point to point connection between the host PC and the embedded target is
 * Connect the USB cable provided in the box to the __CONSOLE__ port of the baseboard (marked as such with silkscreen)
 * Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
+* __[Select the appropriate COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
 ### Launch IIO Oscilloscope
 
