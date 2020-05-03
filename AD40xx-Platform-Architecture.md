@@ -1,4 +1,4 @@
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int2.png" width="900" />
 
 # Table of Contents
 1. [Board architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Board-Architecture)
