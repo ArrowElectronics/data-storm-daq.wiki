@@ -55,8 +55,13 @@ Note the information in the Marker window.
 
 ### Define the host PC IP address
 
+A wired point to point connection between the host PC and the embedded target is required. Use the link below for instructions on how to assign a static IP address to the host Ethernet adapter. Set the folliwng values
 
-A wired point to point connection between the host PC and the embedded target is required. Use the DHCP server utility to setup the host and target IP addresses. The target should be powered up for at least 30 seconds before the DHCP server utility is launched.
+* IP address : 192.168.0.1
+
+* Subnet mask : 255.255.255.0
+
+* No entries required for all other fields
 
 https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/
 
