@@ -55,7 +55,7 @@ Note the information in the Marker window.
 
 ### Define the host PC IP address
 
-A wired point to point connection between the host PC and the embedded target is required. __[Use this link for instructions on how to assign a static IP address](https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/)__ to the host Ethernet adapter. Set the following values
+A wired ethernet point to point connection between the host PC and the embedded target is required. __[Use this link for instructions on how to assign a static IP address](https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/)__ to the host Ethernet adapter. Set the following values
 
 * IP address : 192.168.0.1
 
@@ -65,7 +65,7 @@ A wired point to point connection between the host PC and the embedded target is
 
 ### Connect to the target terminal
 
-* Connect the USB cable provided in the box to the __CONSOLE__ port of the baseboard (marked as such with silkscreen)
+* A wired Micro USB serial port connection between the host PC and the embedded target is required
 * Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
