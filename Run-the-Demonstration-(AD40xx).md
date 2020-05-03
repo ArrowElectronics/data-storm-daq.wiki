@@ -74,7 +74,7 @@ Type the following at the terminal prompt to set the target IP address
 
 ### Launch IIO Oscilloscope
 
-___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/<UserName>/Appdata/Local directory. The next time IIO Oscilloscope is opened, the existence of this file delays connection to the target. It is recommended to delete the .osc_profile.ini (if it exists) prior to launching IIO Oscilloscope.
+___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserName/Appdata/Local directory. The next time IIO Oscilloscope is opened, the existence of this file delays connection to the target. It is recommended to delete the .osc_profile.ini (if it exists) prior to launching IIO Oscilloscope.
 
 ### Connect to the target
 
