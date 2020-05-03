@@ -55,15 +55,13 @@ Note the information in the Marker window.
 
 ### Define the host PC IP address
 
-A wired point to point connection between the host PC and the embedded target is required. Use the link below for instructions on how to assign a static IP address to the host Ethernet adapter. Set the following values
+A wired point to point connection between the host PC and the embedded target is required. __[Use this link for instructions on how to assign a static IP address](https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/)__ to the host Ethernet adapter. Set the following values
 
 * IP address : 192.168.0.1
 
 * Subnet mask : 255.255.255.0
 
 * No entries required for the other fields
-
-          __[Setting up a Static IP Address](https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/)__
 
 ### Define the target IP address
 
