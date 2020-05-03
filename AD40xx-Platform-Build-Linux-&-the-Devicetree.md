@@ -22,7 +22,7 @@
   
 5. Set the defconfig  
 
-        $ make socfpga_adi_defconfig  
+        $ make socfpga_tei0022_adi_defconfig  
   
 6. Build the kernel  
   
@@ -77,7 +77,7 @@ Call it _env.sh_ in _~/gcc-linaro/gcc-linaro-5.5.0-2017.10-x86_64_arm-linux-gnue
   
 5. Set the defconfig  
 
-        $ make socfpga_adi_defconfig  
+        $ make socfpga_tei0022_adi_defconfig  
   
 6. Build the kernel  
   
