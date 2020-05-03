@@ -9,8 +9,7 @@
 
 ## Configuration for local IIO Oscilloscope access
 <br><br>
-fhgl;dzshfg;lskdfhgl;kdsfgl;sdkfgl;sdkhgsdkl;hfgl;sdkhgsdl;kfhg
-l;jgl;ksdjgl;sdjfgl;sdjkgl;dkjgl;sdkjfg;lsdkjgl;sdkjg;lsdkjfg;lsdkjg
+The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and display to operate in this mode.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int2.png" width="1000" hspace="40"/>
 
