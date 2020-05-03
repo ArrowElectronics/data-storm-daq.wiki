@@ -52,7 +52,12 @@ A wired point to point connection between the host PC and the embedded target is
 ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the home directory. The next time IIO Oscilloscope is opened, the existence of this file delays connection to the target. It is recommended to delete the .osc_profile.ini (if it exists) prior to launching IIO Oscilloscope.
 
 <p>Launch IIO Oscilloscope </p>
+### Connect to the target
 
+* Select the Remote Devices option and enter the IP address 192.168.0.2 and click the ___Refresh___ button..
+* A successful connection results in discovery of the IIO devices. Press OK to continue. 
+
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/settings-daq2.png" width="400" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
 
