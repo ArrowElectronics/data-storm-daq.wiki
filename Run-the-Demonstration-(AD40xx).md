@@ -84,8 +84,20 @@ Note the information in the Marker window.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers_windows.png" width="700" hspace="40"/><br>
 
-### Run the time based capture
+### Shutting down the demo
+
+* Connect the USB cable provided in the box to the __CONSOLE__ port of the baseboard (marked as such with silkscreen)
+* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Select __115200__ baud
+* Power down the target. At the linux prompt, type  
   
+        $ poweroff  
+
+* Wait until the linux terminal shows
+
+        $ reboot : System Halted
+
+* Close out IIO Oscilloscope and all associated windows  
 
 __[Prev- Install Required Software](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/Install-Required-Software-(ADRV9371))__
 
