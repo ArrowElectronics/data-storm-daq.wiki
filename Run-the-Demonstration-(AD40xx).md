@@ -41,11 +41,7 @@ Note the information in the Marker window.
 
 ### Shutting down the demo
 
-* Open a Root Terminal. 
-
-        Click on Applications Menu --> Root Terminal
-
-* Power down the target. At the linux prompt, type  
+* Power down the target. Type the following in the   
   
         $ poweroff  
 
@@ -115,10 +111,7 @@ Note the information in the Marker window.
 
 ### Shutting down the demo
 
-* Connect the USB cable provided in the box to the __CONSOLE__ port of the baseboard (marked as such with silkscreen)
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
-* Select __115200__ baud
-* Power down the target. At the linux prompt, type  
+* Power down the target. Type the following in the Linux terminal  
   
         $ poweroff  
 
