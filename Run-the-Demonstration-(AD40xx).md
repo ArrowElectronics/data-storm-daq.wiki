@@ -49,10 +49,6 @@ Note the information in the Marker window.
   
         $ poweroff  
 
-* Wait until the linux terminal shows
-
-        $ reboot : System Halted
-
 * Wait 30 seconds and then you can safely power down the DataStorm DAQ
 
 ## Run the demonstration via ethernet
