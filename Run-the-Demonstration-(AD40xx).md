@@ -56,7 +56,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the home directo
 * Select the Remote Devices option and enter the IP address 192.168.0.2 and click the ___Refresh___ button..
 * A successful connection results in discovery of the IIO devices. Press OK to continue. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows.png" width="3600" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows.png" width="1200" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
 
@@ -64,19 +64,19 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the home directo
 
 Select a Plot Channel to be displayed in _IIO Oscilloscope&trade;_. Click on the check box in the Plot Channel window adjacent to voltage0
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0_windows.png" width="700" hspace="40"/><br>
 
 ### Capture Time Domain Signals
 
 Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_time_capture.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_time_capture_windows.png" width="700" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_windows.png" width="700" hspace="40"/><br>
 
 ### Enable Frequency Markers
 
@@ -84,7 +84,7 @@ Right click in the _IIO Oscilloscope&trade;_ plot area. Select a marker option. 
 
 Note the information in the Marker window.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers_windows.png" width="700" hspace="40"/><br>
 
 ### Run the time based capture
   
