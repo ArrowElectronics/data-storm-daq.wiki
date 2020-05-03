@@ -39,7 +39,21 @@ Note the information in the Marker window.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers.png" width="700" hspace="40"/><br>
 
-### Run the time based capture
+### Shutting down the demo
+
+* Open a Root Terminal. 
+
+        Click on Applications Menu --> Root Terminal
+
+* Power down the target. At the linux prompt, type  
+  
+        $ poweroff  
+
+* Wait until the linux terminal shows
+
+        $ reboot : System Halted
+
+* Wait 30 seconds and then you can safely power down the DataStorm DAQ
 
 ## Run the demonstration via ethernet
 
