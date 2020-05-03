@@ -47,9 +47,12 @@ Note the information in the Marker window.
 
 A wired point to point connection between the host PC and the embedded target is required. Use the DHCP server utility to setup the host and target IP addresses. The target should be powered up for at least 30 seconds before the DHCP server utility is launched.
 
+### Launch IIO Oscilloscope
 
+___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the home directory. The next time IIO Oscilloscope is opened, the existence of this file delays connection to the target. It is recommended to delete the .osc_profile.ini (if it exists) prior to launching IIO Oscilloscope.
 
-_IIO Oscilloscope&trade;_ will be automatically launched on the system desktop. No configuration is required.
+<p>Launch IIO Oscilloscope </p>
+
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
 
