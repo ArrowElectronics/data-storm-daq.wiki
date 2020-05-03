@@ -55,7 +55,16 @@ Note the information in the Marker window.
 
 ### Define the host PC IP address
 
+
 A wired point to point connection between the host PC and the embedded target is required. Use the DHCP server utility to setup the host and target IP addresses. The target should be powered up for at least 30 seconds before the DHCP server utility is launched.
+
+https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/
+
+### Define the target IP address
+
+* Connect the USB cable provided in the box to the __CONSOLE__ port of the baseboard (marked as such with silkscreen)
+* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Select __115200__ baud
 
 ### Launch IIO Oscilloscope
 
