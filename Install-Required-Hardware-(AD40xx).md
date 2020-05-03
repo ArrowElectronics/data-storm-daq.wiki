@@ -1,5 +1,8 @@
 ## Install Required Hardware (AD40xx)
 
+
+
+
 # Table of Contents
 
 1. [Configuration for local IIO Oscilloscope access](#configuration-for-local-iio-oscilloscope-access)
@@ -9,7 +12,7 @@
 
 ## Configuration for local IIO Oscilloscope access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int2.png" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int2.png" width="1000" hspace="40"/>
 
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD400x-FMCZ] data converter board
