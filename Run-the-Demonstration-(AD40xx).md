@@ -111,7 +111,7 @@ Note the information in the Marker window.
 
 ### Shutting down the demo
 
-* Power down the target. Type the following in the Linux terminal  
+* Power down the target. Type the following at the terminal prompt  
   
         $ poweroff  
 
