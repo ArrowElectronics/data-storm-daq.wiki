@@ -56,7 +56,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the home directo
 * Select the Remote Devices option and enter the IP address 192.168.0.2 and click the ___Refresh___ button..
 * A successful connection results in discovery of the IIO devices. Press OK to continue. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows.png" width="400" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows.png" width="3600" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
 
