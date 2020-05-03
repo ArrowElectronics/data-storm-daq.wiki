@@ -62,138 +62,39 @@ A wired point to point connection between the host PC and the embedded target is
 <br />
 <br />
 
-### Launch IIO Oscilloscope&trade;
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
 
-___Note:___ IIO Oscilloscope&trade; creates a .osc_profile.ini file in the home directory. The next time IIO Oscilloscope is opened, the existence of this file delays connection to the target. It is recommended to delete the .osc_profile.ini (if it exists) prior to launching IIO Oscilloscope.
+_IIO Oscilloscope&trade;_ will be automatically launched on the system desktop. No configuration is required.
 
-<p>Launch IIO Oscilloscope&trade; </p>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
 
-### Connect to the target
+### Enable voltage0 ADC channel
 
-* Select the __Remote Devices__ option and enter the IP address __192.168.0.2__ and click the ___Refresh___ button..
-* A successful connection results in discovery of the IIO devices. Press __OK__ to continue.  
-_(Note that ***Refresh*** may have to be clicked more than once if the connection is not successful)_
+Select a Plot Channel to be displayed in _IIO Oscilloscope&trade;_. Click on the check box in the Plot Channel window adjacent to voltage0
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/settings.png" width="400" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0.png" width="700" hspace="40"/><br>
 
-### Load a demonstration profile
+### Capture Time Domain Signals
 
-The AD9371&reg; is a highly programmable device. The local oscillator, low noise amplifier gain and bandwidth are among some of the available parameters that can be preset. A predefined profile is recommended for the demo.
+Press the Capture / Stop button to begin the capture process.
 
-* Load the indicated profile
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_time_capture.png" width="700" hspace="40"/><br>
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/profile.png" width="400" hspace="40"/><br>
+### Capture Frequency Domain Signals
 
-* Set the _Receiver Gain Control_ to ___Automatic___ mode
+Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/rcvr_gain_control.png" width="400" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture.png" width="700" hspace="40"/><br>
 
+### Enable Frequency Markers
 
-### Transmit DDS Waveforms
+Right click in the _IIO Oscilloscope&trade;_ plot area. Select a marker option. Press the Capture / Stop button to begin the capture process with markers.
 
-The IIO Oscilloscope&trade; includes _Transmit_ / _Direct Digital Synthesis_ (DDS) waveform controls. Users specify, through the GUI, a selection of waveforms to be transmitted. Simpler waveforms are created and sent from the AD9371&reg; device, while more complex waveforms are sent via the JESD interface from the FPGA to the AD9371&reg;.
+Note the information in the Marker window.
 
-## Transmit a One CW tone
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers.png" width="700" hspace="40"/><br>
 
-* Select the __One CW Tone__ option in the _DDS mode_ pulldown menu
-* Select an appropriate frequency in MHz. __5-20 MHz__ is suitable for the demo profile.
-* Select a _Scale_ of **-12 dB** (default)
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/one_cw_tone.png" width="400" hspace="40"/>
-
-## View the waveform
-
-View the wave in the time domain:
-
-* Switch to the _Plot_ window. Add a Plot window if necessary. __File --> New Plot__
-* In the _Plot Channels_ section select __voltage0_i__ and __voltage0_q__
-* In the _Plot Type_ section select the __Time Domain__ mode and __64 Samples__
-* Press the __Capture / Stop__ button for a continuous waveform. Press the __Single Shot capture__ to obtain a snapshot.
-
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/one_cw_tone_capture.png" width="600" hspace="40"/><br>
-
-View the wave in the frequency domain:
-
-* In the _Plot Type_ section select the __Frequency Domain__ mode.
-* Select a __4096 FFT Size__ and set Average to __10__.
-* Press the __Capture / Stop__ button for a continuous display of the spectrum.
-* Right click in the display plot and select __Peak Markers__  
-_(Note that your peak marker values may differ from those shown in the image)_
-
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/one_cw_tone_fft_capture.png" width="600" hspace="40"/>
-
-## Transmit Two CW tones
-
-* Select the __Two CW Tones__ option in the _DDS mode_ pulldown menu
-* Select appropriate frequencies in MHz. __5__ and __10 MHz__ are suitable choices.
-* Select a Scale of **-12 dB** (default)
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/two_cw_tones.png" width="400" hspace="40"/>
-
-## View the waveform
-
-View the wave in the time domain:
-
-* Switch to the _Plot_ window. Add a Plot window if necessary. __File --> New Plot__
-* In the _Plot Channels_ section select __voltage0_i__ and __voltage_q__
-* In the _Plot Type_ section select the __Time Domain__ mode and __64 Samples__
-* Press the __Capture / Stop__ button for a continuous waveform. Press the __Single Shot__ capture to obtain a snapshot.
-
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/two_cw_tones_capture.png" width="600"  hspace="40"/>
-
-View the wave in the frequency domain:
-
-* In the _Plot Type_ section select the __Frequency Domain__ mode.
-* Select a __4096 FFT Size__ and set _Average_ to __10__.
-* Press the __Capture / Stop__ button for a continuous display of the spectrum.
-* Right click in the display plot and select __Peak Markers__
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/two_cw_tones_fft_capture.png" width="600" hspace="40"/>
-
-## Transmit Complex waveforms
-
-* Select the __DAC Buffer Output__ option in the _DDS mode_ pulldown menu
-* Select __qam16_20M__ waveform
-* Select DAC Channels __voltage0__ and __voltage1__
-
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dac_buffer_output.png" width="400" hspace="40"/>
-
-View the wave in the frequency domain:
-
-* In the _Plot Type_ section select the __Frequency Domain__ mode.
-* Select a __4096 FFT Size__ and set _Average_ to __10__.
-* Press the __Capture / Stop__ button for a continuous display of the spectrum.
-
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/qam16_20M_fft_capture.png" width="400" hspace="40"/>
-
-Change the file selection to __LTE20__
-
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/lte20_fft_capture.png" width="400" hspace="40"/>
-
-Change the file selection to __Tx_20MHz_245.76Msps_PeakScaling3.0dBFS_ETM1.1_PAR7.5db_Offset0MHz_4Carrier__
-
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/4carrier_fft_capture.png" width="400"  hspace="40"/>
-
-
-### Create Plots
-
-### Shutting down the demo
-
-* Connect the USB cable provided in the box to the __CONSOLE__ port of the baseboard (marked as such with silkscreen)
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
-* Select __115200__ baud
-* Power down the target. At the linux prompt, type  
-  
-        $ poweroff  
-
-* Wait until the linux terminal shows
-
-        $ reboot : System Halted
-
-* Turn power off to the MitySOM-A10S&reg; dev kit with the power slider switch 
-* Close out IIO Oscilloscope&trade; and all associated windows
-* Switch to the DHCP server command window and hit any key to terminate (it takes 2 times)
-
-___Important: DO NOT just click 'X' on the DHCP server command window to close it as it will not properly end the script and restore proper settings to the PC___
-
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/terminal_terminate_x.png" width="500"  hspace="40"/><br>  
+### Run the time based capture
   
 
 __[Prev- Install Required Software](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/Install-Required-Software-(ADRV9371))__
