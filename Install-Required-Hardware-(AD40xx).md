@@ -1,6 +1,5 @@
-<br><br>
 ## Install Required Hardware (AD40xx)
-<br>
+
 # Table of Contents
 
 1. [Configuration for local IIO Oscilloscope access](#configuration-for-local-iio-oscilloscope-access)
