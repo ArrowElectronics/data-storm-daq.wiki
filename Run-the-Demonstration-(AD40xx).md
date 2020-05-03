@@ -61,9 +61,9 @@ A wired point to point connection between the host PC and the embedded target is
 
 * Subnet mask : 255.255.255.0
 
-* No entries required for all other fields
+* No entries required for the other fields
 
-https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/
+__[Setting up a Static IP Address](https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/)__
 
 ### Define the target IP address
 
