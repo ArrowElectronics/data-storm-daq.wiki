@@ -231,7 +231,7 @@ The board TEI0022 provides an ethernet interface via the RJ45 connector J1.
 <br><br>
 ## I2C Connector
 
-The TEI0022 provides three independent I2C busses. One bus is used to connect the FMC I2C with the Intel Cyclone V HPS. The second bus is used to connect the HDMI device to the Intel Cyclone V FPGA. The third bus is used to handle the other on-board I2C devices. Via assembly option, it is possible to connect bus two to bus three.
+The TEI0022 provides two independent I2C busses. One bus is used to connect the FMC I2C with the Intel Cyclone V HPS. The second bus is used to connect the HDMI device and other on-board I2C device to the Intel Cyclone V FPGA.
 
 | __Bus__ | __I2C Device__ | __Designator__ | __I2C Address__ | __Schematic Names of I2C Bus Lines__ | __Notes__ |
 | --- | --- | --- | --- | --- | --- |
