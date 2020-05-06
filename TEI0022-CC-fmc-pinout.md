@@ -235,11 +235,11 @@ The TEI0022 provides two independent I2C busses. One bus is used to connect the 
 
 | __Bus__ | __I2C Device__ | __Designator__ | __I2C Address__ | __Schematic Names of I2C Bus Lines__ | __Notes__ |
 | --- | --- | --- | --- | --- | --- |
-| HPS I2C0 | Temperature Sensor | U16 | 0x4A | HPS_I2C0_SCL/HPS_I2C0_SDA | 3.3V Ref. Voltage |
-| HPS I2C0 | Programmable Clock Generator | U3| 0x70 | HPS_I2C0_SCL/HPS_I2C0_SDA | 3.3V Ref. Voltage |
-| HPS I2C0 | EEPROM | U38| 0x50 | HPS_I2C0_SCL/HPS_I2C0_SDA | 3.3V Ref. Voltage |
-| HPS I2C0 | HDMI | U23 | 0x72 | HPS_I2C0_SCL/HPS_I2C0_SDA | 3.3V Ref. Voltage |
-| HPS I2C1| FMC | J4| 0x50 | HPS_I2C1_SCL/HPS_I2C1_SDA | 3.3V Ref. Voltage |
+| HPS I2C1 | Temperature Sensor | U16 | 0x4A | HPS_I2C0_SCL/HPS_I2C0_SDA | 3.3V Ref. Voltage |
+| HPS I2C1 | Programmable Clock Generator | U3| 0x70 | HPS_I2C0_SCL/HPS_I2C0_SDA | 3.3V Ref. Voltage |
+| HPS I2C1 | EEPROM | U38| 0x50 | HPS_I2C0_SCL/HPS_I2C0_SDA | 3.3V Ref. Voltage |
+| HPS I2C1 | HDMI | U23 | 0x72 | HPS_I2C0_SCL/HPS_I2C0_SDA | 3.3V Ref. Voltage |
+| HPS I2C0| FMC | J4| 0x50 | HPS_I2C1_SCL/HPS_I2C1_SDA | 3.3V Ref. Voltage |
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/i2c.png" width="600" hspace="40" />
 
