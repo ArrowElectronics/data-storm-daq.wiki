@@ -54,6 +54,6 @@ The Trenz TEI0022 board contains 2 FPGA devices and many peripheral devices. The
 
 
 <br><br>
-#### [Return to Developer Resources Page](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources)
+#### [Return to Developer Resources Page](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developer-Resources)
 
 [Intel Cyclone-V SoC]: <https://www.intel.com/content/www/us/en/products/programmable/soc/cyclone-v.html>
