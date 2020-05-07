@@ -1,4 +1,4 @@
-## SPI Engine Control Interface  
+# SPI Engine Control Interface  
 
 
 The *SPI Engine Control Interface* is used to exchange data between different cores within the *SPI Engine framework*. It is used to exchange the commands and synchronization points as well as the SPI bus *transmit* and *receive* data.
