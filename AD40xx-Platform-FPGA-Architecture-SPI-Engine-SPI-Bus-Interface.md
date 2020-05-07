@@ -1,4 +1,4 @@
-## SPI Bus Interface  
+# SPI Bus Interface  
 
 
 The SPI bus interface carries logical low-level SPI bus signals.
