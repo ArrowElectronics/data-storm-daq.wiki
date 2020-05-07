@@ -43,14 +43,13 @@ In some configurations three-wire support may not be required and *sdi* can dire
 
 The following example Verilog code shows the most generic IO configuration, which represents the diagram above. Depending on system requirements some simplification might be possible.
 
-Signals with **phy** prefix are assumed to be connected to the physical input/output pins and signals with the **spi** prefix are assumed to be connected SPI-Engine bus interface.
+Signals with **phy** prefix are assumed to be connected to the physical input/output pins and signals with the **spi** prefix are assumed to be connected SPI-Engine bus interface.  
 
-<code verilog>
-assign phy_sclk = spi_sclk;
-assign phy_cs = spi_cs;
-assign phy_mosi = spi_sdo_t ? 1'bz : spi_sdo;
-assign spi_sdi = spi_three_wire ? phy_mosi : phy_miso;
-</code>
+    assign phy_sclk = spi_sclk;  
+    assign phy_cs = spi_cs;  
+    assign phy_mosi = spi_sdo_t ? 1'bz : spi_sdo;  
+    assign spi_sdi = spi_three_wire ? phy_mosi : phy_miso;    
+
 
 <br><br>
 
