@@ -37,3 +37,19 @@ Example designs include:
 * IIO Oscilloscope, a Linux user space application 
 
 Each platform is provided with a unique _Quick Start Guide_, ensuring a good out-of-box experience. Complete example design source code is provided in repositories. This includes source for Linux and FPGA HDL code. 
+
+The following platforms are available
+
+* [AD40xx/ADAQ40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)
+
+
+  
+#### [Next- XXXX](https://github.com/ArrowElectronics/data-storm-daq/wiki)
+#### [Return to Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)
+#### [Return to Top of Page](https://github.com/ArrowElectronics/data-storm-daq/wiki)
+  
+<br><br>  
+
+<table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
+<a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
+
