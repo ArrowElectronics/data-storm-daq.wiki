@@ -41,7 +41,7 @@ Note the information in the Marker window.
 
 ### Shutting down the demo
 
-* Power down the target. Type the following in the   
+* Power down the target. Launch a Root Terminal. Type the following  
   
         $ poweroff  
 
