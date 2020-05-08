@@ -57,7 +57,7 @@ All examples are based on original content provided by Analog Devices&reg; and I
 ## Reference Designs
 The following platforms are available
 
-* [AD40xx/ADAQ40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)
+* [AD40xx/ADAQ40xx Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Reference-Platform)
 
 
   
