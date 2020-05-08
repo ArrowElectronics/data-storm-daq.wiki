@@ -23,7 +23,6 @@ from right to left
  * [SPI Engine Interconnect Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Interconnect-Module): &nbsp;Connects multiple _SPI Engine_ command streams to a _SPI Engine_ execution module  
   * [SPI Engine Offload Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Offload-Module): &nbsp;Stores a _SPI Engine_ command stream; execution is triggered by an external event
   * [AXI SPI Engine Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-AXI-Interface-Module): &nbsp;Memory-mapped software-accessible interface to a _SPI Engine_ command stream and/or offload cores  
- * [Interconnect](): &nbsp;  AXI interconnect interface between the core and the hard-processor system. 
  * [Trigger Gen](https://github.com/ArrowElectronics/data-storm-daq/wiki/): &nbsp;Words words words, etc, sync trigger generator....
  * [Upscale Converter](https://github.com/ArrowElectronics/data-storm-daq/wiki/): &nbsp;Very pithy description
  * [DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/): &nbsp;Direct Memory Access interface (hey I'm close!)
@@ -47,11 +46,13 @@ _not sure where to put this one..._
 * [SPI Engine Compiler](https://github.com/ArrowElectronics/data-storm-daq/wiki/linux-drivers-spi-engine): &nbsp;&nbsp; Compiler for generating SPI Engine bytecode
 -->
 
+<!-- 
 ### Related IP Cores  
 
 This list contains cores that are not part of the core *SPI Engine* framework but make use of its interfaces and are intend to be used together with the *SPI Engine* framework.
 
   * [Sigma-Delta SPI Util](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-Sigma-Delta-SPI-Util): &nbsp;&nbsp;Helper module for interfacing ADCs from the Analog Devices Sigma-Delta family
+-->  
 
 ### Additional Documents 
 
