@@ -24,7 +24,6 @@ from right to left
  * [Trigger Gen](https://github.com/ArrowElectronics/data-storm-daq/wiki/): &nbsp;Words words words, etc, sync trigger generator....
  * [Upscale Converter](https://github.com/ArrowElectronics/data-storm-daq/wiki/): &nbsp;Very pithy description
  * [DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/): &nbsp;Direct Memory Access interface (hey I'm close!)
- * [SPI Engine PLL]():  PLL dedicated for the SPI engine....etc...tba...
 
 ### Interfaces  
 <!--  
