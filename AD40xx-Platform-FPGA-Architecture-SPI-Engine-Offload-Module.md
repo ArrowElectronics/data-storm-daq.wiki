@@ -3,7 +3,7 @@
 <br>  
 
 <a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_offload.png" >
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_offload.png" hspace="100">
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_offload.png" hspace="100" width="400" >
 </a>  
 
 <br><br> 
