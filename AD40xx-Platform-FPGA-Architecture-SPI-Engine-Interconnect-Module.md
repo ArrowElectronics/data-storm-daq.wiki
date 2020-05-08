@@ -1,7 +1,7 @@
 # SPI Engine Interconnect FPGA Peripheral  
   
 <a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_interconnect.png" >
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_interconnect.png" width="200"  valign="top" align="right" ></a>  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_interconnect.png" width="400"  valign="top" align="middle" hspace="100" ></a>  
 
 The SPI Engine Interconnect module allows connecting multiple [SPI Engine Control Interface][1] masters to a single [SPI Engine Control Interface][1] slave. This enables multiple command stream generators to connect to a single [SPI Engine Execution module][2] and consequential give them access to the same SPI bus. The interconnect modules take care of properly arbitrating between the different command streams.
 
