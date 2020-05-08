@@ -2,8 +2,9 @@
 
 # Table of Contents
 
-1. [Run the demonstration locally](#run-the-demonstration-locally)
-2. [Run the demonstration via ethernet](#run-the-demonstration-via-ethernet)
+1. Signal source
+2. [Run the demonstration locally](#run-the-demonstration-locally)
+3. [Run the demonstration via ethernet](#run-the-demonstration-via-ethernet)
 
 ## Run the demonstration locally
 
