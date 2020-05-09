@@ -16,7 +16,6 @@ In addition this Guide instructs the user how to view Analog signals converted b
 <br>  
 
 __[Next- Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD40xx))__  
-<br>
 
 __[Return to AD40XX Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)__
 
