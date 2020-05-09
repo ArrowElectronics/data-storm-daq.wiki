@@ -35,8 +35,8 @@ A platform is typically comprised of:
 Example designs include:
 * FPGA HDL code 
 * Linux operating system
-* Custom IIO Linux device drivers  
-* IIO Oscilloscope, a Linux user space application 
+* Custom [IIO] Linux device drivers with [LibIIO] libraries  
+* [IIO Oscilloscope], a Linux user space application 
 
 Each platform is provided with a unique _Quick Start Guide_, ensuring a good out-of-box experience. Complete example design source code is provided in repositories. This includes source for Linux and FPGA HDL code. 
 
@@ -55,3 +55,6 @@ The following platforms are available
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
+[IIO Oscilloscope]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope>
+[IIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio>
+[LibIIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio>
