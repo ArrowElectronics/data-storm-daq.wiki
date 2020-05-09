@@ -7,10 +7,7 @@
 1. [Introduction](#introduction)
 2. [Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developer-Resources)
 3. [Reference Designs](#reference-designs)
-4. [IIO Oscilloscope](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)
-5. [IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)
-6. [LibIIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio)
-7. [Terms of Use](#terms-of-use)
+4. [Terms of Use](#terms-of-use)
 
 ## Introduction
 This document describes the No-OS software used to control the AD4003 part and includes an example of how to initialize a AD4003 part.
