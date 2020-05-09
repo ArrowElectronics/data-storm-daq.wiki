@@ -10,13 +10,13 @@
 
 Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
 
-_IIO Oscilloscope&trade;_ will be automatically launched on the system desktop. No configuration is required.
+_IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in _IIO Oscilloscope&trade;_. Click on the check box in the Plot Channel window adjacent to voltage0
+Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0.png" width="700" hspace="40"/><br>
 
@@ -34,7 +34,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 ### Enable Frequency Markers
 
-Right click in the _IIO Oscilloscope&trade;_ plot area. Select a marker option. Press the Capture / Stop button to begin the capture process with markers.
+Right click in the _IIO Oscilloscope_ plot area. Select a marker option. Press the Capture / Stop button to begin the capture process with markers.
 
 Note the information in the Marker window.
 
@@ -86,7 +86,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in _IIO Oscilloscope&trade;_. Click on the check box in the Plot Channel window adjacent to voltage0
+Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0_windows.png" width="700" hspace="40"/><br>
 
@@ -104,7 +104,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 ### Enable Frequency Markers
 
-Right click in the _IIO Oscilloscope&trade;_ plot area. Select a marker option. Press the Capture / Stop button to begin the capture process with markers.
+Right click in the _IIO Oscilloscope_ plot area. Select a marker option. Press the Capture / Stop button to begin the capture process with markers.
 
 Note the information in the Marker window.
 
