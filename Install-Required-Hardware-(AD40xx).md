@@ -47,7 +47,7 @@ The AD40xx Evaluation Platform in this configuration is comprised of the followi
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
 * Micro USB cable
-Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
+* Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
 * Two (2) [BNC to SMA] Cables
 
 
