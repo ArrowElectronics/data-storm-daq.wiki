@@ -45,7 +45,7 @@ The shell will look something like this:
 - then do the following to update the files in the working tree...  
 
         $ cd hdl  
-        $ git checkout R18.1_TE_DSD_1.0
+        $ git checkout R18.1_TE_DSD_1.1
 
 
 
