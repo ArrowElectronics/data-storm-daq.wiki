@@ -1,5 +1,6 @@
-# Hardware Resources
+# Software Resources
 
+Some software tool that may come in handy to use.
 
 [IIO Oscilloscope](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)\
 [IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)\
