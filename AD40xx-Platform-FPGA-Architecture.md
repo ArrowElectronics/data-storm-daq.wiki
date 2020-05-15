@@ -30,10 +30,9 @@ from right to left
 ### Interfaces  
 <!--  
   * [SPI Engine Control Interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Control-Interface): &nbsp;&nbsp;_SPI Engine_ command stream
-  * [SPI Engine Offload Control Interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Offload-Control-Interface): &nbsp;&nbsp;Program the command stream stored in a offload module  
--->  
-_not sure where to put this one..._
+  * [SPI Engine Offload Control Interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Offload-Control-Interface): &nbsp;&nbsp;Program the command stream stored in a offload module    
   * [SPI Bus Interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-SPI-Bus-Interface): &nbsp;&nbsp;Low-level SPI bus interface
+-->  
 
 ### Software  
 
@@ -58,10 +57,6 @@ This list contains cores that are not part of the core *SPI Engine* framework bu
 
   * Presentation: <a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi-engine3.pdf" download>SPI Engine Design Philosophy</a>  
 
-
-<br><br>
-
-### Data Path
 
 <br><br>
 
