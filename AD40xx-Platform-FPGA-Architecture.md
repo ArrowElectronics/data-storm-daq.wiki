@@ -27,8 +27,9 @@ from right to left
  * [Upscale Converter](https://github.com/ArrowElectronics/data-storm-daq/wiki/): &nbsp;Very pithy description
  * [DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/): &nbsp;Direct Memory Access interface (hey I'm close!)
 
+<!-- 
 ### Interfaces  
-<!--  
+ 
   * [SPI Engine Control Interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Control-Interface): &nbsp;&nbsp;_SPI Engine_ command stream
   * [SPI Engine Offload Control Interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Offload-Control-Interface): &nbsp;&nbsp;Program the command stream stored in a offload module    
   * [SPI Bus Interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-SPI-Bus-Interface): &nbsp;&nbsp;Low-level SPI bus interface
