@@ -4,10 +4,6 @@ Developers who are creating a design using the Trenz TEI0022 board can get detai
 
 ## [Hardware Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Hardware-Resources)
 
-[IIO Oscilloscope](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)\
-[IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)\
-[LibIIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio)
-
 ## [Software Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Software-Resources)
 
 Follow the link for information about some software tool that you may need.
