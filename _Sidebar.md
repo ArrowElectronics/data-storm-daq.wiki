@@ -2,6 +2,7 @@
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Introduction](#introduction)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developer-Resources)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[AD40xx Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[IIO Oscilloscope](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[IIO](https://github.com/ArrowElectronics/data-storm-daq/wiki/iio)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[LibIIO](https://github.com/ArrowElectronics/data-storm-daq/wiki/libiio)<br>
