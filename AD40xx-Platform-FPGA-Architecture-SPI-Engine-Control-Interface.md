@@ -3,6 +3,8 @@
 
 The *SPI Engine Control Interface* is used to exchange data between different cores within the *SPI Engine framework*. It is used to exchange the commands and synchronization points as well as the SPI bus *transmit* and *receive* data.
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution_dtl.png" width="500" hspace="80">
+
 The interface consists of four streams:
   * The _CMD_ stream which carries the _SPI Engine_ commands. (_Master_ to _Slave_)
   * The _SDO_ stream which carries the transmit data for the _SPI_ bus. (_Master_ to _Slave_)
