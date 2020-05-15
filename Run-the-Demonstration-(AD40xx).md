@@ -2,9 +2,17 @@
 
 # Table of Contents
 
-1. Signal source (TBD)
+1. [Signal source](#signal-source)
 2. [Run the demonstration locally](#run-the-demonstration-locally)
 3. [Run the demonstration via ethernet](#run-the-demonstration-via-ethernet)
+
+## Signal Source
+
+A signal generator with 2 outputs is used to generate the differential signals driving the AD40xx inputs.
+
+* Set up the first channel to generate the desired signal
+* Set up the second channel for tracking the first channel
+* Set up the Second channel for signal inversion.
 
 ## Run the demonstration locally
 
