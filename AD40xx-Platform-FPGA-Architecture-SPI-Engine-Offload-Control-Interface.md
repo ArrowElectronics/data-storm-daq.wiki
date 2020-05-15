@@ -2,6 +2,11 @@
 
 The _SPI-Engine Offload_ control interface is used to configure and control a [SPI-Engine offload core](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Offload-Module). It is used to activate/deactivate the core, as well re-program the _command_ and _SDO_ data RAM.
 
+<a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_offload_dtl.png" >
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_offload_dtl.png" hspace="100" width="600" >
+</a>  
+
+
 ## Files
 
 | Name | Description |
