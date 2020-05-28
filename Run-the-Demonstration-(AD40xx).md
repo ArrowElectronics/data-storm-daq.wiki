@@ -46,7 +46,7 @@ Right click in the _IIO Oscilloscope_ plot area. Select a marker option. Press t
 
 Note the information in the Marker window.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/freq_domain_100khz.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/fre_domain_100khz.png" width="700" hspace="40"/><br>
 
 ### Shutting down the demo
 
