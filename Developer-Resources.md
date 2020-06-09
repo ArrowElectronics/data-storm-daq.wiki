@@ -4,7 +4,7 @@ Developers who are creating a design using the Trenz TEI0022 board can get detai
 
 ## [Hardware Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Hardware-Resources)
 
-Follow the link for information about the board's harware features.
+Follow the link for information about the board's hardware features.
 
 ## [Software Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Software-Resources)
 
