@@ -27,7 +27,7 @@ In the previous sections methods are described to build the FPGA image, the Linu
 
 4. Navigate to the uboot image folder
 
-        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022/software/spl_bsp/uoot-socfpga
+        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022/software/spl_bsp/uboot-socfpga
  
 5. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
