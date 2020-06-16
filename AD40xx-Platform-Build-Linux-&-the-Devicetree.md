@@ -30,7 +30,7 @@
   
 7. Build the device tree blob  
 
-        $ make socfpga_cyclone5_tei0022_ad4020.dtb 
+        $ make socfpga_cyclone5_tei0022_03_ad4020.dtb 
 
 ## Build with user Linux Host  
 ### a - Setting up the tool chain  
@@ -85,7 +85,7 @@ Call it _env.sh_ in _~/gcc-linaro/gcc-linaro-5.5.0-2017.10-x86_64_arm-linux-gnue
   
 7. Build the device tree blob  
 
-        $ make socfpga_cyclone5_tei0022_ad4020.dtb  
+        $ make socfpga_cyclone5_tei0022_03_ad4020.dtb  
   
 <br><br>
 
