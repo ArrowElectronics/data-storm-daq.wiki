@@ -26,3 +26,5 @@ You should see the Ubuntu 64-bit VM in the image below:
 <br><br>  
 
 __[Next - Build HDL](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-HDL)__
+
+__[Return - Build GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-GHRD)__
