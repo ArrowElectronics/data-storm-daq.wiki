@@ -6,6 +6,9 @@ Some software tool that may come in handy to use.
 [IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)\
 [LibIIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio)
 
+[Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-Linux-&-the-Devicetree)\
+[Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-uboot)\
+[Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-Update-the-SD-Card)
 
 <br><br>  
 
