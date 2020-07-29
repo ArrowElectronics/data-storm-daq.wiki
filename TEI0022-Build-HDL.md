@@ -1,61 +1,41 @@
 # Introduction
 
-This section describes how to download the HDL design from the github repository. The designs can be built by using *make* in a *shell* (**Nios II&trade; command shell** is preferred, as it is installed with the Quartus&reg; download, and has access to its environment). The following steps describe how to do this.  A specific example would be
+This section describes how to download the design files needed from the github repository and create the GHRD project from the ground up.
 
-	$ make tei0022_ghrd.tei0022
-	
-This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*) and **Quartus&reg;** projects, and then generate and compile them. This approach guarantees quality of results for anyone initially working with these designs.
+Files needed:
 
-# Building A Cloned HDL Project
+| File | Description |
+| --- | --- |
+|system_top.v | top-level Verilog file |
+|tei0022_system_assign.tcl| Pin Assignment |
+|system_constr.sdc | Timing Constraints |
+
+
+# Building the GHRD Project
+
+## Create the project framework
+
+- Open Quartus&reg; 18.1
+
+- Use the **New Project Wizard** to create a new project. 
+- Set up the Project’s working directory (no spaces in folder or project names), Project Name to be **system_top**, and click **Next**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/project_name.png" width="500" />  
   
-### Follow these steps to...    
--  [launch a shell](#1---launch-a-shell)  
--  [obtain a clone of the HDL repository](#2---clone-the-hdl-repository) 
--  [execute the build](#3---execute-the-build)  
+- On the next screen select **Empty project** and click **Next**. 
+- On the next **Add Files** screen, click **Next** without adding files. 
+- On the next screen, select a device. Use the filtering boxes or scroll through the list of available **Cyclone&trae; V SE Mainstream** devices to arrive at the **5CSEMA5F31C8** and select it then click **Next**, then **Finish**.
 
-  
-### 1 - Launch a Shell  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/device_selection.png" width="600" />  
 
-- Open the NIOS II Command Shell from the Quartus 18.1 release.
+## Create the Processor System using Platform Designer
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/Nios_II_command_shell_select_18p1.png" width="600" />  
-  
-<br><br>  
-The shell will look something like this:  
+- Open Platform Designer from Quartus via one of the 2 methods below: 
+   - Tools -> Platform Designer menu, or 
+   - Click on its icon in the tool bar. 
+A blank project is created with a default name of unsaved.qsys. 
+- Do a File -> Save As … to give it the name **system_bd**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/NiosIICmdSh_18p1.PNG" width="700" /> 
- 
-
-### 2 - Clone the HDL repository  
-- create and navigate to a selected directory where the project will be stored  
-  
-        $ cd <path to tei0022_ghrd project location on your machine>
-        $ mkdir <tei0022_ghrd projectname>
-        $ cd <tei0022_ghrd projectname>  
- 
-  
-- exec the clone command  
-
-  ___Note:___ Cloning the HDL project on a Windows PC requires a "git" command. If the NIOS II Command Shell does not recognize the "git" command, add "C:\Program Files\Git\cmd" to the PATH environment variable.
- 
- 
-        $ git clone https://github.com/ArrowElectronics/hdl.git 
-
-  
-- then do the following to update the files in the working tree...  
-
-        $ cd hdl  
-        $ git checkout R18.1_TE_xxxxx
-
-
-
-### 3 - Execute the build  
-
-        $ make tei0022_ghrd.tei0022  
-  
-The build can take a significant period of time to complete. Open and regularly refresh the tei0022_ghrd_tei0022_quartus.txt file in a text editor to monitor progress. This is located in the hdl/projects/tei0022_ghrd/tei0022 subdirectory.
-
-  
 <br>  
 
 **[Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-Linux-&-the-Devicetree)**
