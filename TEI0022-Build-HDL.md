@@ -107,11 +107,11 @@ This action opens the **HPS** configuration window.
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_timing.png" width="500" /> 
 
 - Select the **Board Settings** sub-tab. 
-   - In the **Board Skews* section change the setting to match the figure below:
+   - In the **Board Skews** section change the setting to match the figure below:
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_board_settings.png" width="500" /> 
 
-- Click Finish.
+- Click **Finish**.
 
 In the **System Contents** tab do the following:
 - Rename the **clk_0** module to **sys_clk** by right click the name -> Rename,
@@ -132,7 +132,7 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 - Find the **Clock Source** IP in the IP Catalog,
 - Double-click it to add it to the System Contents widow, 
 - Keep the default settings,
-- Click Finish, 
+- Click **Finish**, 
 - Rename it **sys_dma_clk**,
 - Connect its **clk_in** port to the **h2f_user0_clock** spine,
 - Connect its **clk_in_reset** port to the **sys_clk/clk_reset** port,
@@ -248,7 +248,26 @@ If there are no messages in red color, do:
 - Click **Close** when the **Generate** window finishes.
 
 ## Top-Level design
+Import the top-level files using the Quartus Prime window using **Project -> Add/Remove Files in project … **,
+- Navigate to the folder you placed the 3 required files in, and add the **<repository>/system_top.v**,
+- Add the **system_bd.qip** located in **<project folder>/system_bd/synthesis/**, 
+- Add the timing constraints file **<repository>/system_constr.sdc**
+- Click **OK** in the Settings window.
 
+The top level requires a 12-bit DDIO element. 
+- Select the IP Catalog from the tool bar. 
+- Search for DDIO and double-click the **ALTDDIO_OUT**,
+- Give it the name **ddr12** and Click **OK**. 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/save_DDIO.png" width="400" /> 
+
+- In the MegaWizard, set the width to 12 and click **Finish**.
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/altddio.png" width="600" /> 
+
+- Perform the Analysis & Synthesis step to be able to add pin assignments,
+- Open a Tcl Console in Quartus Prime by **View -> Utility Windows -> Tcl Console**,
+   - At the tcl prompt, source the **<repository>/tei0022_system_assign.tcl**
+
+- Finish compiling the project.
 
 
 <br>  
