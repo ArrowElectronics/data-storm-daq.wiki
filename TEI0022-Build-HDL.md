@@ -158,7 +158,7 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_connections.png" width="700" /> 
 
-#### - Add HDMI PLLIP
+#### - Add HDMI Clock IP
 - Find the **Clock Source** in IP Catalog,
 - Double click it to add it to the ***System Contents**. 
 - In the wizard, change the **Clock frequency** to 74250000 Hz,
@@ -172,7 +172,7 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_clock_out_connections.png" width="700" /> 
 
-#### - Add HDMI PLL IP
+#### - Add HDMI Frame Buffer IP
 - Find the **Frame Buffer II (4K Ready)** in the IP Catalog,
 - Double click it to add it to the **System Contents**,
 - In the wizard, make the following settings and click **Finish**:
@@ -202,7 +202,7 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 - Connect its **control** port to the **sys_hps/h2f_lw_axi_master** port. 
 - Connect its **mem_master_rd** port to the **sys_hps/f2h_sdram0_data** port.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_frame_rteader_connections.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_frame_reader_connections.png" width="700" /> 
 
 #### - Add HDMI out data IP
 - Find the **Clocked Video Output II (4K Ready)** in the IP Catalog. 
