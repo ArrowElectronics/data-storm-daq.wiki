@@ -24,7 +24,7 @@ Files needed:
   
 - On the next screen select **Empty project** and click **Next**. 
 - On the next **Add Files** screen, click **Next** without adding files. 
-- On the next screen, select a device. Use the filtering boxes or scroll through the list of available **Cyclone&trae; V SE Mainstream** devices to arrive at the **5CSEMA5F31C8** and select it then click **Next**, then **Finish**.
+- On the next screen, select a device. Use the filtering boxes or scroll through the list of available **Cyclone&reg; V SE Mainstream** devices to arrive at the **5CSEMA5F31C8** and select it then click **Next**, then **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/device_selection.png" width="600" />  
 
