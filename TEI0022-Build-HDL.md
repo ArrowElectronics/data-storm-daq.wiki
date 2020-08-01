@@ -136,7 +136,7 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 - Rename it **sys_dma_clk**,
 - Connect its **clk_in** port to the **h2f_user0_clock** spine,
 - Connect its **clk_in_reset** port to the **sys_clk/clk_reset** port,
-- Connect its **clk** port to the **sys_hps's f2h_sdram2_clock** and **f2h_sdram1_clock** ports.
+- Connect its **clk** port to the **sys_hps/f2h_sdram2_clock** and **sys_hps/f2h_sdram1_clock** ports.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_dma_clk.png" width="700" /> 
 
@@ -248,7 +248,7 @@ If there are no messages in red color, do:
 - Click **Close** when the **Generate** window finishes.
 
 ## Top-Level design
-Import the top-level files using the Quartus Prime window using **Project -> Add/Remove Files in project … **,
+Import the top-level files using the Quartus Prime window using __Project -> Add/Remove Files in project …__,
 - Navigate to the folder you placed the 3 required files in, and add the **<repository>/system_top.v**,
 - Add the **system_bd.qip** located in **<project folder>/system_bd/synthesis/**, 
 - Add the timing constraints file **<repository>/system_constr.sdc**
