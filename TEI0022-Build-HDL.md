@@ -269,6 +269,9 @@ The top level requires a 12-bit DDIO element.
 
 - Finish compiling the project.
 
+### GHRD Block diagram
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="800" /> 
+
 
 <br>  
 
