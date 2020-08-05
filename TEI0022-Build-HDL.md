@@ -255,7 +255,7 @@ Import the top-level files using the Quartus Prime window using __Project -> Add
 - Click **OK** in the Settings window.
 
 The top level requires a 12-bit DDIO element. 
-- Select the IP Catalog from the tool bar. 
+- Select the IP Catalog <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ip_catalog_symbol.png" width="20" /> from the tool bar. 
 - Search for DDIO and double-click the **ALTDDIO_OUT**,
 - Give it the name **ddr12** and Click **OK**. 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/save_DDIO.png" width="400" /> 
@@ -267,7 +267,7 @@ The top level requires a 12-bit DDIO element.
 - Open a Tcl Console in Quartus Prime by **View -> Utility Windows -> Tcl Console**,
    - At the tcl prompt, source the **<repository>/tei0022_system_assign.tcl**
 
-- Finish compiling the project.
+- Finish compiling the project by pressing the __Start Compilation__ symbol <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/compile_symbol.png" width="20" />.
 
 ### GHRD Block diagram
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="800" /> 
