@@ -16,4 +16,9 @@ The compilation will produce the following items:
 | .sof      |	SRAM Object File - FPGA programming file, resulted from compiling the FPGA hardware project   |  
 | .sopcinfo |	SOPC Info File - containing a description of the hardware to be used by Device Tree Generator |  
 | .svd	| System View Description File - describes the hardware for the _**DS-5???**_ debugger |  
-| Handoff |	Folder containing a description of the hardware to be used by the Preloader Generator |
+| Handoff |	Folder containing a description of the hardware to be used by the Preloader Generator |  
+  
+
+<br><br>  
+#### [Return to DataStorm DAQ GSRD Documentation](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GSRD-Documentation)
+#### [Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)
