@@ -15,13 +15,13 @@ The currently supported and tested host build system Linux distributions for the
 ### Using the Yocto Build Scripts  
 Rebuilding the Golden System Reference Design (GSRD) User Manuals is accomplished by simply running 2 scripts:
 * yocto-packages.sh - detects your host build system Linux distribution and installs a set of essential packages required by the Yocto Project 2.7
-* yocto2.7-build - Yocto build script that allows you to build individual components or complete image for the Arrow SoCKit board (use --help to see available build options). The output of this script is a complete SD card image that can be copied to a micro SD card and used to boot the board.
+* yocto2.7-build - Yocto build script that allows you to build individual components or complete image for the Datastorm DAQ board (use --help to see available build options). The output of this script is a complete SD card image that can be copied to a micro SD card and used to boot the board.
 
 
 Create a Yocto build directory:  
 
     $ cd ~   
-    $ mkdir -p work/sockit && cd work/sockit  
+    $ mkdir -p work/datastormdaq && cd work/datastormdaq  
 
 Install required packages:  
 
@@ -38,11 +38,11 @@ To see all available build options:
 
      $ ./yocto2.7-build --help  
  
-To build the default minimal image for the Arrow SoCKit board:  
+To build the default minimal image for the Arrow DataStormDAQ board:  
 
      $ ./yocto2.7-build -i minimal  
 
-To build a fully featured image for the Arrow SoCKit board:  
+To build a fully featured image for the Arrow DataStormDAQ board:  
 
     $ ./yocto2.7-build -i console  
  
