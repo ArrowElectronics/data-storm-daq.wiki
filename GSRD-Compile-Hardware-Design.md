@@ -6,7 +6,7 @@ Overview
 
 This page demonstrates how to compile the FPGA Hardware design that is delivered as part of the GSRD release.  
 
-_image to be placed here_  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/GHRD%20build.PNG"  width="450" hspace="40">  
 
 
 The compilation will produce the following items:  
