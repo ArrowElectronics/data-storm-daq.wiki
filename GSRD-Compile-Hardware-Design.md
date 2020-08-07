@@ -1,0 +1,19 @@
+## _Under construction_ 
+  
+# Compile Hardware Design  
+
+Overview  
+
+This page demonstrates how to compile the FPGA Hardware design that is delivered as part of the GSRD release.  
+
+_image to be placed here_  
+
+
+The compilation will produce the following items:  
+
+| File | Description |  
+|------|-------------|
+| .sof      |	SRAM Object File - FPGA programming file, resulted from compiling the FPGA hardware project   |  
+| .sopcinfo |	SOPC Info File - containing a description of the hardware to be used by Device Tree Generator |  
+| .svd	| System View Description File - describes the hardware for the _**DS-5???**_ debugger |  
+| Handoff |	Folder containing a description of the hardware to be used by the Preloader Generator |
