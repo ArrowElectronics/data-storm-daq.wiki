@@ -4,11 +4,11 @@
 
 
 # Table of Contents
-1. [Introduction](#introduction)
-2. [Developer Manual](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developer-Manual)
+1. [Introduction](#introduction)  
+2. [DataStorm DAQ GSRD Documentation](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GSRD-Documentation)
 3. [Reference Designs](#reference-designs)
 4. [Terms of Use](#terms-of-use)
-
+<!--  2. [Developer Manual](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developer-Manual) -->
 ## Introduction
 The Trenz Electronic TE0022-02 is a SoC board based on Intel Cyclone V FPGA, an ethernet PHY, 1 GB DDR3 SDRAM per HPS and FPGA and one 32 MB Quad SPI Flash memory for configuration and operation per HPS and FPGA, and powerful switching-mode power supplies for all on-board voltages.
 
