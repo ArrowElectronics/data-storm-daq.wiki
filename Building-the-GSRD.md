@@ -2,7 +2,7 @@
 
 ### _Under construction_  
 
-(should yocto be changed to angstrom here? I can't remember what the latest is now with intel.  The text below is largely a placeholder to get the feel of the flow)
+_(should yocto be changed to angstrom here? I can't remember what the latest is now with intel.  The text below is largely a placeholder to get the feel of the flow)_
 
 ### Linux Host Build System Setup  
 Building the Software Reference Design requires a Linux host (native or Virtual Machine). If you are building using a Virtual Machine, it is recommended that you set the _Number of processor cores_ option in your Virtual Machine software settings to the maximum number available. For example, for a quad core CPU with hyper-threading, you would use a setting of 8. The `bitbake` task execution engine will run multiple processes in parallel, significantly reducing build times. The number of available processor cores is automatically detected and applied in the local.conf file used by the _Yocto_ build system.  
