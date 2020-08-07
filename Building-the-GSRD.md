@@ -2,7 +2,7 @@
 
 ### _Under construction_  
 
-(should yocto be changed to angstrom here? I can't remember what the latest is now with intel)
+_(should yocto be changed to angstrom here? I can't remember what the latest is now with intel.  A lot of the text here is a placeholder, its meant to get a feeling of the flow)_
 
 ### Linux Host Build System Setup  
 Building the Software Reference Design requires a Linux host (native or Virtual Machine). If you are building using a Virtual Machine, it is recommended that you set the _Number of processor cores_ option in your Virtual Machine software settings to the maximum number available. For example, for a quad core CPU with hyper-threading, you would use a setting of 8. The `bitbake` task execution engine will run multiple processes in parallel, significantly reducing build times. The number of available processor cores is automatically detected and applied in the local.conf file used by the _Yocto_ build system.  
@@ -56,7 +56,7 @@ The complete build will take approximately a few hours or longer depending on yo
 The Hardware Reference Design is provided as a starting point to demonstrate the hardware features and peripherals available on the board. It is likely that you will want to generate a custom hardware design or modify the provided reference design to accomplish your design goals. Refer to the _Building a Custom Hardware Design_, or _Modifying the Reference Design_ on the Hardware page. Once your hardware design is complete, you will need to make some modifications to the DataStorm DAQ Yocto BSP layer to include the hardware components in the software system build.  
 
 
-#### [Software Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Software-Resources)
+#### [Software Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Software-Resources)  _Will likely remove/replace this link or tweak the content at the other end_
   
 
 <br><br>  
