@@ -10,7 +10,7 @@ The GHRD can be compiled using the _Quartus Prime_ GUI or from an embedded comma
 
 1. [Using the Quartus Prime GUI](https://github.com/ArrowElectronics/data-storm-daq/wiki/GSRD-Compile-Hardware-Design)  
 
-2. [Using make utility]()  
+2. [Using make utility](https://github.com/ArrowElectronics/data-storm-daq/wiki/GHRD-Make-Utilities)  
 
 A full build should take between 25 to 60 minutes.
 
