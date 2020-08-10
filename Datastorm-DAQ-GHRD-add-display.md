@@ -1,6 +1,6 @@
 ## Add Video IP
 
-This design used the Video IP Suite from Intel to implement the HDMI interface to the display monitor.
+This design used the Video IP Suite from Intel&reg; to implement the HDMI interface to the display monitor.
 
 The HDMI interface requires multiple IP cores from the IP Catalog.
 
