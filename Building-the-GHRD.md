@@ -7,8 +7,10 @@ The [Golden Hardware Reference Design (GHRD)](https://rocketboards.org/foswiki/D
 
 ## Building the Hardware Reference Design
 
-[Using the Quartus Prime GUI](https://github.com/ArrowElectronics/data-storm-daq/wiki/GSRD-Compile-Hardware-Design)  
+The steps described below are for building the Hardware Reference Design using Quartus&reg; Prime version 18.1. \
+In the future, Makefile and .tcl scripts will be available to speed up this process.
 
+[Quartus Prime GUI flow](https://github.com/ArrowElectronics/data-storm-daq/wiki/GSRD-Compile-Hardware-Design)  
 
 A full build should take between 25 to 60 minutes.
 
