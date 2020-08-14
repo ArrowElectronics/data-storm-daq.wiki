@@ -5,7 +5,7 @@
 
 # Table of Contents
 1. [Introduction](#introduction)  
-2. [Developer Guides](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GSRD-Documentation)
+2. [Developer Documentation](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GSRD-Documentation)
 3. [Reference Designs](#reference-designs)
 4. [Terms of Use](#terms-of-use)
 <!--  2. [Developer Manual](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developer-Manual) -->
