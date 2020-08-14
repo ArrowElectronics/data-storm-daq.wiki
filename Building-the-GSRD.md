@@ -2,15 +2,18 @@
 
 ### _Under construction_  
 
-_(should yocto be changed to angstrom here? I can't remember what the latest is now with intel.  A lot of the text here is a placeholder, its meant to get a feeling of the flow)_
-
 ### Linux Host Build System Setup  
-Building the Software Reference Design requires a Linux host (native or Virtual Machine). If you are building using a Virtual Machine, it is recommended that you set the _Number of processor cores_ option in your Virtual Machine software settings to the maximum number available. For example, for a quad core CPU with hyper-threading, you would use a setting of 8. The `bitbake` task execution engine will run multiple processes in parallel, significantly reducing build times. The number of available processor cores is automatically detected and applied in the local.conf file used by the _Yocto_ build system.  
-  
-The currently supported and tested host build system Linux distributions for the Yocto Project 2.7:
-| Yocto Project 2.7 Supported Distributions| Status |
-|--|--|
-| Ubuntu (16.04) |	16.04 - PASSED |  
+Building the Software Reference Design requires a Linux host, either native running on a dedicated linux machine,  or a [Virtual Machine](https://en.wikipedia.org/wiki/Virtual_machine) running as an emulator on a Windows PC (this guide uses [VMware Workstation Player&reg;](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html)). 
+
+
+# Table of Contents
+1. [Prerequisites]()
+2. [Build HDL]()
+3. [Build Linux / Devicetree]()
+4. [Build uboot]()
+5. [Update the SD Card]()  
+
+
 
 ### Using the Yocto Build Scripts  
 Rebuilding the Golden System Reference Design (GSRD) User Manuals is accomplished by simply running 2 scripts:
