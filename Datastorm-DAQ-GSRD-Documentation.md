@@ -13,12 +13,13 @@ The GSRD for the Datastorm DAQ Board consists of a Yocto BSP layer used to build
   - U-Boot _v2019.04???_ (with preloader)
   - Linux Kernel _v4.14.130-ltsi???_ (zImage)
 
+## [Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Building-the-GHRD)  
+* An important part of the GSRD is the _Golden Hardware Reference Design_ (GHRD).  It provides a starter reference design for the Datastorm DAQ board. The GHRD includes a _Platform Designer_ reference design that maps a number of HDL based FPGA peripherals to the HPS and the Cortex-A9 processors. This design is intended as a starting point for new designs
 
 ## [Building the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Building-the-GSRD)  
   
 
-## [Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Building-the-GHRD)  
-* An important part of the GSRD is the _Golden Hardware Reference Design_ (GHRD).  It provides a starter reference design for the Datastorm DAQ board. The GHRD includes a _Platform Designer_ reference design that maps a number of HDL based FPGA peripherals to the HPS and the Cortex-A9 processors. This design is intended as a starting point for new designs
+
   
 
 <br><br>  
