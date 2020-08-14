@@ -15,7 +15,7 @@ The compilation will produce the following items:
 |------|-------------|
 | .sof      |	SRAM Object File - FPGA programming file, resulted from compiling the FPGA hardware project   |  
 | .sopcinfo |	SOPC Info File - containing a description of the hardware to be used by Device Tree Generator |  
-| .svd	| System View Description File - describes the hardware for the _**DS-5???**_ debugger |  
+| .svd	| System View Description File - describes the hardware for the Intel debugger |  
 | Handoff |	Folder containing a description of the hardware to be used by the Preloader Generator |  
 
 
