@@ -70,7 +70,7 @@ The top module (__axi_hdmi_tx__), instantiates:
   * the HDMI TX register map 
   * the AXI handling interface 
 
-In **axi_hdmi_tx_core** module the video information is manipulated by passing through several processing blocks (see [Block Diagram](block-diagram)):
+In **axi_hdmi_tx_core** module the video information is manipulated by passing through several processing blocks (see [Block Diagram](#block-diagram)):
   * **CSC (Color Space Converter)** –converts the video information from RGB color space to YCbCr color space. If RGB is the desired output color space the CSC block can be bypassed by setting to 1 the value of CSC_BYPASS register.
   * **Data Clipping** bloc gives the possibility of limiting the minimum and maximum color range values. This block is controlled by FULL_RANGE, REG_CLIPP_MAX and REG_CLIPP_MIN registers.  
   * **Chroma subsampling** block as its name suggests, samples the video information to obtain a video information that requires less bandwidth and has a minimum impact on the video quality experienced by human eyes.
