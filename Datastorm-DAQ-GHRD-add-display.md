@@ -1,6 +1,7 @@
 ## Add Video IP
 
-This design used the Video IP Suite from Intel&reg; to implement the HDMI interface to the display monitor.
+This design uses the Analog Devices&reg; AXI_HDMI_TX IP core to implement the HDMI interface to the display monitor.\
+Detailed information about the HDMI IP core can be found [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-hdmi).
 
 The HDMI interface requires multiple IP cores from the IP Catalog.
 
