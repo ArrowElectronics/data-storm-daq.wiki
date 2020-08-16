@@ -160,7 +160,7 @@ The audio path is separated from the video path, for audio [[resources:fpga:docs
 The whole system needs to be controlled by a processor (ARM or a soft core) that can programs the registers.\
 Axi_clkgen generates the clock frequency required for the desired resolution (pixel clock), the frequency is software configurable.
 
-### Examples for different data width configurations ===
+### Examples for different data width configurations
 
 The [ADV7511](http://www.analog.com/media/en/technical-documentation/user-guides/ADV7511_Hardware_Users_Guide.pdf) can accept video data from as few as eight pins (either YCbCr 4:2:2 double data rate [DDR] or YCbCr 4:2:2 with 2x pixel clock) to as many as 36 pins (RGB 4:4:4 or YCbCr 4:4:4). In addition it can accept HSYNC, VSYNC and DE (Data Enable)
 
