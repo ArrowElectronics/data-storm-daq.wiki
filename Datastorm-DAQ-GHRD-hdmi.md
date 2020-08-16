@@ -70,13 +70,13 @@ The top module (__axi_hdmi_tx__), instantiates:
   * the HDMI TX register map 
   * the AXI handling interface 
 
-In **axi_hdmi_tx_core** module the video information is manipulated by passing through several processing blocks (see [Block Diagram](#block-diagram)):
+In **axi_hdmi_tx_core** module the video information is manipulated by passing through several processing blocks (see __[Block Diagram](#block-diagram)__):
   * **CSC (Color Space Converter)** –converts the video information from RGB color space to YCbCr color space. If RGB is the desired output color space the CSC block can be bypassed by setting to 1 the value of CSC_BYPASS register.
   * **Data Clipping** bloc gives the possibility of limiting the minimum and maximum color range values. This block is controlled by FULL_RANGE, REG_CLIPP_MAX and REG_CLIPP_MIN registers.  
   * **Chroma subsampling** block as its name suggests, samples the video information to obtain a video information that requires less bandwidth and has a minimum impact on the video quality experienced by human eyes.
   * **Embedded Sync** module interleaves the video synchronization signals with the video information, obtaining a more compact transmission path.
   * **Sync Signals** block is responsible for generating the video synchronization signals for video resolutions written in HDMI interface Control register.
-The **axi_hdmi_tx_vdma** module ensures the clock domain crossing circuit between the video source, typically a [DMAC](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-dma)** core and the **axi_hdmi_core**, which works at different clock speeds depending on the required resolution.
+The **axi_hdmi_tx_vdma** module ensures the clock domain crossing circuit between the video source, typically a __[DMAC](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-dma)__ core and the **axi_hdmi_core**, which works at different clock speeds depending on the required resolution.
 
 
 
@@ -129,5 +129,4 @@ The **axi_hdmi_tx_vdma** module ensures the clock domain crossing circuit betwee
 <br></br>
 
 **[Return to Adding Display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)**\
-
 **[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)**
