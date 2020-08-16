@@ -70,13 +70,13 @@ The top module (__axi_hdmi_tx__), instantiates:
   * the HDMI TX register map 
   * the AXI handling interface 
 
-In **axi_hdmi_tx_core** module the video information is manipulated by passing through several processing blocks (see __[Block Diagram](#block-diagram)__):
+In **axi_hdmi_tx_core** module the video information is manipulated by passing through several processing blocks (see [Block Diagram](#block-diagram)):
   * **CSC (Color Space Converter)** –converts the video information from RGB color space to YCbCr color space. If RGB is the desired output color space the CSC block can be bypassed by setting to 1 the value of CSC_BYPASS register.
   * **Data Clipping** bloc gives the possibility of limiting the minimum and maximum color range values. This block is controlled by FULL_RANGE, REG_CLIPP_MAX and REG_CLIPP_MIN registers.  
   * **Chroma subsampling** block as its name suggests, samples the video information to obtain a video information that requires less bandwidth and has a minimum impact on the video quality experienced by human eyes.
   * **Embedded Sync** module interleaves the video synchronization signals with the video information, obtaining a more compact transmission path.
   * **Sync Signals** block is responsible for generating the video synchronization signals for video resolutions written in HDMI interface Control register.
-The **axi_hdmi_tx_vdma** module ensures the clock domain crossing circuit between the video source, typically a __[DMAC](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-dma)__ core and the **axi_hdmi_core**, which works at different clock speeds depending on the required resolution.
+The **axi_hdmi_tx_vdma** module ensures the clock domain crossing circuit between the video source, typically a [DMAC](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-dma) core and the **axi_hdmi_core**, which works at different clock speeds depending on the required resolution.
 
 
 
@@ -114,9 +114,22 @@ The **axi_hdmi_tx_vdma** module ensures the clock domain crossing circuit betwee
 | | | [23:16]| R_MIN/Cr_MIN| RW | 0x10 | Defines the maximum value for clipping the red or red-difference chroma component. Default value are 0x10 for red-difference chroma and 0x01 for red.|
 | | | [16:8]| G_MIN/Y_MIN| RW | 0x10 | Defines the maximum value for clipping the green or luma component. Default values are 0x10 for luma and and 0x01 for green.|
 | | | [7:0]| B_MIN/Cb_MIN| RW | 0x10 | Defines the maximum value for clipping the blue or blue-difference chroma component. Default value are 0x10 for blue-difference chroma and 0x01 for blue.|
-
-
-
+| __0x0100__ | __0x0400__ | __REG_HSYNC_1__ |||| __HDMI Interface Control & Status__ |
+| | | [31:16] | H_LINE_ACTIVE |	RW | 0x0000 | This is the horizontal line active pixel width (active resolution length). e.g. 1920 (1080p) |
+| | | [15:0] | H_LINE_WIDTH | RW | 0x0000 | This is the horizontal line width (no. of pixel clocks per line). e.g. 2200 (1080p) |
+| __0x0101__ | __0x0404__ | __REG_HSYNC_2__ |||| __HDMI Interface Control & Status__ |
+| | | [15:0] | H_SYNC_WIDTH | RW | 0x0000 | This is the horizontal sync width (no. of pixel clocks). e.g. 44 (1080p) |
+| __0x0102__ | __0x0408__ | __REG_HSYNC_3__ |||| __HDMI Interface Control & Status__ |
+| | | [31:16] | H_ENABLE_MAX | RW | 0x0000 | This is the horizontal data enable maximum. It is the sum of H_ENABLE_MIN and the active pixel width. e.g. 2112 (192 + 1920) (1080p)|
+| | | [15:0] | H_ENABLE_MIN | RW | 0x0000 | This is the horizontal data enable minimum. It is the sum of horizontal back porch (number of clock cycles between the falling edge of HSYNC to the rising edge of DE) and the sync width. e.g. 192 (44 + 148) (1080p)|
+| __0x0110__ | __0x0440__ | __REG_VSYNC_1__ |||| __HDMI Interface Control & Status__ |
+| | | [31:16] | V_FRAME_ACTIVE | RW | 0x0000 | This is the vertical frame active line width (active resolution height). e.g. 1080 (1080p)|
+| | | [15:0] | V_FRAME_WIDTH[15:0] | RW | 0x0000 | This is the vertical frame width (no. of lines per frame). e.g. 1125 (1080p)|
+| __0x0111__ | __0x0444__ | __REG_VSYNC_2__ |||| __HDMI Interface Control & Status__ |
+| | | [15:0] | V_SYNC_WIDTH[15:0] | RW | 0x0000 | This is the vertical sync width (no. of lines). e.g. 5 (1080p)|
+| __0x0112__ | __0x0448__ | __REG_VSYNC_3__ |||| __HDMI Interface Control & Status__ |
+| | | [31:16] | V_ENABLE_MAX[15:0] | RW | 0x0000 | This is the vertical data enable maximum. It is the sum of V_ENABLE_MIN and the active pixel height. e.g. 1121 (41 + 1080) (1080p)|
+| | | [15:0] | V_ENABLE_MIN[15:0] | RW | 0x0000 | This is the vertical data enable minimum. It is the sum of vertical back porch (number of lines between the falling edge of VSYNC to the rising edge of DE) and the sync width. e.g. 41 (36 + 5) (1080p)|
 
 
 | Access Type | Name | Description |
@@ -124,7 +137,43 @@ The **axi_hdmi_tx_vdma** module ensures the clock domain crossing circuit betwee
 | RO | Read-only | Reads will return the current register value. Writes have no effect. |
 | RW | Read-write | Reads will return the current register value. Writes will change the current register value. |
 | RW1C | Write-1-to-clear | Reads will return the current register value. Writing the register will clear those bits of the register which were set to 1 in the value written. |
-| V | Volatile | The V suffix indicates that the register is volatile and its content might change without software interaction. The value of registers without the volatile designation will change without an explicit write done by software. |
+
+## Design considerations
+
+### Additional IPs needed:
+  * axi_dmac
+  * axi_clkgen
+  * axi_spdif_tx
+
+[High-Speed DMA Controller Peripheral](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-dma) (axi_dmac) provides a high-bandwidth direct memory access for the video stream. 
+The core is configured as follows:
+
+      ad_ip_instance axi_dmac axi_hdmi_dma
+      ad_ip_parameter axi_hdmi_dma CONFIG.DMA_TYPE_SRC 0
+      ad_ip_parameter axi_hdmi_dma CONFIG.DMA_TYPE_DEST 1
+      ad_ip_parameter axi_hdmi_dma CONFIG.CYCLIC true
+      ad_ip_parameter axi_hdmi_dma CONFIG.DMA_2D_TRANSFER true
+      ad_ip_parameter axi_hdmi_dma CONFIG.DMA_DATA_WIDTH_DEST 64
+
+The audio path is separated from the video path, for audio [[resources:fpga:docs:axi_spdif_tx]] core 
+ [[https://github.com/analogdevicesinc/hdl/tree/master/library/axi_spdif_tx|axi_spdif_tx]]) is needed to transmit the audio information to the ADV7511 device.
+The whole system needs to be controlled by a processor (ARM or a soft core) that can programs the registers.\
+Axi_clkgen generates the clock frequency required for the desired resolution (pixel clock), the frequency is software configurable.
+
+### Examples for different data width configurations ===
+
+The [ADV7511](http://www.analog.com/media/en/technical-documentation/user-guides/ADV7511_Hardware_Users_Guide.pdf) can accept video data from as few as eight pins (either YCbCr 4:2:2 double data rate [DDR] or YCbCr 4:2:2 with 2x pixel clock) to as many as 36 pins (RGB 4:4:4 or YCbCr 4:4:4). In addition it can accept HSYNC, VSYNC and DE (Data Enable)
+
+The **axi_hdmi_tx** core support the following video input connections:
+  * 36 bits with HSYNC, VSYNC and DE 
+  * 24 bits with HSYNC, VSYNC and DE 
+  * 16 bits with HSYNC, VSYNC and DE 
+  * 16 bits with embedded SYNC 
+
+## Software support
+
+The core can be controlled by no-Os or Linux 
+
 
 <br></br>
 
