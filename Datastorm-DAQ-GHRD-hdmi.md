@@ -124,12 +124,12 @@ The **axi_hdmi_tx_vdma** module ensures the clock domain crossing circuit betwee
 | | | [15:0] | H_ENABLE_MIN | RW | 0x0000 | This is the horizontal data enable minimum. It is the sum of horizontal back porch (number of clock cycles between the falling edge of HSYNC to the rising edge of DE) and the sync width. e.g. 192 (44 + 148) (1080p)|
 | __0x0110__ | __0x0440__ | __REG_VSYNC_1__ |||| __HDMI Interface Control & Status__ |
 | | | [31:16] | V_FRAME_ACTIVE | RW | 0x0000 | This is the vertical frame active line width (active resolution height). e.g. 1080 (1080p)|
-| | | [15:0] | V_FRAME_WIDTH[15:0] | RW | 0x0000 | This is the vertical frame width (no. of lines per frame). e.g. 1125 (1080p)|
+| | | [15:0] | V_FRAME_WIDTH | RW | 0x0000 | This is the vertical frame width (no. of lines per frame). e.g. 1125 (1080p)|
 | __0x0111__ | __0x0444__ | __REG_VSYNC_2__ |||| __HDMI Interface Control & Status__ |
-| | | [15:0] | V_SYNC_WIDTH[15:0] | RW | 0x0000 | This is the vertical sync width (no. of lines). e.g. 5 (1080p)|
+| | | [15:0] | V_SYNC_WIDTH | RW | 0x0000 | This is the vertical sync width (no. of lines). e.g. 5 (1080p)|
 | __0x0112__ | __0x0448__ | __REG_VSYNC_3__ |||| __HDMI Interface Control & Status__ |
-| | | [31:16] | V_ENABLE_MAX[15:0] | RW | 0x0000 | This is the vertical data enable maximum. It is the sum of V_ENABLE_MIN and the active pixel height. e.g. 1121 (41 + 1080) (1080p)|
-| | | [15:0] | V_ENABLE_MIN[15:0] | RW | 0x0000 | This is the vertical data enable minimum. It is the sum of vertical back porch (number of lines between the falling edge of VSYNC to the rising edge of DE) and the sync width. e.g. 41 (36 + 5) (1080p)|
+| | | [31:16] | V_ENABLE_MAX | RW | 0x0000 | This is the vertical data enable maximum. It is the sum of V_ENABLE_MIN and the active pixel height. e.g. 1121 (41 + 1080) (1080p)|
+| | | [15:0] | V_ENABLE_MIN | RW | 0x0000 | This is the vertical data enable minimum. It is the sum of vertical back porch (number of lines between the falling edge of VSYNC to the rising edge of DE) and the sync width. e.g. 41 (36 + 5) (1080p)|
 
 
 | Access Type | Name | Description |
