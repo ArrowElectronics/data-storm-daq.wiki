@@ -9,16 +9,14 @@ To put the finishing touches to the Platform Builder design, we will add a Devic
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id.png" width="600" /> 
 
 - Rename it **sys_id**. 
-- Connect its **clk** port to **h2f_user0_clock** spine. 
+- Connect its **clk** port to **h2f_user1_clock** spine. 
 - Connect its **reset** port to the **sys_clk/clk_reset** spine. 
-- Connect its **control_slave** port to the **sys_hps/h2f_lw_axi_master** port.
+- Connect its **control_slave** busto the **sys_hps/h2f_lw_axi_master** bus.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_connections.png" width="700" /> 
 
 ## Conclude settings in Platform Designer
 From the **Platform Designer** menu bar, select **System -> Assign Base Addresses**.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/complete_system_bd.png" width="800" /> 
 
 If there are no messages in red color, do:
 - Click the **Generate HDL** button in the bottom right of the window, 
