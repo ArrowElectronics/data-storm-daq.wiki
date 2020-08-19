@@ -2,7 +2,8 @@
 
 - Open Platform Designer from Quartus via one of the 2 methods below: 
    - Tools -> Platform Designer menu, or 
-   - Click on its icon in the tool bar. 
+   - Click on its icon <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/qsys_symbol.png" width="30" /> 
+in the tool bar. 
 A blank project is created with a default name of unsaved.qsys. 
 - Do a File -> Save As … to give it the name **system_bd**.
 
