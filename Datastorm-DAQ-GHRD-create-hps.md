@@ -92,7 +92,7 @@ In the **System Contents** tab do the following:
 - Double-click in the **h2f_reset** row **Export** column and call it **sys_hps_h2f_reset**,
 - Double-click in the **sys_clk/clk_in** Export column and rename it **sys_clk**,
 - Double-click in the **sys_clk/clk_in_reset** Export column and rename it **sys_rst**,
-- Connect the **h2f_user1_clock** to the **h2f_axi_clock**, **f2h_axi_clock**, and **h2f_lw_axi_clock**.
+- Connect the **h2f_user1_clock** to the **f2h_sdram0_clock**, **f2h_sdra1_clock**, **f2h_sdram2_clock**, **h2f_axi_clock**, **f2h_axi_clock**, and **h2f_lw_axi_clock**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_hps.png" width="700" /> 
 
