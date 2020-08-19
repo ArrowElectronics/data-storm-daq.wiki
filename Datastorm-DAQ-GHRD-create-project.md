@@ -8,7 +8,11 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/project_name.png" width="500" />  
   
 - On the next screen select **Empty project** and click **Next**. 
-- On the next **Add Files** screen, click **Next** without adding files. 
+- On the next **Add Files** screen, navigate to the 3 source files in the repository and select them, click __Open__,
+  __Note:__ Only the .v file may be visible, In the File name category, select __All Files__ to see all 3 files
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_files.png" width="700" />
+  
+- click **Next** to add files files. 
 - On the next screen, select a device. Use the filtering boxes or scroll through the list of available **Cyclone&reg; V SE Mainstream** devices to arrive at the **5CSEMA5F31C8** and select it then click **Next**, then **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/device_selection.png" width="600" />
@@ -20,6 +24,7 @@
    - Select the ___IP Catalog Search Locations___ in the left margin under the ___IP Settings___
    - In both panes, add the \<path to the cloned repository folder\>/library as shown below.
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/IP_search_path.png" width="700" />
+   - Click __OK__.
 
 <br>  
 <br>  
