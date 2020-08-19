@@ -5,33 +5,21 @@ Detailed information about the HDMI IP core can be found [here](https://github.c
 
 The HDMI interface requires multiple IP cores from the IP Catalog.
 
-###  Add DMA Clock IP
-- Find the **Clock Source** IP in the IP Catalog,
-- Double-click it to add it to the System Contents widow, 
-- Keep the default settings,
-- Click **Finish**, 
-- Rename it **sys_dma_clk**,
-- Connect its **clk_in** port to the **h2f_user0_clock** spine,
-- Connect its **clk_in_reset** port to the **sys_clk/clk_reset** port,
-- Connect its **clk** port to the **sys_hps/f2h_sdram2_clock** and **sys_hps/f2h_sdram1_clock** ports.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_dma_clk.png" width="700" /> 
 
 ###  Add HDMI PLL IP
 - Find the **PLL Intel FPGA** IP in the IP Catalog,
 - Double click it to add it to the System Contents. 
 - In the wizard, make the following settings:
-   - In the **General** tab, change the **Reference Clock Frequency** to 80.0 MHz,
+   - In the **General** tab, set the **Reference Clock Frequency** to 100.0 MHz,
    - Un-check the **Enable locked output port**,
-   - Change the **outclk0** **Desired Frequency** to 74.25 MHz,
+   - Change the **outclk0** **Desired Frequency** to 148.5 MHz,
    - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll.png" width="600" /> 
 
 - Rename it **hdmi_pll**,
-- Connect its **refclk** port to the **h2f_user0_clock** spine,
+- Connect its **refclk** port to the **h2f_user1_clock** spine,
 - Connect its **reset** port to the **clk_reset** spine,
-- Connect its **outclk0** port to the **sys_hps/f2h_sdram0_clock** port.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_connections.png" width="700" /> 
 
