@@ -6,6 +6,7 @@
 in the tool bar. 
 A blank project is created with a default name of unsaved.qsys. 
 - Do a File -> Save As … to give it the name **system_bd.qsys**.
+- When Saving is done, click __Close__.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_bd.png" width="800" /> 
 
@@ -92,7 +93,7 @@ In the **System Contents** tab do the following:
 - Double-click in the **h2f_reset** row **Export** column and call it **sys_hps_h2f_reset**,
 - Double-click in the **sys_clk/clk_in** Export column and rename it **sys_clk**,
 - Double-click in the **sys_clk/clk_in_reset** Export column and rename it **sys_rst**,
-- Connect the **h2f_user0_clock** to the **h2f_axi_clock**, **f2h_axi_clock**, and **2f_lw_axi_clock**.
+- Connect the **h2f_user0_clock** to the **h2f_axi_clock**, **f2h_axi_clock**, and **h2f_lw_axi_clock**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_hps.png" width="700" /> 
 
