@@ -44,22 +44,20 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_dmac_connections.png" width="800" /> 
 
-###  Add HDMI out data IP
-- Find the **Clocked Video Output II (4K Ready)** in the IP Catalog. 
-- Double-click it to add it to the **System Contents**. 
-- In the wizard, make the following settings and click **Finish**:
-   - Set the **Image Data Format** parameters to 1280/720/8/4.
-   - Set the **Separate Sync Only – Frame / Field 1** parameters to 40/220/110/5/5/20.
+###  Add HDMI TX IP
+- Find the __axi_dma_tx__ ___Analog Devices___ Library of the IP Catalog 
+- Double-click it to add it to the __System Contents__. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_out_data.png" width="600" /> 
+- Connect its __s_axi_clock__, and __vdm_clock__ ports to the __sys_hps/h2f_user1_clock__ port. 
+- Connect its __s_axi_reset__, and __vdma_reset__  ports to the __sys_clk/clk_reset__ spine. 
+- Connect its __vdma_if__ bus to the __axi_dmac_0/m_axis__ bus.
+- Connect its __s_axi__ bus to the __sys_hps/h2f_lw_axi_master__ bus.
+- Connect its __hdmi_clock__ to the __hdmi_pll/outclk0__ port.
 
-- Rename it **hdmi_out_data**.
-- Connect its **main_clock** port to the **hdmi_pll/outclk0** port. 
-- Connect its **main_reset** to the **sys_clk/clk_reset** spine. 
-- Connect its **din** port to the **hdmi_frame_reader/dout** port.
-- Double-click in the **Export** column of the **clocked_video** row and name it **hdmi_out_data**.
+- Double-click the __Export__ column of the ___hdmi_if___ and name it ___hdmi_out___.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_out_data_connections.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_tx_connections.png" width="800" /> 
+
 
 <br>
 <br>
