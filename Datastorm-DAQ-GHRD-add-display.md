@@ -15,59 +15,34 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
    - Change the **outclk0** **Desired Frequency** to 148.5 MHz,
    - Click **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll.png" width="600" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll.png" width="500" /> 
 
 - Rename it **hdmi_pll**,
 - Connect its **refclk** port to the **h2f_user1_clock** spine,
 - Connect its **reset** port to the **clk_reset** spine,
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_connections.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_connections.png" width="800" /> 
 
-###  Add HDMI Clock IP
-- Find the **Clock Source** in IP Catalog,
-- Double click it to add it to the ***System Contents**. 
-- In the wizard, change the **Clock frequency** to 74250000 Hz,
-- Click **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_clock_out.png" width="600" /> 
-
-- Rename it **hdmi_clock_out**,
-- Connect its **clk_in** to the **hdmi_pll/outclk0** port,
-- Double-click in the **export** column of the **clk** port row and name it **hdmi**.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_clock_out_connections.png" width="700" /> 
-
-###  Add HDMI Frame Buffer IP
-- Find the **Frame Buffer II (4K Ready)** in the IP Catalog,
+###  Add HDMI DMA IP
+- Find the __axi_dma__ in the ___Analog Devices___ Library of the IP Catalog,
 - Double click it to add it to the **System Contents**,
 - In the wizard, make the following settings and click **Finish**:
-   - In the **Video data Format** section do:
-      - Set **Maximum frame width:** to 1280, 
-      - Set **Maximum frame height:** to 720, 
-      - Set **Bits per color sample:** to 8, 
-      - Set **Number of color planes:** to 4.
+   - Change the __Source__ Type to ___Memory-Mapped AXI___
+   - Change the __Destination__ Type to ___Streaming AXI___
+   - Check the __Features__ boxes for __Cyclic Transfer Support__ and __2D Transfer Support__, 
+   - Check the __AXI Stream interface common configuration__ box for ___AXI Stream interface has TLAST___
+   - Click __Finish__.
 
-   - In the **Memory** section, do:
-      - Un-check the box for **Use separate clock for the Avalon master interface**, 
-      - Set **Avalon port width** to 128.
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/axi_dmac.png" width="500" /> 
 
-   - In the **Frame Configuration** section, do:
-      - Check the box for **Module is Frame Reader only**, 
-      - Check the box for **Frame dropping, 
-      - Check the box for **Frame repeating**.
+- Connect its __s_axi_clock__, __m_src_axi_clock__, and __if_m_axis_aclk__ ports to the __sys_hps/h2f_user1_clock__ port. 
+- Connect its __s_axi_reset__, and __m_src_axi_reset__  ports to the __sys_clk/clk_reset__ spine. 
+- Connect its __s_axi__ bus to the __sys_hps/h2f_lw_axi_master__ port. 
+- Connect its __interrupt_sender__ port to the __sys_hps/f2h_irq0__ port.
+- Connect is __m_src_axi__ bus to the __sys_hps/f2h_sdram0_data__ bus.
 
-   - In the **Control** section, check the box for **Run-time reader control**.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/frame_buffer.png" width="600" /> 
-
-- Rename it **hdmi_frame_reader**. 
-- Connect its **main_clock** port to the **hdmi_pll/outclk0** port. 
-- Connect its **main_reset** port to the **sys_clk/clk_reset** spine. 
-- Connect its **control_interrupt** port to the **sys_hps/f2h_irq0* port and assign it number 4 in the **IRQ** column. 
-- Connect its **control** port to the **sys_hps/h2f_lw_axi_master** port. 
-- Connect its **mem_master_rd** port to the **sys_hps/f2h_sdram0_data** port.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_frame_reader_connections.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_dmac_connections.png" width="800" /> 
 
 ###  Add HDMI out data IP
 - Find the **Clocked Video Output II (4K Ready)** in the IP Catalog. 
