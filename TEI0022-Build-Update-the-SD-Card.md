@@ -51,11 +51,11 @@ The following step are done on the Windows PC where the hdl project was compiled
 
 2. Navigate to the FPGA image folder
 
-        $ cd <hdl-repo-directory>/hdl/projects/tei0022_ghrd/tei0022 
+        $ cd <compiled-project-directory>/output_files 
 
 3. Convert the FPGA image file to the RBF format
 
-        $ quartus_cpf -c -o bitstream_compression=on ghrd_tei0022.sof soc_system.rbf
+        $ quartus_cpf -c -o bitstream_compression=on system_top.sof soc_system.rbf
 
 ### Copy the RBF file to the SD card
 
