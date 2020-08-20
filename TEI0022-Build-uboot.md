@@ -6,7 +6,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 2. [Build with user Linux Host](#build-with-user-linux-host) 
 
 ## Build with provided Virtual Machine  
-1. Open an embedded command shell   
+1. Open an embedded command shell from the root directory
 
         $ ./intelFPGA/18.0/embedded/embedded_command_shell.sh  
   
