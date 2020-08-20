@@ -46,6 +46,8 @@ In the previous sections methods are described to build the FPGA image, the Linu
 The following step are done on the Windows PC where the hdl project was compiled
 
 1. Open a Nios II Embedded Command Shell
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/nios_embedded_command_shell.png" width="400" hspace="40" /> 
+
 
 2. Navigate to the FPGA image folder
 
