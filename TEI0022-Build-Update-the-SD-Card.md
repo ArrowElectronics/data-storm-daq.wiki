@@ -67,7 +67,7 @@ The following step are done on the Windows PC where the hdl project was compiled
 
 3. Open a second File browser. Navigate to the FPGA image folder
 
-        $ cd <hdl-repo-directory>/hdl/projects/tei0022_ghrd/tei0022
+        $ cd <compiled-project-directory>/output_files
 
 4. Drop and drag the soc_system.rbf file into the __output_files__ folder of the FAT partition of the SD card. 
 
