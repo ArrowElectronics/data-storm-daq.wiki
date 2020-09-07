@@ -1,17 +1,21 @@
-# GSRD Documentation - Datastorm DAQ  
+# Golden System Reference Design (GSRD) Documentation 
+
+# Table of Contents
+
+1. [GSRD Overview](#overview) 
 
 ## Overview  
 
 The GSRD (Golden System Reference Design) provides a set of essential hardware and software system components that can be used as a known-good starting point for various custom user designs.
 
-The GSRD for the _Datastorm DAQ_ Board consists of a [Bootloader](), [Linux Kernel](), [Root File System](), and example application programs.  It steps through what is necessary to build Linux, the [device tree]() and the components required to [boot]() the [_ARM HPS_ (Hard Processor System)]() to Linux.  Components of the [_BSP_ (Board Support Package)](https://github.com/ArrowElectronics/data-storm-daq/wiki/Board-Support_Package) layer make use of outputs from the Hardware Design (compiled separately).  
-- Hardware components (precompiled):
-  - Handoff files
-  - FPGA programming file (.rbf)
-- Software components:
-  - Device Tree and Device Tree Overlay (.dtb and .dtbo)
-  - U-Boot _v2019.04???_ (with preloader)
-  - Linux Kernel _v4.14.130-ltsi???_ (zImage)
+The GSRD for the _Datastorm DAQ_ Board consists of a 
+* Golden Hardware Reference Design (GHRD)
+* [Bootloader](), 
+* [Linux Kernel](), 
+* [Root File System]()
+* Example application programs  
+
+The following pages demonstrate the steps necessary to create a bootable Linux system on the DataStorm DAQ board.
     
 
 ## [Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Building-the-GHRD)  
