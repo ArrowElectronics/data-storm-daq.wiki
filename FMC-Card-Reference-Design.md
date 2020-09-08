@@ -1,0 +1,1 @@
+An FMC Card Reference Design takes the GSRD and adds specific hardware and software necessary for the appropriate functions of the FMC Card.
