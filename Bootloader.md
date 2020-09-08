@@ -30,14 +30,14 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 6. Build Preloader
 
-        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/spl_bsp
+        $ cd <hdl repository>/hdl/project/arrow_ghrd/tei0022/partial_source/software/spl_bsp
         $ make  
   
 7. preloader-mkpimage.bin is located in the spl_bsp directory 
 
 8. Build uboot
 
-        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/spl_bsp
+        $ cd <hdl repository>/hdl/project/arrow_ghrd/tei0022/partial_source/software/spl_bsp
         $ make uboot
   
 9. u-boot.img is located in the spl_bsp/uboot-socfpga directory
@@ -78,14 +78,14 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 6. Build Preloader
 
-        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/spl_bsp
+        $ cd <hdl repository>/hdl/project/arrow_ghrd/tei0022/partial_source/software/spl_bsp
         $ make  
   
 7. preloader-mkpimage.bin is located in the spl_bsp directory 
 
 8. Build uboot
 
-        $ cd <hdl repository>/hdl/project/ad40xx_fmc/tei0022/software/spl_bsp/
+        $ cd <hdl repository>/hdl/project/arrow_ghrd/tei0022/partial_source/software/spl_bsp
         $ make uboot
   
 9. u-boot.img is located in the spl_bsp/uboot-socfpga directory
