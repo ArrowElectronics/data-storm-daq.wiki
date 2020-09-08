@@ -3,7 +3,7 @@
 # Table of Contents
 
 1. [Overview](#overview) 
-2. [Golden Hardware Reference Design (GHRD)](golden-hardware-reference-design)
+2. [Golden Hardware Reference Design (GHRD)](#golden-hardware-reference-design-(ghrd))
 
 ## Overview  
 
@@ -19,7 +19,7 @@ The GSRD for the _Datastorm DAQ_ Board consists of a
 The following pages demonstrate the steps necessary to create a bootable Linux system on the DataStorm DAQ board.
     
 
-## Golden Hardware Reference Design
+## Golden Hardware Reference Design (GHRD)
   
 The [Golden Hardware Reference Design (GHRD)](https://rocketboards.org/foswiki/Documentation/GSRDGhrd) for the DataStorm DAQ Board provides a starter reference design. It includes a _Platform Designer_ reference design that maps a number of HDL based FPGA peripherals to the HPS and the _Cortex-A9_ processors. This design is intended as a starting point for new designs.  
 
