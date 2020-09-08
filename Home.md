@@ -8,7 +8,7 @@
 2. [Developer Resources](#developer-resources)
 3. [Reference Designs](#reference-designs)
 4. [Terms of Use](#terms-of-use)
-<!--  2. [Developer Manual](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developer-Manual) -->
+
 ## Introduction
 The Trenz Electronic TE0022-02 is a SoC board based on Intel Cyclone V FPGA, an ethernet PHY, 1 GB DDR3 SDRAM per HPS and FPGA and one 32 MB Quad SPI Flash memory for configuration and operation per HPS and FPGA, and powerful switching-mode power supplies for all on-board voltages.
 
@@ -45,12 +45,11 @@ The Trenz Electronic TE0022-02 is a SoC board based on Intel Cyclone V FPGA, an 
 
 The following resources are available for developers creating reference designs for the DataStorm DAQ
 
-[Board Block Diagrams](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-block-diagrams)\
-[Board Schematics](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-schematics)\
-[Connector Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-fmc-pinout)\
-[TEI0022 Technical Reference Manual](https://wiki.trenz-electronic.de/display/PD/TEI0022+TRM)
+* [Board Block Diagrams](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-block-diagrams)
+* [Board Schematics](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-schematics)
+* [Connector Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-fmc-pinout)
+* [TEI0022 Technical Reference Manual](https://wiki.trenz-electronic.de/display/PD/TEI0022+TRM
 
-<br><br>
 ## Reference Designs
 The following platforms are available
 
