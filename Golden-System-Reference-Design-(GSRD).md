@@ -2,7 +2,7 @@
 
 # Table of Contents
 
-1. [GSRD Overview](#overview) 
+1. [Overview](#overview) 
 
 ## Overview  
 
