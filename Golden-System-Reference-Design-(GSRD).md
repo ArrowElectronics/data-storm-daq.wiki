@@ -4,6 +4,10 @@
 
 1. [Overview](#overview) 
 2. [Golden Hardware Reference Design (GHRD)](#golden-hardware-reference-design)
+3. [Bootloader](#bootloader) 
+4. [Linux Kernel](#linux-kernel)
+5. [Linux Devicetree](linux-devicetree)
+6. [Root File System](root-file-system)
 
 ## Overview  
 
@@ -11,9 +15,10 @@ The GSRD (Golden System Reference Design) provides a set of essential hardware a
 
 The GSRD for the _Datastorm DAQ_ Board consists of a 
 * Golden Hardware Reference Design (GHRD)
-* [Bootloader](), 
-* [Linux Kernel](), 
-* [Root File System]()
+* Bootloader, 
+* Linux Kernel,
+* Devicetree, 
+* Root File System
 * Example application programs  
 
    
@@ -25,6 +30,7 @@ The [Golden Hardware Reference Design (GHRD)](https://rocketboards.org/foswiki/D
 ## Reference Design Block Diagram
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="800" /> 
 
+<br><br>
 Follow these steps to create and build the GHRD
 1. [Acquiring top-level files](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-top-level-files)  
 2. [Creating project framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)
@@ -33,27 +39,13 @@ Follow these steps to create and build the GHRD
 5. [Making connections in Platform Builder](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)
 6. [Creating top-level design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-top-level)
   
-A full build should take between 25 to 60 minutes. Use Quartus&reg; Prime Lite version 18.1. for the build.
+Use Quartus&reg; Prime Lite version 18.1. for the build. A full build should take between 25 to 60 minutes. 
 
-
-## _Under construction_ 
-  
-# Compile Hardware Design  
-
-## Overview  
-
-This page demonstrates how to compile the FPGA Hardware design that is delivered as part of the GSRD release.  
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/GHRD%20build.PNG"  width="450" hspace="40">  
-
-
-The compilation will produce the following items:  
+The build will produce the following items:  
 
 | File | Description |  
 |------|-------------|
 | .sof      |	SRAM Object File - FPGA programming file, resulted from compiling the FPGA hardware project   |  
-| .sopcinfo |	SOPC Info File - containing a description of the hardware to be used by Device Tree Generator |  
-| .svd	| System View Description File - describes the hardware for the Intel debugger |  
 | Handoff |	Folder containing a description of the hardware to be used by the Preloader Generator |  
 
   
