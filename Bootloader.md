@@ -1,6 +1,6 @@
 # Table of Contents
 
-As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-HDL) and referenced when creating a custom version of uboot. The GSRD boot flow is described [here](https://rocketboards.org/foswiki/Documentation/GSRDBootFlow). Two options are provided below for creating a custom preloader and [U-Boot](https://www.denx.de/wiki/U-Boot) bootloader.
+As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-HDL) and referenced when creating a custom version of uboot. The GSRD boot flow is described [here](https://rocketboards.org/foswiki/Documentation/GSRDBootFlow). Two options are provided below for creating a custom Preloader (or [Secondary Program Loader](http://xillybus.com/tutorials/uboot-hacking-howto-3) (SPL)) and [U-Boot](https://www.denx.de/wiki/U-Boot) bootloader.
 
 1. [Build with provided Virtual Machine](#build-with-provided-virtual-machine)
 2. [Build with user Linux Host](#build-with-user-linux-host) 
