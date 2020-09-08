@@ -1,3 +1,5 @@
+The Linux® kernel is the main component of a Linux operating system (OS) and is the core interface between a computer's hardware and its processes. It communicates between the 2, managing resources as efficiently as possible.
+
 # Table of Contents
 
 1. [Build with provided Virtual Machine](#build-with-provided-virtual-machine)
