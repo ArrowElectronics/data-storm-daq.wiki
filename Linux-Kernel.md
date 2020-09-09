@@ -1,4 +1,4 @@
-The Linux® kernel is the main component of a Linux operating system (OS) and is the core interface between a computer's hardware and its processes. It communicates between the 2, managing resources as efficiently as possible.
+The Linux® kernel is the main component of a Linux operating system (OS) and is the core interface between a computer's hardware and its processes. It communicates between the 2, managing resources as efficiently as possible. This page will instruct the user how to configure the Kernel for the GSRD and how to compile it.
 
 # Table of Contents
 
@@ -22,11 +22,25 @@ The Linux® kernel is the main component of a Linux operating system (OS) and is
   
         $ git checkout altera_4.14 
   
-5. Set the defconfig  
+5. Edit /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
 
-        $ make socfpga_tei0022_adi_defconfig  
+6. Add the following lines to add drivers support the ADV7511 HDMI PHY and the DRM graphics infrastructure
+
+    - CONFIG_HAS_IOMEM=y
+    - CONFIG_DRM=y
+    - CONFIG_DRM_BRIDGE=y 
+    - CONFIG_DRM_I2C_ADV7511=y
+
+7. Add the following line to add a driver to support the Analog Devices axi_hdmi controller
+
+    - CONFIG_DRM_ADI_AXI_HDMI=y
+
+8. Save /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
+ 
+9. Set the defconfig
+        $ make socfpga_tei0022_adi_arrow_ghrd_defconfig 
   
-6. Build the kernel  
+10. Build the kernel  
   
         $ make zImage  
   
@@ -77,13 +91,27 @@ Call it _env.sh_ in _~/gcc-linaro/gcc-linaro-5.5.0-2017.10-x86_64_arm-linux-gnue
   
         $ git checkout altera_4.14  
   
-5. Set the defconfig  
+5. Edit /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
 
-        $ make socfpga_tei0022_adi_defconfig  
+6. Add the following lines to add drivers support the ADV7511 HDMI PHY and the DRM graphics infrastructure
+
+    - CONFIG_HAS_IOMEM=y
+    - CONFIG_DRM=y
+    - CONFIG_DRM_BRIDGE=y 
+    - CONFIG_DRM_I2C_ADV7511=y
+
+7. Add the following line to add a driver to support the Analog Devices axi_hdmi controller
+
+    - CONFIG_DRM_ADI_AXI_HDMI=y
+
+8. Save /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
+ 
+9. Set the defconfig
+        $ make socfpga_tei0022_adi_arrow_ghrd_defconfig 
   
-6. Build the kernel  
+10. Build the kernel  
   
-        $ make zImage  
+        $ make zImage 
   
 7. Build the device tree blob  
 
