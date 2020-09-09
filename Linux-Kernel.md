@@ -35,18 +35,21 @@ The Linux® kernel is the main component of a Linux operating system (OS) and is
 
     - CONFIG_DRM_ADI_AXI_HDMI=y
 
-8. Save /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
+8. Add the following lines to add drivers for contiguous memory allocation for the video frame buffer
+
+    - CONFIG_CMA=y
+    - CONFIG_DMA_CMA=y
+    - CONFIG_CMA_SIZE_MBYTES=128
+
+9. Save /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
  
-9. Set the defconfig
+10. Set the defconfig
         $ make socfpga_tei0022_adi_arrow_ghrd_defconfig 
   
-10. Build the kernel  
+11. Build the kernel  
   
         $ make zImage  
   
-7. Build the device tree blob  
-
-        $ make socfpga_cyclone5_tei0022_03_ad4020.dtb 
 
 ## Build with user Linux Host  
 ### a - Setting up the tool chain  
@@ -104,16 +107,20 @@ Call it _env.sh_ in _~/gcc-linaro/gcc-linaro-5.5.0-2017.10-x86_64_arm-linux-gnue
 
     - CONFIG_DRM_ADI_AXI_HDMI=y
 
-8. Save /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
+8. Add the following lines to add drivers for contiguous memory allocation for the video frame buffer
+
+    - CONFIG_CMA=y
+    - CONFIG_DMA_CMA=y
+    - CONFIG_CMA_SIZE_MBYTES=128
+
+9. Save /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
  
-9. Set the defconfig
+10. Set the defconfig
         $ make socfpga_tei0022_adi_arrow_ghrd_defconfig 
   
-10. Build the kernel  
+11. Build the kernel  
   
-        $ make zImage 
-  
-7. Build the device tree blob  
+        $ make zImage
 
         $ make socfpga_cyclone5_tei0022_03_ad4020.dtb  
   
