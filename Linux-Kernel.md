@@ -24,7 +24,7 @@ The Linux® kernel is the main component of a Linux operating system (OS) and is
   
 5. Edit /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
 
-6. Add the following lines to add drivers support the ADV7511 HDMI PHY and the DRM graphics infrastructure
+6. Add the following lines to add driver support for the ADV7511 HDMI PHY and the DRM graphics infrastructure
 
     - CONFIG_HAS_IOMEM=y
     - CONFIG_DRM=y
@@ -97,7 +97,7 @@ Call it _env.sh_ in _~/gcc-linaro/gcc-linaro-5.5.0-2017.10-x86_64_arm-linux-gnue
   
 5. Edit /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
 
-6. Add the following lines to add drivers support the ADV7511 HDMI PHY and the DRM graphics infrastructure
+6. Add the following lines to add driver support for the ADV7511 HDMI PHY and the DRM graphics infrastructure
 
     - CONFIG_HAS_IOMEM=y
     - CONFIG_DRM=y
