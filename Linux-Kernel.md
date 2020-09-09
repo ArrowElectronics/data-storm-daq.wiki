@@ -122,8 +122,5 @@ Call it _env.sh_ in _~/gcc-linaro/gcc-linaro-5.5.0-2017.10-x86_64_arm-linux-gnue
   
         $ make zImage
 
-        $ make socfpga_cyclone5_tei0022_03_ad4020.dtb  
-  
-
 
  
