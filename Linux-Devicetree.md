@@ -1,3 +1,14 @@
+In computing, a [Device Tree](https://en.wikipedia.org/wiki/Device_tree) is a data structure describing the hardware components of a particular computer so that the operating system's kernel can use and manage those components, including the CPU or CPUs, the memory, the buses and the peripherals.
+
+Useful reference material for Device Tree implementation can be found here
+* [Device Tree specification](https://github.com/devicetree-org/devicetree-specification/releases/tag/v0.3)
+* [Kernel Device Tree bindings for FPGAs](https://www.kernel.org/doc/Documentation/devicetree/bindings/fpga/fpga-region.txt)
+* [Device Tree usage](https://elinux.org/Device_Tree_Usage)
+
+Specific Linux Device Trees are published by board providers and can be found in the /linux/arch/arm/boot/dts directory.
+
+ 
+
 # Table of Contents
 
 1. [Build with provided Virtual Machine](#build-with-provided-virtual-machine)
