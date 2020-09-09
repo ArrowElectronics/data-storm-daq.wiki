@@ -44,6 +44,7 @@ The Linux® kernel is the main component of a Linux operating system (OS) and is
 9. Save /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
  
 10. Set the defconfig
+
         $ make socfpga_tei0022_adi_arrow_ghrd_defconfig 
   
 11. Build the kernel  
@@ -116,6 +117,7 @@ Call it _env.sh_ in _~/gcc-linaro/gcc-linaro-5.5.0-2017.10-x86_64_arm-linux-gnue
 9. Save /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
  
 10. Set the defconfig
+
         $ make socfpga_tei0022_adi_arrow_ghrd_defconfig 
   
 11. Build the kernel  
