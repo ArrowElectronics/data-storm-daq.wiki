@@ -7,7 +7,7 @@
 3. [Bootloader](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader) 
 4. [Linux Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Kernel)
 5. [Linux Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Devicetree)
-6. [Root File System](root-file-system)
+6. [Root File System](root-filesystem)
 7. [Bootable SD Card image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootable-SD-Card-image)
 
 ## Overview  
