@@ -20,7 +20,7 @@ The GSRD for the _Datastorm DAQ_ Board consists of a
 * Linux Kernel,
 * Devicetree, 
 * Root File System
-* Example application programs  
+  
 
    
 
