@@ -5,7 +5,9 @@ The [Golden Hardware Reference Design (GHRD)](https://rocketboards.org/foswiki/D
 ## Reference Design Block Diagram
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="800" /> 
 
-<br><br>
+
+## Table of Contents
+
 Follow these steps to create and build the GHRD
 1. [Acquiring top-level files](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-top-level-files)  
 2. [Creating project framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)
