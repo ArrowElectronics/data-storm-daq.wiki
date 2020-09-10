@@ -3,6 +3,7 @@ In computing, a [Device Tree](https://en.wikipedia.org/wiki/Device_tree) is a da
 Useful reference material for Device Tree implementation can be found here
 * [Device Tree specification](https://github.com/devicetree-org/devicetree-specification/releases/tag/v0.3)
 * [Device Tree usage](https://elinux.org/Device_Tree_Usage)
+* [Kernel Device Tree Documentation](https://github.com/ArrowElectronics/linux/tree/altera_4.14/Documentation/devicetree)
 
 This is not intended to be a guide to understanding the complexities of Device Tree usage. Please consult the references provided in this text to gain familiarity with this subject.
 
