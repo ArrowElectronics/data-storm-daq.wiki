@@ -1,4 +1,4 @@
-## Prepare and Install the SD Card (AD40xx)
+## Prepare and Install the SD Card
 
 # Table of Contents
 1. [Prepare and Install the SD Card](#prepare-and-install-the-sd)
