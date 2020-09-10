@@ -1,8 +1,7 @@
 ## Prepare and Install the SD Card (AD40xx)
 
 # Table of Contents
-1a. [Copy the bootable image to the SD card using a Linux host](#copy-the-bootable-image-to-the-sd-card-using-a-linux-host)
-1b. [Copy the bootable image to the SD card using a Windows host](#copy-the-bootable-image-to-the-sd-card-using-a-windows-host)
+1. [Prepare and Install the SD Card](#prepare-and-install-the-sd)
 2. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
 3. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
 4. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
@@ -13,7 +12,7 @@
 This can be done with a Linux or Windows host. Both sets of instructions are listed below.
 Follow the instructions included in the case in which your kit was shipped to determine whether this step is required. Or check the contents of the SD card on your host file system.  If you don't see the image already installed, then proceed with the instructions below.  Otherwise you may skip this step and go to __[Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx))__  
 
-### Copy the bootable image to the SD card using a Linux host
+### Copy the root filesystem to the SD card using a Linux host
 
  ***Exercise caution: _dd_ targeted at an incorrect drive letter can brick your computer!***
 
@@ -38,7 +37,7 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 6. Eject the mounted drive before removing the SD card media.
 
-### Copy the bootable image to the SD card using a Windows host
+### Copy the root filesystem to the SD card using a Windows host
 1. Download the SD card image [ad40xx_tei0022_02_20200505.tar.gz](https://s3.amazonaws.com/arrow_sjk/ad40xx_tei0022_02_20200505.tar.gz)
 
 2. Extract the SD card image from the binaries archive using a _BASH_ shell  
