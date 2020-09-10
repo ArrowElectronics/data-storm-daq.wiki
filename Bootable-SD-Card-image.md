@@ -1,12 +1,12 @@
 ## Prepare and Install the SD Card (AD40xx)
 
 # Table of Contents
-1. [Copy the bootable image to the SD card using a Linux host](#copy-the-bootable-image-to-the-sd-card-using-a-linux-host)
-2. [Copy the bootable image to the SD card using a Windows host](#copy-the-bootable-image-to-the-sd-card-using-a-windows-host)
-3. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
-4. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
-5. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
-6. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
+1a. [Copy the bootable image to the SD card using a Linux host](#copy-the-bootable-image-to-the-sd-card-using-a-linux-host)
+1b. [Copy the bootable image to the SD card using a Windows host](#copy-the-bootable-image-to-the-sd-card-using-a-windows-host)
+2. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
+3. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
+4. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
+5. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
 
 ## Prepare and Install the SD Card
 
