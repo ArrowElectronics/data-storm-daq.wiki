@@ -3,6 +3,10 @@
 # Table of Contents
 1. [Copy the bootable image to the SD card using a Linux host](#copy-the-bootable-image-to-the-sd-card-using-a-linux-host)
 2. [Copy the bootable image to the SD card using a Windows host](#copy-the-bootable-image-to-the-sd-card-using-a-windows-host)
+3. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
+4. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
+5. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
+6. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
 
 ## Prepare and Install the SD Card
 
@@ -51,11 +55,99 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/win32diskimager.jpg" hspace="40"/>
 
-<br><br>
+## Copy the Preloader and uboot images to the SD card
 
-__[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
-<br>
-__[Next- Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx))__  
+ Note: This must be done on a Linux host.
+
+ Exercise caution: dd targeted at an incorrect drive letter can brick your computer.
+
+1. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where 'x' represents the actual letter (a,b,c,d etc)  
+  
+        $ cat /proc/partitions
+
+2. Navigate to the Preloader image folder
+
+        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022/software/spl_bsp	
+
+3. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
+  
+        $ sudo dd if=preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
+
+4. Navigate to the uboot image folder
+
+        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022/software/spl_bsp/uboot-socfpga
+ 
+5. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
+  
+        $ sudo dd if=u-boot.img of=/dev/sdx3 bs=64k seek=4 
+
+6. Use _sync_ utility to flush the changes to the SD card.  
+  
+        $ sudo sync  
+
+7. Eject the mounted drive before removing the SD card media. 
+
+## Copy the FPGA image to the SD card
+
+### Convert the FPGA image file to the Raw Binary Format (RBF)
+
+1. Open a Nios II Embedded Command Shell
+
+2. Navigate to the FPGA image folder
+
+        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022 
+
+3. Convert the FPGA image file to the RBF format
+
+        $ quartus_cpf -c -o bitstream_compression=on ad40xx_fmc_tei0022_timing.sof soc_system.rbf
+
+### Copy the RBF file to the SD card
+
+ Note: This can be done on a Linux or Windows host 
+
+1. Insert the SD card into the host computer
+
+2. Open a File browser such as 'Files' in Ubuntu or 'Windows Explorer' in Windows. Navigate to the output_files folder in the SD card FAT partition in the browser.
+
+3. Open a second File browser. Navigate to the FPGA image folder
+
+        $ cd <hdl-repo-directory>/hdl/projects/ad40xx_fmc/tei0022
+
+4. Drop and drag the soc_system.rbf file into the output_files folder of the FAT partition of the SD card. 
+
+5. Eject the mounted drive before removing the SD card media if using a Linux host.
+
+## Copy the Linux kernel image to the SD card
+
+Note: This must be done on a Linux host.
+
+1. Insert the SD card into the host computer
+
+2. Open a File browser such as 'Files' in Ubuntu. Navigate to the SD card FAT partition in the browser.
+
+3. Open a second File browser. Navigate to the kernel image folder located at &lt;linux-repo-directory&gt;/linux/arch/arm/boot
+
+4. Drop and drag the zImage file to the FAT partition of the SD card.
+
+5. Eject the mounted drive before removing the SD card media.
+
+## Copy the devicetree file to the SD card
+
+Note: This must be done on a Linux host.
+
+1. Insert the SD card into the host computer
+
+2. Open a File browser such as 'Files' in Ubuntu. Navigate to the SD card FAT partition in the browser.
+
+3. Open a second File browser. Navigate to the devicetree image folder located at &lt;linux-repo-directory&gt;/linux/arch/arm/boot/dts
+
+4. Rename the file **socfpga_cyclone5_tei0022_03_ad4020.dtb** to **soc_system.dtb**
+
+4. Drop and drag the soc_system.dtb file to the FAT partition of the SD card.
+
+5. Eject the mounted drive before removing the SD card media.
+
+<br><br>
 
 
 
