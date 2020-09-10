@@ -1,3 +1,13 @@
+The Cyclone V SoC FPGA has three sources that the ARM processor can boot from.
+
+* SD Card
+* NAND flash
+* QSPI (NOR) flash
+
+The DataStorm DAQ provides the SD Card and QSPI flash options. The GSRD provided boots from the SD Card. This card is divided into three partitions (FAT32, EXT Linux, Binary). The Preloader and U-Boot are written to the binary partition. The FPGA Raw Binary File (RBF) image, the Linux Kernel and the Linux devicetree are written to the FAT32 partition and the Linux Root Filesystem are written to the EXT Linux partition. 
+
+The user is provided with an SD card image that has the three partitions with the Linux Root Filesystem installed in the EXT Linux partition. The instructions below show how to obtain that and also add the remainder of the SD card contents. 
+
 ## Prepare and Install the SD Card
 
 # Table of Contents
