@@ -25,11 +25,11 @@ This can be done with a Linux or Windows host.
 
  ***Exercise caution: _dd_ targeted at an incorrect drive letter can brick your computer!***
 
-1. Download the SD card image [tei0022_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_20200910.tar.gz)
+1. Download the SD card image [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz)
 
 2. Extract the SD card image from the binaries archive.  
   
-        $ tar -xvzf tei0022_20200910.tar.gz  
+        $ tar -xvzf tei0022_gsrd_20200910.tar.gz  
   
 
 3. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc)  
@@ -38,7 +38,7 @@ This can be done with a Linux or Windows host.
  
 4. Use _dd_ utility to write the SD image to the SD card. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=tei0022_20200910.img of=/dev/sdx bs=512  
+        $ sudo dd if=tei0022_gsrd_20200910.img of=/dev/sdx bs=512  
 
 5. Use _sync_ utility to flush the changes to the SD card.  
   
@@ -47,17 +47,17 @@ This can be done with a Linux or Windows host.
 6. Eject the mounted drive before removing the SD card media.
 
 ### Copy the root filesystem to the SD card using a Windows host
-1. Download the SD card image [tei0022_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_20200910.tar.gz)
+1. Download the SD card image [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz)
 
 2. Extract the SD card image from the binaries archive using a _BASH_ shell  
   
-        $ tar -xvzf tei0022_20200910.tar.gz  
+        $ tar -xvzf tei0022_gsrd_20200910.tar.gz  
 
 3. Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
 
 4. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-5. Select the ___Image File___. Navigate to _tei0022_20200910_
+5. Select the ___Image File___. Navigate to _tei0022_gsrd_20200910_
 
 6. Press the ___Write___ button
 
