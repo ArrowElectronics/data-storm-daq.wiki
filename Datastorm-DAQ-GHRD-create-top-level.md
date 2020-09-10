@@ -13,5 +13,5 @@ Import the top-level files using the Quartus Prime window using __Project -> Add
 <br><br>  
 #### [Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-Linux-&-the-Devicetree)
 
-#### [Return to Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Building-the-GHRD)
+#### [Return to Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)
 
