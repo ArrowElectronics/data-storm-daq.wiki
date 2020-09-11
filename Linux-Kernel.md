@@ -49,7 +49,7 @@ Useful reference material for the Linux Kernel can be found here
  
 10. Set the defconfig
 
-        $ make socfpga_tei0022_adi_arrow_ghrd_defconfig 
+        $ make socfpga_tei0022_arrow_ghrd_defconfig 
   
 11. Build the kernel  
   
@@ -122,7 +122,7 @@ Call it _env.sh_ in _~/gcc-linaro/gcc-linaro-5.5.0-2017.10-x86_64_arm-linux-gnue
  
 10. Set the defconfig
 
-        $ make socfpga_tei0022_adi_arrow_ghrd_defconfig 
+        $ make socfpga_tei0022_arrow_ghrd_defconfig 
   
 11. Build the kernel  
   
