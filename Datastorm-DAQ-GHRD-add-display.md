@@ -48,7 +48,7 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 - Find the __axi_dma_tx__ ___Analog Devices___ Library of the IP Catalog 
 - Double-click it to add it to the __System Contents__ and Click __Finish__. 
 
-- Connect its __s_axi_clock__, and __vdm_clock__ ports to the __sys_hps/h2f_user1_clock__ port. 
+- Connect its __s_axi_clock__, and __vdma_clock__ ports to the __sys_hps/h2f_user1_clock__ port. 
 - Connect its __s_axi_reset__, and __vdma_reset__  ports to the __sys_clk/clk_reset__ spine. 
 - Connect its __vdma_if__ bus to the __axi_dmac_0/m_axis__ bus.
 - Connect its __s_axi__ bus to the __sys_hps/h2f_lw_axi_master__ bus.
