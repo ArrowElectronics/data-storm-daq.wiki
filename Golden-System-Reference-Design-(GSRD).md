@@ -1,5 +1,3 @@
-# Golden System Reference Design (GSRD) Documentation 
-
 ## Overview  
 
 The GSRD (Golden System Reference Design) provides a set of essential hardware and software system components that can be used as a known-good starting point for various custom user designs.
