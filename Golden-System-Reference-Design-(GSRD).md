@@ -8,6 +8,7 @@ The GSRD for the _Datastorm DAQ_ Board consists of a
 * Linux Kernel,
 * Devicetree, 
 * Root File System
+* Bootable SD Card Image
 
 # Table of Contents
 
