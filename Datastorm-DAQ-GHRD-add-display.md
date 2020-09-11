@@ -46,7 +46,7 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 
 ###  Add HDMI TX IP
 - Find the __axi_dma_tx__ ___Analog Devices___ Library of the IP Catalog 
-- Double-click it to add it to the __System Contents__. 
+- Double-click it to add it to the __System Contents__ and Click __Finish__. 
 
 - Connect its __s_axi_clock__, and __vdm_clock__ ports to the __sys_hps/h2f_user1_clock__ port. 
 - Connect its __s_axi_reset__, and __vdma_reset__  ports to the __sys_clk/clk_reset__ spine. 
