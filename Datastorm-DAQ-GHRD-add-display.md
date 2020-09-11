@@ -25,7 +25,7 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 
 
 ###  Add HDMI DMA IP
-- Find the __axi_dma__ in the ___Analog Devices___ Library of the IP Catalog,
+- Find the __axi_dmac__ in the ___Analog Devices___ Library of the IP Catalog,
 - Double click it to add it to the **System Contents**,
 - In the wizard, make the following settings and click **Finish**:
    - Change the __Source__ Type to ___Memory-Mapped AXI___
