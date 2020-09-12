@@ -4,7 +4,8 @@ Other peripherals which the user may find useful are added and the finishing tou
 [Add JTAG UART](#add-jtag_uart-ip)\
 [Add DIP Switch IP](#add-dip-switch-ip)\
 [Add LED IP](#add-led-ip)\
-[Add Push Button IP](#add-push-button-ip)
+[Add Push Button IP](#add-push-button-ip)\
+[Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
 ## Add the System ID Peripheral IP
 -Find the **System ID Peripheral** in the IP Catalog. 
@@ -91,9 +92,22 @@ Other peripherals which the user may find useful are added and the finishing tou
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_connections.png" width="700" /> 
 
 
+## Assign Base Addresses and Interrupt Numbers
+
+Normally, IP base addresses are assigned by performing this step. From the **Platform Designer** menu bar, select **System -> Assign Base Addresses**.
+**BUT** in this case, we need to assign the base addresses manually and lock them because the Linux device tree is expecting them to be assigned at specific addresses. To do this double-click the address in the **Base** column and modify it, then click the open **lock** icon to the left of it.
+
+   - Assign axi_dmac_0 to Base address 0x0009_0000 and IRQ #4
+   - Assign axi_hdmi_tx_0 to Base address 0x000a_0000
+   - Assign sys_id to Base address 0x0001_0000
+   - Assign jtag_uart to Base address 0x0001_0010 and IRQ #0
+   - Assign dipsw_pio to Base address 0x0001_0030 and IRQ #2
+   - Assign led_pio to Base address 0x0001_0040
+   - Assign button_pio to Base address 0x0001_0020 and IRQ #1
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/base_address.png" width="850" /> 
 
 ## Conclude settings in Platform Designer
-From the **Platform Designer** menu bar, select **System -> Assign Base Addresses**.
 
 If there are no messages in red color, do:
 - Click the **Generate HDL** button in the bottom right of the window, 
