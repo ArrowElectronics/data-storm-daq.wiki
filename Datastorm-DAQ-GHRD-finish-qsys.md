@@ -1,4 +1,10 @@
-To put the finishing touches to the Platform Builder design, we will add a Device ID IP and make all the connections between IP blocks.
+Other peripherals which the user may find useful are added and the finishing touches are done to the Platform Builder design.
+
+[Add System ID Peripheral](#add-the-System-id-peripheral-ip)\
+[Add JTAG UART](#add-jtag_uart-ip)\
+[Add DIP Switch IP](#add-dip-switch-ip)\
+[Add LED IP](#add-led-ip)\
+[Add Push Button IP](#add-push-button-ip)
 
 ## Add the System ID Peripheral IP
 -Find the **System ID Peripheral** in the IP Catalog. 
@@ -14,6 +20,15 @@ To put the finishing touches to the Platform Builder design, we will add a Devic
 - Connect its **control_slave** busto the **sys_hps/h2f_lw_axi_master** bus.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_connections.png" width="700" /> 
+
+## Add jtag_uart IP
+
+## Add DIP Switch IP
+
+## Add LED IP
+
+## Add Push Button IP
+
 
 ## Conclude settings in Platform Designer
 From the **Platform Designer** menu bar, select **System -> Assign Base Addresses**.
