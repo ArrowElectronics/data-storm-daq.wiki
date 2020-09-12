@@ -114,6 +114,7 @@ If there are no messages in red color, do:
 - Click **Generate** in the **Generation window** that pops up,
 - Click **Close** in the **Save System** window,
 - Click **Close** when the **Generate** window finishes.
+- Optionally, close the **Platform Designer** by clicking **Finish**.
 
 <br>
 <br>
