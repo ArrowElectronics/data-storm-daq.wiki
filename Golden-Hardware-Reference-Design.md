@@ -2,8 +2,45 @@
   
 The [Golden Hardware Reference Design (GHRD)](https://rocketboards.org/foswiki/Documentation/GSRDGhrd) for the DataStorm DAQ Board provides a starter reference design. It includes a _Platform Designer_ reference design that maps a number of HDL based FPGA peripherals to the HPS and the _Cortex-A9_ processors. This design is intended as a starting point for new designs.  
 
-## Reference Design Block Diagram
+## Overview
+The Golden Hardware Reference Design is an important part of the GSRD and consists of the following components:
+
+   - ARM Cortex&reg;-A9 MPCore HPS
+   - HDMI Video output
+   - One user push-button inputs
+   - Eight user DIP switch inputs
+   - Two user I/O for LED outputs
+   - JTAG UART
+   - System ID
+
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="800" /> 
+
+## MPU Address Maps
+
+This section presents the address maps as seen from the MPU (A9) side.
+
+### Lightweight HPS-to-FPGA Address Map
+
+The memory map of system peripherals in the FPGA portion of the SoC as viewed by the MPU, which starts at the lightweight HPS-to-FPGA base address 0xFF20_0000, is listed in the following table.
+
+| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
+| --- | --- | --- | --- |
+| sys_id | 0x1_0000 | 8 | Unique system ID |
+| button_pio | 0x1_0020 | 16 | DIP switch input |
+| dipsw_pio | 0x1_0030 | 16 | Push button input |
+| led_pio | 0x1_0040 | 16 | LED output display |
+
+### Interrupt Routing
+
+The HPS exposes 64 interrupt inputs for the FPGA logic. The following table lists the interrupts from soft IP peripherals to the HPS interrupt input interface.
+
+| __Periheral__ | __Interrupt Number__ | __Attribute__ |
+| --- | --- | --- |
+| jtag_uart | f2h_irq0/1[0] | JTAG UART |
+| button_pio | f2h_irq0/1[1] | 1 push button (either level) |
+| dipsw_pio | f2h_irq0/1[2] | 8 DIP switch inputs (falling edge) |
+| axi_dmac_0 | f2h_irq0/1[4] | Video DMA Controller |
+
 
 
 ## Table of Contents
