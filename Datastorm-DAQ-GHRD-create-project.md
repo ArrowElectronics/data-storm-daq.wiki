@@ -8,8 +8,8 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/project_name.png" width="500" />  
   
 - On the next screen select **Empty project** and click **Next**. 
-- On the next **Add Files** screen, navigate to the 3 source files in the repository and select them, click __Open__,
-  __Note:__ Only the .v file may be visible, In the File name category, select __All Files__ to see all 3 files
+- On the next **Add Files** screen, navigate to the partial_source folder in the repository and select the .v and .sdc files, click __Open__,
+  __Note:__ Only the .v file may be visible, In the File name category, select __All Files__ to see all files.
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_files.png" width="700" />
   
 - click **Next** to add files files. 
