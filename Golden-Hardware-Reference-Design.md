@@ -29,6 +29,8 @@ The memory map of system peripherals in the FPGA portion of the SoC as viewed by
 | button_pio | 0x1_0020 | 16 | DIP switch input |
 | dipsw_pio | 0x1_0030 | 16 | Push button input |
 | led_pio | 0x1_0040 | 16 | LED output display |
+| axi_dmac_0 | 0x9_0000 | 2K| HDMI DMA Controller |
+| axi_hdmi_tx_0 | 0xA_0000 | 64K | HDMI Transmit IP |
 
 ### Interrupt Routing
 
