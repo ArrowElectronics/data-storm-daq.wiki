@@ -3,7 +3,7 @@
 The DataStorm DAQ supports the addition of FMC plug in cards. The reader can modify the GHRD to support FMC card functionality. As an example these pages will show how to modify the GHRD to support an AD40xx FMC Evaluation Card. The Diagram below shows how additional functional blocks are added to the Platform Designer project to support the AD40xx.
 
 ## Reference Design Block Diagram
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="400" /> 
 
 
 ## Table of Contents
