@@ -18,3 +18,7 @@
 
 ### Add spi_engine_offload
 
+<br>
+
+**[Return to Modify GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-GHRD)**
+
