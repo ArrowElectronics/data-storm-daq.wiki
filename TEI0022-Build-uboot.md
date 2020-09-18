@@ -8,7 +8,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 ## Build with provided Virtual Machine  
 1. Open an embedded command shell from the root directory
 
-        $ ./intelFPGA/18.0/embedded/embedded_command_shell.sh  
+        $ ./intelFPGA/18.1/embedded/embedded_command_shell.sh  
   
 2. Launch bsp-editor  
 
