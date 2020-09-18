@@ -35,7 +35,7 @@
 
 <br>
 
-**[Return - Add AD40xx SPI](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-add-ad40xx-spi)**
+**[Return - Adding SPI for the EVAL-AD400x-FMCZ interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-add-ad40xx-spi)**
 
 **[Next - ]**
 
