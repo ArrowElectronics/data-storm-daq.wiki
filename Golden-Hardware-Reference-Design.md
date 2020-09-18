@@ -13,7 +13,7 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
    - JTAG UART
    - System ID
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="600" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="800" /> 
 
 ## MPU Address Maps
 
