@@ -30,7 +30,8 @@
   
 7. Build the device tree blob  
 
-        $ make socfpga_cyclone5_tei0022_ghrd.dtb 
+        $ make socfpga_cyclone5_tei0022_arrow_
+ghrd.dtb 
 
 ## Build with user Linux Host  
 ### a - Setting up the tool chain  
