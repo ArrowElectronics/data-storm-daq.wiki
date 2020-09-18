@@ -16,5 +16,5 @@ Follow these steps to add the SPI Engine to the GHRD built earlier
   
 
 
-**[Return to Modify GHRD]https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-GHRD**
+**[Return to Modify GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-GHRD)**
 
