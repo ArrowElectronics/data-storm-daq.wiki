@@ -14,7 +14,7 @@ Files needed:
   
 ## Acquiring Source Files    
 -  [launch a shell](#1---launch-a-shell)  
--  [obtain a clone of the HDL repository](#2---clone-the--hdl-repository) 
+-  [obtain a clone of the HDL repository](#2---clone-the-hdl-repository) 
 
   
 ### 1 - Launch a Shell  
