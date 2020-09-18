@@ -1,4 +1,4 @@
-## Create the Processor System using Platform Designer
+## Create the Processor System using _Platform Designer_
 
 - Open _Platform Designer_ from Quartus via one of the two methods below:   
   
