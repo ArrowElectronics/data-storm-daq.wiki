@@ -20,13 +20,11 @@ Files needed:
 ### 1 - Launch a Shell  
 
 - Open the NIOS II Command Shell.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/tree/master/ghrd_images/NIOS_II_command_shell_select.png" width="700" />  
-  
-<br><br>  
-The shell will look like this:  
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/tree/master/ghrd_images/NIOS_Command_Shell.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/NIOS_II_command_shell_select.png" width="600" />
+<br><br><br>  
+    
+<p>The shell will look like this:</p>     
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/NIOS_Command_Shell.png" width="600" /> 
  
 
 ### 2 - Clone the HDL repository  
