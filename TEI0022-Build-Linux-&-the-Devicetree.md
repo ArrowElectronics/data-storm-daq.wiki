@@ -22,7 +22,7 @@
   
 5. Set the defconfig  
 
-        $ make socfpga_tei0022_ghrd_defconfig  
+        $ make socfpga_tei0022_arrow_ghrd_defconfig  
   
 6. Build the kernel  
   
