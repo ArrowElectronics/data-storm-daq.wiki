@@ -51,7 +51,7 @@ Files needed:
 In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software.
 
 Quartus Standard or Lite Edition version 18.1 are required.\
-[Download Qurtus 18.1 Lite Edition](https://www.intel.com/content/www/us/en/programmable/downloads/download-center.html)
+[Download Quartus 18.1 Lite Edition](https://www.intel.com/content/www/us/en/programmable/downloads/download-center.html)
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/download ql18p1.png" width="600" />  
 
