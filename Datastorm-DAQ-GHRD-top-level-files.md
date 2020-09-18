@@ -11,6 +11,7 @@ Files needed:
 |system_top.v | top-level Verilog file |
 |tei0022_system_assign.tcl| Pin Assignment |
 |system_constr.sdc | Timing Constraints |
+|ad40xx_system_assign.tcl| Supplemental Pin Assignment for AD40XX Reference Design|
   
 ## Acquiring Source Files    
 -  [launch a shell](#1---launch-a-shell)  
