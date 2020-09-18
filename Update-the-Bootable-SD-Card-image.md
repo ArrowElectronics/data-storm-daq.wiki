@@ -1,4 +1,4 @@
-The following section assumes that the user has previously created a [Bootable SD Card Image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootable-SD-Card-image) for the GSRD.
+The following section assumes that the reader has previously created a [Bootable SD Card Image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootable-SD-Card-image) for the GSRD.
 
 ## Update the SD Card Image
 
