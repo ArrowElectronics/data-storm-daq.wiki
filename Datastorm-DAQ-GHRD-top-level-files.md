@@ -59,4 +59,5 @@ Click on the **Lite Edition** icon and follow instructions.
 
 <br>  
 
-**[Next - Create Project Framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)**
+**[Next - Create Project Framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)**  
+**[Back to GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**
