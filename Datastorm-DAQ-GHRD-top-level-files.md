@@ -34,7 +34,7 @@ Files needed:
   
 - exec the clone command  
 
-  ___Note:___ Cloning the HDL project on a Windows PC requires a "git" command. If the NIOS II Command Shell does not recognize the "git" command, add "C:\Program Files\Git\cmd" to the PATH environment variable.
+  ___Note:___ Cloning the HDL project on a Windows PC requires a `git` command. If the NIOS II Command Shell does not recognize the `git` command, add `C:\Program Files\Git\cmd` to the PATH environment variable.
  
  
         $ git clone https://github.com/ArrowElectronics/hdl.git 
