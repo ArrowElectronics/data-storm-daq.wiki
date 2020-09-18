@@ -9,5 +9,5 @@ The DataStorm DAQ supports the addition of FMC plug in cards. The reader can mod
 ## Table of Contents
 
 Follow these steps to add an AD40xx FMC Evaluation card to the GHRD
-1. [Building GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)  
+1. [Building GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design). If already built, skip to step 2.
 2. [Adding AD40xx SPI IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-add-ad40xx-spi)
