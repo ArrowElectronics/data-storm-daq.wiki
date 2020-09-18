@@ -10,10 +10,12 @@ The EVAL board uses the SPI interface via the FMC connector to interface to the 
 
 Analog Devices provides all the components needed for the ["SPI Engine"](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine) which are added to the Quartus Library.
 
-Follow these steps to add the SPI Engine to the GHRD built earlier
-1. [Open Compiled GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-open-GHRD)  
+Follow these steps to add the SPI Engine to the GHRD:
+1. [Open GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-open-GHRD)  
 2. [Add SPI Engine IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)
-  
+3. [Modify Top Level HDL](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-modify-top)
+4. [Compile Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-compile-design)
+
 
 
 **[Return to Modify GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-GHRD)**
