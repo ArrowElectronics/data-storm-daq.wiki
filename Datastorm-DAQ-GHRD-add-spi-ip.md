@@ -188,6 +188,15 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_connectiuons.png" width="800" /> 
 
+## Conclude settings in Platform Designer
+
+If there are no messages in red color, do:
+- Click the **Generate HDL** button in the bottom right of the window, 
+- Click **Generate** in the **Generation window** that pops up,
+- Click **Close** in the **Save System** window,
+- Click **Close** when the **Generate** window finishes.
+- Optionally, close the **Platform Designer** by clicking **Finish**.
+
 <br>
 
 **[Return to Modify GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-GHRD)**
