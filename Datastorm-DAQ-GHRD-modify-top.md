@@ -10,3 +10,7 @@ Now that the spi_engine has been added in the lower level ___system_bd___, its I
    - At the tcl prompt, type ___source \<repository location\>/hdl/projects/arrow_ghrd/tei0022/partial_source/ad40xx_system_assign.tcl___ to assign I/O pins for the newly added SPI pins.
 
 - Finish compiling the project by pressing the __Start Compilation__ symbol <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/compile_symbol.png" width="20" />.
+
+<br><br>  
+#### [Next - Modify the Linux Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-Linux-Kernel)
+#### [Return to FMC Card Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/FMC-Card-Reference-Design)
