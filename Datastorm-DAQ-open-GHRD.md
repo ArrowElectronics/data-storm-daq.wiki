@@ -8,7 +8,7 @@
 - Click Project -> Revisions... 
 
   <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/revisions.png" width="300" />
-- Double-click the **<<new revision>>** and enter a new Revision Name. 
+- Double-click the **\<\<new revision\>\>** and enter a new Revision Name. 
    - Check the boxes for "Copy database" and "Set as current Revision"
 - Notice the new revision name displayed in the Quartus task bar.
 
