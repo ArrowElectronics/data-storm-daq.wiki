@@ -151,7 +151,7 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/upscale_converter.png" width="500" /> 
 
 - Rename it __upscale_converter_0__.
-- Connect its __s_axis__ bus to the __spi_engine_offload_v1_0_0/offload_sdi__ port. 
+- Connect its __s_axis__ bus to the __spi_engine_offload_0/offload_sdi__ port. 
 - Connect its __clk__ port to the __spi_engine_pll/outclk0__ port.
 - Connect its __m_axis__ port to the __spi_dmac_0/s_axis__ port. 
 - Double-click in the **export** column of the **dfmt_enable** port and name it **upscale_converter_0_dfmt_enable**,
@@ -163,7 +163,7 @@
 
 
 ### Add trigger_gen
-- Find the __util_pulse_gen_v1_0_ in the ___Analog Devices___ Library of the IP Catalog,
+- Find the __util_pulse_gen_v1_0__ in the ___Analog Devices___ Library of the IP Catalog,
 - Double click it to add it to the **System Contents**,
 - In the wizard, make the following settings:
    - **PULSE_PERIOD:** = 93,
@@ -174,7 +174,7 @@
 
 - Rename it __trigger_gen_0__.
 - Connect its __clk__ port to the __spi_engine_pll/outclk0__ port.
-- Connect its __pulse__ port to the __spi_engine_offload_v1_0_0/trigger__ port. 
+- Connect its __pulse__ port to the __spi_engine_offload_0/trigger__ port. 
 - Double-click in the **export** column of the **pulse_width** port and name it **trigger_gen_0_pulse_width**,
 - Double-click in the **export** column of the **pulse_period** port and name it **trigger_gen_0_pulse_period**,
 - Double-click in the **export** column of the **load_config** port and name it **trigger_gen_0_load_config**,
