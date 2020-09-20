@@ -104,7 +104,7 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/axi_spi_engine.png" width="500" /> 
 
-- Rename it __spi_engine_0__.
+- Rename it __axi_spi_engine_0__.
 - Connect its **s_axi_aclk**  port to the **h2f_user1_clock** spine.
 - Connect its **s_axi_aresetn** port to the **clk_reset** spine.
 - connect its **spi_engine_ctrl** port to the **spi_engine_interconnect_0/s1_ctrl** port.
