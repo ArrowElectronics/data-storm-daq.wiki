@@ -8,7 +8,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
 ## Add the System ID Peripheral IP
--Find the **System ID Peripheral** in the IP Catalog. 
+- Find the **System ID Peripheral** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - In the wizard, make the following settings and change the **32 bit System ID** parameter to 0xacd51302.
 - Click **Finish**.
