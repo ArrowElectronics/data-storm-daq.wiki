@@ -2,8 +2,6 @@
 
 - Open Quartus Prime 18.1 and click the Open Project icon, or File -> Open Project...
 - Navigate to the GHRD project folder and select the system_top.qpf, click **Open**.
-
-- Open Platform Designer session needs to be open for the new Revision project.
 - Double-click the **system_bd** in the Project Navigator.
 
 <br>
