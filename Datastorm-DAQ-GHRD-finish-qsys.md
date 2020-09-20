@@ -15,32 +15,32 @@ Other peripherals which the user may find useful are added and the finishing tou
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id.png" width="600" /> 
 
-- Rename it **sys_id**. 
-- Connect its **clk** port to **h2f_user1_clock** spine. 
-- Connect its **reset** port to the **sys_clk/clk_reset** spine. 
+- Rename it **sys_id**.
+- Connect its **clk** port to **h2f_user1_clock** spine.
+- Connect its **reset** port to the **sys_clk/clk_reset** spine.
 - Connect its **control_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_connections.png" width="700" /> 
 
 ## Add jtag_uart IP
--Find the **JTAG UART Intel FPGA IP** in the IP Catalog. 
+- Find the **JTAG UART Intel FPGA IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Click **Finish**.
 - Rename it **jtag_uart**. 
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/jtag_uart_connections.png" width="700" /> 
-
 - Connect its **clk** port to **h2f_user1_clock** spine. 
 - Connect its **reset** port to the **sys_clk/clk_reset** spine. 
 - Connect its **avalon_jtag_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/jtag_uart_connections.png" width="700" /> 
+
+
 ## Add DIP Switch IP
--Find the **PIO IP** in the IP Catalog. 
+- Find the **PIO IP** in the IP Catalog. 
 - Double-click it to add it to the **System Contents**. 
 - Set the Width to **2** and the Direction to **Input**
-- Check both boxes in the **Edge capture register** section and set the Edge Type to **ANY**
-- Check the Generate IRQ box and set the IRQ Type to **LEVEL**
+- Check both boxes in the **Edge capture register** section and set the **Edge Typ:** to **ANY**
+- Check the Generate IRQ box and set the **IRQ Type:** to **LEVEL**
 - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch.png" width="600" /> 
