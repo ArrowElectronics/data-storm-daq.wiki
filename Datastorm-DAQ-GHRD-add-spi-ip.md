@@ -29,7 +29,7 @@
    - **DEFAILT_SPI_CFG:** = 0,
    - **DEFAULT_CLK_DIV:** = 0,
    - **DATA_WIDTH:** = 20,
-   - ** NUM_OF_SDI:** = 1,
+   - **NUM_OF_SDI:** = 1,
    - **SDO_DWFAULT:** = 0x1,
    - **SDI_DELAY:** = 0x2.
 - Click **Finish**.
@@ -76,6 +76,7 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_offload.png" width="500" /> 
 
+- Rename it __spi_engine_offload_0__.
 - Connect its **ctrl_clk** and **spi_clk** ports to the **spi_engine_pll/outclk0** port.
 - connect its **spi_engine_ctrl** port to the **spi_engine_interconnect_0/s0_ctrl** port.
 - More connections will be made later.
