@@ -15,7 +15,8 @@
 
 <br>
 
+**[Next - Add SPI IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-spi-ip)**
+
 **[Return - Adding SPI Engine for the EVAL-AD400x-FMCZ interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-add-ad40xx-spi)**
 
-**[Next - Add SPI IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-spi-ip)**
 
