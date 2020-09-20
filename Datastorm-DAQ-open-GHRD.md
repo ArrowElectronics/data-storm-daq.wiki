@@ -1,6 +1,6 @@
 ## Load Compiled GHRD
 
-- Open Quartus Prime Lite 18.1 and click the Open Project icon, or File -> Open Project...
+- Open Quartus Prime 18.1 and click the Open Project icon, or File -> Open Project...
 - Navigate to the GHRD project folder and select the system_top.qpf, click **Open**.
 
 ## Create a new Revision for the AD40xx Reference Design
