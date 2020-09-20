@@ -59,7 +59,7 @@ This action opens the **HPS** configuration window.
 - Select the **Output Clocks** sub-tab and change the following selections from their defaults: 
    - In the **Main PLL Output Clocks** section, change the **Configuration/HPS-to-FPGA user 0 clock frequency** to 80.0 MHz, 
    - In the **HPS-to-FPGA User Clocks** section, 
-      - check only the box for **Enable HPS-to-FPGA user 1 clock**,
+      - check the boxes for **Enable HPS-to-FPGA user 0 clock**, **Enable HPS-to-FPGA user 1 clock**, and **Enable HPS-to-FPGA user 2 clock**,
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/output_clocks.png" width="500" />  
 <br><br>  
