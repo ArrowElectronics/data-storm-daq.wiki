@@ -19,3 +19,6 @@ The following steps assume the user has cloned the linux repository, extracted t
 
         $ make socfpga_cyclone5_tei0022_arrow_ghrd.dtb 
 
+<br>
+
+**[Next - Build Root Filesystem](https://github.com/ArrowElectronics/data-storm-daq/wiki/root-filesystem)**
