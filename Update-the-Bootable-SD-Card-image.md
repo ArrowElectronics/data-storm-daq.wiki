@@ -15,13 +15,16 @@ The following section assumes that the reader has previously created a [Bootable
 
 1. Open a Nios II Embedded Command Shell
 
+
+        $ ./intelFPGA/18.0/embedded/embedded_command_shell.sh  
+
 2. Navigate to the FPGA image folder
 
-        $ cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022 
+        $ Ex: cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022/output_files
 
 3. Convert the FPGA image file to the RBF format
 
-        $ quartus_cpf -c -o bitstream_compression=on tei0022_ghrd.sof soc_system.rbf
+        $ quartus_cpf -c -o bitstream_compression=on <project-name>.sof soc_system.rbf
 
 ### Copy the RBF file to the SD card
 
