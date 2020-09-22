@@ -22,3 +22,5 @@ The following steps assume the user has cloned the linux repository, extracted t
 <br>
 
 **[Next - Build Root Filesystem](https://github.com/ArrowElectronics/data-storm-daq/wiki/root-filesystem)**
+
+**[Return - GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**
