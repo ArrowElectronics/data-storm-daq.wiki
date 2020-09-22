@@ -10,6 +10,30 @@ The EVAL board uses the SPI interface via the FMC connector to interface to the 
 
 Analog Devices provides all the components needed for the ["SPI Engine"](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine) which are added to the Quartus Library.
 
+The SPI Engine adds to the memory map and interrupt structure:
+
+| __Periheral__ | __Address Offset__ | __Size (bytes)__ | __Attribute__ |
+| --- | --- | --- | --- |
+| sys_id | 0x1_0000 | 8 | Unique system ID |
+| button_pio | 0x1_0020 | 16 | DIP switch input |
+| dipsw_pio | 0x1_0030 | 16 | Push button input |
+| led_pio | 0x1_0040 | 16 | LED output display |
+| hdmi_dmac_0 | 0x9_0000 | 2K| HDMI DMA Controller |
+| axi_hdmi_tx_0 | 0xA_0000 | 64K | HDMI Transmit IP |
+| axi_spi_engine_0 | 0x4_0000 | 64K | SPI Engine |
+| spi_dmac_0 | 0x5_0000 | 2K | SPI DMA Controller |
+
+
+| __Periheral__ | __Interrupt Number__ | __Attribute__ |
+| --- | --- | --- |
+| jtag_uart | f2h_irq0/1[0] | JTAG UART |
+| button_pio | f2h_irq0/1[1] | 1 push button (either level) |
+| dipsw_pio | f2h_irq0/1[2] | 8 DIP switch inputs (falling edge) |
+| hdmi_dmac_0 | f2h_irq0/1[4] | Video DMA Controller |
+| spi_dmac_0 | f2h_irq0/1[5] | SPI DMA Controller |
+| axi_spi_engine_0 | f2h_irq0/1[6] | SPI DMA Controller |
+
+
 Follow these steps to add the SPI Engine to the GHRD:
 1. [Open GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-open-GHRD)  
 2. [Add SPI Engine IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-spi-ip)
