@@ -17,6 +17,6 @@ Follow these steps to add the SPI Engine to the GHRD:
 
 
 
-**[Next - Build Bootloader/ Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**
+**[Next - Build Bootloader](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**
 
 **[Return to Modify GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-GHRD)**
