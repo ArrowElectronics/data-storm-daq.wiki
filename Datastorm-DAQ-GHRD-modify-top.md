@@ -12,5 +12,5 @@ Now that the spi_engine has been added in the lower level ___system_bd___, its I
 - Finish compiling the project by pressing the __Start Compilation__ symbol <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/compile_symbol.png" width="20" />.
 
 <br><br>  
-#### [Next - Modify the Linux Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-Linux-Kernel)
+#### [Next - Build Uboot/ Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)
 #### [Return to FMC Card Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/FMC-Card-Reference-Design)
