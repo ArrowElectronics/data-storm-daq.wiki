@@ -10,3 +10,7 @@ Useful reference material for the Linux Root Filesystem can be found here
 The DataStorm DAQ utilizes the [Linaro Ubuntu ARM rootfs](https://www.linaro.org/). This includes the [XFCE desktop environment](https://www.xfce.org/).
 
 A complete Root Filesystem SD card image is provided for the user.
+
+<br>
+
+**[Next - Create Bootable SD Card image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootable-SD-Card-image)**
