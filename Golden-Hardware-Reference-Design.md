@@ -72,4 +72,4 @@ The build will produce the following items:
 **[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)**
 
 **[Next - Adding AD40xx SPI IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-add-ad40xx-spi)**\
-**[Next - Build Uboot/ Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**
+**[Next - Build Bootloader/ Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**
