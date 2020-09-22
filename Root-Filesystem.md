@@ -14,3 +14,5 @@ A complete Root Filesystem SD card image is provided for the user.
 <br>
 
 **[Next - Create Bootable SD Card image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootable-SD-Card-image)**
+
+**[Return - GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**
