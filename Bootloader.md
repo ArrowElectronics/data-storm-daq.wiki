@@ -97,3 +97,4 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 **[Next - Build Linux Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Kernel)**
 
+**[Return - GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**
