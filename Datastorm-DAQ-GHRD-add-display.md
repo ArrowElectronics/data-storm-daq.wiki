@@ -36,6 +36,7 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/axi_dmac.png" width="500" /> 
 
+- Rename it __hdmi_dmac_0__,
 - Connect its __s_axi_clock__, __m_src_axi_clock__, and __if_m_axis_aclk__ ports to the __sys_hps/h2f_user1_clock__ port. 
 - Connect its __s_axi_reset__, and __m_src_axi_reset__  ports to the __sys_clk/clk_reset__ spine. 
 - Connect its __s_axi__ bus to the __sys_hps/h2f_lw_axi_master__ port. 
