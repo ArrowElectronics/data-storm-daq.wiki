@@ -134,6 +134,7 @@
 - Connect its __s_axi__ bus to the __sys_hps/h2f_lw_axi_master__ port. 
 - Connect its __if_s_axis_aclk__ ports to the __spi_engine_pll/outclk0__ port.
 - Connect its __interrupt_sender__ port to both the __sys_hps/f2h_irq0__ and __sys_hps/f2h_irq1__ ports.
+- Connect its **m_dest_axi** port to the **sys_hps/f2h_sdram1_data** port,
 - More connections will be made later.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_dmac_connections.png" width="800" /> 
