@@ -12,7 +12,7 @@ The GSRD for the _Datastorm DAQ_ Board consists of the following
 4. [Linux Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Devicetree)
 5. [Root File System](root-filesystem)
 6. [Bootable SD Card image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootable-SD-Card-image)
-7. [Modify FPGA LEDs from the Linux propmt](https://github.com/ArrowElectronics/data-storm-daq/wiki/modify-fpga-leds-from-the-linux-prompt)
+7. [Modify the FPGA LEDs from the Linux prompt](https://github.com/ArrowElectronics/data-storm-daq/wiki/modify-the-fpga-leds-from-the-linux-prompt)
 
 
   
