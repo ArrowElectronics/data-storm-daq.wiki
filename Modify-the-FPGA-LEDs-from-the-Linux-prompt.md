@@ -45,7 +45,11 @@ The FPGA implementation is shown in the Platform Designer snapshot. The Lightwei
 				};
 			};
 
-## Linux prompt
+## Linux, the Device Tree and devices
+
+View the Device Tree from Linux
+
+        $ ls /proc/device-tree/soc/bridge@c0000000
 
 Examine the led devices
 
