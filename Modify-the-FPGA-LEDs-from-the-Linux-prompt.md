@@ -10,18 +10,28 @@ The FPGA implementation is shown in the Platform Designer snapshot. The Lightwei
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/pd_map.png" width="600" />
 
-## Device Tree
+## Examine the Device Tree
 
+Below is a simplified listing of a portion of the Device Tree.
 
-		sys_hps_bridges: bridge@c0000000 {
+The Lightweight bridge is declared by the statement "bridge@c0000000" and defined as a simple bus. 
+
+reg = <0xff200000 0x00200000> declares that the bridge is mapped to the Cortex-A9 at 0xFF20 0000 and has a span of 0x20 0000.
+
+ranges = <0x00000001 0x00010040 0xff210040 0x00000010> declares a peripheral locally mapped to address 0x0001 0040 is mapped to the Cortex-A9 at address 0xFF21 0040 with a span of 0x10.
+
+led_pio is declared at address 0x1 0001 0040 where the leading 0x01 is an index into the range declared earlier.
+The compatible = "altr,pio-1.0" statement instructs Linux to associate the altr pio driver with this device. altr,ngpio = <2> indicates that this pio has two bits.
+
+leds is instantiated with the generic gpio-leds driver. It in turn declares two individual led devices, fpga_led0 and fpga_led1, one for each bit of led_pio. Each LED will show in Linux as an individual device.
+
+		sys_hps_bridges: bridge@ff200000 {
 			compatible = "simple-bus";
-			reg = <0xc0000000 0x20000000>,
-				<0xff200000 0x00200000>;
+			reg = <0xff200000 0x00200000>;
 			reg-names = "axi_h2f", "axi_h2f_lw";
 			#address-cells = <2>;
 			#size-cells = <1>;
-			ranges = <0x00000000 0x00000000 0xc0000000 0x00010000>,
-				<0x00000001 0x00010040 0xff210040 0x00000010>;
+			ranges = <0x00000001 0x00010040 0xff210040 0x00000010>;
 
 			led_pio: led-pio@100010040 {
 				compatible = "altr,pio-1.0";
@@ -70,3 +80,5 @@ Turn fpga_led1 on from the linux prompt
 Turn fpga_led1 off from the linux prompt
 
         $ echo "1" > '/sys/class/leds/fpga_led1/brightness'
+
+Notice the correlation between the device names in Linux and the Device Tree.
