@@ -103,7 +103,7 @@ This can be done with a Linux or Windows host.
 
 2. Navigate to the FPGA image folder
 
-        $ cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022 
+        $ cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022/output_files
 
 3. Convert the FPGA image file to the RBF format
 
@@ -119,7 +119,7 @@ This can be done with a Linux or Windows host.
 
 3. Open a second File browser. Navigate to the FPGA image folder
 
-        $ cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022
+        $ cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022/output_files
 
 4. Drop and drag the soc_system.rbf file into the output_files folder of the FAT partition of the SD card. 
 
