@@ -1,4 +1,4 @@
-The example below shows how a soft (FPGA logic based) PIO can be mapped to the HPS ARM processor. It also shows how the devices (LEDs) connected to that PIO can be manipulated directly from the Linux prompt  
+The example below shows how a soft (FPGA logic based) PIO can be mapped to the HPS ARM processor. It also shows how the devices (LEDs) connected to that PIO can be manipulated directly from the Linux prompt.  
 
 ## Mapping
 The LED PIO is created in the FPGA using a [PIO IP Core](https://www.intel.com/content/www/us/en/programmable/documentation/sfo1400787952932.html#iga1401394825911) in Platform Designer. It is connected to the ARM Cortex-A9 processor via the Lightweight HPS-to-FPGA bridge. This is shown in the GHRD diagram below.
