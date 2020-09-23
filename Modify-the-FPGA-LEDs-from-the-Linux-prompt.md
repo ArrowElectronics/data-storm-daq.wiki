@@ -9,3 +9,5 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
    - Eight user DIP switch inputs
    - Two user I/O for LED outputs
    - JTAG UART
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_mapping.png" width="400" />
