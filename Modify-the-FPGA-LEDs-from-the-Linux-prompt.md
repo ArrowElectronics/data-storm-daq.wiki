@@ -1,4 +1,4 @@
-The [Golden Hardware Reference Design (GHRD)](https://rocketboards.org/foswiki/Documentation/GSRDGhrd) for the DataStorm DAQ Board provides a starter reference design. It includes a _Platform Designer_ reference design that maps a number of HDL based FPGA peripherals to the HPS and the _Cortex-A9_ processors. This design is intended as a starting point for new designs.  
+The example below shows how a soft (FPGA logic based) PIO can be mapped to the HPS ARM processor. It also shows how the devices (LEDs) connected to that PIO can be manipulated directly from the Linux prompt  
 
 ## Overview
 The Golden Hardware Reference Design is an important part of the GSRD and consists of the following components:
