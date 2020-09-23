@@ -121,7 +121,7 @@ This can be done with a Linux or Windows host.
 
         $ cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022/output_files
 
-4. Drop and drag the soc_system.rbf file into the output_files folder of the FAT partition of the SD card. 
+4. Drop and drag the __soc_system.rbf__ file into the __output_files__ folder of the FAT partition of the SD card. 
 
 5. Eject the mounted drive before removing the SD card media if using a Linux host.
 
@@ -135,7 +135,7 @@ Note: This must be done on a Linux host.
 
 3. Open a second File browser. Navigate to the kernel image folder located at &lt;linux-repo-directory&gt;/linux/arch/arm/boot
 
-4. Drop and drag the zImage file to the FAT partition of the SD card.
+4. Drop and drag the __zImage__ file to the FAT partition of the SD card.
 
 5. Eject the mounted drive before removing the SD card media.
 
@@ -151,7 +151,7 @@ Note: This must be done on a Linux host.
 
 4. Rename the file **socfpga_cyclone5_tei0022_arrow_ghrd.dtb** to **soc_system.dtb**
 
-4. Drop and drag the soc_system.dtb file to the FAT partition of the SD card.
+4. Drop and drag the **soc_system.dtb** file to the FAT partition of the SD card.
 
 5. Eject the mounted drive before removing the SD card media.
 
