@@ -14,7 +14,7 @@ The FPGA implementation is shown in the Platform Designer snapshot. The Lightwei
 
 Below is a simplified listing of a portion of the Device Tree.
 
-The Lightweight bridge is declared by the statement "bridge@c0000000" and defined as a simple bus. 
+The Lightweight bridge is declared by the statement "bridge@ff200000" and defined as a simple bus. 
 
 reg = <0xff200000 0x00200000> declares that the bridge is mapped to the Cortex-A9 at 0xFF20 0000 and has a span of 0x20 0000.
 
