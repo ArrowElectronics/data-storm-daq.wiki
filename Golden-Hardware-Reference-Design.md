@@ -8,7 +8,7 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
    - ARM Cortex&reg;-A9 MPCore HPS
    - HDMI Video output
    - One user push-button inputs
-   - Eight user DIP switch inputs
+   - Two user DIP switch inputs
    - Two user I/O for LED outputs
    - JTAG UART
    - System ID
