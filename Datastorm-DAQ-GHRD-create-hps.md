@@ -119,6 +119,8 @@ In the **System Contents** tab do the following:
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_hps.png" width="700" />  
   
+<br>  
+<br>  
 
 ***
 <br>  
