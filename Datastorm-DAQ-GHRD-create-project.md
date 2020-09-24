@@ -38,4 +38,5 @@
 <br>  
 
 **[Next - Create Processor System](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)**  
-**[Datastorm DAQ GHRD Top Level Files](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-top-level-files)**
+**[Back to Datastorm DAQ GHRD Top Level Files](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-top-level-files)**  
+**[Return to GHRD top](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**  
