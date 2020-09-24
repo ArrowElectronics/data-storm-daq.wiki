@@ -63,4 +63,4 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 <br>
 <br>
 
-**[ Next - Making Connections in Plaform Builder](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)**
+[ Next - Making Connections in Plaform Builder](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)  **|**  [ Back to Create HPS](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)  **|** [ Back to GHRD top](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)
