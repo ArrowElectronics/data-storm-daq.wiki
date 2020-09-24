@@ -1,8 +1,7 @@
 # AD40xx Platform FPGA Architecture
 
 The kit is configured to allow the user to receive data in the Cyclone&reg; V SoC from the AD40xx's ADC using a serial SPI interface over the FMC LPC connector.
-
-### ***Under construction***  
+ 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_fpga_bd.png" width="900" />
 
