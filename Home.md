@@ -56,6 +56,10 @@ The following resources are available for developers creating reference designs 
 The following platforms are available
 
 * [AD40xx/ADAQ40xx Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Reference-Platform)
+  
+<br>  
+
+***
 
 #### [Return to Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)
 #### [Return to Top of Page](https://github.com/ArrowElectronics/data-storm-daq/wiki)
