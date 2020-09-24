@@ -38,6 +38,10 @@ Follow these steps to add the SPI Engine to the GHRD:
 1. [Open GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-open-GHRD)  
 2. [Add SPI Engine IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-spi-ip)
 3. [Modify Top Level HDL and Compile Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-modify-top)
+  
+<br>  
+
+***
 
 
 
