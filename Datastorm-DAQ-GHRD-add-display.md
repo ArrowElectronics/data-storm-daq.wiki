@@ -1,13 +1,13 @@
 ## Add Video IP
 
 This design uses the Analog Devices&reg; AXI_HDMI_TX IP core to implement the HDMI interface to the display monitor.\
-Detailed information about the HDMI IP core can be found [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-hdmi).
+Detailed information about the HDMI IP core can be found on the [Datastorm-DAQ-GHRD-hdmi](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-hdmi) page.
 
-The HDMI interface requires multiple IP cores from the IP Catalog.
+The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP cores from the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/17.0/hdl/mega/mega_view_megawiz.htm)
 
 
 ###  Add HDMI PLL IP
-- Find the **PLL Intel FPGA** IP in the IP Catalog,
+- Find the **PLL Intel FPGA** IP in the _IP Catalog_,
 - Double click it to add it to the System Contents. 
 - In the wizard, make the following settings:
    - In the **General** tab, set the **Reference Clock Frequency** to 100.0 MHz,
@@ -46,7 +46,7 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_dmac_connections.png" width="800" /> 
 
 ###  Add HDMI TX IP
-- Find the __axi_hdmi_tx__ in the ___Analog Devices___ Library of the IP Catalog 
+- Find the __axi_hdmi_tx__ in the ___Analog Devices___ Library of the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/17.0/hdl/mega/mega_view_megawiz.htm) 
 - Double-click it to add it to the __System Contents__ and Click __Finish__. 
 
 - Connect its __s_axi_clock__, and __vdma_clock__ ports to the __sys_hps/h2f_user1_clock__ port. 
@@ -57,10 +57,15 @@ The HDMI interface requires multiple IP cores from the IP Catalog.
 
 - Double-click the __Export__ column of the ___hdmi_if___ and name it ___hdmi_out___.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_tx_connections.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_tx_connections.png" width="800" />  
 
 
-<br>
-<br>
+***  
 
-[ Next - Making Connections in Plaform Builder](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)  **|**  [ Back to Create HPS](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)  **|** [ Back to GHRD top](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)
+<br>  
+<br>  
+
+**[ Next - Making Connections in Plaform Builder](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)**    
+**[ Back to Create HPS](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)**  
+**[ Back to GHRD top](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**  
+
