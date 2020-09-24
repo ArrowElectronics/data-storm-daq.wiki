@@ -1,6 +1,6 @@
 # Required Top-Level Files
 
-In order to simplify the process, we provide 3 top-level files which are specific the Datastorm DAQ board.
+In order to simplify the process, we provide 3 top-level files which are specific to the _Datastorm DAQ_ board.
 
 This section describes how to download these design files from the github repository and create the project from the ground up.
 
