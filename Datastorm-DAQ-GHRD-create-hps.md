@@ -122,4 +122,5 @@ In the **System Contents** tab do the following:
 <br>  
 <br>  
 
-**[Next - Adding Display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)**
+**[Next - Adding Display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)**  
+**[Back to Create the Project Framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)**  
