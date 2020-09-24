@@ -92,8 +92,10 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
   
 9. u-boot.img is located in the spl_bsp/uboot-socfpga directory
   
+<br>  
+
+***
+  
 <br><br>
-
-**[Next - Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-Update-the-SD-Card)**
-
+**[Next - Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-Update-the-SD-Card)**  
 **[Return to Build GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-GHRD)**  
