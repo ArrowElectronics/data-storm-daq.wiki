@@ -4,7 +4,7 @@ It is assumed that the reader has [previously built the Linux Kernel](https://gi
   
 1. Edit /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
 
-2. Add the following line to add driver support for the AXI SPI ENGINE
+2. Add the following line to add driver support for the [AXI SPI ENGINE](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-AXI-Interface-Module)
 
     - CONFIG_SPI_AXI_SPI_ENGINE=y
 
