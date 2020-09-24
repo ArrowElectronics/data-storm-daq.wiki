@@ -78,10 +78,8 @@ In **axi_hdmi_tx_core** module the video information is manipulated by passing t
   * **Sync Signals** block is responsible for generating the video synchronization signals for video resolutions written in HDMI interface Control register.
 The **axi_hdmi_tx_vdma** module ensures the clock domain crossing circuit between the video source, typically a [DMAC](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-dma) core and the **axi_hdmi_core**, which works at different clock speeds depending on the required resolution.
 
-
-
-## Register Map
-
+## Register Map 
+    
 | DWORD| BYTE | Bits | Name | Type | Default | Description |
 | --- | --- | --- | --- | --- | --- | --- |
 | __0x0010__ | __0x0040__ | __REG_RSTN__ | | | | __HDMI Interface Control & Status__ |
