@@ -63,12 +63,14 @@ The build will produce the following items:
 | File | Description |  
 |------|-------------|
 | .sof      |	SRAM Object File - FPGA programming file, resulted from compiling the FPGA hardware project   |  
-| Handoff |	Folder containing a description of the hardware to be used by the Preloader Generator |  
-
+| Handoff |	Folder containing a description of the hardware to be used by the Preloader Generator |    
+  
+<br>  
   
 
-<br><br>  
-
+***
+<br>  
+ 
 **[Jump to - Adding AD40xx SPI IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-add-ad40xx-spi)**  
 **[Jump to - Build Bootloader/ Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**    
 
