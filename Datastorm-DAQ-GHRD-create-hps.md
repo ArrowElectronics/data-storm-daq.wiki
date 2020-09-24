@@ -3,7 +3,7 @@
 - Open _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ from [_Quartus Prime_](https://www.intel.com/content/www/us/en/programmable/documentation/yoq1529444104707.html) via one of the two methods below:   
   
 
-   - Tools -> Platform Designer menu, or 
+   - `Tools -> Platform Designer` menu, or 
    - Click on its icon <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/qsys_symbol.png" width="30" valign="middle"/> 
 in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **unsaved.qsys**. 
 - Do a `File -> Save As …` to give it the name **system_bd.qsys**.
@@ -15,7 +15,7 @@ in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **
 
 #### Add the HPS IP (Hard Processor System IP)
 
-Either type **HPS** in the _IP Catalog_ search bar or, expand the **Processors and Peripherals -> Hard Processor Systems** and double-click **Arria V/Cyclone V Hard Processor System** to add it to the system. 
+Either type `HPS` in the _IP Catalog_ search bar or, expand the `Processors and Peripherals -> Hard Processor Systems` and double-click **Arria V/Cyclone V Hard Processor System** to add it to the system. 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_hps.png" width="800" />  
 <br><br>  
