@@ -1,4 +1,4 @@
-Other peripherals which the user may find useful are added and the finishing touches are done to the Platform Builder design.
+Other peripherals which the user may find useful are added and the finishing touches are done to the [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) build.
 
 [Add System ID Peripheral](#add-the-System-id-peripheral-ip)\
 [Add JTAG UART](#add-jtag_uart-ip)\
