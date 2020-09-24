@@ -1,11 +1,11 @@
 ## Create the Processor System using _Platform Designer_
 
-- Open _Platform Designer_ from Quartus via one of the two methods below:   
+- Open _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ from Quartus Prime via one of the two methods below:   
   
 
    - Tools -> Platform Designer menu, or 
    - Click on its icon <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/qsys_symbol.png" width="30" valign="middle"/> 
-in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of _unsaved.qsys_. 
+in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **unsaved.qsys**. 
 - Do a `File -> Save As …` to give it the name **system_bd.qsys**.
 - When _Saving_ is done, click __Close__.
 
@@ -13,9 +13,9 @@ in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of _u
 
 ### Add peripheral modules from the IP Catalog
 
-#### Add the HPS IP
+#### Add the HPS IP (Hard Processor System IP)
 
-Either type **HPS** in the IP Catalog search bar or, expand the **Processors and Peripherals -> Hard Processor Systems** and double-click **Arria V/Cyclone V Hard Processor System** to add it to the system. 
+Either type **HPS** in the _IP Catalog_ search bar or, expand the **Processors and Peripherals -> Hard Processor Systems** and double-click **Arria V/Cyclone V Hard Processor System** to add it to the system. 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_hps.png" width="800" />  
 <br><br>  
@@ -27,62 +27,74 @@ This action opens the **HPS** configuration window.
    - Leave the **AXI Bridges** set to their defaults.
    - In the **FPGA-to-HPS SDRAM Interface** section:
      - Change **f2h_sdram0** type to be **Avalon-MM Bidirectional** and keep it 64-bit. 
-     - Use the ‘+’ to add 2 more interfaces: **f2h_sdram1** and **f2h_sdram2** as type **AXI-3** 64-bit.
+     - Use the `+` to add 2 more interfaces: **f2h_sdram1** and **f2h_sdram2** as type **AXI-3** 64-bit.
 - In the Interrupts section, check the box to **Enable FPGA-to-HPS interrupts**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/fpga_interfaces.png" width="800" />  
 <br><br>  
 
-- Select the Peripheral Pins tab and set the peripheral pins as follows:
-   - Ethernet Media Access Controller: EMAC1 pin to **HPS I/O Set 0**, EMAC1 mode to **RGMII**.
-   - Quad SPI Flash Controller: QSPI pin to **HPS I/O set 0**, QSPI mode to **1SS**.
-   - SD/MMC Controller: SDIO pin to **HPS I/O Set 0**, SDIO mode to **4-bit Data**.
-   - USB Controller: USB1 pin to **HPS I/O Set 0**, USB1 PHY interface mode to **SDR with PHY clock output mode**.
-   - UART Controller: UART0 pin to **HPS I/O set 0**, UART0 mode to **No Flow Control**.
-   - I2C Controller: I2C0 pin to **HPS I/O Set 1**, I2C1 pin to **HPS I/O Set 0**.
+- Select the **Peripheral Pins** tab and set the peripheral pins as follows:  
+     | | | |
+     |---|---|---|  
+     | Ethernet Media Access Controller |_EMAC1 pin_ to **HPS I/O Set 0**| _EMAC1 mode_ to **RGMII**|  
+     | Quad SPI Flash Controller | _QSPI pin_ to **HPS I/O set 0** | _QSPI mode_ to **1SS**|  
+     | SD/MMC Controller | _SDIO pin_ to **HPS I/O Set 0** | _SDIO mode_ to **4-bit Data** |  
+     | USB Controller | _USB1 pin_ to **HPS I/O Set 0** | _USB1 PHY interface mode_ to **SDR with PHY clock output mode** |  
+     | UART Controller | _UART0 pin_ to **HPS I/O set 0** | _UART0 mode_ to **No Flow Control** |  
+     | I2C Controller | _I2C0 pin_ to **HPS I/O Set 1** | _I2C1 pin_ to **HPS I/O Set 0** |  
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_pins.png" width="700" />  
 <br><br>   
 
-- Scroll down to the bottom of the Peripheral Pins window until the **Peripheral Mux Table** is visible. 
-   - Scroll the table to the right until the GPIO column is visible and click the following pins:
-       - GPIO00, GPIO09, GPIO35, GPIO40-44, GPIO48, GPIO53-59, GPIO61, GPIO65.
+- Scroll down to the bottom of the **Peripheral Pins** window until the **Peripheral Mux Table** is visible.  
+- Scroll the table to the right until the GPIO column is visible and click the following pins:
+  - GPIO00  
+  - GPIO09  
+  - GPIO35  
+  - GPIO40-44  
+  - GPIO48  
+  - GPIO53-59  
+  - GPIO61  
+  - GPIO65
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_mx_table.png" width="800" />  
 <br><br>  
  
-- Select the **HPS Clocks** tab and keep all settings in the Input Clocks sub-tab at defaults.
+- Select the **HPS Clocks** tab and keep all settings in the **Input Clocks** sub-tab at defaults.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/input_clocks.png" width="500" />  
 <br><br>  
 
 - Select the **Output Clocks** sub-tab and change the following selections from their defaults: 
-   - In the **Main PLL Output Clocks** section, change the **Configuration/HPS-to-FPGA user 0 clock frequency** to 80.0 MHz, 
-   - In the **HPS-to-FPGA User Clocks** section, 
-      - check only the box for **Enable HPS-to-FPGA user 1 clock**,
+   - In the **Main PLL Output Clocks** section, change the **Configuration/HPS-to-FPGA user 0 clock frequency** to `80.0 MHz` 
+   - In the **HPS-to-FPGA User Clocks** section, check only the box for **Enable HPS-to-FPGA user 1 clock**
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/output_clocks.png" width="500" />  
 <br><br>  
 
 - Select the **SDRAM** tab. 
-   - In the **PHY Settings** sub-tab, set the **Memory clock frequency** to 333.3 MHz, the **PLL reference clock frequency** to 25MHz.
+   - In the **PHY Settings** sub-tab, set:    
+      - **Memory clock frequency** to `333.3 MHz`  
+      - **PLL reference clock frequency** to `25MHz`
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_phy_settings.png" width="500" />  
 <br><br>  
 
-- Select the Memory Parameters sub-tab. 
-   - Set the **Memory device speed grade** to 800.0 MHz, 
-   - Set **Total interface width** to 32 which will automatically update the Number of DQS groups to 4. 
-   - Set **Row address width** to 16, 
-   - Set **Column address width** to 10, 
-   - Set **Memory CAS latency setting** to 5, 
-   - Set **ODT Rtt nominal value** to RZQ/6, 
-   - Set **Memory write CAS latency setting** to 5.
+- Select the **Memory Parameters** sub-tab and set the following: 
+   |||  
+   |--|--|  
+   | **Memory device speed grade** | 800.0 MHz |
+   | **Total interface width** | 32 (which will automatically update the Number of DQS groups to 4)| 
+   | **Row address width** | 16 | 
+   | **Column address width** | 10 |   
+   | **Memory CAS latency setting** | 5 | 
+   | **ODT Rtt nominal value** | RZQ/6 |   
+   | **Memory write CAS latency setting** | 5 |
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_parameters.png" width="500" />  
 <br><br>  
 
-- Select the **Memory Timing** sub-tab and set the values as show in the figure below:
+- Select the **Memory Timing** sub-tab and set the values as shown in the figure below:
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_timing.png" width="500" />  
 <br><br>  
