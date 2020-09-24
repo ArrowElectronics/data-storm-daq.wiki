@@ -58,10 +58,11 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 - Double-click the __Export__ column of the ___hdmi_if___ and name it ___hdmi_out___.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_tx_connections.png" width="800" />  
+  
+<br>  
+<br>  
 
-
-***  
-
+***   
 <br>  
 <br>  
 
