@@ -56,7 +56,13 @@ In addition to these files, the user must have downloaded and installed the Inte
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/download ql18p1.png" width="600" />  
 
-Click on the **Lite Edition** icon and follow instructions.
+Click on the **Lite Edition** icon and follow instructions.  
+  
+<br>  
+  
+
+***
+
 
 <br>  
 
