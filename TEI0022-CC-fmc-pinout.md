@@ -244,4 +244,4 @@ The TEI0022 provides two independent I2C busses. One bus is used to connect the 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/i2c.png" width="600" hspace="40" />
 
 <br><br>
-#### [Return to Developer Resources Page](https://github.com/ArrowElectronics/data-storm-daq/wiki/Developer-Resources)
+#### [Return to Developer Resources Page](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)
