@@ -19,7 +19,6 @@ The GSRD for the _Datastorm DAQ_ Board consists of the following
 
 ***
   
-<br><br>  
 
 **[Back top Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)**
 
