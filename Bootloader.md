@@ -24,7 +24,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
         Navigate to the hdl project hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff.png" width="400" hspace="50" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff_ghrd.png" width="400" hspace="50" /> 
 
 5. Generate the Preloader 
 
@@ -72,7 +72,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
         Navigate to the hdl project hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff.png" width="400" hspace="50" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff_ghrd.png" width="400" hspace="50" /> 
 
 5. Generate the Preloader 
 
