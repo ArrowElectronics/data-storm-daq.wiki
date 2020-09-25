@@ -14,17 +14,6 @@ The FPGA implementation is shown in the Platform Designer snapshot. The Lightwei
 
 Below is a simplified listing of a portion of the Device Tree.
 
-The Lightweight bridge is declared by the statement "bridge@ff200000" and defined as a simple bus. 
-
-reg = <0xff200000 0x00200000> declares that the bridge is mapped to the Cortex-A9 at 0xFF20 0000 and has a span of 0x20 0000.
-
-ranges = <0x00000001 0x00010040 0xff210040 0x00000010> declares a peripheral locally mapped to address 0x0001 0040 is mapped to the Cortex-A9 at address 0xFF21 0040 with a span of 0x10.
-
-led_pio is declared at address 0x1 0001 0040 where the leading 0x01 is an index into the range declared earlier.
-The compatible = "altr,pio-1.0" statement instructs Linux to associate the altr pio driver with this device. altr,ngpio = <2> indicates that this pio has two bits.
-
-leds is instantiated with the generic gpio-leds driver. It in turn declares two individual led devices, fpga_led0 and fpga_led1, one for each bit of led_pio. Each LED will show in Linux as an individual device.
-
 		sys_hps_bridges: bridge@ff200000 {
 			compatible = "simple-bus";
 			reg = <0xff200000 0x00200000>;
@@ -54,6 +43,19 @@ leds is instantiated with the generic gpio-leds driver. It in turn declares two 
 					gpios = <&led_pio 1 1>;
 				};
 			};
+
+
+The Lightweight bridge is declared by the statement "bridge@ff200000" and defined as a simple bus. 
+
+reg = <0xff200000 0x00200000> declares that the bridge is mapped to the Cortex-A9 at 0xFF20 0000 and has a span of 0x20 0000.
+
+ranges = <0x00000001 0x00010040 0xff210040 0x00000010> declares a peripheral locally mapped to address 0x0001 0040 is mapped to the Cortex-A9 at address 0xFF21 0040 with a span of 0x10.
+
+led_pio is declared at address 0x1 0001 0040 where the leading 0x01 is an index into the range declared earlier.
+The compatible = "altr,pio-1.0" statement instructs Linux to associate the altr pio driver with this device. altr,ngpio = <2> indicates that this pio has two bits.
+
+leds is instantiated with the generic gpio-leds driver. It in turn declares two individual led devices, fpga_led0 and fpga_led1, one for each bit of led_pio. Each LED will show in Linux as an individual device.
+
 
 ## Linux, the Device Tree and devices
 
