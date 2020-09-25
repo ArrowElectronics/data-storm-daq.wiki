@@ -107,7 +107,7 @@ This can be done with a Linux or Windows host.
 
 3. Convert the FPGA image file to the RBF format
 
-        $ quartus_cpf -c -o bitstream_compression=on tei0022_ghrd.sof soc_system.rbf
+        $ quartus_cpf -c -o bitstream_compression=on system_top.sof soc_system.rbf
 
 ### Copy the RBF file to the SD card
 
