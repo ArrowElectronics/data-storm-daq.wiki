@@ -22,7 +22,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
         Copy the hps_isw_handoff folder from the Windows PC where the hdl project was compiled to the VM.
 
-        Navigate to the hdl project hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
+        Navigate to the hdl project's hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff.png" width="400" hspace="50" /> 
 
@@ -70,7 +70,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 4. Reference the Preloader settings directory  
 
-        Navigate to the hdl project hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
+        Navigate to the hdl project's hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff.png" width="400" hspace="50" /> 
 
@@ -80,14 +80,14 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 6. Build Preloader
 
-        $ cd <hdl repository>/hdl/project/tei0022_ghrd/tei0022/software/spl_bsp
+        $ cd <where bsp-editor was invoked from>/software/spl_bsp
         $ make  
   
 7. preloader-mkpimage.bin is located in the spl_bsp directory 
 
 8. Build uboot
 
-        $ cd <hdl repository>/hdl/project/tei0022_ghrd/tei0022/software/spl_bsp/
+        $ cd <where bsp-editor was invoked from>/software/spl_bsp/
         $ make uboot
   
 9. u-boot.img is located in the spl_bsp/uboot-socfpga directory
