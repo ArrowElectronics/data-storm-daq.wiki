@@ -4,6 +4,8 @@
 - Use the **New Project Wizard** to create a new project. 
 - Set the project’s working directory as the path to your project (no spaces in folder or project names). Set the project name to be **system_top**, and click **Next**.
 
+***Note:*** Path shown in the diagram below is a sample location.
+
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/project_name.png" width="500" />  
   
 - On the next screen select **Empty project** and click **Next**.  
