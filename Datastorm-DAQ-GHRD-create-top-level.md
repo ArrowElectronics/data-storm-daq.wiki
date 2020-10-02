@@ -1,12 +1,12 @@
 ## Top-Level design
 
-- In [Quartus Prime](https://www.intel.com/content/www/us/en/programmable/documentation/yoq1529444104707.html), Add the **system_bd.qsys** to the project.
+- In [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY), Add the **system_bd.qsys** to the project.
    - `Click Project -> Add/Remove Files` in Project... 
    - Navigate to the project folder and select the **system_bd.qsys** file and click **Open**,
    - Click **OK** in the **Settings - system_top** window.
 
 - Perform the **Analysis & Synthesis** <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/synthesis_symbol.png" width="25" valign="middle" /> step to be able to add pin assignments,
-- Open a Tcl Console in [Quartus Prime](https://www.youtube.com/watch?v=Ah6XQUHTumo) by selecting `View -> Utility Windows -> Tcl Console`,
+- Open a Tcl Console in [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY) by selecting `View -> Utility Windows -> Tcl Console`,
    - At the tcl prompt, type    
     `$ source \<repository location\>/hdl/projects/arrow_ghrd/tei0022/partial_source/tei0022_system_assign.tcl`
 
