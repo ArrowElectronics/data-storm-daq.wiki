@@ -15,7 +15,7 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
    - System ID
   
 <details>
-  <summary>Resources</summary> 
+  <summary><b>Resources</b></summary> 
   <ul> 
     <li>Quartus Info</li>
       <ul>
