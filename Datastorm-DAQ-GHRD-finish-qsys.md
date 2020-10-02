@@ -8,7 +8,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 [Assign Base Addresses and Interrupt Numbers](#assign-base-addresses-and-interrupt-numbers)
 
 ## Add the System ID Peripheral IP
-- Find the **System ID Peripheral** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/17.0/hdl/mega/mega_view_megawiz.htm). 
+- Find the **System ID Peripheral** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
 - Double-click it to add it to the **System Contents**. 
 - In the wizard, make the following settings and change the **32 bit System ID** parameter to `0xacd51302`
 - Click **Finish**.
@@ -23,7 +23,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_connections.png" width="700" /> 
 
 ## Add jtag_uart IP
-- Find the **JTAG UART Intel FPGA IP** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/17.0/hdl/mega/mega_view_megawiz.htm). 
+- Find the **JTAG UART Intel FPGA IP** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
 - Double-click it to add it to the **System Contents**. 
 - Click **Finish**.
 - Rename it **jtag_uart**. 
@@ -132,7 +132,7 @@ If there are no messages in red color (or error messages), do the following:
 - Click **Generate** in the **Generation window** that pops up,
 - Click **Close** in the **Save System** window,
 - Click **Close** when the **Generate** window finishes.
-- Optionally, close the [Platform Designer](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/an/an812.pdf) by clicking **Finish**.
+- Optionally, close the [Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-platform-designer_18_1.pdf) by clicking **Finish**.
 
 
 <br>  
