@@ -3,7 +3,7 @@
 This design uses the Analog Devices&reg; AXI_HDMI_TX IP core to implement the HDMI interface to the display monitor.\
 Detailed information about the HDMI IP core can be found on the [Datastorm-DAQ-GHRD-hdmi](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-hdmi) page.
 
-The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP cores from the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/17.0/hdl/mega/mega_view_megawiz.htm)
+The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP cores from the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm)
 
 
 ###  Add HDMI PLL IP
@@ -46,7 +46,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_dmac_connections.png" width="800" /> 
 
 ###  Add HDMI TX IP
-- Find the __axi_hdmi_tx__ in the ___Analog Devices___ Library of the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/17.0/hdl/mega/mega_view_megawiz.htm) 
+- Find the __axi_hdmi_tx__ in the ___Analog Devices___ Library of the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm) 
 - Double-click it to add it to the __System Contents__ and Click __Finish__. 
 
 - Connect its __s_axi_clock__, and __vdma_clock__ ports to the __sys_hps/h2f_user1_clock__ port. 
