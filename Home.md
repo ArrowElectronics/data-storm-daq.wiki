@@ -57,7 +57,9 @@ The following platforms are available
 
 * [AD40xx/ADAQ40xx Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Reference-Platform)
 
-* [ADRV9001/2 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Platform)
+<!--  
+* [ADRV9001/2 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Platform) 
+-->
   
 <br>  
 
