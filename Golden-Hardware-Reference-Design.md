@@ -13,6 +13,31 @@ The Golden Hardware Reference Design is an important part of the GSRD and consis
    - Two user I/O for LED outputs
    - JTAG UART
    - System ID
+  
+<details>
+  <summary>Resources</summary> 
+  <ul> 
+    <li>Quartus Info</li>
+      <ul>
+          <li><a href="https://www.youtube.com/watch?v=f2UQjNAfcOY">Quartus Intro video</a></li>  
+          <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-platform-designer_18_1.pdf">Platform Designer</a></li>
+          <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-scripting.pdf">Scripting</a></li>
+          <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-design-constraints_18_1.pdf">Design Constraints</a></li>
+          <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-compiler.pdf">Design Compilation</a></li>
+          <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-design-optimization_18_1.pdf">Design Optimization</a></li>
+          <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-design-recommendations.pdf">Design Recommendations</a></li>
+          <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-programmer_18_1.pdf">Programming Intel FPGAs</a></li>
+          <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-design-debug.pdf">Debug Tools</a></li>
+       </ul>
+    <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/cv_5v4_HPS_TRM.pdf">Cyclone V HPS Technical Reference Manual</a></li>  
+    <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/cv_51001.pdf">Cyclone V Overview</a></li>  
+    <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/cv_51002_datasheet.pdf">Cyclone V Datasheet</a></li>    
+    <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/cv_5v2_handbook.pdf">Cyclone V Handbook</a></li>    
+    <li><a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/cv_5v3_xcvrs.pdf">Cyclone V Transceivers</a></li>
+    <li><a href="https://www.intel.com/content/www/us/en/programmable/support/training/overview.html">Intel FPGA Training Courses</li>
+  </ul>  
+
+</details>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ghrd_bd.png" width="800" /> 
 
