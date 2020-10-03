@@ -118,7 +118,7 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_n.png" width="1100" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/EVAL-ADRV9002_top_bottom.png" width="1100" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD4003]&reg; - Easy Drive, Differential SAR ADC
 
@@ -137,26 +137,19 @@ Full descriptions of these products are available in their respective data sheet
 The develpment board comes with:
 * Two 8GB SD cards:
     - One for Linux driver and IIO Scope (AD-FMC-SDCARD)
-    - One for Windows-based GUI (AD400x&reg;-SDCARD)
+    - One for Windows-based GUI (AD400x-SDCARD)
 
-### Analog Devices AD400x Block Diagram
+### Analog Devices ADRV9002 Block Diagram
 
-The block diagram of the EVAL-AD400x-FMCZ&reg; Eval board (below) shows the major components.  
+The block diagram of the EVAL-ADRV9002NP/W1/PCBZ&reg; Eval board (below) shows the major components.  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_bd.png" hspace="40" width="500" />
-
-The [EVAL-AD400xFMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad400x-fmcz.html) is a family of boards.
-
-The EVAL-AD4000FMCZ/EVAL-AD4001FMCZ/EVAL-AD4002FMCZ/EVAL-AD4003FMCZ/EVAL-AD4020FMCZ evaluation boards support the [AD4000BRMZ], [AD4001BRMZ], [AD4002BRMZ], [AD4003BRMZ], and [AD4020BRMZ] devices respectively. However, these boards can be used to evaluate the performance of the AD4004, AD4005, AD4006, AD4007, AD4008, AD4010, AD4011, AD4021, and AD4022 by limiting the sample rate in the evaluation software to the maximum sample rate of the specific ADC. For example, the AD4000 on the EVAL-AD4000FMCZ can be used to evaluate the performance of the AD4004 if the sample rate is limited to 1 MSPS. See the data sheet of each product for the corresponding evaluation board.
-
-On-board components include a high precision buffered band gap 5.0 V reference ([ADR4550]), a reference buffer ([ADA4807-1]), a common-mode buffer ([ADA4807-1]), a signal conditioning circuit with two op amps ([ADA4807-1]), and a power supply to derive the necessary voltage levels to supply all voltage needs.
 
 <br><br>  
   
-[**Return to AD49XX Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Board-Architecture#table-of-contents)  
+[**Return to ADRV9002 Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Board-Architecture#table-of-contents)  
   
 
-[**Return to AD40XX Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
+[**Return to ADRV9002 Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Architecture)
 
 __[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
 
