@@ -149,6 +149,7 @@ The develpment board comes with:
 ### Analog Devices ADRV9002 Block Diagram
 
 The block diagram of the EVAL-ADRV9002NP/W1/PCBZ&reg; Eval board (below) shows the major components.  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_bd.png" width="500" hspace="40"/>
 
 
 <br><br>  
