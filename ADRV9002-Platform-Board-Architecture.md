@@ -116,6 +116,10 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 
 ## [Analog Devices ADRV9002 Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-adrv9002.html)
 
+The EVAL-ADRV9002 board comes in 2 flavors, one is Low Band (EVAL-ADRV9002NP/W1/PCBZ) which supports a RF frequency range of 30MHz to 3GHz, and one High Band (EVAL-ADRV9002NP/W2/PCBZ) which supports a RF frequency range of 3GHz to 6GHz.
+2 power rails enter the board from the FMC connector, 12VDC and AUX_3.3VDC. The [ADP5056] is used to generate 3 other rails; 1.8V, 1.3V, and 1.0V. Each of these rails has an analog and a digital version where each can have their voltages and current consumption monitored by an [ADM1293] via I2C bus.
+
+Reference clock can come from an on-board 38.4MHz TCXO, or via J501 SMA connector. These 2 clock sources go thought an RF switch ([HMC849A]). The switch select is controlled by a mechanical slide switch (S501). The selected clock is then distributed to the ADRV9002 and FPGA via the [ADCLK944].
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
@@ -154,16 +158,12 @@ The block diagram of the EVAL-ADRV9002NP/W1/PCBZ&reg; Eval board (below) shows t
 
 __[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
 
-[AD4003]: <https://www.analog.com/en/products/ad4003.html>
-[ADR4550]: <https://www.analog.com/en/products/adr4550.html>
-[ADA4807-1]: <https://www.analog.com/en/products/ada4807-1.html>
+[ADP5056]: <https://www.analog.com/en/products/adp5056.html>
+[ADM1293]: <https://www.analog.com/en/products/adm1293.html>
+[ADP1755]: <https://www.analog.com/en/products/adp1755.html>
+[HMC849A]: <https://www.analog.com/media/en/technical-documentation/data-sheets/hmc849a.pdf>
+[ADCLK944]: <https://www.analog.com/en/products/adclk944.html>
 [Intel Cyclone-V SoC]: <https://www.intel.com/content/www/us/en/products/programmable/soc/cyclone-v.html>
-[AD4000BRMZ]: <https://www.analog.com/en/products/ad4000.html?doc=UG-1042.pdf> 
-[AD4001BRMZ]: <https://www.analog.com/en/products/ad4001.html?doc=UG-1042.pdf> 
-[AD4002BRMZ]: <https://www.analog.com/en/products/ad4002.html?doc=UG-1042.pdf>
-[AD4003BRMZ]: <https://www.analog.com/en/products/ad4003.html?doc=UG-1042.pdf>
-[AD4020BRMZ]: <https://www.analog.com/en/products/ad4020.html?doc=UG-1042.pdf> 
-[ADR4550]: <https://www.analog.com/en/products/adr4550.html>
-[ADA4807-1]: <https://www.analog.com/en/products/ada4807-1.html>
+
 
 
