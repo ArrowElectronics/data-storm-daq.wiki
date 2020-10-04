@@ -120,6 +120,8 @@ The EVAL-ADRV9002 board comes in 2 flavors, one is Low Band (EVAL-ADRV9002NP/W1/
 2 power rails enter the board from the FMC connector, 12VDC and AUX_3.3VDC. The [ADP5056] is used to generate 3 other rails; 1.8V, 1.3V, and 1.0V. Each of these rails has an analog and a digital version where each can have their voltages and current consumption monitored by an [ADM1293] via I2C bus.
 
 Reference clock can come from an on-board 38.4MHz TCXO, or via J501 SMA connector. These 2 clock sources go thought an RF switch ([HMC849A]). The switch select is controlled by a mechanical slide switch (S501). The selected clock is then distributed to the ADRV9002 and FPGA via the [ADCLK944].
+An MCS clock source can be brought in via SMA J502 and distributed by another ADCLK944.
+
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
