@@ -3,7 +3,7 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_n.png" width="900" hspace="40"/>
 
 
-The ADRV9002 Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-ADRV9002NP/W1/PCBZ board connects via an FMC interface.
+The ADRV9002 Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-ADRV9002NP/W1/PCBZ (or EVAL-ADRV9002NP/W2/PCBZ) board connects via an FMC interface.
 
 
 <br><br>
