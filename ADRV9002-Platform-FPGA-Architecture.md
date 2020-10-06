@@ -284,9 +284,88 @@ The register map of the core contains instances of several generic register maps
 |__0x01F0__|__0x07c0__|__REG_*__|||__Channel 15, similar to registers 0x100 to 0x10f.__|
 
 ### IO Delay Control (axi_ad*)
+|__Address__|__Bits__|__Name__|__Type__|__Default__|__Description__|
+|---|---|---|---|---|---|
+|DWORD|BYTE|||||
+|__0x00__|__0x0000__|__REG_DELAY_CONTROL_0__|||__Delay Control & Status__|
+||[4:0]|DELAY_CONTROL_IO_0|RW|0x00|Tap value for input/output delay primitive of the first interface line. If the delay controller is not locked (indicate issues with delay_clk), the read-back value of this register will be 0xFFFFFFFF. Otherwise will be the last set up value.|
+|__0x01__|__0x0004__|__REG_DELAY_CONTROL_1__|||__Delay Control & Status__|
+||[4:0]|DELAY_CONTROL_IO_1|RW|0x00|Tap value for input/output delay primitive of the second interface line. If the delay controller is not locked (indicate issues with delay_clk), the read-back value of this register will be 0xFFFFFFFF. Otherwise will be the last set up value.|
+|__0x02__|__0x0008__|__REG_*__|||__Tap value for input/output delay primitive of the third interface line.__|
+|__0x03__|__0x000c__|__REG_*__|||__Tap value for input/output delay primitive of the fourth interface line.__|
+|__0x0F__|__0x003c__|__REG_DELAY_CONTROL_F__|||__Delay Control & Status__|
+||[4:0]|DELAY_CONTROL_IO_F|RW|0x00|Tap value for input/output delay primitive of the last interface line. In general the data and frame lines are controlled with delay primitives, the number of registers of a controller is device specific.|
 
 ### Transceiver TDD Control (axi_ad*)
-
+|Address|Bits|Name|Type|Default|Description|
+|---|---|---|---|---|---|
+|DWORD|BYTE|||||
+|__0x0010__|__0x0040__|__REG_TDD_CONTROL_0__|||__TDD Control & Status__|
+||[5]|TDD_GATED_TX_DMAPATH|RW|0x0|If this bit is set, the core requests data from the TX DMA, just when the data path is active. Otherwise will requests continuously on the adjusted rate. The purpose of this feature is to facilitate debug. This bit must be SET to preserve data integrity.|
+||[4]|TDD_GATED_RX_DMAPATH|RW|0x0|If this bit is set, the core provides data for the RX DMA, just when the data path is active. Otherwise will provides continuously on the adjusted rate. The purpose of this feature is to facilitate debug. This bit must be SET to preserve data integrity.|
+||[3]|TDD_TXONLY|RW|0x0|If this bit is set- the TDD controller ignores all the TX_* timing registers below and assumes continuous receive operation within a frame.|
+||[2]|TDD_RXONLY|RW|0x0|If this bit is set- the TDD controller ignores all the RX_* timing registers below and assumes continuous transmit operation within a frame.|
+||[1]|TDD_SECONDARY|RW|0x0|Enable the secondary transmit/receive on the active frame. If this bit is clear the controller only uses the _1 timing registers below. If this bit is set - the controller uses the _1 and _2 timing registers below.|
+||[0]|TDD_ENABLE|RW|0x0|If set, enables the TDD controller- software must set this bit after programming all the registers that controls the tdd timing. Any device settings needs to be done (for example bring the AD9361 to the alert state) prior to to setting this bit. The controller keeps the frame counters in reset if this bit is reset. A 0 to 1 transition in this bit starts the frame counter and tdd mode of operation.|
+|__0x0011__|__0x0044__|__REG_TDD_CONTROL_1__|||__TDD Control & Status__|
+||[7:0]|TDD_BURST_COUNT|RW|0x00|If set to 0x0 and enabled (TDD_ENABLE is set) - the controller operates in TDD mode as long as the TDD_ENABLE bit is set. If set to a non-zero value, the controller operates for the set number of frames and stops.|
+|__0x0012__|__0x0048__|__REG_TDD_CONTROL_2__|||__TDD Control & Status__|
+||[23:0]|TDD_COUNTER_INIT|RW|0x000000|The controller sets the frame counter to this value when starting TDD operation. This is the starting offset value for the TDD frame counter.|
+|__0x0013__|__0x004c__|__REG_TDD_FRAME_LENGTH__|||__TDD Control & Status__|
+||[23:0]|TDD_FRAME_LENGTH|RW|0x000000|The frame length is the terminal count for the 10ms counter running at the digital interface clock- as an example for a 245.76MHz clock it is 0x258000.|
+|__0x0014__|__0x0050__|__REG_TDD_SYNC_TERMINAL_TYPE__|||__TDD Control & Status__|
+||[0]|TDD_SYNC_TERMINAL_TYPE|RW|0x0|Set this bit, if the current terminal will generate the syncronization pulse, reset otherwise.|
+|__0x0018__|__0x0060__|__REG_TDD_STATUS__|||__TDD Control & Status__|
+||[0]|TDD_RXTX_VCO_OVERLAP|RO|0x0|This bit is asserted, if exist a time interval when both the TX and RX VCOs are powered up.|
+||[1]|TDD_RXTX_RF_OVERLAP|RO|0x0|This bit is asserted, if exist a time interval when both the TX and RX RF datapath are powered up.|
+|__0x0020__|__0x0080__|__REG_TDD_VCO_RX_ON_1__|||__TDD Control & Status__|
+||[23:0]|TDD_VCO_RX_ON_1|RW|0x000000|Defines the offset (from frame count equal zero), when the RX VCO powers up at the first time. The controller enables the receive VCO, when the frame count reaches this value. The VCO may have to be enabled before data can be received. The user needs to make sure, that the RF device is in a state, from where this operation is valid.|
+|__0x0021__|__0x0084__|__REG_TDD_VCO_RX_OFF_1__|||__TDD Control & Status__|
+||[23:0]|TDD_VCO_RX_OFF_1|RW|0x000000|Defines the offset (from frame count equal zero), when the RX VCO powers down at the first time. The controller disables the receive VCO, when the frame count reaches this value. The user needs to make sure, that the RF device is in a state, from where this operation is valid.|
+|__0x0022__|__0x0088__|__REG_TDD_VCO_TX_ON_1__|||__TDD Control & Status__|
+||[23:0]|TDD_VCO_TX_ON_1|RW|0x000000|Defines the offset (from frame count equal zero), when the TX VCO powers up at the first time. The controller enables the transmit VCO, when the frame count reaches this value. The user needs to make sure, that the RF device is in a state, from where this operation is valid.|
+|__0x0023__|__0x008c__|__REG_TDD_VCO_TX_OFF_1__|||__TDD Control & Status__|
+||[23:0]|TDD_VCO_TX_OFF_1|RW|0x000000|Defines the offset (from frame count equal zero), when the TX VCO powers down at the first time. The controller disables the transmit VCO when the frame count reaches this value. The user needs to make sure, that the RF device is in a state, from where this operation is valid.|
+|__0x0024__|__0x0090__|__REG_TDD_RX_ON_1__|||__TDD Control & Status__|
+||[23:0]|TDD_RX_ON_1|RW|0x000000|Defines the offset (from frame count equal zero), when the RX data path is activated at the first time. The controller enables the receive chain when the frame count reaches this value. The user needs to make sure, that the RF device is in a state, from where this operation is valid.|
+|__0x0025__|__0x0094__|__REG_TDD_RX_OFF_1__|||__TDD Control & Status__|
+||[23:0]|TDD_RX_OFF_1|RW|0x000000|Defines the offset (from frame count equal zero), when the RX data path is deactivated the first time. The controller disables the receive chain when the frame count reaches this value. The user needs to make sure, that the RF device is in a state, from where this operation is valid.|
+|__0x0026__|__0x0098__|__REG_TDD_TX_ON_1__|||__TDD Control & Status__|
+||[23:0]|TDD_TX_ON_1|RW|0x000000|Defines the offset (from frame count equal zero), when the TX data path is activated at the first time. The controller enables the transmit chain, when the frame count reaches this value. This register and the TX_DP_ON register controls the delay between the data path being activated and the time to actually push the transmit data through the transmit chain in the device.|
+|__0x0027__|__0x009c__|__REG_TDD_TX_OFF_1__|||__TDD Control & Status__|
+||[23:0]|TDD_TX_OFF_1|RW|0x000000|Defines the offset (from frame count equal zero), when the TX data path is deactivated at the first time. The controller disables the transmit chain, when the frame count reaches this value. This register and the TX_DP_OFF register controls the delay between the data path being deactivated and the time to actually stop transmitting data through the transmit chain in the device.|
+|__0x0028__|__0x00a0__|__REG_TDD_RX_DP_ON_1__|||__TDD Control & Status__|
+||[23:0]|TDD_RX_DP_ON_1|RW|0x000000|Defines the offset (from frame count equal zero), when the controller starts to accept data from the digital interface for receive.|
+|__0x0029__|__0x00a4__|__REG_TDD_RX_DP_OFF_1__|||__TDD Control & Status__|
+||[23:0]|TDD_RX_DP_OFF_1|RW|0x000000|Defines the offset (from frame count equal zero), when the controller stops to accept data from the digital interface for receive.|
+|__0x002A__|__0x00a8__|__REG_TDD_TX_DP_ON_1__|||__TDD Control & Status__|
+||[23:0]|TDD_TX_DP_ON_1|RW|0x000000|Defines the offset (from frame count equal zero), when the controller starts to request data from the system memory for transmit. The data rate is controlled by the TDD controller.|
+|__0x002B__|__0x00ac__|__REG_TDD_TX_DP_OFF_1__|||__TDD Control & Status__|
+||[23:0]|TDD_TX_DP_OFF_1|RW|0x000000|Defines the offset (from frame count equal zero), when the controller stop requesting data from the system memory for transmit.|
+|__0x0030__|__0x00c0__|__REG_TDD_VCO_RX_ON_2__|||__TDD Control & Status__|
+||[23:0]|TDD_VCO_RX_ON_2|RW|0x000000|The secondary pointer for VCO_RX_ON.|
+|__0x0031__|__0x00c4__|__REG_TDD_VCO_RX_OFF_2__|||__TDD Control & Status__|
+||[23:0]|TDD_VCO_RX_OFF_2|RW|0x000000|The secondary pointer for VCO_RX_OFF.|
+|__0x0032__|__0x00c8__|__REG_TDD_VCO_TX_ON_2__|||__TDD Control & Status__|
+||[23:0]|TDD_VCO_TX_ON_2|RW|0x000000|The secondary pointer for VCO_TX_ON.|
+|__0x0033__|__0x00cc__|__REG_TDD_VCO_TX_OFF_2__|||__TDD Control & Status__|
+||[23:0]|TDD_VCO_TX_OFF_2|RW|0x000000|The secondary pointer for VCO_TX_OFF.|
+|__0x0034__|__0x00d0__|__REG_TDD_RX_ON_2__|||__TDD Control & Status__|
+||[23:0]|TDD_RX_ON_2|RW|0x000000|The secondary pointer for RX_ON.|
+|__0x0035__|__0x00d4__|__REG_TDD_RX_OFF_2__|||__TDD Control & Status__|
+||[23:0]|TDD_RX_OFF_2|RW|0x000000|The secondary pointer for RX_OFF.|
+|__0x0036__|__0x00d8__|__REG_TDD_TX_ON_2__|||__TDD Control & Status__|
+||[23:0]|TDD_TX_ON_2|RW|0x000000|The secondary pointer for TX_ON.|
+|__0x0037__|__0x00dc__|__REG_TDD_TX_OFF_2__|||__TDD Control & Status__|
+||[23:0]|TDD_TX_OFF_2|RW|0x000000|The secondary pointer for TX_OFF.|
+|__0x0038__|__0x00e0__|__REG_TDD_RX_DP_ON_2__|||__TDD Control & Status__|
+||[23:0]|TDD_RX_DP_ON_2|RW|0x000000|The secondary pointer for RX_DP_ON.|
+|__0x0039__|__0x00e4__|__REG_TDD_RX_DP_OFF_2__|||__TDD Control & Status__|
+||[23:0]|TDD_RX_DP_OFF_2|RW|0x000000|The secondary pointer for RX_DP_OFF.|
+|__0x003A__|__0x00e8__|__REG_TDD_TX_DP_ON_2__|||__TDD Control & Status__|
+||[23:0]|TDD_TX_DP_ON_2|RW|0x000000|The secondary pointer for TX_DP_ON.|
+|__0x003B__|__0x00ec__|__REG_TDD_TX_DP_OFF_2__|||__TDD Control & Status__|
+||[23:0]|TDD_TX_DP_OFF_2|RW|0x000000|The secondary pointer for TX_DP_OFF.|
 
 
 ==== Physical Interface ====
