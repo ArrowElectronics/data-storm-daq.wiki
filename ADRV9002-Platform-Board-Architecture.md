@@ -4,7 +4,7 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_bd_n.png" width="831" hspace="40"/>
 
-The ADRV9002 Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-ADRV9002NP/W1/PCBZ (or EVAL-ADRV9002NP/W2/PCBZ) board connects via an FMC interface.
+The ADRV9002 Platform uses 2 boards. These are the Cyclone-V SoC Development Kit, and the EVAL-ADRV9002NP/W1/PCBZ (or EVAL-ADRV9002NP/W2/PCBZ) board which connect together via an FMC interface.
 
 
 <br><br>
@@ -117,10 +117,11 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 ## [Analog Devices ADRV9002 Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-adrv9002.html)
 
 The EVAL-ADRV9002 board comes in 2 flavors, one is Low Band (EVAL-ADRV9002NP/W1/PCBZ) which supports a RF frequency range of 30MHz to 3GHz, and one High Band (EVAL-ADRV9002NP/W2/PCBZ) which supports a RF frequency range of 3GHz to 6GHz.
-2 power rails enter the board from the FMC connector, 12VDC and AUX_3.3VDC. The [ADP5056] is used to generate 3 other rails; 1.8V, 1.3V, and 1.0V. Each of these rails has an analog and a digital version where each can have their voltages and current consumption monitored by an [ADM1293] via I2C bus.
+Two power rails enter the board from the FMC connector, 12VDC and 3.3_AUX. The [ADP5056] is used to generate 3 other rails; 1.8V, 1.3V, and 1.0V. Each of these rails has an analog and a digital version where each can have their voltages and current consumption monitored by an [ADM1293] via I2C bus.
 
-A reference clock can come from an on-board 38.4MHz TCXO, or via J501 SMA connector. These 2 clock sources go thought an RF switch ([HMC849A]). The switch select is controlled by a mechanical slide switch (S501). The selected clock is then distributed to the ADRV9002 and FPGA via the [ADCLK944].
-A MultiChip Synchronization (MCS) signal source can be brought in via SMA J502 and distributed by another ADCLK944.
+The reference clock can come from an on-board 38.4MHz TCXO, or via J501 SMA connector. These 2 clock sources go thought an RF switch ([HMC849A]). The switch select is controlled by a mechanical slide switch (S501). The selected clock is then distributed to the ADRV9002 and FPGA usingthe [ADCLK944] clock fanout buffer.
+
+A MultiChip Synchronization (MCS) signal source can be brought in via SMA J502 and distributed, by another ADCLK944, to the ADRV9002 and the FPGA..
 
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
@@ -174,14 +175,10 @@ Full descriptions of these products are available in their respective data sheet
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_23.png" valign="middle" />   SMA - Tx1 Output
 
 
-The develpment board comes with:
-* Two 8GB SD cards:
-    - One for Linux driver and IIO Scope (AD-FMC-SDCARD)
-    - One for Windows-based GUI (AD400x-SDCARD)
 
 ### Analog Devices ADRV9002 Block Diagram
 
-The block diagram of the EVAL-ADRV9002NP/W1/PCBZ&reg; Eval board (below) shows the major components.  
+The block diagram of the EVAL-ADRV9002NP/Wx/PCBZ board (below) shows the major components.  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_bd.png" width="500" hspace="40"/>
 
 
