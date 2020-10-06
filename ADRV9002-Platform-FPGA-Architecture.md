@@ -368,12 +368,14 @@ The register map of the core contains instances of several generic register maps
 ||[23:0]|TDD_TX_DP_OFF_2|RW|0x000000|The secondary pointer for TX_DP_OFF.|
 
 
-==== Physical Interface ====
+### Physical Interface
 
-The following operation modes are supported by the physical layer.  CMOS (CSSI)  and LVDS (LSSI) selection is done through synthes parameter. Other parameter (column B, G, H) can be run time modified preferably while the core is in reset. 
+The following operation modes are supported by the physical layer.  CMOS (CSSI)  and LVDS (LSSI) selection is done through a synthesis parameter. Other parameter (column B, G, H) can be run time modified preferably while the core is in reset. 
 
 
-^ A             ^ B  ^ C       ^ D       ^ E       ^ F      ^ G        ^ H ^
+| A | B | C | D | E | F | G | H |
+|---|---|---|---|---|---|---|---|
+|SSI Mode|Lanes/Channel|Seriaization factor/Lane|Max data lane (MHz)|Max Clock (MHz)|Max sample rate for I/Q (MHz)|Data Type| DDS Rate|
 | CSSI 1-lane   | 1  | 32      | 80      | 80      | 2.5    | SDR      | 8 |
 | CSSI 1-lane   | 1  | 32      | 160     | 80      | 5      | DDR      | 4 |
 | CSSI 4-lane   | 4  | 8       | 80      | 80      | 10     | SDR      | 2 |
@@ -381,49 +383,33 @@ The following operation modes are supported by the physical layer.  CMOS (CSSI) 
 | LSSI 1-lane   | 1  | 32      | 983.04  | 491.52  | 30.72  | DDR      | 4 |
 | LSSI 2-lane   | 2  | 16      | 983.04  | 491.52  | 61.44  | DDR      | 2 |
 
-Columns description:
-  * A - SSI Modes
-  * B - Data Lanes Per Channel
-  * C - Serialization factor Per data lane
-  * D - Max data lane rate(MHz)
-  * E - Max Clock rate (MHz)
-  * F - Max Sample Rate for I/Q (MHz)
-  * G - Data Type
-  * H - DDS Rate
+
+### Configure DAC common interface 
 
 
-=== Configure DAC common interface ===
+Register  **0x0048	REG_CNTRL_2** 
+   - [12:8] - NUM_LANES (**new**) -  number of active lanes (1 : CSSI 1-lane, LSSI 1-lane, 2 : LSSI 2-lane, 4 : CSSI 4-lane) 
+   - [16] - SDR_DDR_N  (**new**) - interface type (1 represents SDR, 0 represents DDR)
 
 
-Register  **0x0048	REG_CNTRL_2**  \\
+Register  **0x04c REG_RATECNTRL**  
+   - [7:0] RATE - must be set according to column H of the table
 
-  * [12:8] - NUM_LANES (**new**) -  number of active lanes (1 : CSSI 1-lane, LSSI 1-lane, 2 : LSSI 2-lane, 4 : CSSI 4-lane) 
-  * [16] - SDR_DDR_N  (**new**) - interface type (1 represents SDR, 0 represents DDR)
+### Configure ADC common interface
 
+Register  **0x0044 REG_CNTRL** 
+   - [12:8] - NUM_LANES (**new**) -  number of active lanes (1 : CSSI 1-lane, LSSI 1-lane, 2 : LSSI 2-lane, 4 : CSSI 4-lane) 
+   - [16] - SDR_DDR_N (**new**) - interface type ( 1 represents SDR, 0 represents DDR)
 
-Register  **0x04c  REG_RATECNTRL **  \\
+#### Requirements
 
-  * [7:0] RATE - must be set according to column H of the table
+   - Rx1 clock and Rx2 clock should be length matched
+   - Clock and data in SSI interface must be length matched
 
-
-
-=== Configure ADC common interface ===
-
-
-
-Register  **0x0044	REG_CNTRL** \\
-
-  * [12:8] - NUM_LANES (**new**) -  number of active lanes (1 : CSSI 1-lane, LSSI 1-lane, 2 : LSSI 2-lane, 4 : CSSI 4-lane) 
-  * [16] - SDR_DDR_N (**new**) - interface type ( 1 represents SDR, 0 represents DDR)
-
-==== Requirements ====
-
-  * Rx1 clock and Rx2 clock should be length matched
-  * Clock and data in SSI interface must be length matched
-==== Physical interface ====
+### Physical interface
 
 
-=== RX Component mode === 
+#### RX Component mode
 
 For Rx interfaces the source synchronous associated clock is used to sample the input data. Software configuration is required described in [[resources:eval:user-guides:adrv9002:axi_adrv9002#configure_adc_common_interface|Configure ADC common interface]] section. 
 Input delays of the FPGA or output delays of the ADRV9001 can be tuned by software for optimize sampling.
