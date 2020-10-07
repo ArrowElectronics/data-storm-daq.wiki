@@ -3,7 +3,7 @@
 The kit is configured to allow the user to receive data in the Cyclone&reg; V SoC from the AD40xx's ADC using a serial SPI interface over the FMC LPC connector.
  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_fpga_bd.png" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_fpga_bd.png" width="900" hspace="40"/>
 
 ## ADRV9001/ADRV9002 HDL Reference Design
 
@@ -411,12 +411,15 @@ Register  **0x0044 REG_CNTRL**
 
 #### RX Component mode
 
-For Rx interfaces the source synchronous associated clock is used to sample the input data. Software configuration is required described in [[resources:eval:user-guides:adrv9002:axi_adrv9002#configure_adc_common_interface|Configure ADC common interface]] section. 
+For Rx interfaces the source synchronous associated clock is used to sample the input data. Software configuration is required described in [Configure ADC common interface](#configure-adc-common-interface) section. 
 Input delays of the FPGA or output delays of the ADRV9001 can be tuned by software for optimize sampling.
 
-{{ :resources:eval:user-guides:adrv9002:rxcomponentmodephy.png?nolink |}}
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/rx_path_bd.png" width="500" hspace="40"/>
 
-=== TX Using dedicated clock === 
+#### TX Using dedicated clock
 
-For Tx interfaces the clock received from the transceiver is used to drive the output data. Software configuration is required for clock rate selection described in [[resources:eval:user-guides:adrv9002:axi_adrv9002#configure_dac_common_interface|Configure DAC common interface]] section. 
+For Tx interfaces the clock received from the transceiver is used to drive the output data. Software configuration is required for clock rate selection described in [Configure DAC common interface](#configure-dac-common-interface) section. 
 Input delays of the ADRV9001 can be tuned by software for optimize sampling.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/tx_path_bd.png" width="500" hspace="40"/>
+
