@@ -3,7 +3,7 @@
 The kit is configured to allow the user to receive data in the Cyclone&reg; V SoC from the AD40xx's ADC using a serial SPI interface over the FMC LPC connector.
  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_fpga_bd.png" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_fpga_bd.png" width="800" hspace="20"/>
 
 ## ADRV9001/ADRV9002 HDL Reference Design
 
