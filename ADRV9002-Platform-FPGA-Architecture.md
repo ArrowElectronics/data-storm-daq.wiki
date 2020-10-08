@@ -423,7 +423,7 @@ Input delays of the ADRV9001 can be tuned by software for optimize sampling.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/tx_path_bd.png" width="500" hspace="40"/>
 
-<br>
+<br><br>
 
 ***
 
