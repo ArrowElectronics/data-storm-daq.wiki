@@ -92,7 +92,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
   
 <br><br>
 
-**[Next - Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/ARV9002 -Platform-Build-Update-the-SD-Card)**
+**[Next - Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/ARV9002-Platform-Build-Update-the-SD-Card)**
 
-**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/ARV9002 -Platform-Build-the-Example-Design)**  
-**[Return to ARV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ARV9002 -Platform-User-Guide)**  
+**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-the-Example-Design)**  
+**[Return to ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide)**  
