@@ -1,5 +1,15 @@
 ## Install Required Hardware (ADRV9002)
 
+# Table of Contents
+
+1. [Configuration for local IIO Oscilloscope access](#configuration-for-local-iio-oscilloscope-access)
+2. [Configuration for remote IIO Oscilloscope access via ethernet](#configuration-for-remote-iio-oscilloscope-access-via-ethernet)
+
+
+
+## Configuration for local IIO Oscilloscope access
+<br><br>
+
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 <br>
 
@@ -9,7 +19,7 @@ The ADRV9002 Evaluation Platform in this configuration is comprised of the follo
 * Analog Devices [EVAL-ADRV9002NP/W1/PCBZ] data converter board
 * Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
 * Signal Generator for input signal
-* Optional Signal Generator for Reference CLock
+* Optional Signal Generator for Reference Clock
 * Signal Analyzer
 * Two (2) [BNC to SMA] Cables
 * Monitor with HDMI input
@@ -27,6 +37,23 @@ Follow the steps in the order shown below.
 3. Connect the Signal Generator to the EVAL-ADRV9002NP/W1/PCBZ SMA connectors
 4. Connect the power supply to the TEI0022
 5. Plug the AC-DC adapter into an AC outlet
+
+
+
+## Configuration for remote IIO Oscilloscope access via ethernet
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_ext.png" width="1000" hspace="40"/>
+
+The ADRV9002 Evaluation Platform in this configuration is comprised of the following components:
+* Analog Devices [EVAL-ADRV9002NP/W1/PCBZ] data converter board
+* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
+* Signal Generator for input signal
+* Optional Signal Generator for Reference Clock
+* Signal Analyzer
+* Two (2) [BNC to SMA] Cables
+* Computer with IIO Oscilloscope installed
+* Ethernet Cable
+* Micro USB cable
 
 <br>
  
