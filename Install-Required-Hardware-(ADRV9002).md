@@ -55,6 +55,17 @@ The ADRV9002 Evaluation Platform in this configuration is comprised of the follo
 * Ethernet Cable
 * Micro USB cable
 
+### Assemble the Hardware
+
+Follow the steps in the order shown below.
+
+1. Insert the EVAL-ADRV9002NP/W1/PCBZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
+2. Attach PC via ethernet cable
+3. Attach the Micro USB cable
+3. Connect the Signal Generator to the EVAL-ADRV9002NP/W1/PCBZ SMA connectors
+4. Connect the power supply to the TEI0022
+5. Plug the AC-DC adapter into an AC outlet
+
 <br>
  
 __[Next- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(ADRV9002))__
