@@ -17,7 +17,7 @@
 ***
 <br>  
 
-**[Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-Build-Linux-&-the-Devicetree)**   
+**[Next - Build the Bootloader](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**   
 **[Back to Making Connections in Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)**  
 **[Back to Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**
 
