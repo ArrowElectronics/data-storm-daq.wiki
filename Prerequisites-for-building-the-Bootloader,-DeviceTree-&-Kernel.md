@@ -1,3 +1,7 @@
+A Linux host is required to build the Bootloader, Linux Kernel & Linux Device Tree.
+
+A dedicated Linux host running Ubuntu 16.04 LTS is necessary for this purpose. The reader can also make use of an available Ubuntu 16.04 LTS Virtual Machine. See below for details.
+
 ### Install the VM and software  
 
 ## Virtual Machine
