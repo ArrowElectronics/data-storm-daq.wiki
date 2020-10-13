@@ -22,7 +22,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 4. Reference the Preloader settings directory  
 
-        If compiling the HDL on Windows, copy <install path>/hdl/projects/arrow_ghrd/tei0022/partial_source/hps_isw_handoff 
+        If the HDL was compiled on Windows, copy <install path>/hdl/projects/arrow_ghrd/tei0022/partial_source/hps_isw_handoff 
         folder to the VM at /home/soceds/projects/arrow_ghrd.
         Navigate to the hdl project hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
         Caution : Do not link from the VM to the Windows file system.
