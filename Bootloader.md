@@ -10,6 +10,21 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 ## Copy the handoff folder to the Virtual Machine or Linux Host
 
+The [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design) prior to building the Bootloader and the handoff folder must be copied from the Windows machine to either the Linux Virtual Machine or Linux host.
+
+### Copy to the Virtual Machine
+
+1. Copy the handoff folder. 
+
+Open Windows Explorer and navigate to the C:/Projects/hdl/projects/arrow_ghrd/tei0022/ghrd folder
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hps_isw_handoff_copy.png" width="400" hspace="50" />
+
+Select the hps_isw_handoff folder. Press the copy option.
+
+2. Paste the handoff folder
+
+
 ## Build with provided Virtual Machine  
 1. Open an embedded command shell   
 
