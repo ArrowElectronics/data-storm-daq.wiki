@@ -24,11 +24,11 @@ Select the hps_isw_handoff folder. Press the copy option.
 
 1. Open a terminal
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/terminal.png" width="400" hspace="50" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/terminal.png" width="200" hspace="50" />
 
 2. Use the terminal to create the projects/arrow_ghrd folder        
 
-$ mkdir projects && cd projects && mkdir arrow_ghrd
+        $ mkdir projects && cd projects && mkdir arrow_ghrd
 
 3. Open a file viewer and navigate to the projects/arrow_ghrd folder. Right mouse click in the file viewer and select Paste.
 
