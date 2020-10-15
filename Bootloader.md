@@ -102,7 +102,7 @@ Select the hps_isw_handoff folder. Press the copy option.
 ### b - Building uboot  
   
 
-1. Open an embedded command shell   
+1. Setup up the environment for the Bootloader build. Type at the terminal prompt.  
 
         $ ./intelFPGA/18.0/embedded/embedded_command_shell.sh  
   
