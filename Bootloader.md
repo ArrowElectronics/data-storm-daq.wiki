@@ -12,7 +12,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 The [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design) prior to building the Bootloader and the handoff folder must be copied from the Windows machine to either the Linux Virtual Machine or Linux host.
 
-### Copy to the Virtual Machine
+### Copy the handoff folder
 
 1. Copy the handoff folder. 
 
@@ -22,7 +22,9 @@ Open Windows Explorer and navigate to the C:/Projects/hdl/projects/arrow_ghrd/te
 
 Select the hps_isw_handoff folder. Press the copy option.
 
-2. Paste the handoff folder
+2. Paste the handoff folder to the Virtual Machine
+
+
 
 
 ## Build with provided Virtual Machine  
@@ -40,10 +42,7 @@ Select the hps_isw_handoff folder. Press the copy option.
 
 4. Reference the Preloader settings directory  
 
-        If the HDL was compiled on Windows, copy <install path>/hdl/projects/arrow_ghrd/tei0022/partial_source/hps_isw_handoff 
-        folder to the VM at /home/soceds/projects/arrow_ghrd.
-        Navigate to the hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
-        Caution : Do not link from the VM to the Windows file system.
+        Navigate to the /home/soceds/projects/arrow_ghrd/hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hps_isw_handoff_ghrd1.png" width="400" hspace="50" /> 
 
@@ -91,9 +90,7 @@ Select the hps_isw_handoff folder. Press the copy option.
 
 4. Reference the Preloader settings directory  
 
-        If the HDL was compiled on Windows, copy <install path>/hdl/projects/arrow_ghrd/tei0022/partial_source/hps_isw_handoff 
-        folder to the VM at /home/soceds/projects/arrow_ghrd.
-        Navigate to the hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
+        Navigate to the /home/soceds/projects/arrow_ghrd/hps_isw_handoff/system_bd_sys_hps sub directory. Select "Open", then select "OK".
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hps_isw_handoff_ghrd1.png" width="400" hspace="50" /> 
 
