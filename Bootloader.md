@@ -14,21 +14,28 @@ The [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/
 
 ### Copy the handoff folder
 
-1. Copy the handoff folder. 
-
 Open Windows Explorer and navigate to the C:/Projects/hdl/projects/arrow_ghrd/tei0022/ghrd folder
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hps_isw_handoff_copy.png" width="400" hspace="50" />
 
 Select the hps_isw_handoff folder. Press the copy option.
 
-2. Paste the handoff folder to the Virtual Machine
+### Paste the handoff folder to the Virtual Machine
 
+1. Open a terminal
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/terminal.png" width="400" hspace="50" />
 
+2. Use the terminal to create the projects/arrow_ghrd folder        
+
+$ mkdir projects && cd projects && mkdir arrow_ghrd
+
+3. Open a file viewer and navigate to the projects/arrow_ghrd folder. Right mouse click in the file viewer and select Paste.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/paste_hps_handoff.png" width="400" hspace="50" />
 
 ## Build with provided Virtual Machine  
-1. Open an embedded command shell   
+1. Setup up the environment for the Bootloader build. Type at the terminal prompt. 
 
         $ ./intelFPGA/18.0/embedded/embedded_command_shell.sh  
   
