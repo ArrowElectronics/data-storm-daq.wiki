@@ -1,11 +1,14 @@
 Complex application class processors, such as the Cortex-A9 found in the Cyclone V SoC FPGA, require a [bootloader](https://en.wikipedia.org/wiki/Das_U-Boot) to boot from reset. The Hard Processor System (HPS) boot flow is described [here](https://rocketboards.org/foswiki/Documentation/GSRDBootFlow). Instructions are provided below for creating a custom Preloader or Secondary Program Loader (SPL) and [U-Boot](https://www.denx.de/wiki/U-Boot) bootloader.
 
-As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-HDL) and referenced when creating a custom version of U-Boot.
+As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-HDL) and referenced when creating a custom version of U-Boot. A hardware to software handoff folder is created during the hdl build process. This folder is referenced during the bootloader build process and is used to convey specific HPS selections made in Platform Designer during the Bootloader build process. An example of this would be to indicate which peripherals (UART, USB, Ethernet etc) were enabled or how the HPS PLLs should be configured (based on the selected clock values).
 
 # Table of Contents
 
-1. [Build with provided Virtual Machine](#build-with-provided-virtual-machine)
-2. [Build with user Linux Host](#build-with-user-linux-host) 
+1. [Copy the handoff folder to the Virtual Machine or Linux Host](#copy-the-handoff-folder-to-the-virtual-machine-or-linux-host)
+2. [Build with provided Virtual Machine](#build-with-provided-virtual-machine)
+3. [Build with user Linux Host](#build-with-user-linux-host) 
+
+## Copy the handoff folder to the Virtual Machine or Linux Host
 
 ## Build with provided Virtual Machine  
 1. Open an embedded command shell   
