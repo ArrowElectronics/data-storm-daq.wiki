@@ -34,6 +34,25 @@ Select the hps_isw_handoff folder. Press the copy option.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/paste_hps_handoff.png" width="400" hspace="50" />
 
+### Paste the handoff folder to a Linux host
+
+1. Paste the handoff folder onto a USB drive.
+
+2. Plug the USB drive into the Linux host. Copy the handoff folder on the USB drive.
+
+3. Open a terminal
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/terminal.png" width="200" hspace="50" />
+
+4. Use the terminal to create the projects/arrow_ghrd folder        
+
+        $ mkdir projects && cd projects && mkdir arrow_ghrd
+
+5. Open a file viewer and navigate to the projects/arrow_ghrd folder. Right mouse click in the file viewer and select Paste.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/paste_hps_handoff.png" width="400" hspace="50" />
+
+
 ## Build with provided Virtual Machine  
 1. Setup up the environment for the Bootloader build. Type at the terminal prompt. 
 
