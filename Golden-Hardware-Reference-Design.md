@@ -74,6 +74,9 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 ## Table of Contents
 
 Follow these steps to create and build the GHRD
+
+___Note:___ The user can skip steps 1-6 and load a completed design located in the repository at `C:\Projects\hdl\projects\arrow_ghrd\tei0022\complete_source\ghrd`. However, a __Generate HDL__ in the __Platform Designer__ has to be executed and the top-level design compiled.
+
 1. [Acquiring top-level files](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-top-level-files)  
 2. [Creating project framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)
 3. [Creating Processor System](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)
