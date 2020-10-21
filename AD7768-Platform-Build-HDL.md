@@ -29,9 +29,9 @@ The shell will look something like this:
 ### 2 - Clone the HDL repository  
 - create and navigate to a selected directory where the project will be stored  
   
-        $ cd <path to ad40xx_fmc project location on your machine>
-        $ mkdir <ad40xx_fmc projectname>
-        $ cd <ad40xx_fmc projectname>  
+        $ cd <path to ad7768evb project location on your machine>
+        $ mkdir <ad7768evb projectname>
+        $ cd <ad7768evb projectname>  
  
   
 - exec the clone command  
