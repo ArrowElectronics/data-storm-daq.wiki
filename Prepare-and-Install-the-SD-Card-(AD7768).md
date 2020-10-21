@@ -53,7 +53,7 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 <br><br>
 
-__[Return to AD7768Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)__
+__[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)__
 <br>
 __[Next- Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD7768))__  
 
