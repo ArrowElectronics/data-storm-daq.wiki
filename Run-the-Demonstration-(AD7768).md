@@ -127,9 +127,9 @@ Note the information in the Marker window.
 * Close out IIO Oscilloscope and all associated windows  
 
 
-__[Prev- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(A7768))__
+__[Prev- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD7768))__
 
-__[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/A7768-Platform-Quick-Start-Guide)__
+__[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)__
 
 
 <br><br>
