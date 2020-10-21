@@ -13,7 +13,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="1000" hspace="40"/>
 
-The AD77 68Evaluation Platform in this configuration is comprised of the following components:
+The AD7768 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768FMCZ] data converter board
 * Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
 * Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
