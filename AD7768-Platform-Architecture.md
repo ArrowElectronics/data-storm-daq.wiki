@@ -1,0 +1,16 @@
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="900" />
+
+# Table of Contents
+1. [Board architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Board-Architecture)
+2. [FPGA architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture)
+3. [Software architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Software-Architecture)
+
+  
+  
+<br>  
+  
+__[Return to AD7768 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)__
+
+__[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
+
+
