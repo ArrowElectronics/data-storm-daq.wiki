@@ -1,14 +1,14 @@
 ## Introduction
 
-The AD7768 Platform is a complete development platform for applications that require up to 8 channel, 24-bit, simultaneous sampling ADC with sampling rates of up to 256 kSPS using either a serial SPI or parallel interface connected to an FPGA.
+The AD7768 Platform is a complete development platform for applications that require up to 8 channel, 24-bit, simultaneous sampling ADC with sampling rates of up to 256 KSPS using either a serial SPI or parallel interface connected to an FPGA.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_dk.png" width="900" />
 
 
 ## Table of Contents
-1. [Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)
-2. [Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
-3. [Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)
+1. [Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)
+2. [Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Architecture)
+3. [Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-the-Example-Design)
 
 
 
