@@ -16,14 +16,14 @@ This board has a single LPC FMC Connector.
 | C5 | | GND | | D5 | | GBTCLK0_M2C_N |
 | C6 | | DP0_M2C_P | | D6 | | GND |
 | C7 | | DP0_M2C_N | | D7 | | GND |
-| C8 | | GND | | D8 | AE23 | LA01_P_CC |
+| C8 | | GND | | D8 | F15 | LA01_P_CC |
 | C9 | | GND | | D9 | AF23 | LA01_N_CC |
 | C10 | C12 | LA06_P | | D10 | | GND |
-| C11 | B11 | LA06_N | | D11 | AG22 | LA05_P |
+| C11 | B11 | LA06_N | | H13 | AG22 | LA05_P |
 | C12 | | GND | | D12 | AH22 | LA05_N |
 | C13 | | GND | | D13 | | GND |
-| C14 | E8 | LA10_P | | D14 | AK23 | LA09_P |
-| C15 | D7 | LA10_N | | D15 | AK24 | LA09_N |
+| C14 | E8 | LA10_P | | D14 | E9 | LA09_P |
+| C15 | D7 | LA10_N | | D15 | D9 | LA09_N |
 | C16 | | GND | | D16 | | GND |
 | C17 | | GND | | D17 | AB24 | LA13_P |
 | C18 | AD21 | LA14_P | | D18 | AC25 | LA13_N |
@@ -58,15 +58,15 @@ This board has a single LPC FMC Connector.
 | G3 | | CLK1_M2C_N | | H3 | | GND |
 | G4 | | GND | | H4 | K14 | CLK0_M2C_P |
 | G5 | | GND | | H5 | J14 | CLK0_M2C_N |
-| G6 | AD2 | LA00_CC_P | | H6 | | GND |
-| G7 | AE24 | LA00_CC_N | | H7 | AF20 | LA02_P |
-| G8 | | GND | | H8 | AF21 | LA02_N |
-| G9 | AG20 | LA03_P | | H9 | | GND |
-| G10 | AH20 | LA03_N | | H10 | AH21 | LA04_P |
-| G11 | | GND | | H11 | AJ21 | LA04_N |
+| G6 | C13 | LA00_CC_P | | H6 | | GND |
+| G7 | B12 | LA00_CC_N | | H7 | A11 | LA02_P |
+| G8 | | GND | | H8 | A10 | LA02_N |
+| G9 | K12 | LA03_P | | H9 | | GND |
+| G10 | J12 | LA03_N | | H10 | AH21 | LA04_P |
+| G11 | | GND | | H11 | A13 | LA04_N |
 | G12 | C10 | LA08_P | | H12 | | GND |
-| G13 | C9 | LA08_N | | H13 | AG25 | LA07_P |
-| G14 | | GND | | H14 | AH25 | LA07_N |
+| G13 | C9 | LA08_N | | H13 | F11 | LA07_P |
+| G14 | | GND | | H14 | E11 | LA07_N |
 | G15 | AA20 | LA12_P | | H15 | | GND |
 | G16 | AB20 | LA12_N | | H16 | F9 | LA11_P |
 | G17 | | GND | | H17 | F8 | LA11_N |
