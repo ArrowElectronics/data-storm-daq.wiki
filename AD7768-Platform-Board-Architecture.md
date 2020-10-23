@@ -128,8 +128,27 @@ Full descriptions of these products are available in their respective data sheet
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD7768]&reg; - Precision simultaneous 8-ch 24-bit ADC
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />   Power Supply circuits
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [ADA4896-2] - Low Power Rail-to-Rail Output Amplifier for A7 input
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" />  [ADA4896-2] - Low Power Rail-to-Rail Output Amplifier for A6 input
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" />  [ADA4896-2] - Low Power Rail-to-Rail Output Amplifier for A5 input
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" />  [ADA4896-2] - Low Power Rail-to-Rail Output Amplifier for A4 input
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" />  [ADA4896-2] - Low Power Rail-to-Rail Output Amplifier for A0 input
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" />  [ADA4896-2] - Low Power Rail-to-Rail Output Amplifier for A1 input
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" />  [ADA4896-2] - Low Power Rail-to-Rail Output Amplifier for A2 input
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" />  [ADA4896-2] - Low Power Rail-to-Rail Output Amplifier for A3 input
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_10.png" valign="middle" />  Power Supply Circuit
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_11.png" valign="middle" />  Precision Voltage Reference Circuit
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_12.png" valign="middle" />  EEPROM
 
 ### Analog Devices AD7768 Block Diagram
 
@@ -150,5 +169,5 @@ The block diagram of the EVAL-AD7768FMCZ&reg; Eval board (below) shows the major
 __[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
 
 [AD7768]: <https://www.analog.com/en/products/ad7768.html>
-
+[ADA4896-2]: <https://www.analog.com/en/products/ada4896-2.html#>
 
