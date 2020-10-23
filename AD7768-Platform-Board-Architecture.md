@@ -124,7 +124,7 @@ Full specifications on the AD7768 are available in the product data sheet, which
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_n.png" width="1100" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/eval-ad7768fmcz_n.png" width="1100" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD7768]&reg; - Precision simultaneous 8-ch 24-bit ADC
 
@@ -137,7 +137,7 @@ The block diagram of the EVAL-AD7768FMCZ&reg; Eval board (below) shows the major
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_bd.png" hspace="40" width="500" />
 
-The [EVAL-AD7768FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad400x-fmcz.html) is a family of boards.
+The [EVAL-AD7768FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad6678fmcz.html) is a family of boards.
 
 
 <br><br>  
