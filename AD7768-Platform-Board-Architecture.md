@@ -1,6 +1,6 @@
 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_dk_n.png" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_n.png" width="900" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data-storm-daq-dk-bd_n.png" width="800"/>
 
