@@ -2,9 +2,9 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_n.png" width="900" hspace="40"/>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data-storm-daq-dk-bd_n.png" width="800"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_bd_n.png" width="800"/>
 
-The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD7768FMCZ board connects via an FMC interface.
+The AD7768 Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD7768FMCZ board connects via an FMC interface.
 
 
 <br><br>
@@ -14,8 +14,8 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-vs-development-kit)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD7768FMCZ  Development Board](#analog-devices-ad400x-fmcz-development-board)  
-  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD7768FMCZ  Development Board](#analog-devices-ad7768-development-board)  
+ 
 
 
 <br><br>
@@ -135,9 +135,9 @@ Full descriptions of these products are available in their respective data sheet
 
 The block diagram of the EVAL-AD7768FMCZ&reg; Eval board (below) shows the major components.  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_bd.png" hspace="40" width="500" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/eval-ad7768_bd.png" hspace="40" width="500" />
 
-The [EVAL-AD7768FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad6678fmcz.html) is a family of boards.
+
 
 
 <br><br>  
