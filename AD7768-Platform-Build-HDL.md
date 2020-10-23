@@ -45,7 +45,7 @@ The shell will look something like this:
 - then do the following to update the files in the working tree...  
 
         $ cd hdl  
-        $ git checkout R18.1_TE_DSD_1.2
+        $ git checkout R18.1_TE_DSD_1.3
 
 
 
@@ -53,7 +53,7 @@ The shell will look something like this:
 
         $ make ad7768evb.tei0022  
   
-The build can take a significant period of time to complete. Open and regularly refresh the ad40xx_fmc_tei0022_quartus.txt file in a text editor to monitor progress. This is located in the hdl/projects/ad7768evb/tei0022 subdirectory.
+The build can take a significant period of time to complete. Open and regularly refresh the ad7768evb_tei0022_quartus.log file in a text editor to monitor progress. This is located in the hdl/projects/ad7768evb/tei0022 subdirectory.
 
   
 <br>  
