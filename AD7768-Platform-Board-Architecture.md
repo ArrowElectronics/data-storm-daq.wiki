@@ -152,7 +152,7 @@ Full descriptions of these products are available in their respective data sheet
 
 ### Analog Devices AD7768 Block Diagram
 
-The block diagram of the EVAL-AD7768FMCZ&reg; Eval board (below) shows the major components.  
+The block diagram of the EVAL-AD7768FMCZ&reg; Eval board (below) shows the major components.  Each input has the option of using the ADA4896-2 amplifies with a gain of 1 or bypassing it using jumpers. Data from the AD7768 is communicated to the FPGA via the FMC-LPC connector in the form of either an SPI or an 8-bit source synchronous interface.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/eval-ad7768_bd.png" hspace="40" width="500" />
 
