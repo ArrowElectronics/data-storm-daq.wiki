@@ -126,7 +126,7 @@ Full descriptions of these products are available in their respective data sheet
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/eval-ad7768fmcz_n.png" width="1100" hspace="40"/>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD7768]&reg; - Precision simultaneous 8-ch 24-bit ADC
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD7768]&reg; - Precision simultaneous 8-ch 24-bit Sigma-Delta ADC
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [ADA4896-2] - Low Power Rail-to-Rail Output Amplifier for A7 input
 
@@ -152,7 +152,7 @@ Full descriptions of these products are available in their respective data sheet
 
 ### Analog Devices AD7768 Block Diagram
 
-The block diagram of the EVAL-AD7768FMCZ&reg; Eval board (below) shows the major components.  Each input has the option of using the ADA4896-2 amplifies with a gain of 1 or bypassing it using jumpers. Data from the AD7768 is communicated to the FPGA via the FMC-LPC connector in the form of either an SPI or an 8-bit source synchronous interface.
+The block diagram of the EVAL-AD7768FMCZ&reg; Eval board (below) shows the major components.  Each analog input has the option of using the ADA4896-2 amplifier with a gain of 1 or bypassing it using jumpers. conversion results from the AD7768 are communicated to the FPGA via the FMC-LPC connector using 8 source synchronous serial streams. There is also an SPI interface for Control functions.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/eval-ad7768_bd.png" hspace="40" width="500" />
 
