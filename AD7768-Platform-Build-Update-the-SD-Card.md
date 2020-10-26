@@ -93,7 +93,7 @@ Note: This must be done on a Linux host.
 
 3. Open a second File browser. Navigate to the devicetree image folder located at &lt;linux-repo-directory&gt;/linux/arch/arm/boot/dts
 
-4. Rename the file **socfpga_cyclone5_tei0022_03_ad7768.dtb** to **soc_system.dtb**
+4. Rename the file **socfpga_cyclone5_tei0022_02_axi_hdmi_ad7768.dtb** to **soc_system.dtb**
 
 4. Drop and drag the soc_system.dtb file to the FAT partition of the SD card.
 
