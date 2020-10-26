@@ -8,7 +8,7 @@
 
 ## Signal Source
 
-A signal generator with 2 outputs is used to generate the differential signals driving the AD40xx inputs.
+A signal generator with 2 outputs is used to generate the differential signals driving the AD7768 inputs.
 
 * Set up the first channel to generate the desired signal
 * Set up the second channel for tracking the first channel
