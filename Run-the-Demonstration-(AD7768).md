@@ -22,7 +22,7 @@ _IIO Oscilloscope_ will be automatically launched on the system desktop. No conf
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default_ad7768.png" width="700" hspace="40"/><br>
 
-### Enable voltage0 ADC channel
+### Enable voltage4 ADC channel
 
 Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0
 
@@ -88,7 +88,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows_ad7768.png" width="1200" hspace="40"/><br>
 
-### Enable voltage0 ADC channel
+### Enable voltage4 ADC channel
 
 Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0
 
