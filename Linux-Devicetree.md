@@ -3,13 +3,13 @@ In computing, a [Device Tree](https://en.wikipedia.org/wiki/Device_tree) is a da
 Useful reference material for Device Tree implementation can be found here
 * [Device Tree specification](https://github.com/devicetree-org/devicetree-specification/releases/tag/v0.3)
 * [Device Tree usage](https://elinux.org/Device_Tree_Usage)
-* [Kernel Device Tree Documentation](https://github.com/ArrowElectronics/linux/tree/altera_4.14/Documentation/devicetree)
+* [Kernel Device Tree Documentation](https://github.com/ArrowElectronics/linux/tree/altera_4.19/Documentation/devicetree)
 
 This is not intended to be a guide to understanding the complexities of Device Tree usage. Please consult the references provided in this text to gain familiarity with this subject.
 
-Specific Linux Device Trees are published by board providers and can be found in the [linux/arch/arm/boot/dts](https://github.com/ArrowElectronics/linux/tree/altera_4.14/arch/arm/boot/dts) directory.
+Specific Linux Device Trees are published by board providers and can be found in the [linux/arch/arm/boot/dts](https://github.com/ArrowElectronics/linux/tree/altera_4.19/arch/arm/boot/dts) directory.
 
-The following steps assume the user has cloned the linux repository, extracted the altera_4.14 branch and setup the environment as described in the section on [building the Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Kernel).
+The following steps assume the user has cloned the linux repository, extracted the altera_4.19 branch and setup the environment as described in the section on [building the Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Kernel).
 
 # View and build the Device Tree 
 
