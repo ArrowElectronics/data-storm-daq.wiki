@@ -115,7 +115,7 @@ This can be done with a Linux or Windows host.
 
 1. Insert the SD card into the host computer
 
-2. Open a File browser such as 'Files' in Ubuntu or 'Windows Explorer' in Windows. Navigate to the output_files folder in the SD card FAT partition in the browser.
+2. Open a File browser such as 'Files' in Ubuntu or 'Windows Explorer' in Windows. Create an output_files folder in the SD card FAT partition in the browser and then navigate to it.
 
 3. Open a second File browser. Navigate to the FPGA image folder
 
@@ -127,11 +127,11 @@ This can be done with a Linux or Windows host.
 
 ## Copy the Linux kernel image to the SD card
 
-Note: This must be done on a Linux host.
+Note: This can be done on a Linux or Windows host
 
 1. Insert the SD card into the host computer
 
-2. Open a File browser such as 'Files' in Ubuntu. Navigate to the SD card FAT partition in the browser.
+2. Open a File browser such as 'Files' in Ubuntu or 'Windows Explorer' in Windows. Navigate to the SD card FAT partition in the browser.
 
 3. Open a second File browser. Navigate to the kernel image folder located at &lt;linux-repo-directory&gt;/linux/arch/arm/boot
 
@@ -141,11 +141,11 @@ Note: This must be done on a Linux host.
 
 ## Copy the devicetree file to the SD card
 
-Note: This must be done on a Linux host.
+Note: This can be done on a Linux or Windows host
 
 1. Insert the SD card into the host computer
 
-2. Open a File browser such as 'Files' in Ubuntu. Navigate to the SD card FAT partition in the browser.
+2. Open a File browser such as 'Files' in Ubuntu or 'Windows Explorer' in Windows. Navigate to the SD card FAT partition in the browser.
 
 3. Open a second File browser. Navigate to the devicetree image folder located at &lt;linux-repo-directory&gt;/linux/arch/arm/boot/dts
 
