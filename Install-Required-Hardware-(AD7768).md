@@ -11,7 +11,7 @@
 <br><br>
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int.png" width="1000" hspace="40"/>
 
 The AD7768 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768FMCZ] data converter board
