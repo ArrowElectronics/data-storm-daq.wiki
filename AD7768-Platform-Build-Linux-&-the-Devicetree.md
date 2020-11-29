@@ -91,5 +91,5 @@ Call it _env.sh_ in _~/gcc-linaro/gcc-linaro-5.5.0-2017.10-x86_64_arm-linux-gnue
 
 **[Next - Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD6678-Platform-Build-uboot)**
   
-**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD6678-Platform-Build-the-Example-Design)**  
-**[Return to AD6678 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD6678-Platform-User-Guide)**  
+**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-the-Example-Design)**  
+**[Return to AD7768 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)**  
