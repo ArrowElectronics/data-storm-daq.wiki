@@ -29,7 +29,7 @@ The [ADAQ4003](https://www.analog.com/en/products/adaq4003.html) is an 18/20-bit
 
 A platform is typically comprised of:
 * SoC FPGA SOM
-* Carrier card with FMC HPC connector
+* Carrier card with FMC LPC connector
 * ADI&reg; FMC converter board
 
 Example designs include:
