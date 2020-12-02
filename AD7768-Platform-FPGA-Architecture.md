@@ -1,11 +1,32 @@
 # **_Under construction_**
 # AD7768 FPGA Architecture  
 
- The AD7768 digital host consists of DSP (digital signal processor), and/or an FPGA (Field Programmable Gate Array), as depicted below. Here we use the Intel Cyclone V SoC FPGA with a dual core ARM Cortex A9 hard processor system and Analog Devices AD7768_if IP block embedded.
+ The AD7768 digital host consists of DSP (digital signal processor), or an FPGA (Field Programmable Gate Array), as depicted below. Here we use the Intel Cyclone V SoC FPGA with a dual core ARM Cortex A9 hard processor system with the embedded Analog Devices AD7768_if IP block.
  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_fpga_bd.png" width="900" />
+
+## Interfaces  
   
-## SPI Interface  
+The Intel Cyclone V SoC FPGA implements various interfaces via submodules to transport carrier and control data between the AD7768 and the digital host.  Additionally, there are external peripheral interfaces implemented in the fpga.   These interfaces are:  
+
+* [AD7768 IF](#ad7768-if)
+*  [SPI](#SPI-interface) : Serial Peripheral Interface  for writing to register map in AD7768 when in SPI control mode   
+* [GPIO](#gpio)
+* [DMA](#DMA)
+* [HDMI](#HDMI)
+* [USB](#USB)
+* [GMAC](#GMAC)
+* [UART](#uart)
+* [FMC](#fmc)  
+* [HPS](#hps)
+  
+<br>  
+
+### AD7768 IF
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_if.png" width="350" />
+
+### SPI Interface  
 
 SPI interface for writing to register map in AD7768 when in spi control mode     
 
@@ -33,5 +54,13 @@ formatx
 
 
 
+### DMA
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_dma.png" width="350" />
 
 
+### HDMI
+
+### USB
+
+### Ethernet
