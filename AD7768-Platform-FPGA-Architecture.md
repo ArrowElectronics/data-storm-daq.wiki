@@ -7,7 +7,7 @@
 
 ## Interfaces  
   
-The Intel Cyclone V SoC FPGA implements various interfaces via submodules to transport carrier and control data between the AD7768 and the digital host.  Additionally, there are external peripheral interfaces implemented in the fpga.   These interfaces are:  
+The Intel Cyclone V SoC FPGA implements various interfaces via submodules to transport carrier data and control/status information between the AD7768 and the digital host.  Additionally, there are external peripheral interfaces implemented in the FPGA.   These interfaces are:  
 
 * [AD7768 IF](#ad7768-if)
 *  [SPI](#SPI-interface) : Serial Peripheral Interface  for writing to register map in AD7768 when in SPI control mode   
