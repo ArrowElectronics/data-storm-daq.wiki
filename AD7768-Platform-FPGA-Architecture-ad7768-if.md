@@ -28,12 +28,32 @@ This module receives 8 channels of conversion data from the AD7768 on the `data_
 | clk_in |  ADC Conversion Data Clock. Clocks conversion data from the AD7768 to the digital host (FPGA)). It is synchronous with ready_in and any conversion data signal on data_in[7:0] derived from the MCLK signal (not on the FPGA). |
 | adc_valid | |
 | adc_clk | |
-| adc_data[31:0] | |
+| adc_data[31:0] | Interleaved/sequenced adc channel data |
 | up_status_clk[35:0] |  |
 | up_crc_enable | |
 | up_crc_4_or_16_n |  |
-| up_format[1:0] | |
+| up_format[1:0] | Format Selection. These signals set the number of conversion data signals(`data_in`) used to output ADC conversion data. |
 | up_sshot | | 
 
   
-### Theory of Operation  
+### Theory of Operation   
+
+#### Data interface  
+
+The data interface format is determined by the up_format signals. The logical state of FORMATx on the AD7768 is read on power-
+up and determines how many data lines (`data_in`) the ADC conversions are received on.
+Because the FORMATx pins are read on power-up of the
+AD7768 and the device remains in this output configuration,
+this function must always be hardwired and cannot be altered
+dynamically. Table 33, Figure 95, Figure 96, and Figure 98 show the formatting configuration for the digital output pins on the
+
+#### up_format Truth Table
+
+| up_format[1] | up_format[0] | Description |
+|:--|:--|:-------------|
+| 0 | 0 | Each ADC channel is on its own dedicated signal.  `data_in[7]` and `data_in[6]` are in use. |
+| 0 | 1 | The ADCs share data_in[0] and data_in[1] signals.  Channel 0 to channel 3 are on data_in[0].  Channels 4 to 7 are on data_in[1].  The ADC channels are time-division multiplexed (TDM) on the inputs.  `data_in[7]` and `data_in[6]` are in use. |
+| 1 | X | All channels TDM'd on `data_in[0]`.  Only `data_in[0]` is in use. |
+ 
+
+[1]: https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/AD7768-7768-4.pdf
