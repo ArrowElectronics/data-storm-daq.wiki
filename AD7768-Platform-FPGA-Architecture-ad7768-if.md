@@ -28,7 +28,7 @@ This module receives 8 channels of conversion data from the AD7768 on the `data_
 | clk_in |  ADC Conversion Data Clock. Clocks conversion data from the AD7768 to the digital host (FPGA)). It is synchronous with ready_in and any conversion data signal on data_in[7:0] derived from the MCLK signal (not on the FPGA). |
 | adc_valid | |
 | adc_clk | |
-| adc_data[31:0] | Interleaved/sequenced adc channel data |
+| adc_data[31:0] | Interleaved/sequenced and aligned adc channel data |
 | up_status_clk[35:0] |  |
 | up_crc_enable | |
 | up_crc_4_or_16_n |  |
