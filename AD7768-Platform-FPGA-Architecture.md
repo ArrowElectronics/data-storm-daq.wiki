@@ -106,4 +106,4 @@ formatx
 
 ### Ethernet  
 
-[1]: https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/AD7768-7768-4.pdf
+[
