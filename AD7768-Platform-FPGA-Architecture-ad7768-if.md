@@ -31,7 +31,7 @@ This module receives 8 channels of conversion data from the AD7768 on the `data_
 | adc_data[31:0] | Interleaved/sequenced and aligned adc channel data to the ad7768 dma |
 | up_status_clr[35:0] | Channel Status Clear |
 | up_status[35:0] | Channel Status (gated by an enable and valid) |
-| up_crc_enable | Enable Cyclic Redundancy Check errors |
+| up_crc_enable | Enable Cyclic Redundancy Checkwhen in SPI control mode |
 | up_crc_4_or_16_n | Receive a CRC message per channel every 4 samples when high, every 16 samples when low |
 | up_format[1:0] | Format Selection. These signals set the number of conversion data signals(`data_in`) used to output ADC conversion data. |
 | up_sshot | Single shot mode. One-shot mode conversion mode operation when high. Standard conversion mode otherwise.|
