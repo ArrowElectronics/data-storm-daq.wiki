@@ -25,15 +25,16 @@ This module receives 8 channels of conversion data from the AD7768 on the `data_
 | data_in[6] | ADC conversion Data In 6 ([note][3]) |
 | data_in[5:0] | ADC conversion Data In 5 down to 0 |
 | ready_in | Data Ready In. A periodic signal framing the conversion results from the eight ADC, synchronous to clk_in and data_in[7:0] |
-| clk_in |  ADC Conversion Data Clock. Clocks conversion data from the AD7768 to the digital host (FPGA)). It is synchronous with ready_in and any conversion data signal on data_in[7:0] derived from the MCLK signal (not on the FPGA). |
-| adc_valid | |
-| adc_clk | |
-| adc_data[31:0] | Interleaved/sequenced and aligned adc channel data |
-| up_status_clk[35:0] |  |
-| up_crc_enable | |
-| up_crc_4_or_16_n |  |
+| clk_in |  ADC conversion data clock. Clocks conversion data from the AD7768 to the digital host (FPGA)). It is synchronous with `ready_in` and any conversion data signal on `data_in[7:0]` derived from the `MCLK` signal (offchip), as either 1/2, 1/4, 1/8, or full rate clock. |
+| adc_valid | Channel data interleaved and aligned |
+| adc_clk | ADC conversion data clock, `clk_in`, reassigned |
+| adc_data[31:0] | Interleaved/sequenced and aligned adc channel data to the ad7768 dma |
+| up_status_clr[35:0] | Channel Status Clear |
+| up_status[35:0] | Channel Status (gated by an enable and valid) |
+| up_crc_enable | Enable Cyclic Redundancy Check errors |
+| up_crc_4_or_16_n | Receive a CRC message per channel every 4 samples when high, every 16 samples when low |
 | up_format[1:0] | Format Selection. These signals set the number of conversion data signals(`data_in`) used to output ADC conversion data. |
-| up_sshot | | 
+| up_sshot | Single shot mode. One-shot mode conversion mode operation when high. Standard conversion mode otherwise.|
 
   
 ### Theory of Operation   
