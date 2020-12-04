@@ -36,7 +36,7 @@ This module receives 8 channels of conversion data from the AD7768 on the `data_
 | up_format[1:0] | Format Selection. These signals set the number of conversion data signals(`data_in`) used to output ADC conversion data. |
 | up_sshot | Single-shot mode. One-shot mode conversion mode operation when high. Standard conversion mode otherwise.|
   
-_Note: This signal is synchronous to `clk_in` and framed by `ready_in`. When up_format is set to 01, 10, or 11, and daisy-chaining is not used, connect this signal is unused._ 
+note: This signal is synchronous to `clk_in` and framed by `ready_in`. When up_format is set to 01, 10, or 11, and daisy-chaining is not used, connect this signal is unused. 
   
 ## Theory of Operation   
 
