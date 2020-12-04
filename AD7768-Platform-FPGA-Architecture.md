@@ -1,15 +1,26 @@
 # **_Under construction_**
 # AD7768 FPGA Architecture  
 
- The AD7768 digital host consists of DSP (digital signal processor), or an FPGA (Field Programmable Gate Array), as depicted below. Here we use the Intel Cyclone V SoC FPGA with a dual core ARM Cortex A9 hard processor system (HPS) with the embedded Analog Devices ad7768_if IP block.
+ The AD7768 digital host consists of DSP (digital signal processor), or an FPGA (Field Programmable Gate Array). In this case we use the Intel Cyclone V SoC FPGA with a dual core ARM Cortex A9 hard processor system (HPS) with the embedded Analog Devices ad7768_if IP block as depicted here.
  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_fpga_bd.png" width="900" />
 
-## Interfaces  
+The Intel Cyclone V SoC FPGA is the digital host for the AD7768 ADCs.  It implements various interfaces and modules for control, status, dma, conversion data and host processing. Additionally, there are external peripheral interfaces implemented in the FPGA.  The contents of the FPGA are as follows.
+
+## Files
+
+| Name | Description |
+|:--|:----|
+| system_top.v  | Top-level verilog file that defines the ports and instantiates all of the subsystems |
+| ad7768_if.v   | AD7768 interface verilog module that handles the conversion data |
+| system_bd.qip | Platform Designer system file defining the HPS and its peripherals |
+| system_constr.sdc | Top-level timing constraints file for the Quartus build |  
   
-The Intel Cyclone V SoC FPGA is the digital host for the AD7768 ADCs.  It implements various interfaces and modules for control, status, dma, conversion data and host processing. Additionally, there are external peripheral interfaces implemented in the FPGA.  The contents of the FPGA are as follows:  
-  
- 
+<br>  
+
+
+ ## Interfaces
+
 * [AD7768 I/F module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-ad7768-if)
 *  [SPI contoller](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-spi_interface)  
 * [GPIO](#gpio)
@@ -25,7 +36,8 @@ The Intel Cyclone V SoC FPGA is the digital host for the AD7768 ADCs.  It implem
 
 ## FPGA I/O
 
-### HPS DDR Controller I/O 
+The toplevel ports for the fpga are as follows:
+ 
 | Name | Direction | Description |
 |:----------------|:-------|:------------------------------------------|
 | sys_clk         | input  | main clock                                |
