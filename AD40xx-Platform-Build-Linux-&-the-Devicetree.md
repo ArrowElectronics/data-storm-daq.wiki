@@ -16,9 +16,9 @@
   
         $ cd linux  
 
-4. Check out the Altera 4.14 branch  
+4. Check out the Altera 4.19 branch  
   
-        $ git checkout altera_4.14 
+        $ git checkout altera_4.19 
   
 5. Set the defconfig  
 
@@ -71,9 +71,9 @@ Call it _env.sh_ in _~/gcc-linaro/gcc-linaro-5.5.0-2017.10-x86_64_arm-linux-gnue
   
         $ cd linux  
 
-4. Check out the Altera 4.14 branch  
+4. Check out the Altera 4.19 branch  
   
-        $ git checkout altera_4.14  
+        $ git checkout altera_4.19  
   
 5. Set the defconfig  
 
