@@ -21,8 +21,8 @@ This module receives 8 channels of conversion data from the AD7768 on the `data_
 
 | Name  | Description |
 |:--|:--|
-| data_in[7] | ADC conversion Data In 7 ([note][2]) |
-| data_in[6] | ADC conversion Data In 6 ([note][3]) |
+| data_in[7] | ADC conversion Data In 7 ([note](#note)) |
+| data_in[6] | ADC conversion Data In 6 ([note](#note)) |
 | data_in[5:0] | ADC conversion Data In 5 down to 0 |
 | ready_in | Data Ready In. A periodic signal framing the conversion results from the eight ADCs, synchronous to clk_in and data_in[7:0] |
 | clk_in |  ADC conversion data clock. Clocks the conversion data from the AD7768 to the digital host (FPGA). It is synchronous with `ready_in` and any conversion data signal on `data_in[7:0]` derived from the `MCLK` signal (on AD7768), as either 1/2, 1/4, 1/8, or full rate clock. |
@@ -35,7 +35,8 @@ This module receives 8 channels of conversion data from the AD7768 on the `data_
 | up_crc_4_or_16_n | Indicates CRC message per channel every 4 samples when high, every 16 samples when low |
 | up_format[1:0] | Format Selection. These signals set the number of conversion data signals(`data_in`) used to output ADC conversion data. |
 | up_sshot | Single-shot mode. One-shot mode conversion mode operation when high. Standard conversion mode otherwise.|
-
+  
+_Note: This signal is synchronous to `clk_in` and framed by `ready_in`. When up_format is set to 01, 10, or 11, and daisy-chaining is not used, connect this signal is unused._ 
   
 ## Theory of Operation   
 
