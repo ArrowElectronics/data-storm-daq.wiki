@@ -19,14 +19,7 @@ The FPGA receives the ADCs conversion data over the `data_in` serial bus and pro
 
 * [AD7768 I/F module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-ad7768-if)
 *  [SPI controller](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-spi_interface)  
-* [GPIO](#gpio)
 * [DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-ad7768-dma)
-* [HDMI](#HDMI)
-* [USB](#USB)
-* [GMAC](#GMAC)
-* [UART](#uart)
-* [FMC](#fmc)  
-* [HPS](#hps)
   
 <br>  
 
