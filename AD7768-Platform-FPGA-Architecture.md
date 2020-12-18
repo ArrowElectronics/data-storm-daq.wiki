@@ -1,4 +1,3 @@
-# **_Under construction_**
 # AD7768 FPGA Architecture  
 
  The AD7768 digital host consists of DSP (digital signal processor), or an FPGA (Field Programmable Gate Array). In this case we use the Intel Cyclone V SoC FPGA with a dual core ARM Cortex A9 hard processor system (HPS) with the embedded Analog Devices ad7768_if IP block as depicted here.
@@ -122,18 +121,27 @@ The toplevel ports for the fpga are as follows:
 
 | Name | Description |
 |:--|:----|
-| system_top.v  | Top-level verilog file that defines the ports and instantiates all of the subsystems |
-| ad7768_if.v   | AD7768 interface verilog module that handles the conversion data |
-| system_bd.qip | Platform Designer system file defining the HPS and its peripherals |
-| system_constr.sdc | Top-level timing constraints file for the Quartus build |  
+| [system_top.v][3]  | Top-level verilog file that defines the ports and instantiates all of the subsystems |
+| [ad7768_if.v][4]   | AD7768 interface verilog module that handles the conversion data |
+| [system_constr.sdc][5] | Top-level timing constraints file for the Quartus build |  
+| [system_project.tcl][6] | TCL file for the FPGA project|  
+| [system_qsys.tcl][7] | TCL file for Platform Designer system build |  
+
   
 <br>  
    
 <br><br>
 
+***
+
 **[Return to Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Architecture)**
 
 [1]: https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/AD7768-7768-4.pdf   
 [2]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Board-Architecture#analog-devices-ad7768-development-board
+[3]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7768evb/tei0022/system_top.v
+[4]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7768evb/common/ad7768_if.v
+[5]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7768evb/tei0022/system_constr.sdc  
+[6]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7768evb/tei0022/system_project.tcl
+[7]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7768evb/tei0022/system_qsys.tcl
 
 
