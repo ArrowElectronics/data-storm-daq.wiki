@@ -6,7 +6,7 @@ The GSRD for the _Datastorm DAQ_ Board consists of the following
 
 # Table of Contents
 
-1. [Prerequisites](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prerequisites-for-building-the-Bootloader,-DeviceTree-&-Kernel)
+1. [Prerequisites *** Start here ***](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prerequisites-for-building-the-Bootloader,-DeviceTree-&-Kernel)
 1. [Golden Hardware Reference Design (GHRD)](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)
 1. [Bootloader](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader) 
 1. [Linux Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Linux-Kernel)
