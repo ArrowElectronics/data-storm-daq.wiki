@@ -14,30 +14,15 @@ Files needed:
 |ad40xx_system_assign.tcl| Supplemental Pin Assignment for AD40XX Reference Design|
   
 ## Acquiring Source Files    
--  [launch a shell](#1---launch-a-shell)  
--  [obtain a clone of the HDL repository](#2---clone-the-hdl-repository) 
-
   
-### 1 - Launch a Shell  
+- Open a shell (Ctrl+Alt+T)
 
-- Open the NIOS II Command Shell.
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/NIOS_II_command_shell_select.png" width="600" />
-<br><br><br>  
-    
-<p>The shell will look like this:</p>     
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/NIOS_Command_Shell.png" width="600" /> 
- 
-
-### 2 - Clone the HDL repository  
-- create and navigate to a selected directory where the project will be stored  
+- navigate to the datastorm_daq directory  
   
-        $ cd <path to project location on your machine> 
+        $ cd ~/datastorm_daq
   
-- exec the clone command  
+- clone the HDL repository 
 
-  ___Note:___ Cloning the HDL project on a Windows PC requires a `git` command. If the NIOS II Command Shell does not recognize the `git` command, add `C:\Program Files\Git\cmd` to the PATH environment variable.
- 
- 
         $ git clone https://github.com/ArrowElectronics/hdl.git 
 
   
@@ -46,22 +31,7 @@ Files needed:
         $ cd hdl  
         $ git checkout R18.1_TE_DSD_1.3
 
-- The 3 files listed above are in <path to project location on your machine>/hdl/projects/arrow_ghrd/tei0022/partial_source
-
-## Quartus Prime tools 
-In addition to these files, the user must have downloaded and installed the Intel&reg; Quartus&reg; Prime Software.
-
-[Quartus Prime Standard](https://www.youtube.com/watch?v=Ah6XQUHTumo) or Lite Edition version 18.1 are required.\
-[Download Quartus Prime 18.1 Lite Edition](https://www.intel.com/content/www/us/en/programmable/downloads/download-center.html)
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/download ql18p1.png" width="600" />  
-
-Click on the **Lite Edition** icon and follow instructions.  
-  
-<br>  
-  
-
-***
+- The 3 files listed in the table above are in ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source
 
 
 <br>  
