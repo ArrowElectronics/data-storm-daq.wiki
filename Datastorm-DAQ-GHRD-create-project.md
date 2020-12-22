@@ -10,7 +10,7 @@
 
 - Set the project’s working directory to be /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source (no spaces in folder or project names). Set the project name to be **system_top**, and click **Next**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/project_name.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/project_name.png" width="700" />  
   
 - On the next screen select **Empty project** and click **Next**.  
 
