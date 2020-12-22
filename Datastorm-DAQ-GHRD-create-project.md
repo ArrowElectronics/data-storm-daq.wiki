@@ -34,8 +34,8 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/assignment_settings.png" width="300" />
 
    - Select the ___IP Catalog Search Locations___ in the left margin under the ___IP Settings___
-   - In both panes, add the /home/soceds/datastorm_daq/hdl/library` as shown below.
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/IP_search_path2.png" width="700" />  
+   - In both panes, type __/home/soceds/datastorm_daq/hdl/library/**/*__ as shown below.
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/IP_search_path3.png" width="700" />  
 <br><br>  
 
    - Click __OK__.
