@@ -16,9 +16,17 @@ You should see the Ubuntu 64-bit VM in the image below:
 5. The password for this Virtual Machine is *soceds1*
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/Ubuntu.png" width="700" hspace="40"/> 
 
-<br>  
+<br><br>  
 
-***
+## Create a working directory
+
+Create a directory where the hdl and linux repositories can be cloned from github.
+
+* Open a shell in the VM player (Ctrl + Alt + T)
+
+        $ cd ~
+
+        $ mkdir datastorm_daq
 
 <br>
 
