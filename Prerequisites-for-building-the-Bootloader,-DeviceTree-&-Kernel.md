@@ -7,9 +7,11 @@ A dedicated Linux host running Ubuntu 16.04 LTS is necessary for this purpose. T
 ## Virtual Machine
 A Virtual Machine (_VM_) running a Linux OS, is required when building the kernel, device tree and uboot for the target board. The VM needs to run inside of a player like _VMware_&reg;.
 
+A core i5 or i7 machine is required with at least 100 Gbytes of free disk space. The VM includes the Quartus and SoC EDS development tools. 
+
 ### Getting a VM
 1. Download a [VMware Workstation Player&reg;](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) and install it.
-2. Download the Arrow [Ubuntu-64bit](https://s3.amazonaws.com/arrow_sjk/Ubuntu+64-bit.7z) VM and unzip it.
+1. Download the Arrow [Ubuntu-64bit](https://s3.amazonaws.com/arrow_sjk/socfpga_workshop/Ubuntu+64-bit.7z) VM and unzip it.
 3. Open the VMware Workstation Player.
     1. Click on the \"*Open a Virtual Machine*\"
     2. Navigate to the unzipped \"*Ubuntu 64-bit.vmx*\" file and double-click it.
