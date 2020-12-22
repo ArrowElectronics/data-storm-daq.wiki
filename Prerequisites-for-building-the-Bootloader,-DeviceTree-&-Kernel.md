@@ -22,6 +22,5 @@ You should see the Ubuntu 64-bit VM in the image below:
 
 <br>
 
-**[Next - Bootloader](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**  
-**[Return to Golden Hardware Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**  
+**[Next - Golden Hardware Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**   
 **[Return - GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**
