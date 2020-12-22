@@ -1,10 +1,14 @@
 # Create the project framework
 
-- Open [Quartus&reg; 18.1](https://www.youtube.com/watch?v=Ah6XQUHTumo) 
-- Use the **New Project Wizard** to create a new project. 
-- Set the project’s working directory as the path to your project (no spaces in folder or project names). Set the project name to be **system_top**, and click **Next**.
+- Open [Quartus&reg; 20.1](https://www.youtube.com/watch?v=Ah6XQUHTumo)
 
-***Note:*** Path shown in the diagram below is a sample location.
+        $ ~/intelFPGA_lite/20.1/quartus/bin/quartus &
+ 
+- Use the **New Project Wizard** to create a new project.
+
+        File --> New Project Wizard 
+
+- Set the project’s working directory to be /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source (no spaces in folder or project names). Set the project name to be **system_top**, and click **Next**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/project_name.png" width="500" />  
   
