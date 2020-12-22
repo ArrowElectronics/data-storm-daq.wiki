@@ -1,13 +1,9 @@
-A Linux host is required to build the Bootloader, Linux Kernel & Linux Device Tree.
-
-A dedicated Linux host running Ubuntu 16.04 LTS is necessary for this purpose. The reader can also make use of an available Ubuntu 16.04 LTS Virtual Machine. See below for details.
+A Linux host running Ubuntu 16.04 LTS  is required to build the Bootloader, Linux Kernel & Linux Device Tree.
+A Virtual Machine (_VM_) is provided to the reader for this purpose. For convenience, the VM also includes the Quartus and SoC EDS development tools. These are used to build the Golden Hardware Reference Design (GHRD).
 
 ### Install the VM and software  
 
-## Virtual Machine
-A Virtual Machine (_VM_) running a Linux OS, is required when building the kernel, device tree and uboot for the target board. The VM needs to run inside of a player like _VMware_&reg;.
-
-A core i5 or i7 machine is required with at least 100 Gbytes of free disk space. The VM includes the Quartus and SoC EDS development tools. 
+A core i5 or i7 machine is required with at least 100 Gbytes of free disk space. 
 
 ### Getting a VM
 1. Download a [VMware Workstation Player&reg;](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) and install it.
