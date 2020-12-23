@@ -3,11 +3,11 @@ A Virtual Machine (_VM_) is provided to the reader for this purpose. For conveni
 
 ### Install the VM and software  
 
-A core i5 or i7 machine is required with at least 100 Gbytes of free disk space. 
+A core i5 or i7 machine is required with at least 50 Gbytes of free disk space. 
 
 ### Getting a VM
 1. Download a [VMware Workstation Player&reg;](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) and install it.
-1. Download the Arrow [Ubuntu-64bit](https://s3.amazonaws.com/arrow_sjk/Ubuntu+64-bit_adi.7z) VM and unzip it.
+1. Download the Arrow [Ubuntu-64bit](https://s3.amazonaws.com/arrow_sjk/Ubuntu+64-bit+(ADI+50GB).7z) VM and unzip it.
 3. Open the VMware Workstation Player.
     1. Click on the \"*Open a Virtual Machine*\"
     2. Navigate to the unzipped \"*Ubuntu 64-bit.vmx*\" file and double-click it.
