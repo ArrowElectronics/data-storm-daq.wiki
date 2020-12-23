@@ -31,7 +31,7 @@
   
 - Add the Analog Devices&reg; libraries to [Quartus Prime](https://www.youtube.com/watch?v=Ah6XQUHTumo)
    - In Quartus, click the __Assignments__ drop-down menu and select __Settings__
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/assignment_settings.png" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/assignment_settings1.png" width="300" />
 
    - Select the ___IP Catalog Search Locations___ in the left margin under the ___IP Settings___
    - In both panes, type __/home/soceds/datastorm_daq/hdl/library/**/*__ as shown below.
