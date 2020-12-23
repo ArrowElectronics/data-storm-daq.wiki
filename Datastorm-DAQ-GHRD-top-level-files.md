@@ -31,7 +31,7 @@ Files needed:
         $ cd hdl  
         $ git checkout R18.1_TE_DSD_1.3
 
-- The 3 files listed in the table above are in ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source
+- The 3 files listed in the table above are in __~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source__
 
 
 <br>  
