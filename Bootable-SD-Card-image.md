@@ -12,27 +12,25 @@ The user is provided with an SD card image that has the three partitions, with t
 
 # Table of Contents
 1. [Prepare and Install the SD Card](#prepare-and-install-the-sd)
-2. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
-3. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
-4. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
-5. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
+1. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
+1. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
+1. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
+1. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
 
 ## Prepare and Install the SD Card
 
-This can be done with a Linux or Windows host.   
-
-### Copy the root filesystem to the SD card using a Linux host
+### Copy the root filesystem to the SD card
 
  ***Exercise caution: _dd_ targeted at an incorrect drive letter can brick your computer!***
 
 1. Download the SD card image [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz)
 
-2. Extract the SD card image from the binaries archive.  
+1. Extract the SD card image from the binaries archive.  
   
         $ tar -xvzf tei0022_gsrd_20200910.tar.gz  
   
 
-3. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc)  
+1. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc)  
   
         $ cat /proc/partitions  
  
@@ -45,23 +43,6 @@ This can be done with a Linux or Windows host.
         $ sudo sync  
 
 6. Eject the mounted drive before removing the SD card media.
-
-### Copy the root filesystem to the SD card using a Windows host
-1. Download the SD card image [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz)
-
-2. Extract the SD card image from the binaries archive using a _BASH_ shell  
-  
-        $ tar -xvzf tei0022_gsrd_20200910.tar.gz  
-
-3. Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
-
-4. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
-
-5. Select the ___Image File___. Navigate to _tei0022_gsrd_20200910_
-
-6. Press the ___Write___ button
-
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/win32diskimager.jpg" hspace="40"/>
 
 ## Copy the Preloader and uboot images to the SD card
 
