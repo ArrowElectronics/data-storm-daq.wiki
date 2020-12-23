@@ -4,7 +4,7 @@ The Cyclone V SoC FPGA has three sources that the ARM processor can boot from.
 * NAND flash
 * QSPI (NOR) flash
 
-The DataStorm DAQ provides the SD Card and QSPI flash options. The GSRD provided boots from the SD Card. This card is divided into three partitions (FAT32, EXT Linux, Binary). The Preloader and U-Boot are written to the binary partition. The FPGA Raw Binary File (RBF) image, the Linux Kernel and the Linux devicetree are written to the FAT32 partition, and the Linux Root Filesystem is written to the EXT Linux partition. 
+The DataStorm DAQ provides the SD Card and QSPI flash options. The GSRD provided boots from the SD Card. This card is divided into three partitions (FAT32, EXT4 Linux, Binary). The Preloader and U-Boot are written to the binary partition. The FPGA Raw Binary File (RBF) image, the Linux Kernel and the Linux devicetree are written to the FAT32 partition, and the Linux Root Filesystem is written to the EXT4 Linux partition. 
 
 The user is provided with an SD card image that has the three partitions, with the Linux Root Filesystem installed in the Linux EXT4 partition. This image is not bootable in its downloaded state. The FAT partition and the Binary partition are not populated. The instructions below show how to obtain that image and also add the <b>remainder</b> of the SD card contents in the unpopulated partitions. The user must add the additional SD card contents for it to be fully bootable.
 
@@ -57,11 +57,11 @@ The user is provided with an SD card image that has the three partitions, with t
 
 1. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
+        $ sudo dd if=~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
 
 1. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/software/spl_bsp/uboot-socfpga/u-boot.img of=/dev/sdx3 bs=64k seek=4 
+        $ sudo dd if=~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/software/spl_bsp/uboot-socfpga/u-boot.img of=/dev/sdx3 bs=64k seek=4 
 
 1. Use _sync_ utility to flush the changes to the SD card.  
   
@@ -91,7 +91,7 @@ The user is provided with an SD card image that has the three partitions, with t
 
 1. Open a File browser. Create an output_files folder in the SD card FAT partition in the browser and then navigate to it.
 
-1. Open a second File browser. Navigate to the FPGA image folder __/home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/output_files__
+1. Open a second File browser. Navigate to the FPGA image folder __/home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/output_files__
 
 1. Drop and drag the __soc_system.rbf__ file into the __output_files__ folder of the FAT partition of the SD card. 
 
