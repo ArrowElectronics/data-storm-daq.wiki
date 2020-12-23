@@ -22,7 +22,7 @@ You should see the Ubuntu 64-bit VM in the image below:
 
 Create a directory where the hdl and linux repositories can be cloned from github.
 
-* Open a shell in the VM player (Ctrl + Alt + T)
+* Open a shell in the VM player (Ctrl+Alt+T)
 
         $ cd ~
 
