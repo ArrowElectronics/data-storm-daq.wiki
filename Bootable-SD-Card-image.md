@@ -23,20 +23,21 @@ The user is provided with an SD card image that has the three partitions, with t
 
  ***Exercise caution: _dd_ targeted at an incorrect drive letter can brick your computer!***
 
-1. Download the SD card image [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz)
+1. Open a shell (Ctrl+Alt+T)
 
-1. Extract the SD card image from the binaries archive.  
-  
-        $ tar -xvzf tei0022_gsrd_20200910.tar.gz  
-  
+1. Download the SD card image [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz). Choose the option to __Save the File__
 
+1. Extract the SD card image from the binaries archive. 
+  
+        $ tar -xvzf ~/Downloads/tei0022_gsrd_20200910.tar.gz  
+  
 1. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc)  
   
         $ cat /proc/partitions  
  
 4. Use _dd_ utility to write the SD image to the SD card. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=tei0022_gsrd_20200910.img of=/dev/sdx bs=512  
+        $ sudo dd if=~/Downloads/tei0022_gsrd_20200910.img of=/dev/sdx bs=512  
 
 5. Use _sync_ utility to flush the changes to the SD card.  
   
@@ -46,95 +47,81 @@ The user is provided with an SD card image that has the three partitions, with t
 
 ## Copy the Preloader and uboot images to the SD card
 
- Note: This must be done on a Linux host.
-
  Exercise caution: dd targeted at an incorrect drive letter can brick your computer.
+
+1. Open a shell (Ctrl+Alt+T)
 
 1. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where 'x' represents the actual letter (a,b,c,d etc)  
   
         $ cat /proc/partitions
 
-2. Navigate to the Preloader image folder
-
-        $ cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022/software/spl_bsp	
-
-3. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
+1. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
+        $ sudo dd if=~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
 
-4. Navigate to the uboot image folder
-
-        $ cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022/software/spl_bsp/uboot-socfpga
- 
-5. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
+1. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=u-boot.img of=/dev/sdx3 bs=64k seek=4 
+        $ sudo dd if=~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/software/spl_bsp/uboot-socfpga/u-boot.img of=/dev/sdx3 bs=64k seek=4 
 
-6. Use _sync_ utility to flush the changes to the SD card.  
+1. Use _sync_ utility to flush the changes to the SD card.  
   
         $ sudo sync  
 
-7. Eject the mounted drive before removing the SD card media. 
+1. Eject the mounted drive before removing the SD card media. 
 
 ## Copy the FPGA image to the SD card
 
 ### Convert the FPGA image file to the Raw Binary Format (RBF)
 
-1. Open a Nios II Embedded Command Shell
+1. Open a Nios II Command Shell
 
-2. Navigate to the FPGA image folder
+        Open a shell (Ctrl+Alt+T)
 
-        $ cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022/output_files
+        $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh
 
-3. Convert the FPGA image file to the RBF format
+1. Convert the FPGA image file to the RBF format
+
+        $ cd ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/output_files
 
         $ quartus_cpf -c -o bitstream_compression=on system_top.sof soc_system.rbf
 
 ### Copy the RBF file to the SD card
 
- Note: This can be done on a Linux or Windows host 
-
 1. Insert the SD card into the host computer
 
-2. Open a File browser such as 'Files' in Ubuntu or 'Windows Explorer' in Windows. Create an output_files folder in the SD card FAT partition in the browser and then navigate to it.
+1. Open a File browser. Create an output_files folder in the SD card FAT partition in the browser and then navigate to it.
 
-3. Open a second File browser. Navigate to the FPGA image folder
+1. Open a second File browser. Navigate to the FPGA image folder __/home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/output_files__
 
-        $ cd <hdl-repo-directory>/hdl/projects/arrow_ghrd/tei0022/output_files
+1. Drop and drag the __soc_system.rbf__ file into the __output_files__ folder of the FAT partition of the SD card. 
 
-4. Drop and drag the __soc_system.rbf__ file into the __output_files__ folder of the FAT partition of the SD card. 
-
-5. Eject the mounted drive before removing the SD card media if using a Linux host.
+1. Eject the mounted drive before removing the SD card media if using a Linux host.
 
 ## Copy the Linux kernel image to the SD card
 
-Note: This can be done on a Linux or Windows host
-
 1. Insert the SD card into the host computer
 
-2. Open a File browser such as 'Files' in Ubuntu or 'Windows Explorer' in Windows. Navigate to the SD card FAT partition in the browser.
+1. Open a File browser. Navigate to the SD card FAT partition in the browser.
 
-3. Open a second File browser. Navigate to the kernel image folder located at &lt;linux-repo-directory&gt;/linux/arch/arm/boot
+1. Open a second File browser. Navigate to the kernel image folder located at &lt;linux-repo-directory&gt;/home/soceds/datastorm_daq/linux/arch/arm/boot
 
-4. Drop and drag the __zImage__ file to the FAT partition of the SD card.
+1. Drop and drag the __zImage__ file to the FAT partition of the SD card.
 
-5. Eject the mounted drive before removing the SD card media.
+1. Eject the mounted drive before removing the SD card media.
 
 ## Copy the devicetree file to the SD card
 
-Note: This can be done on a Linux or Windows host
-
 1. Insert the SD card into the host computer
 
-2. Open a File browser such as 'Files' in Ubuntu or 'Windows Explorer' in Windows. Navigate to the SD card FAT partition in the browser.
+1. Open a File browser. Navigate to the SD card FAT partition in the browser.
 
-3. Open a second File browser. Navigate to the devicetree image folder located at &lt;linux-repo-directory&gt;/linux/arch/arm/boot/dts
+1. Open a second File browser. Navigate to the devicetree image folder located at &lt;linux-repo-directory&gt;/home/soceds/datastorm_daq/linux/arch/arm/boot/dts
 
-4. Rename the file **socfpga_cyclone5_tei0022_arrow_ghrd.dtb** to **soc_system.dtb**
+1. Rename the file **socfpga_cyclone5_tei0022_arrow_ghrd.dtb** to **soc_system.dtb**
 
-4. Drop and drag the **soc_system.dtb** file to the FAT partition of the SD card.
+1. Drop and drag the **soc_system.dtb** file to the FAT partition of the SD card.
 
-5. Eject the mounted drive before removing the SD card media.
+1. Eject the mounted drive before removing the SD card media.
 
 <br><br>
 
