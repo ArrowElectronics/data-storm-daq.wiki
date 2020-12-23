@@ -8,7 +8,7 @@
 
         File --> New Project Wizard 
 
-- Set the project’s working directory. Type __~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source__ . Set the project name to be **system_top**, and click **Next**.
+- Set the project’s working directory to __/home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source__ . Set the project name to be **system_top**, and click **Next**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/project_name.png" width="700" />  
   
