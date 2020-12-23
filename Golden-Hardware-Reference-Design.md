@@ -88,7 +88,7 @@ However, a __Generate HDL__ in the __Platform Designer__ has to be executed and 
 5. [Adding other Peripherals](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)
 6. [Creating top-level design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-top-level)
   
-Use Quartus&reg; Prime Lite version 18.1. for the build. A full build should take between 25 to 60 minutes. 
+A full build should take between 25 to 60 minutes. 
 
 The build will produce the following items:  
 
