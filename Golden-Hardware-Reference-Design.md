@@ -75,9 +75,7 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 
 Follow these steps to create and build the GHRD
 
-___Note:___ The user can skip steps 2-5 and load a completed design located in the repository at 
-
-~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/complete_source/ghrd. 
+___Note:___ The user can skip steps 2-5 and load a completed design located in the repository at __~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/complete_source/ghrd__ 
 
 However, a __Generate HDL__ in the __Platform Designer__ has to be executed and the top-level design compiled.
 
