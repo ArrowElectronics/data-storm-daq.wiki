@@ -103,7 +103,7 @@ The user is provided with an SD card image that has the three partitions, with t
 
 1. Open a File browser. Navigate to the SD card FAT partition in the browser.
 
-1. Open a second File browser. Navigate to the kernel image folder located at &lt;linux-repo-directory&gt;/home/soceds/datastorm_daq/linux/arch/arm/boot
+1. Open a second File browser. Navigate to the kernel image folder located at __/home/soceds/datastorm_daq/linux/arch/arm/boot__
 
 1. Drop and drag the __zImage__ file to the FAT partition of the SD card.
 
@@ -115,7 +115,7 @@ The user is provided with an SD card image that has the three partitions, with t
 
 1. Open a File browser. Navigate to the SD card FAT partition in the browser.
 
-1. Open a second File browser. Navigate to the devicetree image folder located at &lt;linux-repo-directory&gt;/home/soceds/datastorm_daq/linux/arch/arm/boot/dts
+1. Open a second File browser. Navigate to the devicetree image folder located at __/home/soceds/datastorm_daq/linux/arch/arm/boot/dts__
 
 1. Rename the file **socfpga_cyclone5_tei0022_arrow_ghrd.dtb** to **soc_system.dtb**
 
