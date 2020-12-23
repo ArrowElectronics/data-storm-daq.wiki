@@ -1,7 +1,7 @@
 ## Top-Level design
 
 - In [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY), Add the **system_bd.qsys** to the project.
-   - `Click Project -> Add/Remove Files` in Project... 
+   - `Click Project -> Add/Remove Files in Project...` 
    - Navigate to the __/home/soceds/datastorm_daq/hdl/project/arrow_ghrd/tei0022/partial_source__ folder and select the **system_bd.qsys** file and click **Open**,
    - Click **OK** in the **Settings - system_top** window.
 
@@ -11,7 +11,7 @@
 <div style="width:150px;">
     <table border="0" cellpadding="3px">
          <tr>
-            <td nowrap="nowrap"> &nbsp;&nbsp;&nbsp;<code>$ source /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/tei0022_system_assign.tcl </code>  </td>
+            <td nowrap="nowrap"> &nbsp;&nbsp;&nbsp;<code>$ source ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/tei0022_system_assign.tcl </code>  </td>
         </tr>
     </table>
 </div>
