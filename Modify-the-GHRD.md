@@ -41,7 +41,7 @@ The DataStorm DAQ supports the addition of [FMC](https://en.wikipedia.org/wiki/F
 
 - copy the completed files to the partial source directory
 
-        $ cp -R ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/complete_design/ghrd/* ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source
+        $ cp -R ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/complete_design/ghrd_ad40xx/* ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source
 
 
 <br>  
