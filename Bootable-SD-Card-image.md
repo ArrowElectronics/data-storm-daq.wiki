@@ -14,6 +14,8 @@ Note : Wherever references below are made to "inserting the SD card" this can ca
 - Plug the USB Adapter into the host PC to the Virtual Machine. 
 - Connect the USB Adapter to the Virtual Machine. Player --> Removable Devices --> <Brand name of USB adapter> Connect (Disconnect from host)
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/ghrd_images/disconnect_from_host.png" width="1000" hspace="40"/>
+
 ## Compile the SD Card Image
 
 # Table of Contents
