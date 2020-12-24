@@ -1,7 +1,6 @@
 # Table of Contents
 
 1. [Adding SPI for the EVAL-AD400x-FMCZ interface](#adding-spi-for-the-eval-ad400x-fmcz)
-1. [Open GHRD](Datastorm-DAQ-open-GHRD)  
 1. [Add SPI Engine IP](Datastorm-DAQ-GHRD-add-spi-ip)
 1. [Modify Top Level HDL and Compile Design](Datastorm-DAQ-GHRD-modify-top)
   
