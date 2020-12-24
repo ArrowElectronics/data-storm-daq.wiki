@@ -9,7 +9,7 @@ The GSRD for the _Datastorm DAQ_ Board will start with the default GSRD and make
 3. [Modify the Linux Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-Linux-Devicetree)
 4. [Update the Bootable SD Card image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Update-the-Bootable-SD-Card-image)
 
-After these steps are complete the user may wish to boot the DataStorm DAQ using the Bootable SD Card image. Follow the steps in the [AD40xx Platform Quick Start Guide](AD40xx-Platform-Quick-Start-Guide), while omitting Step 2.
+After these steps are complete the user may wish to boot the DataStorm DAQ using the Bootable SD Card image. Follow the steps in the AD40xx Platform Quick Start Guide(AD40xx-Platform-Quick-Start-Guide), starting [here](Install-Required-Hardware-(AD40xx)).
 
 <br>
 
