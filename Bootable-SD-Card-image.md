@@ -25,7 +25,7 @@ The user is provided with an SD card image that has the three partitions, with t
 
 1. Open a shell (Ctrl+Alt+T)
 
-1. Download the SD card image [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz). Allow a few minutes for the download to complete. Choose the option to __Save the File__
+1. Download the SD card image [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz). Choose the option to __Save the File__. Allow a few minutes for the download to complete. 
 
 1. Extract the SD card image from the binaries archive. 
   
