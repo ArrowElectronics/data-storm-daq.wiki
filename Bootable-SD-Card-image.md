@@ -10,8 +10,9 @@ The user is provided with an SD card image that has the three partitions, with t
 
 Note : Wherever references below are made to "inserting the SD card" this can can be interpreted as the following. 
 
-        Insert the Micro SD Card into the USB to Micro SD card Adapter. 
-        Connect the USB device to the Virtuual Machine. Player --> Removable Devices --> <Brand name of USB adapter> Connect (Disconnect from host)
+- Insert the Micro SD Card into the USB to Micro SD card Adapter. 
+- Plug the USB Adapter into the host PC to the Virtual Machine. 
+- Connect the USB Adapter to the Virtual Machine. Player --> Removable Devices --> <Brand name of USB adapter> Connect (Disconnect from host)
 
 ## Compile the SD Card Image
 
