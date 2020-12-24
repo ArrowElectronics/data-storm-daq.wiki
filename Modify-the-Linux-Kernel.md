@@ -2,7 +2,7 @@ It is assumed that the reader has [previously built the Linux Kernel](https://gi
 
 ## Update the Kernel with provided Virtual Machine or Linux host.  
   
-1. Edit /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
+1. Edit /home/soceds/datastorm_daq/linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
 
 2. Add the following line to add driver support for the [AXI SPI ENGINE](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-AXI-Interface-Module)
 
@@ -12,7 +12,7 @@ It is assumed that the reader has [previously built the Linux Kernel](https://gi
 
     - CONFIG_AD400X=y
 
-4. Save /linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
+4. Save /home/soceds/datastorm_daq/linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
  
 5. Set the defconfig
 
