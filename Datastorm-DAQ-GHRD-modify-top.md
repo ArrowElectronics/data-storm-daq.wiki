@@ -3,7 +3,7 @@
 Now that the spi_engine has been added in the lower level ___system_bd___, its I/O pins need to be added to the instantantiation and the top-level I/O ring.
 
 - Open the __system_top.v__ in Quartus and look for __"uncomment"__,
-- Search for the 2 commented sections remove the lines containing "/\*" and "\*/",
+- Search for the 2 commented sections. Rremove the lines containing "/\*" and "\*/",
 - Save the file
 - Perform the Analysis & Synthesis <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/synthesis_symbol.png" width="25" /> step to be able to add pin assignments,
 - Open a Tcl Console in Quartus Prime by **View -> Utility Windows -> Tcl Console**,
