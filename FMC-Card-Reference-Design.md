@@ -4,7 +4,7 @@ The GSRD for the _Datastorm DAQ_ Board will start with the default GSRD and make
 
 # Table of Contents
 
-1. [Modify the GHRD](/Modify-the-GHRD)
+1. [Modify the GHRD](Modify-the-GHRD)
 2. [Modify the Linux Kernel](Modify-the-Linux-Kernel)
 3. [Modify the Linux Devicetree](Modify-the-Linux-Devicetree)
 4. [Update the Bootable SD Card image](Update-the-Bootable-SD-Card-image)
