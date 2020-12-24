@@ -3,6 +3,20 @@
 The [Golden Hardware Reference Design (GHRD)](https://rocketboards.org/foswiki/Documentation/GSRDGhrd) for the DataStorm DAQ Board provides a starter reference design. It includes a _[Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12)_ reference design that maps a number of HDL based [FPGA](
 https://www.intel.com/content/www/us/en/products/programmable/fpga/new-to-fpgas/resource-center/overview.html) peripherals to the HPS (Hard Processor System) and the _[ARM Cortex-A9](https://developer.arm.com/ip-products/processors/cortex-a/cortex-a9)_ processors. This design is intended as a starting point for new designs.  
 
+The user can either __Create the Design__ from scratch or __Use the Completed Design__
+
+## Table of Contents
+
+1. [Overview](#overview)
+1. [Create the Design](Datastorm-DAQ-GHRD-top-level-files#creating-the-design)
+    1. [Acquiring top-level files](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-top-level-files)  
+    1. [Creating project framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)
+    1. [Creating Processor System](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)
+    1. [Adding display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)
+    1. [Adding other Peripherals](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)
+    1. [Creating top-level design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-top-level)
+1. [Use the Completed Design](use-the-completed-design)
+  
 ## Overview
 The Golden Hardware Reference Design is an important part of the GSRD and consists of the following components:
 
@@ -69,32 +83,16 @@ The HPS exposes 64 interrupt inputs for the FPGA logic. The following table list
 | dipsw_pio | f2h_irq0/1[2] | 8 DIP switch inputs (falling edge) |
 | axi_dmac_0 | f2h_irq0/1[4] | Video DMA Controller |
 
-
-
-## Table of Contents
-
-Follow these steps to create and build the GHRD
-
-___Note:___ The user can skip steps 2-5 and load a completed design located in the repository at __~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/complete_source/ghrd__ 
-
-However, a __Generate HDL__ in the __Platform Designer__ has to be executed and the top-level design compiled.
-
-1. [Acquiring top-level files](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-top-level-files)  
-2. [Creating project framework](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-project)
-3. [Creating Processor System](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)
-4. [Adding display IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-display)
-5. [Adding other Peripherals](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)
-6. [Creating top-level design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-top-level)
-  
-A full build should take between 25 to 60 minutes. 
+When __Creating the Design__, a full build should take between 25 to 60 minutes. 
 
 The build will produce the following items:  
 
 | File | Description |  
 |------|-------------|
 | .sof      |	SRAM Object File - FPGA programming file, resulted from compiling the FPGA hardware project   |  
-| Handoff |	Folder containing a description of the hardware to be used by the Preloader Generator |    
-  
+| Handoff |	Folder containing a description of the hardware to be used by the Preloader Generator |
+
+
 <br>  
   
 
