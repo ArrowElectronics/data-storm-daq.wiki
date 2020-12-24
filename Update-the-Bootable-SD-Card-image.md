@@ -1,5 +1,15 @@
 The following section assumes that the reader has previously created a [Bootable SD Card Image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootable-SD-Card-image) for the GSRD.
 
+__Note : Wherever references below are made to "inserting the SD card" this can can be interpreted as the following.__
+
+- Insert the Micro SD Card into the USB to Micro SD card Adapter. 
+- Plug the USB Adapter into the host PC. 
+- Connect the USB Adapter to the Virtual Machine.   
+
+        Player --> Removable Devices --> <Brand name of USB Adapter> Connect (Disconnect from host)
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/disconnect_from_host.png" width="800" hspace="40"/>
+
 ## Update the SD Card Image
 
 # Table of Contents
