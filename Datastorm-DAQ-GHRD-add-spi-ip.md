@@ -1,5 +1,19 @@
 ## Add SPI Engine
 
+### Open the Quartus Project
+
+- Open a shell (Ctrl+Alt+T)
+
+- Open [Quartus&reg; 20.1](https://www.youtube.com/watch?v=Ah6XQUHTumo)
+
+        $ ~/intelFPGA_lite/20.1/quartus/bin/quartus &
+
+- Open the Project
+
+        File --> Open Project
+
+        Navigate to /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/tei0022_ghrd.qpf
+
 - Double-click the system_bd in the Project Navigator to open Platform Designer
 
 ### Add spi_engine_pll
