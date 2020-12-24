@@ -18,7 +18,7 @@ The DataStorm DAQ supports the addition of [FMC](https://en.wikipedia.org/wiki/F
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ad40xx_bd.png" width="900" /> 
 
 
-<br>  
+<br><br> 
 
 **[Return - FMC Card Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/FMC-Card-Reference-Design)**
 
