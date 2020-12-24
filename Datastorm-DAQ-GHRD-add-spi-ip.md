@@ -1,6 +1,6 @@
 ## Add SPI Engine
 
-### Open the Quartus Project
+### Open the Platform Designer project
 
 - Open a shell (Ctrl+Alt+T)
 
@@ -14,7 +14,11 @@
 
         Navigate to /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/tei0022_ghrd.qpf
 
-- Double-click the system_bd in the Project Navigator to open Platform Designer
+- Open the project in Platform Designer
+
+        Tools --> Platform Designer
+
+        Select system_bd.qsys and press Open
 
 ### Add spi_engine_pll
 - Find the **PLL Intel FPGA** IP in the IP Catalog,
