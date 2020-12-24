@@ -31,7 +31,7 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 
 1. Convert the FPGA image file to the RBF format
 
-        $ cd ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/output_files
+        $ cd ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source
 
         $ quartus_cpf -c -o bitstream_compression=on system_top.sof soc_system.rbf
 
