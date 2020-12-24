@@ -8,6 +8,11 @@ The DataStorm DAQ provides the SD Card and QSPI flash options. The GSRD provided
 
 The user is provided with an SD card image that has the three partitions, with the Linux Root Filesystem installed in the Linux EXT4 partition. This image is not bootable in its downloaded state. The FAT partition and the Binary partition are not populated. The instructions below show how to obtain that image and also add the <b>remainder</b> of the SD card contents in the unpopulated partitions. The user must add the additional SD card contents for it to be fully bootable.
 
+Note : Wherever references below are made to "inserting the SD card" this can can be interpreted as the following. 
+
+        Insert the Micro SD Card into the USB to Micro SD card Adapter. 
+        Connect the USB device to the Virtuual Machine. Player --> Removable Devices --> <Brand name of USB adapter> Connect (Disconnect from host)
+
 ## Compile the SD Card Image
 
 # Table of Contents
