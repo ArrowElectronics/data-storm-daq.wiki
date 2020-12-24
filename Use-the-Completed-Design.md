@@ -5,16 +5,6 @@
 - navigate to the datastorm_daq directory  
   
         $ cd ~/datastorm_daq
-  
-- clone the HDL repository 
-
-        $ git clone https://github.com/ArrowElectronics/hdl.git 
-
-  
-- then do the following to update the files in the working tree...  
-
-        $ cd hdl  
-        $ git checkout R18.1_TE_DSD_1.3
 
 - copy the completed files to the partial source directory
 
