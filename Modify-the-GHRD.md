@@ -8,7 +8,7 @@ Follow these steps to add an AD40xx FMC Evaluation card to the GHRD
 1. Create the Design
     1. [Build GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design). If already built, skip to step ii              
     1. [Adding AD40xx SPI IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-add-ad40xx-spi)
-1. [Use the Completed Design](use-the-completed-design)
+1. [Use the Completed Design](Modify-the-GHRD#use-the-completed-design)
 
 # Overview
   
