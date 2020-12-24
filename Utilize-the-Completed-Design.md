@@ -1,0 +1,23 @@
+## Acquiring Source Files    
+  
+- Open a shell (Ctrl+Alt+T)
+
+- clone the HDL repository 
+
+        $ git clone https://github.com/ArrowElectronics/hdl.git 
+  
+- then do the following to update the files in the working tree...  
+
+        $ cd hdl  
+        $ git checkout R18.1_TE_DSD_1.3
+
+- copy the completed_design files to the partial source directory
+
+        $ cp -R ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/complete_design/ghrd_ad40xx/* ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source
+
+
+<br>  
+
+**[Return - FMC Card Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/FMC-Card-Reference-Design)**
+
+**[Next   - Modify the Linux Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-Linux-Kernel)**
