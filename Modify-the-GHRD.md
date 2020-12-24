@@ -17,27 +17,6 @@ The DataStorm DAQ supports the addition of [FMC](https://en.wikipedia.org/wiki/F
 ## Reference Design Block Diagram
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ad40xx_bd.png" width="900" /> 
 
-<br>
-
-# Use the Completed Design
-
-## Acquiring Source Files    
-  
-- Open a shell (Ctrl+Alt+T)
-
-- clone the HDL repository 
-
-        $ git clone https://github.com/ArrowElectronics/hdl.git 
-  
-- then do the following to update the files in the working tree...  
-
-        $ cd hdl  
-        $ git checkout R18.1_TE_DSD_1.3
-
-- copy the completed_design files to the partial source directory
-
-        $ cp -R ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/complete_design/ghrd_ad40xx/* ~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source
-
 
 <br>  
 
