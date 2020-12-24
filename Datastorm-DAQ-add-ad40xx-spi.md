@@ -1,3 +1,12 @@
+# Table of Contents
+
+1. [Adding SPI for the EVAL-AD400x-FMCZ interface](#adding-spi-for-the-eval-ad400x-fmcz)
+1. [Open GHRD](Datastorm-DAQ-open-GHRD)  
+1. [Add SPI Engine IP](Datastorm-DAQ-GHRD-add-spi-ip)
+1. [Modify Top Level HDL and Compile Design](Datastorm-DAQ-GHRD-modify-top)
+  
+<br> 
+
 ## Adding SPI for the EVAL-AD400x-FMCZ interface
 
 The AD4000/AD4001/AD4002/AD4003/AD4020 family of evaluation boards enable quick, simplified evaluation of the AD4000 family of 16-/18-/20-bit, precision successive approximation register (SAR) analog-to-digital converters (ADCs). The AD4000/AD4001/AD4002/AD4003/AD4020 are low power, 16-bit/18-bit/20-bit, precision SAR ADCs that offer high performance with throughputs up to 2 MSPS (1.8 MSPS for the AD4020). The evaluation board demonstrates the performance of the AD4000/AD4001/AD4002/AD4003/AD4020 family of ADCs and provides a simplified interface for a variety of system applications.
@@ -34,12 +43,7 @@ The SPI Engine adds to the memory map and interrupt structure:
 | axi_spi_engine_0 | f2h_irq0/1[6] | SPI DMA Controller |
 
 
-Follow these steps to add the SPI Engine to the GHRD:
-1. [Open GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-open-GHRD)  
-2. [Add SPI Engine IP](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-add-spi-ip)
-3. [Modify Top Level HDL and Compile Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-modify-top)
-  
-<br>  
+ 
 
 ***
 
