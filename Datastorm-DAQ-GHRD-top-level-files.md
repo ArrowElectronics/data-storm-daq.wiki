@@ -1,4 +1,6 @@
-# Required Top-Level Files
+# Creating the Design
+
+## Required Top-Level Files
 
 In order to simplify the process, we provide 3 top-level files which are specific to the _Datastorm DAQ_ board.
 
