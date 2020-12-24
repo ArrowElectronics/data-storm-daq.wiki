@@ -20,7 +20,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 1. Reference the Preloader settings directory  
 
-        Navigate to the /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/hps_isw_handoff/system_bd_sys_hps directory. 
+        Navigate to the /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/hps_isw_handoff/system_bd_sys_hps directory. 
 
         Select "Open", then select "OK".
 
