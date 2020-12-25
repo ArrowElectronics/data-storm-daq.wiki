@@ -1,6 +1,6 @@
 ## Top-Level design
 
-- In [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY), Add the **system_bd.qip** to the project.
+- In [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY), Add the **system_bd.qsys** to the project.
    - `Click Project -> Add/Remove Files in Project...` 
    - Navigate to the __/home/soceds/datastorm_daq/hdl/project/arrow_ghrd/tei0022/partial_source__ folder and select the **system_bd.qsys** file and click **Open**,
    - Click **OK** in the **Settings - system_top** window.
