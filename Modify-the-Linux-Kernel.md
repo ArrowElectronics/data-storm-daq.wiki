@@ -4,21 +4,23 @@ It is assumed that the reader has [previously built the Linux Kernel](https://gi
   
 1. Edit /home/soceds/datastorm_daq/linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
 
-2. Add the following line to add driver support for the [AXI SPI ENGINE](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-AXI-Interface-Module)
+1. Add the following line to add driver support for the [AXI SPI ENGINE](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-AXI-Interface-Module)
 
     - CONFIG_SPI_AXI_SPI_ENGINE=y
 
-3. Add the following line to add a driver to support the AD40xx series of precision converters
+1. Add the following line to add a driver to support the AD40xx series of precision converters
 
     - CONFIG_AD400X=y
 
-4. Save /home/soceds/datastorm_daq/linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
+1. Save /home/soceds/datastorm_daq/linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
  
-5. Set the defconfig
+1. Set the defconfig
+
+        $ cd ~/datastorm_daq/linux
 
         $ make socfpga_tei0022_arrow_ghrd_defconfig 
   
-6. Build the kernel  
+1. Build the kernel  
   
         $ make zImage  
 
