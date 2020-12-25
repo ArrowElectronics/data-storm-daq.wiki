@@ -12,7 +12,7 @@
 
         File --> Open Project
 
-        Navigate to /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/tei0022_ghrd.qpf
+        Navigate to /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/system_top.qpf
 
 - Open the project in Platform Designer
 
