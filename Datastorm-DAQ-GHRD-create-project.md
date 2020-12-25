@@ -26,7 +26,7 @@
 
 - On the next screen, select a device. Use the filtering boxes or scroll through the list of available **[Cyclone&reg; V SE](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-v/cv_51001.pdf) Mainstream** devices to arrive at the **5CSEMA5F31C8** and select it. Then click **Next**, then **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/device_selection2.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/device_selection3.png" width="700" />  
 <br><br>  
   
 - Add the Analog Devices&reg; libraries to [Quartus Prime](https://www.youtube.com/watch?v=Ah6XQUHTumo)
