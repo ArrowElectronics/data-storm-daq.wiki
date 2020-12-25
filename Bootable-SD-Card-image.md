@@ -39,7 +39,7 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 
 1. Extract the SD card image from the binaries archive. 
   
-        $ tar -xvzf ~/Downloads/tei0022_gsrd_20200910.tar.gz  
+        $ tar -xvzf ~/Downloads/tei0022_gsrd_20200910.tar.gz  -C ~/Downloads
   
 1. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc)  
   
