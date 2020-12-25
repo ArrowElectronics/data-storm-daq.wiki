@@ -47,7 +47,7 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
  
 4. Use _dd_ utility to write the SD image to the SD card. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=~/Downloads/tei0022_gsrd_20200910.img of=/dev/sdx bs=512  
+        $ sudo dd if=~/Downloads/tei0022_gsrd_20200910.img of=/dev/sdx bs=1M  
 
 5. Use _sync_ utility to flush the changes to the SD card.  
   
