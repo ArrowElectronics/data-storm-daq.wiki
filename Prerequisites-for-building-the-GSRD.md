@@ -3,7 +3,7 @@ A Virtual Machine (_VM_) is provided to the reader for this purpose. For conveni
 
 ## Micro SD Card
 
-A Micro SD Card with at least 4GB of capacity is required.
+A Micro SD Card with at least 8GB of capacity is required.
 
 ## USB to Micro SD Card Adapter
 
