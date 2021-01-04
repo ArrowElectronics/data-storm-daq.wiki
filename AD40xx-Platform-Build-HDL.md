@@ -7,47 +7,30 @@ This section describes how to download the HDL design from the github repository
 This will build the **Platform Designer&trade;** (formerly called *QSys&trade;*) and **Quartus&reg;** projects, and then generate and compile them. This approach guarantees quality of results for anyone initially working with these designs.
 
 # Building A Cloned HDL Project
+
+### 1 - Create a working directory
+
+Create a directory where all the project repositories can be cloned from github.
+
+- Open a shell in the VM player (Ctrl+Alt+T)
+
+        $ cd ~
+        $ mkdir ad40xx
   
-### Follow these steps to...    
--  [launch a shell](#1---launch-a-shell)  
--  [obtain a clone of the HDL repository](#2---clone-the-hdl-repository) 
--  [execute the build](#3---execute-the-build)  
+### 2 - Launch a Nios II Command Shell  
 
-  
-### 1 - Launch a Shell  
-
-- Open the NIOS II Command Shell from the Quartus 18.1 release.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/Nios_II_command_shell_select_18p1.png" width="600" />  
-  
-<br><br>  
-The shell will look something like this:  
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/NiosIICmdSh_18p1.PNG" width="700" /> 
- 
+        $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh
 
 ### 2 - Clone the HDL repository  
-- create and navigate to a selected directory where the project will be stored  
+- navigate to the directory where the project will be stored  
   
-        $ cd <path to ad40xx_fmc project location on your machine>
-        $ mkdir <ad40xx_fmc projectname>
-        $ cd <ad40xx_fmc projectname>  
- 
-  
-- exec the clone command  
-
-  ___Note:___ Cloning the HDL project on a Windows PC requires a "git" command. If the NIOS II Command Shell does not recognize the "git" command, add "C:\Program Files\Git\cmd" to the PATH environment variable.
- 
- 
-        $ git clone https://github.com/ArrowElectronics/hdl.git 
-
+        $ cd ad40xx
+        $ $ git clone https://github.com/ArrowElectronics/hdl.git 
   
 - then do the following to update the files in the working tree...  
 
         $ cd hdl  
         $ git checkout R18.1_TE_DSD_1.2
-
-
 
 ### 3 - Execute the build  
 
