@@ -25,7 +25,7 @@ Create a directory where all the project repositories can be cloned from github.
 - navigate to the directory where the project will be stored  
   
         $ cd ad40xx
-        $ $ git clone https://github.com/ArrowElectronics/hdl.git 
+        $ git clone https://github.com/ArrowElectronics/hdl.git 
   
 - then do the following to update the files in the working tree...  
 
