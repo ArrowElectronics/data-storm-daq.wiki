@@ -1,5 +1,5 @@
 A Linux host running Ubuntu 16.04 LTS  is required to build the Bootloader, Linux Kernel & Linux Device Tree.
-A Virtual Machine (_VM_) is provided to the reader for this purpose. For convenience, the VM also includes the Quartus and SoC EDS development tools. 
+A Virtual Machine (_VM_) is provided to the reader for this purpose. For convenience, the VM also includes the Quartus and SoC EDS development tools. These are used to build the Golden Hardware Reference Design (GHRD).
 
 ## Micro SD Card
 
