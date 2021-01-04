@@ -12,7 +12,7 @@ A USB to Micro SD card adapter is required. [One like this](https://www.amazon.c
 
 ## Install the VM and software  
 
-A core i5 or i7 machine running Windowsa is required with at least 50 Gbytes of free disk space. 
+A core i5 or i7 machine running Windows is required with at least 50 Gbytes of free disk space. 
 
 ### Getting a VM
 1. Download a [VMware Workstation Player&reg;](https://www.vmware.com/products/workstation-player/workstation-player-evaluation.html) and install it.
