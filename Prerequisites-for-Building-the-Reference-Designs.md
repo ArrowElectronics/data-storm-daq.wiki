@@ -39,4 +39,4 @@ Create a directory where the hdl and linux repositories can be cloned from githu
 
 <br>
 
-**[Return - GSRD](wiki#reference-designs)**
+**[Return - Home](https://github.com/ArrowElectronics/data-storm-daq/wiki#reference-designs)**
