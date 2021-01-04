@@ -1,6 +1,6 @@
 # Introduction
 
-This section describes how to download the HDL design from the github repository. The designs can be built by using *make* in a *shell* (**Nios II&trade; command shell** is preferred, as it is installed with the Quartus&reg; download, and has access to its environment). The following steps describe how to do this.  A specific example would be
+This section describes how to download the HDL design from the github repository. The designs can be built by using *make* in a *shell*. The following steps describe how to do this.  A specific example would be
 
 	$ make ad40xx_fmc.tei0022
 	
