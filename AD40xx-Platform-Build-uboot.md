@@ -24,7 +24,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff.png" width="400" hspace="50" /> 
 
-1. Generate the Preloader 
+6. Generate the Preloader 
 
         Select "Generate" to create the Preloader project. Select "Exit" to close bsp-editor.
 
