@@ -27,16 +27,5 @@ You should see the Ubuntu 64-bit VM in the image below:
 
 <br><br>  
 
-## Create a working directory
-
-Create a directory where the hdl and linux repositories can be cloned from github.
-
-* Open a shell in the VM player (Ctrl+Alt+T)
-
-        $ cd ~
-
-        $ mkdir datastorm_daq
-
-<br>
 
 **[Return - Home](https://github.com/ArrowElectronics/data-storm-daq/wiki#reference-designs)**
