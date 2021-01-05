@@ -1,5 +1,3 @@
-## Add SPI Engine
-
 ### Open the Platform Designer project
 
 - Open a shell (Ctrl+Alt+T)
