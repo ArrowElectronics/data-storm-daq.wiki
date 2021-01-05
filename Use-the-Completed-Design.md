@@ -1,4 +1,4 @@
-## Acquiring Source Files    
+## Acquire the Prebuilt Design    
   
 - Open a shell (Ctrl+Alt+T)
 
