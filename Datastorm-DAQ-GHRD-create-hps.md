@@ -9,7 +9,7 @@ in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **
 - Do a `File -> Save As …` to give it the name **system_bd.qsys**.
 - When _Saving_ is done, click __Close__.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_bd.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_bd_VM.png" width="800" /> 
 
 ### Add peripheral modules from the IP Catalog
 
@@ -17,7 +17,7 @@ in the tool bar.&nbsp;&nbsp;A blank project is created with a default name of **
 
 Either type `HPS` in the _IP Catalog_ search bar or, expand the `Processors and Peripherals -> Hard Processor Systems` and double-click **Arria V/Cyclone V Hard Processor System** to add it to the system. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_hps.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/add_hps_VM.png" width="800" />  
 <br><br>  
 
 This action opens the **HPS** configuration window.
@@ -30,7 +30,7 @@ This action opens the **HPS** configuration window.
      - Use the `+` to add 2 more interfaces: **f2h_sdram1** and **f2h_sdram2** as type **AXI-3** 64-bit.
 - In the Interrupts section, check the box to **Enable FPGA-to-HPS interrupts**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/fpga_interfaces.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/fpga_interfaces_VM.png" width="800" />  
 <br><br>  
 
 - Select the **Peripheral Pins** tab and set the peripheral pins as follows:  
@@ -43,7 +43,7 @@ This action opens the **HPS** configuration window.
      | UART Controller | _UART0 pin_ to **HPS I/O set 0** | _UART0 mode_ to **No Flow Control** |  
      | I2C Controller | _I2C0 pin_ to **HPS I/O Set 1** | _I2C1 pin_ to **HPS I/O Set 0** |  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_pins.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_pins_VM.png" width="700" />  
 <br><br>   
 
 - Scroll down to the bottom of the **Peripheral Pins** window until the **Peripheral Mux Table** is visible.  
@@ -62,14 +62,14 @@ This action opens the **HPS** configuration window.
  
 - Select the **HPS Clocks** tab and keep all settings in the **Input Clocks** sub-tab at defaults.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/input_clocks.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/input_clocks_VM.png" width="500" />  
 <br><br>  
 
 - Select the **Output Clocks** sub-tab and change the following selections from their defaults: 
    - In the **Main PLL Output Clocks** section, change the **Configuration/HPS-to-FPGA user 0 clock frequency** to `80.0 MHz` 
    - In the **HPS-to-FPGA User Clocks** section, check only the box for **Enable HPS-to-FPGA user 1 clock**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/output_clocks.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/output_clocks_VM.png" width="500" />  
 <br><br>  
 
 - Select the **SDRAM** tab. 
@@ -77,7 +77,7 @@ This action opens the **HPS** configuration window.
       - **Memory clock frequency** to `333.3 MHz`  
       - **PLL reference clock frequency** to `25MHz`
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_phy_settings.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_phy_settings_VM.png" width="500" />  
 <br><br>  
 
 - Select the **Memory Parameters** sub-tab and set the following: 
@@ -91,18 +91,18 @@ This action opens the **HPS** configuration window.
    | **ODT Rtt nominal value** | RZQ/6 |   
    | **Memory write CAS latency setting** | 5 |
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_parameters.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_parameters_VM.png" width="500" />  
 <br><br>  
 
 - Select the **Memory Timing** sub-tab and set the values as shown in the figure below:
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_timing.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_timing_VM.png" width="500" />  
 <br><br>  
 
 - Select the **Board Settings** sub-tab. 
    - In the **Board Skews** section change the setting to match the figure below:
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_board_settings.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_board_settings_VM.png" width="500" />  
 <br><br>  
 
 - Click **Finish**.
@@ -117,7 +117,7 @@ In the **System Contents** tab do the following:
 - Double-click in the **sys_clk/clk_in_reset** Export column and rename it **sys_rst**,
 - Connect the **h2f_user1_clock** to the **f2h_sdram0_clock**, **f2h_sdram1_clock**, **f2h_sdram2_clock**, **h2f_axi_clock**, **f2h_axi_clock**, and **h2f_lw_axi_clock**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_hps.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_hps_VM.png" width="700" />  
   
 <br>  
 <br>  
