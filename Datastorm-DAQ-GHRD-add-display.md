@@ -15,13 +15,13 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
    - Change the **outclk0** **Desired Frequency** to 148.5 MHz,
    - Click **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll.png" width="500" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_VM.png" width="500" /> 
 
 - Rename it **hdmi_pll**,
 - Connect its **refclk** port to the **h2f_user1_clock** spine,
 - Connect its **reset** port to the **clk_reset** spine,
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_connections.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_connections_VM.png" width="800" /> 
 
 
 ###  Add HDMI DMA IP
@@ -34,7 +34,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
    - Check the __AXI Stream interface common configuration__ box for ___AXI Stream interface has TLAST___
    - Click __Finish__.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/axi_dmac.png" width="500" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/axi_dmac_VM.png" width="500" /> 
 
 - Rename it __hdmi_dmac_0__,
 - Connect its __s_axi_clock__, __m_src_axi_clock__, and __if_m_axis_aclk__ ports to the __sys_hps/h2f_user1_clock__ port. 
@@ -43,7 +43,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 - Connect its __interrupt_sender__ port to both the __sys_hps/f2h_irq0__ and __sys_hps/f2h_irq1__ ports.
 - Connect is __m_src_axi__ bus to the __sys_hps/f2h_sdram0_data__ bus.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_dmac_connections.png" width="800" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_dmac_connections_VM.png" width="800" /> 
 
 ###  Add HDMI TX IP
 - Find the __axi_hdmi_tx__ in the ___Analog Devices___ Library of the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm) 
@@ -57,7 +57,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 
 - Double-click the __Export__ column of the ___hdmi_if___ and name it ___hdmi_out___.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_tx_connections.png" width="800" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_tx_connections_VM.png" width="800" />  
   
 <br>  
 <br>  
