@@ -1,7 +1,7 @@
 # Table of Contents
 
 1. [Adding SPI for the EVAL-AD400x-FMCZ interface](#adding-spi-for-the-eval-ad400x-fmcz)
-1. [Add SPI Engine IP](Datastorm-DAQ-GHRD-add-spi-ip)
+1. [Add SPI Engine IP](Add-SPI-Engine-IP)
 1. [Modify Top Level HDL and Compile Design](Datastorm-DAQ-GHRD-modify-top)
   
 <br> 
@@ -48,7 +48,7 @@ The SPI Engine adds to the memory map and interrupt structure:
 
 
 
-**[Next - ADD SPI IP](Datastorm-DAQ-GHRD-add-spi-ip)**
+**[Next - ADD SPI Engine IP](Add-SPI-Engine-IP)**
 
 **[Return to Modify GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-GHRD)**  
 **[Return to Golden Hardware Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**
