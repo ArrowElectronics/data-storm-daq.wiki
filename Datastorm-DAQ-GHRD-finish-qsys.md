@@ -123,7 +123,7 @@ Make the following assignments
    - Assign button_pio to Base address 0x0001_0020 and IRQ #1  
 -->  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/base_address.png" width="850" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/base_address_VM.png" width="850" /> 
 
 ## Conclude settings in Platform Designer
 
