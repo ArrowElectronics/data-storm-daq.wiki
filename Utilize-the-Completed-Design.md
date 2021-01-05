@@ -1,4 +1,4 @@
-## Acquiring Source Files    
+## Acquiring the Completed Design    
   
 - Open a shell (Ctrl+Alt+T)
 
