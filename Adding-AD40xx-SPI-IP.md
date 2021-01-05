@@ -48,7 +48,7 @@ The SPI Engine adds to the memory map and interrupt structure:
 
 
 
-**[Next - Modify the Linux Kernel](Modify-the-Linux-Kernel)**
+**[Next - ADD SPI IP](Datastorm-DAQ-GHRD-add-spi-ip)**
 
 **[Return to Modify GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-GHRD)**  
 **[Return to Golden Hardware Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**
