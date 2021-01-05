@@ -13,14 +13,14 @@ Other peripherals which the user may find useful are added and the finishing tou
 - In the wizard, make the following settings and change the **32 bit System ID** parameter to `0xacd51302`
 - Click **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id.png" width="600" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_VM.png" width="600" /> 
 
 - Rename it **sys_id**.
 - Connect its **clk** port to **h2f_user1_clock** spine.
 - Connect its **reset** port to the **sys_clk/clk_reset** spine.
 - Connect its **control_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_connections.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_connections_VM.png" width="700" /> 
 
 ## Add jtag_uart IP
 - Find the **JTAG UART Intel FPGA IP** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
@@ -32,7 +32,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Connect its **avalon_jtag_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/jtag_uart_connections.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/jtag_uart_connections_VM.png" width="700" /> 
 
 
 ## Add DIP Switch IP
@@ -43,7 +43,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Check the **Generate IRQ** box and set the **IRQ Type:** to **LEVEL**
 - Click **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch.png" width="600" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch_VM.png" width="600" /> 
 
 - Rename it **dipsw_pio**. 
 - Connect its **clk** port to **h2f_user1_clock** spine. 
@@ -52,7 +52,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
 - Double-Click in the Export column of **external_connections** and press the **enter** key
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch_connections.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch_connections_VM.png" width="700" /> 
 
 
 ## Add LED IP
@@ -61,7 +61,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Set the Width to `2` and the Direction to **Output**
 - Click **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led.png" width="600" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_VM.png" width="600" /> 
 
 - Rename it **led_pio**. 
 - Connect its **clk** port to **h2f_user1_clock** spine. 
@@ -69,7 +69,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Double-Click in the Export column of **external_connections** and press the **enter** key
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_connections.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_connections_VM.png" width="700" /> 
 
 
 ## Add Push Button IP
@@ -80,7 +80,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Check the **Generate IRQ** box and set the IRQ Type to **EDGE**
 - Click **Finish**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button.png" width="600" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_VM.png" width="600" /> 
 
 - Rename it **button_pio**. 
 - Connect its **clk** port to **h2f_user1_clock** spine. 
@@ -89,7 +89,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
 - Double-Click in the Export column of **external_connections** and press the **enter** key
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_connections.png" width="700" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_connections_VM.png" width="700" /> 
 
 
 ## Assign Base Addresses and Interrupt Numbers
