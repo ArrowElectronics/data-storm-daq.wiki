@@ -2,6 +2,10 @@
   
 - Open a shell (Ctrl+Alt+T)
 
+- navigate to the datastorm_daq directory  
+  
+        $ cd ~/datastorm_daq
+
 - clone the HDL repository 
 
         $ git clone https://github.com/ArrowElectronics/hdl.git 
