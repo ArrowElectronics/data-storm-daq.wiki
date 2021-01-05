@@ -54,11 +54,13 @@ The following resources are available for developers creating reference designs 
 
 ## Reference Designs
 
+* [Prerequisites for Building the Reference Designs - Do this first](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prerequisites-for-Building-the-Reference-Designs)
+
 The following platforms are available
 
 * [AD40xx/ADAQ40xx Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Reference-Platform)
 
-* [Prerequisites for Building the Reference Designs](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prerequisites-for-Building-the-Reference-Designs)
+
 
 <!--  
 * [ADRV9001/2 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Platform) 
