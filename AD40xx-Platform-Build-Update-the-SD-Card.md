@@ -93,7 +93,7 @@ Note: This must be done on a Linux host.
 
 1. Open a second File browser. Navigate to the devicetree image folder located at __/home/soceds/ad40xx/linux/arch/arm/boot/dts__
 
-1. Rename the file **socfpga_cyclone5_tei0022_03_ad4020.dtb** to **soc_system.dtb**
+1. Rename the file **socfpga_cyclone5_tei0022_02_axi_hdmi_ad4020.dtb** to **soc_system.dtb**
 
 1. Drop and drag the **soc_system.dtb** file to the FAT partition of the SD card.
 
