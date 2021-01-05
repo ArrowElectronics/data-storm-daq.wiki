@@ -11,9 +11,9 @@
   
         $ cd linux  
 
-4. Check out the Altera 4.14 branch  
+4. Check out the Altera 4.19 branch  
   
-        $ git checkout altera_4.14 
+        $ git checkout altera_4.19 
   
 5. Set the defconfig  
 
@@ -25,7 +25,7 @@
   
 7. Build the device tree blob  
 
-        $ make socfpga_cyclone5_tei0022_02_ad4020.dtb 
+        $ make socfpga_cyclone5_tei0022_02_axi_hdmi_ad4020.dtb 
 
 <br><br>
 
