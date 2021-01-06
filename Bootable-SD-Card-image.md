@@ -18,6 +18,8 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/disconnect_from_host.png" width="800" hspace="40"/>
 
+__Note : For reference purposes, the FAT partition will appear in the File Manager as a partition called BOOT__
+
 ## Compile the SD Card Image
 
 # Table of Contents
