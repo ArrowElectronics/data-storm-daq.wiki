@@ -3,7 +3,9 @@
 - Open [Quartus&reg; 20.1](https://www.youtube.com/watch?v=Ah6XQUHTumo)
 
         $ ~/intelFPGA_lite/20.1/quartus/bin/quartus &
- 
+
+    __Note:__ The very first time you open Quartus Lite Edition after creating the Virtual Machine, a pop-up asks about a license. Select "Run the Quartus Prime Software"
+
 - Use the **New Project Wizard** to create a new project.
 
         File --> New Project Wizard 
