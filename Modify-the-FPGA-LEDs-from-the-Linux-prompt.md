@@ -65,7 +65,7 @@ View the Device Tree from Linux
 
 Examine the led devices
 
-        $ ls sys/class/leds
+        $ ls /sys/class/leds
 
 Turn fpga_led0 on from the linux prompt
 
