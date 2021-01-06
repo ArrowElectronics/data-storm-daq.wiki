@@ -54,7 +54,7 @@ The following resources are available for developers creating reference designs 
 
 ## Reference Designs
 
-* [Prerequisites for Building the Reference Designs - Do this first](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prerequisites-for-Building-the-Reference-Designs)
+* [Prerequisites for Building the Reference Designs (Do this first)](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prerequisites-for-Building-the-Reference-Designs)
 
 The following platforms are available
 
