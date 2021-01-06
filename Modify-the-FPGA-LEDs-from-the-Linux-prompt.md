@@ -67,6 +67,8 @@ Examine the led devices
 
         $ ls /sys/class/leds
 
+__Note:__ before you can execute the commands below, you need to be logged in as root. Type "su"\<CR\> and use "analog" for the password.
+
 Turn fpga_led0 on from the linux prompt
 
         $ echo "0" > '/sys/class/leds/fpga_led0/brightness' 
