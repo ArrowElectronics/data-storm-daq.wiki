@@ -86,3 +86,7 @@ Turn fpga_led1 off from the linux prompt
         $ echo "1" > '/sys/class/leds/fpga_led1/brightness'
 
 Notice the correlation between the device names in Linux and the Device Tree.
+
+<br><br>
+
+**[Return - GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**
