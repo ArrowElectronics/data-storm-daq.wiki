@@ -2,7 +2,7 @@
 
 The Analog Devices' AD7768 is an 8-channel simultaneous-sampling sigma-delta (Σ-Δ) analog-to-digital
 converter (ADC), with a Σ-Δ modulator and digital filter per channel, enabling synchronized sampling of ac and dc signals.  
-(For detailed operation and specifications refer to the [datasheet][1].)  
+(For detailed operation and specifications refer to the [datasheet][4].)  
 
 The interface for the AD7768's digital host is the ad7768_if module in the Cyclone V FPGA.  The block diagram is shown here: 
 
@@ -65,7 +65,7 @@ In standard mode operation, the AD7768 operate as the primary device and streams
 The `ready_in` input is asserted one clock cycle before the MSB of the data conversion is made available on the data pin. Each `ready_in` falling edge starts the output of the new ADC conversion data. The first eight bits output after the `ready_in` falling edge are the header bits; the last 24 bits are the ADC conversion result.  
 
 Each ADC result comprises 32 bits. The first eight bits are the header status bits, which contain status information and the channel number. The names
-of each of the header status bits and their functions are explained in the [AD7768 datasheet][1]. This header is followed by a 24-bit ADC output in twos complement coding with MSB first. This data is output on the `adc_data` bus to the embedded DMA block. 
+of each of the header status bits and their functions are explained in the [AD7768 datasheet][4]. This header is followed by a 24-bit ADC output in twos complement coding with MSB first. This data is output on the `adc_data` bus to the embedded DMA block. 
 
 #### One-Shot Mode Operation Data  
 One-shot mode is available in both SPI and pin control modes.  In one-shot mode, the AD7768 is a pseudo secondary device.  Conversions occur on request by the primary device, for example the Cyclone V FPGA.  
@@ -83,6 +83,6 @@ An 8-bit CRC polynomial used is to calculate the CRC message:  x^8 + x^2 + x + 1
 
 **[Back to FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture)**
 
-[1]: https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/AD7768-7768-4.pdf  
+[4]: https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/AD7768-7768-4.pdf  
 [2]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7768evb/common/ad7768_if.v
 [3]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7768evb/common/ad7768_qsys.tcl
