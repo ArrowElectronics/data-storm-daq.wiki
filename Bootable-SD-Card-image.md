@@ -138,7 +138,8 @@ __Note : For reference purposes, the FAT partition will appear in the File Manag
 <br><br>
 
 
-**[Next - Modify the LEDs](https://github.com/ArrowElectronics/data-storm-daq/wiki/modify-the-fpga-leds-from-the-linux-prompt)**
+**[Next - Modify the LEDs](https://github.com/ArrowElectronics/data-storm-daq/wiki/modify-the-fpga-leds-from-the-linux-prompt)**  
+
 **[Return - GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**
 
 
