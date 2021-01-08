@@ -99,7 +99,7 @@ The build will produce the following items:
 ***
 <br>  
  
-**[Next - Build Bootloader](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**    
+**[Next - Create the Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-top-level-files#creating-the-design)**    
 
 **[Return to DataStorm DAQ GSRD Documentation](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**  
  **[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)**
