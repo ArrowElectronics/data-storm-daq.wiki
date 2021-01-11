@@ -37,7 +37,7 @@ __Note : For reference purposes, the FAT partition will appear in the File Manag
 
 1. Open a shell (Ctrl+Alt+T)
 
-1. Download the SD card image [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz). Choose the option to __Save the File__. Allow a few minutes for the download to complete. 
+1. Download the SD card image by clicking on the following hyperlink [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz). Choose the option to __Save the File__. The file will be placed in the __Downloads__ folder. Allow a few minutes for the download to complete. 
 
 1. Extract the SD card image from the binaries archive. 
   
