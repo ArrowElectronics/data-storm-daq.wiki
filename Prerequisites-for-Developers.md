@@ -1,3 +1,5 @@
+This is required if it is desirable to rebuild any of the reference designs or the GSRD (described under Developer Reources)
+
 A Linux host running Ubuntu 16.04 LTS  is required to build the Bootloader, Linux Kernel & Linux Device Tree.
 A Virtual Machine (_VM_) is provided to the reader for this purpose. For convenience, the VM also includes the Quartus and SoC EDS development tools. These are used to build the Golden Hardware Reference Design (GHRD).
 
@@ -27,23 +29,13 @@ You should see the Ubuntu 64-bit VM in the image below:
 
 <br><br>  
 
-## Create a working directory
-
-Create a directory where the hdl and linux repositories can be cloned from github.
-
-* Open a shell in the VM player (Ctrl+Alt+T)
-
-        $ cd ~
-
-        $ mkdir datastorm_daq
-
 ## Open a web browser in the VM
 
 Open the Firefox web browser in the VM. Close the Windows browser and continue following wiki page instructions only in the VM.
 
 The Firefox browser will open with its Home page set to open to this content.
 
-* Use an open shell in the VM player
+* Open a shell in the VM player (Ctrl+Alt+T)
 
         $ firefox
 
