@@ -37,9 +37,11 @@ Create a directory where the hdl and linux repositories can be cloned from githu
 
         $ mkdir datastorm_daq
 
-## Open a web browser
+## Open a web browser in the VM
 
-Open the Firefox web browser. No longer use a Windows browser.
+Open the Firefox web browser. Close the Windows browser and continue following wiki page instructions only in the VM.
+
+The Firefox browser will open with its Home page set to open to this content.
 
         $ firefox
 
