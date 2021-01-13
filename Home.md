@@ -4,10 +4,11 @@
 
 
 # Table of Contents
-1. [Introduction](#introduction)  
-2. [Developer Resources](#developer-resources)
-3. [Reference Designs](#reference-designs)
-4. [Terms of Use](#terms-of-use)
+1. [Introduction](#introduction) 
+1. [Prerequisites for Developers](prerequisites-for-developers)
+1. [Developer Resources](#developer-resources)
+1. [Reference Designs](#reference-designs)
+1. [Terms of Use](#terms-of-use)
 
 ## Introduction
 The Trenz Electronic TE0022-02 is a SoC board based on Intel Cyclone V FPGA, an ethernet PHY, 1 GB DDR3 SDRAM per HPS and FPGA and one 32 MB Quad SPI Flash memory for configuration and operation per HPS and FPGA, and powerful switching-mode power supplies for all on-board voltages.
