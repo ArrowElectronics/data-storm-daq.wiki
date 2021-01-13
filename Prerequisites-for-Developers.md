@@ -41,4 +41,4 @@ The Firefox browser will open with its Home page set to open to this content.
 
 <br>
 
-**[Return - Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki/table-of-contents)**
+**[Return - Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)**
