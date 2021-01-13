@@ -41,5 +41,4 @@ The Firefox browser will open with its Home page set to open to this content.
 
 <br>
 
-**[Next - Golden Hardware Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**   
-**[Return - GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**
+**[Return - Table 0f Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki/table-of-contents)**
