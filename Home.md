@@ -5,7 +5,7 @@
 
 # Table of Contents
 1. [Introduction](#introduction) 
-1. [Prerequisites for Developers](prerequisites-for-developers)
+1. [Prerequisites for Developers ***](prerequisites-for-developers)
 1. [Developer Resources](#developer-resources)
 1. [Reference Designs](#reference-designs)
 1. [Terms of Use](#terms-of-use)
