@@ -43,6 +43,8 @@ Open the Firefox web browser in the VM. Close the Windows browser and continue f
 
 The Firefox browser will open with its Home page set to open to this content.
 
+* Use an open a shell in the VM player
+
         $ firefox
 
 <br>
