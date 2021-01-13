@@ -15,13 +15,15 @@ Files needed:
 |system_constr.sdc | Timing Constraints |
 |ad40xx_system_assign.tcl| Supplemental Pin Assignment for AD40XX Reference Design|
   
-## Acquiring Source Files    
-  
-- Open a shell (Ctrl+Alt+T)
+## Acquiring Source Files
 
-- navigate to the datastorm_daq directory  
-  
-        $ cd ~/datastorm_daq
+Create a directory where the hdl and linux repositories can be cloned from github.
+
+* Open a shell in the VM player (Ctrl+Alt+T)
+
+        $ cd ~
+
+        $ mkdir datastorm_daq  && cd datastorm_daq
   
 - clone the HDL repository 
 
