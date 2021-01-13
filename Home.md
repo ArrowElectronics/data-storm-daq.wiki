@@ -5,7 +5,7 @@
 
 # Table of Contents
 1. [Introduction](#introduction) 
-1. [Prerequisites for Developers *** Do this first if building the GSRD or any of the Reference Designs ***](prerequisites-for-developers)
+1. [Prerequisites for Developers *** Do this first if intentions are to build any of the designs ***](prerequisites-for-developers)
 1. [Developer Resources](#developer-resources)
 1. [Reference Designs](#reference-designs)
 1. [Terms of Use](#terms-of-use)
