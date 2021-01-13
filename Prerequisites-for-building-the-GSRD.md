@@ -37,6 +37,12 @@ Create a directory where the hdl and linux repositories can be cloned from githu
 
         $ mkdir datastorm_daq
 
+## Open a web browser
+
+Open the Firefox web browser. No longer use a Windows browser.
+
+        $ firefox
+
 <br>
 
 **[Next - Golden Hardware Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**   
