@@ -6,7 +6,6 @@ The GSRD for the _Datastorm DAQ_ Board consists of the following
 
 # Table of Contents
 
-1. [Prerequisites (Do this first)](Prerequisites-for-building-the-GSRD)
 1. [Golden Hardware Reference Design (GHRD)](Golden-Hardware-Reference-Design)
 1. [Bootloader](Bootloader) 
 1. [Linux Kernel](Linux-Kernel)
