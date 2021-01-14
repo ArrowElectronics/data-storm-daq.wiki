@@ -1,4 +1,6 @@
-## Install Required Hardware (AD40xx)
+<!--  
+## Install Required Hardware (AD40xx)  
+-->  
 
 # Table of Contents
 
