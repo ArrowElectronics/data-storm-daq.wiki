@@ -7,8 +7,8 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-v-soc-development-kit)  
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD400x-FMCZ Development Board](#analog-devices-ad400x-fmcz-development-board)    
-    
-1. [Trenz Cyclone V SoC Development Kit (TEI0022)](#trenz-cyclone-v-soc-development-kit)  
+ 
+
 
 <br><br>  
 
@@ -22,19 +22,15 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 
 <br><br>
 
-<!-- 
-## [Trenz Cyclone V SoC Development Kit] (https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) (P/N: TEI0022)
--->    
+## Trenz Cyclone V SoC Development Kit   
+ 
 
-## Trenz Cyclone V SoC Development Kit [P/N: TEI0022](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/)
-  
-
-
+ 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_trenz.png" width="700" hspace="40"/>
 
 
-The Trenz Electronics TEI0022 SoC Development Kit is based on the Intel Cyclone V SoC FPGA. It features, 1GB DDR3 each for the HPS and FPGA, 32MB QSPI memory each for the HPS and FPGA, Ethernet, and Power.
+The [Trenz Electronics TEI0022 SoC Development Kit](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) is based on the Intel Cyclone V SoC FPGA. It features, 1GB DDR3 each for the HPS and FPGA, 32MB QSPI memory each for the HPS and FPGA, Ethernet, and Power.
 For details, visit the Trenz Electronics [Technical Reference Manual](https://wiki.trenz-electronic.de/display/PD/TEI0022+TRM) Wiki page.
 
 The major components of the Trenz Cyclone-V SoC Development Kit are identified by numbers:
@@ -110,21 +106,22 @@ The major components of the Trenz Cyclone-V SoC Development Kit are identified b
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_27.png" valign="middle" />  Temperature Sensor
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_28.png" valign="middle" />  EEPROM
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_28.png" valign="middle" />  EEPROM  
+  
 
 
-<br><br>
+<br><br>  
 
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_c5soc_bd.png" width="900" hspace="40"/>  
+
+<br><br>  
+<br><br>  
+  
+## Analog Devices AD400x Development Board  
 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_c5soc_bd.png" width="900" hspace="40"/>
-
-<br><br>
-
-## [Analog Devices AD400x Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD400x-FMCZ.html)
-
-The AD4000/AD4001/AD4002/AD4003/AD4020 family of evaluation boards enable quick, simplified evaluation of the AD4000 family of 16-/18-/20-bit, precision successive approximation register (SAR) analog-to-digital converters (ADCs). The AD4000/AD4001/AD4002/AD4003/AD4020 are low power, 16-bit/18-bit/20-bit, precision SAR ADCs that offer high performance with throughputs up to 2 MSPS (1.8 MSPS for the AD4020). The evaluation board demonstrates the performance of the AD4000/AD4001/AD4002/AD4003/AD4020 family of ADCs and provides a simplified interface for a variety of system applications.
+The [AD4000/AD4001/AD4002/AD4003/AD4020 family of evaluation boards](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD400x-FMCZ.html) enables quick, simplified evaluation of the AD4000 family of 16-/18-/20-bit, precision successive approximation register (SAR) analog-to-digital converters (ADCs). The AD4000/AD4001/AD4002/AD4003/AD4020 are low power, 16-bit/18-bit/20-bit, precision SAR ADCs that offer high performance with throughputs up to 2 MSPS (1.8 MSPS for the AD4020). The evaluation board demonstrates the performance of the AD4000/AD4001/AD4002/AD4003/AD4020 family of ADCs and provides a simplified interface for a variety of system applications.
 
 The EVAL-AD4000FMCZ/EVAL-AD4001FMCZ/EVAL-AD4002FMCZ/EVAL-AD4003FMCZ/EVAL-AD4020FMCZ evaluation boards, accessible from the [EVAL-AD400x-FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD400x-FMCZ.html) product page, are ideal for use with a field-programmable gate array (FPGA) mezzanine card (FMC) low pin count (LPC) connector.
 
