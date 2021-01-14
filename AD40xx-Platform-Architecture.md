@@ -3,7 +3,7 @@
 # Table of Contents
 1. [Board architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Board-Architecture)
 2. [FPGA architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)
-3. [Software architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Software-Architecture)
+3. [Software architecture]()
 
   
   
