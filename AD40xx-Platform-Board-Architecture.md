@@ -22,11 +22,13 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 
 <br><br>
 
-<!-- 
+ 
 ## [Trenz Cyclone V SoC Development Kit](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) (P/N: TEI0022)
--->  
-
+ 
+<!--
 ## Trenz Cyclone V SoC Development Kit  
+-->   
+
 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_trenz.png" width="700" hspace="40"/>
