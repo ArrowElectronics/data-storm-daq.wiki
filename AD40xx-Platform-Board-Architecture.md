@@ -1,5 +1,3 @@
-# _UNDER CONSTRUCTION_
-
 
 ## Table of Contents
 
