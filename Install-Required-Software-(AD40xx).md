@@ -1,9 +1,7 @@
-## Install Required Software (AD40xx)
+<!--  
+## Install Required Software (AD40xx)  
+-->  
 
-# Table of Contents
-
-1. [Software for local IIO Oscilloscope access](#software-for-local-iio-oscilloscope-access)
-2. [Software for remote IIO Oscilloscope access via ethernet](#software-for-remote-iio-oscilloscope-access-via-ethernet)
 
 ## Software for local IIO Oscilloscope access
 
