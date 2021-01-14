@@ -6,7 +6,7 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-v-soc-development-kit)  
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD400x-FMCZ Development Board](#analog-devices-ad400x-fmcz-development-board)    
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD400x-FMCZ Development Board](#analog-devices-ad400x-development-board)    
  
 
 
