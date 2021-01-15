@@ -15,6 +15,8 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 In addition, this Guide instructs the user how to view Analog signals converted by the AD40xx device using the _IIO Oscilloscope_.  
 <br>  
 
+***
+
 __[Next- Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD40xx))__  
 
 __[Return to AD40XX Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)__
