@@ -23,6 +23,8 @@ https://github.com/analogdevicesinc/iio-oscilloscope/releases (Download and inst
 <br><br>
 
 
+***
+
 __[Next- Run the Demonstration](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-(AD40xx))__ <br>
 __[Prev- Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx))__ <br>  
 
