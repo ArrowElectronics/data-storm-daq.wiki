@@ -56,6 +56,8 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 <br><br>
 
+***
+
 __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
 <br>
 __[Next- Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx))__  
