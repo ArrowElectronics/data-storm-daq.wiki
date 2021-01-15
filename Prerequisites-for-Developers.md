@@ -33,7 +33,7 @@ You should see the Ubuntu 64-bit VM in the image below:
 
 Open the Firefox web browser in the VM. Close the Windows browser and continue following wiki page instructions only in the VM.
 
-The Firefox browser will open with its Home page set to open to this content.
+The Firefox browser will open with its Home page set to open to this content. Click the firefox icon on the desktop in the VM or follow the instructions below.
 
 * Open a shell in the VM player (Ctrl+Alt+T)
 
