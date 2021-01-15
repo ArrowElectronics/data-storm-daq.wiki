@@ -127,6 +127,10 @@ Note the information in the Marker window.
 * Close out IIO Oscilloscope and all associated windows  
 
 
+***
+  
+<br><br>  
+
 __[Prev- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD40xx))__
 
 __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
