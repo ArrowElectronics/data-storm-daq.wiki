@@ -27,5 +27,7 @@ You should see the Ubuntu 64-bit VM in the image below:
 
 <br><br>  
 
+***  
 
+**[Back to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)**  
 **[Return - Home](https://github.com/ArrowElectronics/data-storm-daq/wiki#reference-designs)**
