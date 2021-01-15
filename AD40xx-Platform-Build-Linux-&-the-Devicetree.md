@@ -28,8 +28,9 @@
         $ make socfpga_cyclone5_tei0022_02_axi_hdmi_ad4020.dtb 
 
 <br><br>
-
-**[Next - Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-uboot)**
   
+***  
+
+**[Next - Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-uboot)**  
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)**  
 **[Return to AD40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)**  
