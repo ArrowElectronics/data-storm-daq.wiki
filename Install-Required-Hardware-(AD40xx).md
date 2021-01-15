@@ -69,6 +69,8 @@ Follow the steps in the order shown below.
 -->
 
   
+***
+
 <br><br>  
 __[Next- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD40xx))__
 <br>  
