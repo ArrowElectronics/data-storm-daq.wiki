@@ -67,11 +67,11 @@ Follow the steps in the order shown below.
 <!--
 * #### Connect the microUSB cable (#X) between the J600 ___CONSOLE___  and a PC.
 -->
-
+  
+<br><br> 
   
 ***
 
-<br><br>  
 __[Next- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD40xx))__
 <br>  
 __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
