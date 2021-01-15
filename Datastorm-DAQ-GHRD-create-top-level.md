@@ -28,7 +28,7 @@
 ***
 <br>  
 
-**[Next - Build the Bootloader](https://github.com/ArrowElectronics/data-storm-daq/wiki/Bootloader)**   
+**[Next - Using the Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/use-the-completed-design)**   
 **[Back to Making Connections in Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)**  
 **[Back to Building the GHRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**
 
