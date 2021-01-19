@@ -6,7 +6,7 @@ As a prerequisite the hdl must be built and referenced when creating a custom ve
 
 1. Open a shell (Ctrl+Alt+T)
 
-1. Setup up the environment for the Bootloader build. 
+1. Setup up the environment for the Bootloader build. Ignore the DS-5 installation warning. It will not be utilized here.
 
         $ ~/intelFPGA_lite/18.1/embedded/embedded_command_shell.sh  
   
