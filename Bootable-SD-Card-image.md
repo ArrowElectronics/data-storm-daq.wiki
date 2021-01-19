@@ -138,6 +138,8 @@ To Eject the media :
 
 1. Drop and drag the **soc_system.dtb** file to the FAT partition of the SD card.
 
+1. Eject the SD card media.
+
 
 
 <br><br>
