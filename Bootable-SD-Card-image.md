@@ -20,6 +20,8 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 
 __Note : For reference purposes, the FAT partition will appear in the File Manager as a partition called BOOT__
 
+__Note : Never remove the SD card media from the Linux host before it has been ejected. To eject the media click on the Files icon in the vertical icon toolbar. Click on the eject button adjacent to the partition named BOOT.
+
 ## Compile the SD Card Image
 
 # Table of Contents
@@ -55,8 +57,6 @@ __Note : For reference purposes, the FAT partition will appear in the File Manag
   
         $ sudo sync  
 
-6. Eject the mounted drive before removing the SD card media.
-
 ## Copy the Preloader and uboot images to the SD card
 
  Exercise caution: dd targeted at an incorrect drive letter can brick your computer.
@@ -78,8 +78,6 @@ __Note : For reference purposes, the FAT partition will appear in the File Manag
 1. Use _sync_ utility to flush the changes to the SD card.  
   
         $ sudo sync  
-
-1. Eject the mounted drive before removing the SD card media. 
 
 ## Copy the FPGA image to the SD card
 
@@ -107,8 +105,6 @@ __Note : For reference purposes, the FAT partition will appear in the File Manag
 
 1. Drop and drag the __soc_system.rbf__ file into the __output_files__ folder of the FAT partition of the SD card. 
 
-1. Eject the mounted drive before removing the SD card media if using a Linux host.
-
 ## Copy the Linux kernel image to the SD card
 
 1. Insert the SD card into the host computer
@@ -119,7 +115,6 @@ __Note : For reference purposes, the FAT partition will appear in the File Manag
 
 1. Drop and drag the __zImage__ file to the FAT partition of the SD card.
 
-1. Eject the mounted drive before removing the SD card media.
 
 ## Copy the devicetree file to the SD card
 
@@ -133,7 +128,7 @@ __Note : For reference purposes, the FAT partition will appear in the File Manag
 
 1. Drop and drag the **soc_system.dtb** file to the FAT partition of the SD card.
 
-1. Eject the mounted drive before removing the SD card media.
+
 
 <br><br>
 
