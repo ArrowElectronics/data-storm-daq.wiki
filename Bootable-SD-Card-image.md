@@ -20,7 +20,17 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 
 __Note : For reference purposes, the FAT partition will appear in the File Manager as a partition called BOOT__
 
-Note : Never remove the SD card media from the Linux host before it has been ejected. To eject the media click on the Files icon in the vertical icon toolbar. Click on the eject button adjacent to the partition named BOOT
+**Note : Never remove the SD card media from the Linux host before it has been ejected.** 
+
+To Eject the media :
+
+- Open a shell (Ctrl+Alt+T) 
+
+- Open the file browser.
+
+        $nautilus --browser
+
+- Click on the eject button adjacent to the partition named BOOT
 
 ## Compile the SD Card Image
 
