@@ -19,6 +19,18 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 
 __Note : For reference purposes, the FAT partition will appear in the File Manager as a partition called BOOT__
 
+**Note : Never remove the SD card media from the Linux host before it has been ejected.** 
+
+To Eject the media :
+
+- Open a shell (Ctrl+Alt+T) 
+
+- Open the file browser.
+
+        $nautilus --browser
+
+- Click on the eject button adjacent to the partition named BOOT
+
 ## Copy the Preloader and uboot images to the SD card
 
  Exercise caution: dd targeted at an incorrect drive letter can brick your computer.
@@ -41,7 +53,6 @@ __Note : For reference purposes, the FAT partition will appear in the File Manag
   
         $ sudo sync  
 
-1. Eject the mounted drive before removing the SD card media. 
 
 ## Copy the FPGA image to the SD card
 
@@ -69,7 +80,6 @@ __Note : For reference purposes, the FAT partition will appear in the File Manag
 
 1. Drop and drag the __soc_system.rbf__ file into the __output_files__ folder of the FAT partition of the SD card. 
 
-1. Eject the mounted drive before removing the SD card media if using a Linux host.
 
 ## Copy the Linux kernel image to the SD card
 
@@ -83,7 +93,6 @@ Note: This must be done on a Linux host.
 
 1. Drop and drag the __zImage__ file to the FAT partition of the SD card.
 
-1. Eject the mounted drive before removing the SD card media.
 
 ## Copy the devicetree file to the SD card
 
@@ -98,8 +107,6 @@ Note: This must be done on a Linux host.
 1. Rename the file **socfpga_cyclone5_tei0022_02_axi_hdmi_ad4020.dtb** to **soc_system.dtb**
 
 1. Drop and drag the **soc_system.dtb** file to the FAT partition of the SD card.
-
-1. Eject the mounted drive before removing the SD card media.
 
 <br><br>
   
