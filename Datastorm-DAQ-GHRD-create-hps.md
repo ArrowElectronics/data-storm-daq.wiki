@@ -105,7 +105,7 @@ This action opens the **HPS** configuration window.
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_board_settings_VM.png" width="500" />  
 <br><br>  
 
-- Click **Finish**.
+- Click **Finish** in the bottom right corner of the window.
 
 In the **System Contents** tab do the following:
 - Rename the **clk_0** module to **sys_clk** by right click the name -> Rename,
