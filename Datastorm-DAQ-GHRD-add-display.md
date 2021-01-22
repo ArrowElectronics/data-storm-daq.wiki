@@ -7,7 +7,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 
 
 ###  Add HDMI PLL IP
-- Find the **PLL Intel FPGA** IP in the _IP Catalog_,
+- type `pll` in the _IP Catalog_ search bar and find the **PLL Intel FPGA** IP,
 - Double click it to add it to the System Contents. 
 - In the wizard, make the following settings:
    - In the **General** tab, set the **Reference Clock Frequency** to 100.0 MHz,
@@ -25,7 +25,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 
 
 ###  Add HDMI DMA IP
-- Find the __axi_dmac__ in the ___Analog Devices___ Library of the IP Catalog,
+- Find the `axi_dmac` in the ___Analog Devices___ Library of the IP Catalog,
 - Double click it to add it to the **System Contents**,
 - In the wizard, make the following settings and click **Finish**:
    - Change the __Source__ Type to ___Memory-Mapped AXI___
@@ -46,7 +46,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_dmac_connections_VM.png" width="800" /> 
 
 ###  Add HDMI TX IP
-- Find the __axi_hdmi_tx__ in the ___Analog Devices___ Library of the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm) 
+- Find the `axi_hdmi_tx` in the ___Analog Devices___ Library of the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm) 
 - Double-click it to add it to the __System Contents__ and Click __Finish__. 
 
 - Connect its __s_axi_clock__, and __vdma_clock__ ports to the __sys_hps/h2f_user1_clock__ port. 
