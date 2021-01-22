@@ -66,7 +66,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 <br>  
 <br>  
 
-**[ Next - Making Connections in Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)**    
+**[ Next - Adding Other Peripherals](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-finish-qsys)**    
 **[ Back to Create HPS](https://github.com/ArrowElectronics/data-storm-daq/wiki/Datastorm-DAQ-GHRD-create-hps)**  
 **[ Back to GHRD top](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-Hardware-Reference-Design)**  
 
