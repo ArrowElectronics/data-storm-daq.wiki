@@ -10,16 +10,16 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 - type `pll` in the _IP Catalog_ search bar and find the **PLL Intel FPGA** IP,
 - Double click it to add it to the System Contents. 
 - In the wizard, make the following settings:
-   - In the **General** tab, set the **Reference Clock Frequency** to 100.0 MHz,
+   - In the **General** tab, insure the **Reference Clock Frequency** is set to 100.0 MHz,
    - Un-check the **Enable locked output port**,
    - Change the **outclk0** **Desired Frequency** to 148.5 MHz,
    - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_VM.png" width="500" /> 
 
-- Rename it **hdmi_pll**,
-- Connect its **refclk** port to the **h2f_user1_clock** spine,
-- Connect its **reset** port to the **clk_reset** spine,
+- Rename it in the System Contents tab to **hdmi_pll** by right click the name -> Rename,
+- Connect its **refclk** port to the **sys_hps/h2f_user1_clock** spine,
+- Connect its **reset** port to the **sys_clk/clk_reset** spine,
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_connections_VM.png" width="800" /> 
 
@@ -36,7 +36,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/axi_dmac_VM.png" width="500" /> 
 
-- Rename it __hdmi_dmac_0__,
+- Rename it in the System Contents tab to __hdmi_dmac_0__ by right click the name -> Rename,
 - Connect its __s_axi_clock__, __m_src_axi_clock__, and __if_m_axis_aclk__ ports to the __sys_hps/h2f_user1_clock__ port. 
 - Connect its __s_axi_reset__, and __m_src_axi_reset__  ports to the __sys_clk/clk_reset__ spine. 
 - Connect its __s_axi__ bus to the __sys_hps/h2f_lw_axi_master__ port. 
