@@ -132,7 +132,7 @@ If there are no messages in red color (or error messages), do the following:
 - Click **Generate** in the **Generation window** that pops up,
 - Click **Close** in the **Save System** window,
 - Click **Close** when the **Generate** window finishes.
-- Optionally, close the [Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-platform-designer_18_1.pdf) by clicking **Finish**.
+- Optionally, close the [Platform Designer](https://github.com/ArrowElectronics/data-storm-daq/blob/master/quartus%20prime%20standard%2018_1/ug-qps-platform-designer_18_1.pdf) by clicking **Finish** in the lower right corner of the window.
 
 
 <br>  
