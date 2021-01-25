@@ -24,13 +24,9 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 To Eject the media :
 
-- Open a shell (Ctrl+Alt+T) 
-
-- Open the file browser.
-
-        $nautilus --browser
-
 - Click on the eject button adjacent to the partition named BOOT
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/eject.png" width="400" hspace="40"/>
 
 ## Compile the SD Card Image
 
