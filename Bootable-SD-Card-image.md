@@ -16,7 +16,7 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 
         Player --> Removable Devices --> <Brand name of USB Adapter> Connect (Disconnect from host)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/usb_drive_connect.png" width="800" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/usb_drive_connect.png" width="400" hspace="40"/>
 
 __Note : For reference purposes, the FAT partition will appear in the File Manager as a partition called BOOT__
 
