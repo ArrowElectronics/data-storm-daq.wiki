@@ -61,8 +61,6 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
  Exercise caution: dd targeted at an incorrect drive letter can brick your computer.
 
-1. Open a shell (Ctrl+Alt+T)
-
 1. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted. Substitute the letter x with the actual drive letter discovered above.  
   
         $ sudo dd if=~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
@@ -80,8 +78,6 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 ### Convert the FPGA image file to the Raw Binary Format (RBF)
 
 1. Open a Nios II Command Shell
-
-        Open a shell (Ctrl+Alt+T)
 
         $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh
 
