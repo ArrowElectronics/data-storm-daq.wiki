@@ -28,7 +28,7 @@ Useful reference material for the Linux Kernel can be found here
   
 1. Edit __/home/soceds/datastorm_daq/linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig__
 
-        $ gedit /home/soceds/datastorm_daq/linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig
+        $ gedit /home/soceds/datastorm_daq/linux/arch/arm/configs/socfpga_tei0022_arrow_ghrd_defconfig &
 
 1. Add the following lines to add driver support for the ADV7511 HDMI PHY and the DRM graphics infrastructure
 
