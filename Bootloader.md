@@ -38,13 +38,13 @@ As a prerequisite the hdl must be built and referenced when creating a custom ve
 
         $ make  
   
-1. preloader-mkpimage.bin is located in the spl_bsp directory 
+1. The newly created preloader-mkpimage.bin is now located in the spl_bsp directory 
 
 1. Build uboot
 
         $ make uboot
   
-1. u-boot.img is located in the spl_bsp/uboot-socfpga directory
+1. The newly created u-boot.img is now located in the spl_bsp/uboot-socfpga directory
   
 
 <br>  
