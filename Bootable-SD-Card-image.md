@@ -93,26 +93,17 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 ### Copy the RBF file to the SD card
 
-1. Use the BOOT partition file manager window to create an output_files sub-folder. 
+        $ mkdir /media/soceds/BOOT/output_files 
 
-1. Open another file manager. Navigate to the FPGA image folder __/home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/output_files__
-
-1. Drop and drag the __soc_system.rbf__ file into the __output_files__ folder of the BOOT partition file manager window. 
+        $ cp /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/output_files/soc_system.rbf /media/soceds/BOOT/output_files
 
 ## Copy the Linux kernel image to the SD card
 
-1. Open another file manager. Navigate to the kernel image folder located at __/home/soceds/datastorm_daq/linux/arch/arm/boot__
-
-1. Drop and drag the __zImage__ file into the BOOT partition file manager window.
-
+        $ cp /home/soceds/datastorm_daq/linux/arch/arm/boot/zImage /media/soceds/BOOT
 
 ## Copy the devicetree file to the SD card
 
-1. Open another file manager. Navigate to the devicetree image folder located at __/home/soceds/datastorm_daq/linux/arch/arm/boot/dts__
-
-1. Rename the file **socfpga_cyclone5_tei0022_arrow_ghrd.dtb** to **soc_system.dtb**
-
-1. Drop and drag the **soc_system.dtb** file into the BOOT partition file manager window.
+        $ mv /home/soceds/datastorm_daq/linux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_arrow_ghrd.dtb /home/soceds/datastorm_daq/linux/arch/arm/boot/dts/soc_system.dtb 
 
 ## Eject the SD card adapter
 
