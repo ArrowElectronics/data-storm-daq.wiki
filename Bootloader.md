@@ -24,25 +24,27 @@ As a prerequisite the hdl must be built and referenced when creating a custom ve
 
         Select "Open", then select "OK".
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hps_isw_handoff_ghrd2.png" width="600" hspace="50" /> 
+   <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hps_isw_handoff_ghrd2.png" width="600" hspace="50" /> 
 
-5. Generate the Preloader 
+1. Generate the Preloader 
 
         Select "Generate" to create the Preloader project. Select "Exit" to close bsp-editor.
 
-6. Build Preloader
+1. Build Preloader
+
+   Return to the Embedded Command Shell and enter the following:
 
         $ cd /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/software/spl_bsp
 
         $ make  
   
-7. preloader-mkpimage.bin is located in the spl_bsp directory 
+1. preloader-mkpimage.bin is located in the spl_bsp directory 
 
-8. Build uboot
+1. Build uboot
 
         $ make uboot
   
-9. u-boot.img is located in the spl_bsp/uboot-socfpga directory
+1. u-boot.img is located in the spl_bsp/uboot-socfpga directory
   
 
 <br>  
