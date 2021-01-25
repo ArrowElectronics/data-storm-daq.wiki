@@ -21,6 +21,10 @@ The user is provided with an SD card image that has the three partitions, with t
 
 ## Insert the SD card adapter
 
+Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc). Substitute the letter x with the actual letter in the dd commands listed below. 
+  
+        $ cat /proc/partitions
+
 - Insert the Micro SD Card into the USB to Micro SD card Adapter. 
 - Plug the USB Adapter into the host PC. 
 - The VM will detect the Adapter and ask the user to choose where it should be connected   
@@ -45,15 +49,11 @@ Two file manager windows will open in the VM. The first called BOOT represents t
   
         $ tar -xvzf ~/Downloads/tei0022_gsrd_20200910.tar.gz  -C ~/Downloads
   
-1. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc)  
-  
-        $ cat /proc/partitions  
- 
-4. Use _dd_ utility to write the SD image to the SD card. Use _soceds1_ as the password when prompted.  
+1. Use _dd_ utility to write the SD image to the SD card. Use _soceds1_ as the password when prompted. Substitute the letter x with the actual drive letter discovered above.
   
         $ sudo dd if=~/Downloads/tei0022_gsrd_20200910.img of=/dev/sdx bs=1M status=progress
 
-5. Use _sync_ utility to flush the changes to the SD card.  
+1. Use _sync_ utility to flush the changes to the SD card.  
   
         $ sudo sync  
 
@@ -63,15 +63,11 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 1. Open a shell (Ctrl+Alt+T)
 
-1. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where 'x' represents the actual letter (a,b,c,d etc)  
-  
-        $ cat /proc/partitions
-
-1. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
+1. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted. Substitute the letter x with the actual drive letter discovered above.  
   
         $ sudo dd if=~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
 
-1. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
+1. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted. Substitute the letter x with the actual drive letter discovered above. 
   
         $ sudo dd if=~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/software/spl_bsp/uboot-socfpga/u-boot.img of=/dev/sdx3 bs=64k seek=4 
 
