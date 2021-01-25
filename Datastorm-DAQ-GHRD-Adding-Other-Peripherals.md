@@ -10,7 +10,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 ## Add the System ID Peripheral IP
 - Find the **System ID Peripheral** in the [IP Catalog](https://www.intel.com/content/www/us/en/programmable/quartushelp/18.1/index.htm#hdl/mega/mega_view_megawiz.htm). 
 - Double-click it to add it to the **System Contents**. 
-- In the wizard, make the following settings and change the **32 bit System ID** parameter to `0xacd51302`
+- In the wizard, change the **32 bit System ID** parameter to `0xacd51302`
 - Click **Finish**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_VM.png" width="600" /> 
