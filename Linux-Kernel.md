@@ -1,4 +1,4 @@
-The Linux® kernel is the main component of a Linux operating system (OS) and is the core interface between a computer's hardware and its processes. It communicates between the 2, managing resources as efficiently as possible. This page will instruct the user how to configure the Kernel for the GSRD and how to compile it.
+The Linux® kernel is the main component of a Linux operating system (OS) and is the core interface between a computer's hardware and its processes. It communicates between the two, managing resources as efficiently as possible. This page will instruct the user how to configure the Kernel for the GSRD and how to compile it.
 
 Useful reference material for the Linux Kernel can be found here
 * [README](https://github.com/ArrowElectronics/linux/blob/altera_4.14/Documentation/admin-guide/README.rst)
