@@ -8,7 +8,18 @@ The DataStorm DAQ provides the SD Card and QSPI flash options. The GSRD provided
 
 The user is provided with an SD card image that has the three partitions, with the Linux Root Filesystem installed in the Linux EXT4 partition. <b>This image is not bootable in its downloaded state.</b> The FAT partition and the Binary partition are not populated. The instructions below show how to obtain that image and also add the <b>remainder</b> of the SD card contents in the unpopulated partitions. The user must add the additional SD card contents for it to be fully bootable.
 
-__Note : Wherever references below are made to "inserting the SD card" this can can be interpreted as the following.__
+## Compile the SD Card Image
+
+# Table of Contents
+1. [Insert the SD card adapter](#insert-the-sd-card-adapter)
+1. [Prepare and Install the SD Card](#prepare-and-install-the-sd)
+1. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
+1. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
+1. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
+1. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
+1. [Eject the SD card adapter](#eject-the-sd-card-adapter)
+
+## Insert the SD card adapter
 
 - Insert the Micro SD Card into the USB to Micro SD card Adapter. 
 - Plug the USB Adapter into the host PC. 
@@ -19,23 +30,6 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/usb_drive_connect.png" width="400" hspace="40"/>
 
 Two file manager windows will open in the VM. The first called BOOT represents the FAT partition. The second called rootfs represents the Linux root file system partition. Close this partition (by clicking on the 'X' in the top left part of the window) since it will not be utilized
-
-**Note : Never remove the SD card media from the Linux host before it has been ejected.** 
-
-To Eject the media :
-
-- Click on the eject button in the file manager partition named BOOT
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/eject.png" width="200" hspace="40"/>
-
-## Compile the SD Card Image
-
-# Table of Contents
-1. [Prepare and Install the SD Card](#prepare-and-install-the-sd)
-1. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
-1. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
-1. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
-1. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
 
 ## Prepare and Install the SD Card
 
@@ -134,7 +128,15 @@ To Eject the media :
 
 1. Drop and drag the **soc_system.dtb** file to the FAT partition of the SD card.
 
-1. Eject the SD card media.
+## Eject the SD card adapter
+
+**Note : Never remove the SD card media from the Linux host before it has been ejected.** 
+
+To Eject the media :
+
+- Click on the eject button in the file manager partition named BOOT
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/eject.png" width="200" hspace="40"/>
 
 
 
