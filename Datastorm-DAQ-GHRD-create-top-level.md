@@ -5,9 +5,9 @@
    - Navigate to the __/home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source__ folder and select the **system_bd.qsys** file and click **Open**,
    - Click **OK** in the **Settings - system_top** window.
 
-- Perform the **Analysis & Synthesis** <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/synthesis_symbol.png" width="25" valign="middle" /> step to be able to add pin assignments,
-- Open a Tcl Console in [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY) by selecting `View -> Utility Windows -> Tcl Console`,
-- At the tcl prompt, type    
+- Before pin assignment can be done, the design has to at least be analyzed. To do so, perform the **Analysis & Synthesis** by pressing the <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/synthesis_symbol.png" width="25" valign="middle" /> symbol,
+- After the above step is completed, Open a Tcl Console in [Quartus Prime](https://www.youtube.com/watch?v=f2UQjNAfcOY) by selecting `View -> Utility Windows -> Tcl Console`,
+- At the tcl prompt, type (or copy and paste from here) to run the Tcl script which assigns the FPGA pins
 <div style="width:150px;">
     <table border="0" cellpadding="3px">
          <tr>
@@ -18,10 +18,7 @@
  
 
 
- 
-
-
-- Finish compiling the project by pressing the __Start Compilation__ symbol <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/compile_symbol.png" width="20" valign="middle" />.
+- Finish compiling the project by pressing the __Start Compilation__ symbol <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/compile_symbol.png" width="20" valign="middle" />. A % completion status can be observed in the bottom right corner of the Quartus window.
   
 <br>  
 
