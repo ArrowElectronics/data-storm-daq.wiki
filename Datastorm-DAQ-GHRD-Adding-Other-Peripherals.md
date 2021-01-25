@@ -16,7 +16,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/system_id_VM.png" width="600" /> 
 
 - Rename it **sys_id**.
-- Connect its **clk** port to **h2f_user1_clock** spine.
+- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine.
 - Connect its **reset** port to the **sys_clk/clk_reset** spine.
 - Connect its **control_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
 
@@ -27,7 +27,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 - Double-click it to add it to the **System Contents**. 
 - Click **Finish**.
 - Rename it **jtag_uart**. 
-- Connect its **clk** port to **h2f_user1_clock** spine. 
+- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine. 
 - Connect its **reset** port to the **sys_clk/clk_reset** spine. 
 - Connect its **avalon_jtag_slave** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
@@ -46,7 +46,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/dip_switch_VM.png" width="600" /> 
 
 - Rename it **dipsw_pio**. 
-- Connect its **clk** port to **h2f_user1_clock** spine. 
+- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine. 
 - Connect its **reset** port to the **sys_clk/clk_reset** spine. 
 - Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
@@ -64,7 +64,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/led_VM.png" width="600" /> 
 
 - Rename it **led_pio**. 
-- Connect its **clk** port to **h2f_user1_clock** spine. 
+- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine. 
 - Connect its **reset** port to the **sys_clk/clk_reset** spine. 
 - Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Double-Click in the Export column of **external_connections** and press the **enter** key
@@ -83,7 +83,7 @@ Other peripherals which the user may find useful are added and the finishing tou
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/push_button_VM.png" width="600" /> 
 
 - Rename it **button_pio**. 
-- Connect its **clk** port to **h2f_user1_clock** spine. 
+- Connect its **clk** port to **sys_hps/h2f_user1_clock** spine. 
 - Connect its **reset** port to the **sys_clk/clk_reset** spine. 
 - Connect its **s1** bus to the **sys_hps/h2f_lw_axi_master** bus.
 - Connect its **irq** port to both **sys_hps/f2h_irq0** and **sys_hps/f2h_irq1** ports
@@ -94,11 +94,11 @@ Other peripherals which the user may find useful are added and the finishing tou
 
 ## Assign Base Addresses and Interrupt Numbers
 
-Normally, IP base addresses are assigned by performing this step. From the [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) menu bar, select `System -> Assign Base Addresses`.
-**BUT** in this case, we need to assign the base addresses manually and lock them because the Linux device tree is expecting them to be assigned at specific addresses. To do this double-click the address in the **Base** column and modify it, then click the open **lock** icon to the left of it.  
-  
-Make the following assignments  
-  
+Normally, IP base addresses are assigned in [Platform Designer](https://www.youtube.com/watch?v=6srZw3kGXA8&list=PL0pU5hg9yniZ2ka-XBXROXNR0pAEAEFCB&index=12) by clicking the menu bar, selecting `System -> Assign Base Addresses`.
+**BUT** in this case, we need to assign the base addresses manually and lock them because the Linux device tree is expecting them to be assigned at specific addresses. To do this double-click the address in the **Base** column, modify it per the table below, then click the open **lock** icon to the left of it to lock and prevent the system from modifying the address. Note: The end address is automatically recalculated and updated by the system.  
+
+Interrupt numbers for each IP block are shown in the IRQ column inside an edit box at the vertex of the line segments. An IP block can interrupt either CPU or both. In this case, each interrupt connects to both CPUs. Modify the IRQs by clicking on the edit box in the vertex and modifying the number, insuring that both IRQs for a given IP block match. 
+   
 | Port | Base Address | Interrupt (if applicable) |
 |------|--------------|-----------|
 | axi_dmac_0 | 0x0009_0000 | IRQ #4 |   
@@ -108,7 +108,8 @@ Make the following assignments
 | dipsw_pio | 0x0001_0030 | IRQ #2 |
 | led_pio | 0x0001_0040 | N/A |
 | button_pio | 0x0001_0020 | IRQ #1|    
-  
+
+
 <br>  
 
   
