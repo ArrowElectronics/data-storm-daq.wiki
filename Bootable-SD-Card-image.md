@@ -93,36 +93,26 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 ### Copy the RBF file to the SD card
 
-1. Insert the SD card into the host computer
+1. Use the BOOT partition file manager window to create an output_files sub-folder. 
 
-1. Open a File browser. Create an output_files folder in the SD card FAT partition in the browser and then navigate to it.
+1. Open another file manager. Navigate to the FPGA image folder __/home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/output_files__
 
-1. Open a second File browser. Navigate to the FPGA image folder __/home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/output_files__
-
-1. Drop and drag the __soc_system.rbf__ file into the __output_files__ folder of the FAT partition of the SD card. 
+1. Drop and drag the __soc_system.rbf__ file into the __output_files__ folder of the BOOT partition file manager window. 
 
 ## Copy the Linux kernel image to the SD card
 
-1. Insert the SD card into the host computer
+1. Open another file manager. Navigate to the kernel image folder located at __/home/soceds/datastorm_daq/linux/arch/arm/boot__
 
-1. Open a File browser. Navigate to the SD card FAT partition in the browser.
-
-1. Open a second File browser. Navigate to the kernel image folder located at __/home/soceds/datastorm_daq/linux/arch/arm/boot__
-
-1. Drop and drag the __zImage__ file to the FAT partition of the SD card.
+1. Drop and drag the __zImage__ file into the BOOT partition file manager window.
 
 
 ## Copy the devicetree file to the SD card
 
-1. Insert the SD card into the host computer
-
-1. Open a File browser. Navigate to the SD card FAT partition in the browser.
-
-1. Open a second File browser. Navigate to the devicetree image folder located at __/home/soceds/datastorm_daq/linux/arch/arm/boot/dts__
+1. Open another file manager. Navigate to the devicetree image folder located at __/home/soceds/datastorm_daq/linux/arch/arm/boot/dts__
 
 1. Rename the file **socfpga_cyclone5_tei0022_arrow_ghrd.dtb** to **soc_system.dtb**
 
-1. Drop and drag the **soc_system.dtb** file to the FAT partition of the SD card.
+1. Drop and drag the **soc_system.dtb** file into the BOOT partition file manager window.
 
 ## Eject the SD card adapter
 
