@@ -101,7 +101,7 @@ Interrupt numbers for each IP block are shown in the IRQ column inside an edit b
    
 | Port | Base Address | Interrupt (if applicable) |
 |------|--------------|-----------|
-| axi_dmac_0 | 0x0009_0000 | IRQ #4 |   
+| hdmi_dmac_0 | 0x0009_0000 | IRQ #4 |   
 | axi_hdmi_tx_0 | 0x000a_0000 | N/A |
 | sys_id | 0x0001_0000 | N/A |
 | jtag_uart | 0x0001_0010 | IRQ #0 |
