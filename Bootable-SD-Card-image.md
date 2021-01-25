@@ -18,7 +18,7 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/usb_drive_connect.png" width="400" hspace="40"/>
 
-__Note : For reference purposes, the FAT partition will appear in the File Manager as a partition called BOOT__
+Two file manager windows will open in the VM. The first called BOOT represents the FAT partition. The second called rootfs represents the Linux root file system partition. Close this partition (by clicking on the 'X' in the top left part of the window) since it will not be utilized
 
 **Note : Never remove the SD card media from the Linux host before it has been ejected.** 
 
