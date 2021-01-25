@@ -14,7 +14,7 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 - Plug the USB Adapter into the host PC. 
 - The VM will detect the Adapter and ask the user to choose where it should be connected   
 
-        Player --> Removable Devices --> <Brand name of USB Adapter> Connect (Disconnect from host)
+        Choose "Connect to a virtual machine" and select OK
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/usb_drive_connect.png" width="400" hspace="40"/>
 
