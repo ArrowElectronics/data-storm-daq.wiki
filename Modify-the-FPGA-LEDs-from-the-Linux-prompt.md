@@ -67,7 +67,7 @@ Open a shell by double clicking on the Terminal Emulator icon on the desktop.
 
 View the Device Tree from Linux
 
-        $ ls /proc/device-tree/soc/bridge@c0000000
+        $ ls /proc/device-tree/soc/bridge@ff200000
 
 Examine the led devices
 
