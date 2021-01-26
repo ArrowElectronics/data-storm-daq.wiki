@@ -12,7 +12,7 @@ The user is provided with an SD card image that has the three partitions, with t
 
 # Table of Contents
 1. [Insert the SD card adapter](#insert-the-sd-card-adapter)
-1. [Prepare and Install the SD Card](#prepare-and-install-the-sd)
+1. [Prepare and Install the SD Card](#prepare-and-install-the-sd-card)
 1. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
 1. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
 1. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
