@@ -59,6 +59,10 @@ leds is instantiated with the generic gpio-leds driver. It in turn declares two 
 
 ## Linux, the Device Tree and devices
 
+The Linaro XFCE desktop is shown below. Open a shell by double clicking on the Terminal Emulator icon on the desktop.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/desktop_clear.png" width="800" hspace="40"/>
+
 View the Device Tree from Linux
 
         $ ls /proc/device-tree/soc/bridge@c0000000
