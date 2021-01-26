@@ -22,6 +22,10 @@ Follow the steps in the order shown below.
 
 Wait approximately 30 seconds for the DataStorm DAQ to boot.
 
+The default desktop will appear on the HDMI display. The IIO Oscilloscope application will be automatically launched. Close both IIO Oscilloscope windows.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/desktop.png" width="800" hspace="40"/>
+
 <br><br>
 
 
