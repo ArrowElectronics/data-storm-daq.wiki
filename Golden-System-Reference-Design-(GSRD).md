@@ -12,6 +12,7 @@ The GSRD for the _Datastorm DAQ_ Board consists of the following
 1. [Linux Devicetree](Linux-Devicetree)
 1. [Root File System](root-filesystem)
 1. [Bootable SD Card image](Bootable-SD-Card-image)
+1. [Power on and Boot the GSRD on the DataStorm DAQ](power-on-and-boot-the-datastorm-daq)
 1. [Modify the FPGA LEDs from the Linux prompt](modify-the-fpga-leds-from-the-linux-prompt)  
   
 <br>  
