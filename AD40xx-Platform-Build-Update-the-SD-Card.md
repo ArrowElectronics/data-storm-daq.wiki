@@ -103,6 +103,8 @@ To Eject the media :
 
 - Click on the eject button in the file manager partition named BOOT
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/eject.png" width="200" hspace="40"/>
+
 <br><br>
   
 ***  
