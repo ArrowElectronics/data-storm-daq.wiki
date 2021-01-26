@@ -101,6 +101,8 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
         $ mv /home/soceds/datastorm_daq/linux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_arrow_ghrd.dtb /home/soceds/datastorm_daq/linux/arch/arm/boot/dts/soc_system.dtb 
 
+        $ cp /home/soceds/datastorm_daq/linux/arch/arm/boot/dts/soc_system.dtb /media/soceds/BOOT
+
 ## Eject the SD card adapter
 
 **Note : Never remove the SD card media from the Linux host before it has been ejected.** 
