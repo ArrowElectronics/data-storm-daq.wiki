@@ -2,34 +2,51 @@ In the previous sections methods are described to build the FPGA image, the Linu
 
 # Table of Contents
 
+1. [Insert the SD card adapter](#insert-the-sd-card-adapter)
+1. [Prepare and Install the SD Card](#prepare-and-install-the-sd)
 1. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
-2. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
-3. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
-4. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
+1. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
+1. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
+1. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
+1. [Eject the SD card adapter](#eject-the-sd-card-adapter)
 
-__Note : Wherever references below are made to "inserting the SD card" this can can be interpreted as the following.__
+## Insert the SD card adapter
+
+Determine the device associated with the SD card on the host. Run the command below **before and after** inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc). Substitute the letter x with the actual letter in the dd commands listed below. 
+  
+        $ cat /proc/partitions
 
 - Insert the Micro SD Card into the USB to Micro SD card Adapter. 
 - Plug the USB Adapter into the host PC. 
-- Connect the USB Adapter to the Virtual Machine.   
+- The VM will detect the Adapter and ask the user to choose where it should be connected   
 
-        Player --> Removable Devices --> <Brand name of USB Adapter> Connect (Disconnect from host)
+        Choose "Connect to a virtual machine" and select OK
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/disconnect_from_host.png" width="800" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/usb_drive_connect.png" width="400" hspace="40"/>
 
-__Note : For reference purposes, the FAT partition will appear in the File Manager as a partition called BOOT__
+Two file manager windows will open in the VM. The first called BOOT represents the FAT partition. The second called rootfs represents the Linux root file system partition. Close this partition (by clicking on the 'X' in the top left part of the window) since it will not be utilized
 
-**Note : Never remove the SD card media from the Linux host before it has been ejected.** 
+## Prepare and Install the SD Card
 
-To Eject the media :
+### Copy the root filesystem to the SD card
 
-- Open a shell (Ctrl+Alt+T) 
+ ***Exercise caution: _dd_ targeted at an incorrect drive letter can brick your computer!***
 
-- Open the file browser.
+1. Open a shell (Ctrl+Alt+T)
 
-        $nautilus --browser
+1. Download the SD card image by clicking on the following hyperlink [tei0022_gsrd_20200910.tar.gz](https://s3.amazonaws.com/arrow_sjk/tei0022_gsrd_20200910.tar.gz). Choose the option to __Save the File__. The file will be placed in the __Downloads__ folder. Allow a few minutes for the download to complete. 
 
-- Click on the eject button adjacent to the partition named BOOT
+1. Extract the SD card image from the binaries archive. 
+  
+        $ tar -xvzf ~/Downloads/tei0022_gsrd_20200910.tar.gz  -C ~/Downloads
+  
+1. Use _dd_ utility to write the SD image to the SD card. Use _soceds1_ as the password when prompted. Substitute the letter x with the actual drive letter discovered above.
+  
+        $ sudo dd if=~/Downloads/tei0022_gsrd_20200910.img of=/dev/sdx bs=1M status=progress
+
+1. Use _sync_ utility to flush the changes to the SD card.  
+  
+        $ sudo sync  
 
 ## Copy the Preloader and uboot images to the SD card
 
