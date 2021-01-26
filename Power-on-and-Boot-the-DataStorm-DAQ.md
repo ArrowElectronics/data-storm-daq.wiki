@@ -1,0 +1,28 @@
+The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="1000" hspace="40"/>
+
+The following components are needed to Boot the DataStorm DAQ:
+* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
+* Monitor with HDMI input
+* HDMI cable
+* Keyboard and Mouse with USB connectors
+* Micro SD card
+
+
+### Assemble the Hardware
+
+Follow the steps in the order shown below.
+
+1. Insert the Micro SD card into the SD card slot.
+1. Attach the monitor to the TEI0022 using an HDMI cable
+1. Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
+1. Connect the power supply to the TEI0022
+1. Plug the AC-DC adapter into an AC outlet
+
+<br><br>
+
+
+**[Next - Modify the LEDs](https://github.com/ArrowElectronics/data-storm-daq/wiki/modify-the-fpga-leds-from-the-linux-prompt)**  
+
+**[Return - GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**
