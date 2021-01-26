@@ -87,8 +87,6 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 ## Copy the Linux kernel image to the SD card
 
-Note: This must be done on a Linux host.
-
         $ cp /home/soceds/ad40xx/linux/arch/arm/boot/zImage /media/soceds/BOOT
 
 ## Copy the devicetree file to the SD card
