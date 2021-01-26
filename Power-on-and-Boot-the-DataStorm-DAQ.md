@@ -20,6 +20,8 @@ Follow the steps in the order shown below.
 1. Connect the power supply to the TEI0022
 1. Plug the AC-DC adapter into an AC outlet
 
+Wait approximately 30 seconds for the DataStorm DAQ to boot.
+
 <br><br>
 
 
