@@ -20,6 +20,6 @@ The DataStorm DAQ supports the addition of [FMC](https://en.wikipedia.org/wiki/F
 
 <br><br> 
 
-**[Return - FMC Card Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/FMC-Card-Reference-Design)**
+**[Return - Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)**
 
 **[Next   - Modify the Linux Kernel](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-Linux-Kernel)**
