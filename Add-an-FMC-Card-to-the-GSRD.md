@@ -5,9 +5,11 @@ The GSRD for the _Datastorm DAQ_ Board will start with the default GSRD and make
 # Table of Contents
 
 1. [Modify the GHRD](Modify-the-GHRD)
-2. [Modify the Linux Kernel](Modify-the-Linux-Kernel)
-3. [Modify the Linux Devicetree](Modify-the-Linux-Devicetree)
-4. [Update the Bootable SD Card image](Update-the-Bootable-SD-Card-image)
+1. [Modify the Linux Kernel](Modify-the-Linux-Kernel)
+1. [Modify the Linux Devicetree](Modify-the-Linux-Devicetree)
+1. [Update the Bootable SD Card image](Update-the-Bootable-SD-Card-image)
+1. [Power on and Boot the DataStorm DAQ with FMC Card](power-on-and-boot-the-datastorm-daq-with-fmc-card)
+1. [Run the Demonstration](run-the-demonstration) 
 
 After these steps are complete the user may wish to boot the DataStorm DAQ using the Bootable SD Card image. Follow the steps in the __AD40xx Platform Quick Start Guide__, starting [here](Install-Required-Hardware-(AD40xx)).
 
