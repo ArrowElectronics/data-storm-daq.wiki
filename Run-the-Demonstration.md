@@ -1,5 +1,3 @@
-## Run the Demonstration
-
 # Table of Contents
 
 1. [Signal source](#signal-source)
