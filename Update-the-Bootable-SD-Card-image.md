@@ -66,6 +66,7 @@ To Eject the media :
 
 <br><br>
 
-**[Return to - Modify the Linux Devicetree](Modify-the-Linux-Devicetree)** 
+**[Next - Power on and boot the Datastorm DAQ with FMC card](https://github.com/ArrowElectronics/data-storm-daq/wiki/power-on-and-boot-the-datastorm-daq-with-fmc-card)**
+
+**[Return to - Modify the Linux Devicetree](Modify-the-Linux-Devicetree)**  
 **[Return to - Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)**  
-**[Return to - Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)**
