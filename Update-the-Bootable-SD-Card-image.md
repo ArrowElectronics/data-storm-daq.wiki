@@ -13,11 +13,26 @@ __Note : Wherever references below are made to "inserting the SD card" this can 
 ## Update the SD Card Image
 
 # Table of Contents
+1. [Insert the SD card adapter](#insert-the-sd-card-adapter)
 1. [Update the FPGA image on the SD card](#update-the-fpga-image-on-the-sd-card)
 2. [Update the Linux kernel image on the SD card](#update-the-linux-kernel-image-on-the-sd-card)
 3. [Update the devicetree file on the SD card](#update-the-devicetree-file-on-the-sd-card)
 
+## Insert the SD card adapter
 
+Determine the device associated with the SD card on the host. Run the command below **before and after** inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc). Substitute the letter x with the actual letter in the dd commands listed below. 
+  
+        $ cat /proc/partitions
+
+- Insert the Micro SD Card into the USB to Micro SD card Adapter. 
+- Plug the USB Adapter into the host PC. 
+- The VM will detect the Adapter and ask the user to choose where it should be connected   
+
+        Choose "Connect to a virtual machine" and select OK
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/gsrd_files/usb_drive_connect.png" width="400" hspace="40"/>
+
+Two file manager windows will open in the VM. The first called BOOT represents the FAT partition. The second called rootfs represents the Linux root file system partition. Close this partition (by clicking on the 'X' in the top left part of the window) since it will not be utilized
 
 ## Update the FPGA image on the SD card
 
