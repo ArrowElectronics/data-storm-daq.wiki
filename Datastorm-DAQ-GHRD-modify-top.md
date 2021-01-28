@@ -21,4 +21,4 @@ Now that the spi_engine has been added in the lower level ___system_bd___, its I
 
 <br><br>  
 #### [Next - Modify the Linux Kernel](Modify-the-Linux-Kernel)
-#### [Return to FMC Card Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/FMC-Card-Reference-Design)
+#### [Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)
