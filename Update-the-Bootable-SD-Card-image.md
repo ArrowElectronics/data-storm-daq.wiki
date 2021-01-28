@@ -66,5 +66,6 @@ To Eject the media :
 
 <br><br>
 
-**[Back to Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)**  
-**[Back to Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)**
+**[Return to - Modify the Linux Devicetree](Modify-the-Linux-Devicetree)** 
+**[Return to - Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)**  
+**[Return to - Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)**
