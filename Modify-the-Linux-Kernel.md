@@ -30,4 +30,6 @@ It is assumed that the reader has [previously built the Linux Kernel](https://gi
 
 <br><br>  
 #### [Next - Modify the Linux Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/Modify-the-Linux-Devicetree)
-#### [Return to Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)
+
+#### [Return to - Modify the GHRD](Modify-the-GHRD)
+#### [Return to - Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)
