@@ -131,9 +131,8 @@ Note the information in the Marker window.
   
 <br><br>  
 
-__[Prev- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD40xx))__
-
-__[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
+**[Return to - Power on and boot the Datastorm DAQ with FMC card](Power-on-and-boot-the-Datastorm-DAQ-with-FMC-card)**  
+**[Return to - Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)**
 
 
 <br><br>
