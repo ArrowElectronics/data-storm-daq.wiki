@@ -6,7 +6,7 @@
   
         $ cd ~/datastorm_daq
 
-- if the repository has previously been cloned then skip the next two steps and then copy the completed_design files
+- if the repository has previously been cloned skip the next two steps and then copy the completed_design files
 
 - clone the HDL repository 
 
