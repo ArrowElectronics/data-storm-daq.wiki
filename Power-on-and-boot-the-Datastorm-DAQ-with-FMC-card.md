@@ -34,8 +34,9 @@ The default desktop will appear on the HDMI display. The IIO Oscilloscope applic
 <br><br>
 
 
-**[Next - Modify the LEDs](https://github.com/ArrowElectronics/data-storm-daq/wiki/modify-the-fpga-leds-from-the-linux-prompt)**  
-
-**[Return - GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))**
+<br><br>  
+#### [Next - Update the Bootable SD Card image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Update-the-Bootable-SD-Card-image)
+#### [ Return to - Update the Bootable SD Card image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Update-the-Bootable-SD-Card-image)
+#### [ Return to - Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)
 
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
