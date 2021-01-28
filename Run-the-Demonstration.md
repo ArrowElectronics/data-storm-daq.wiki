@@ -3,7 +3,7 @@
 # Table of Contents
 
 1. [Signal source](#signal-source)
-1. [Run the demonstration locally](#run-the-demonstration-locally)
+1. [Run the demonstration](#run-the-demonstration)
 
 ## Signal Source
 
