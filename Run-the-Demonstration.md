@@ -16,7 +16,7 @@ A signal generator with 2 outputs is used to generate the differential signals d
 
 Show picture of VCM header here.
 
-## Run the demonstration locally
+## Run the demonstration
 
 Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
 
