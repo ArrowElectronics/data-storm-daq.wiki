@@ -3,8 +3,9 @@ The following section assumes that the reader has previously created a [Bootable
 # Table of Contents
 1. [Insert the SD card adapter](#insert-the-sd-card-adapter)
 1. [Update the FPGA image on the SD card](#update-the-fpga-image-on-the-sd-card)
-2. [Update the Linux kernel image on the SD card](#update-the-linux-kernel-image-on-the-sd-card)
-3. [Update the devicetree file on the SD card](#update-the-devicetree-file-on-the-sd-card)
+1. [Update the Linux kernel image on the SD card](#update-the-linux-kernel-image-on-the-sd-card)
+1. [Update the devicetree file on the SD card](#update-the-devicetree-file-on-the-sd-card)
+1. [Eject the SD card adapter](#eject-the-sd-card-adapter)
 
 ## Insert the SD card adapter
 
@@ -40,41 +41,28 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 ### Copy the RBF file to the SD card
 
-1. Insert the SD card into the host computer
+        $ mkdir /media/soceds/BOOT/output_files 
 
-1. Open a File browser. Create an output_files folder in the SD card FAT partition in the browser and then navigate to it.
-
-1. Open a second File browser. Navigate to the FPGA image folder __/home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/output_files__
-
-1. Drop and drag the __soc_system.rbf__ file into the __output_files__ folder of the FAT partition of the SD card. 
-
-1. Eject the mounted drive before removing the SD card media if using a Linux host.
+        $ cp /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/output_files/soc_system.rbf /media/soceds/BOOT/output_files
 
 ## Update the Linux kernel image on the SD card
 
-1. Insert the SD card into the host computer
-
-1. Open a File browser. Navigate to the SD card FAT partition in the browser.
-
-1. Open a second File browser. Navigate to the kernel image folder located at __/home/soceds/datastorm_daq/linux/arch/arm/boot__
-
-1. Drop and drag the __zImage__ file to the FAT partition of the SD card.
-
-1. Eject the mounted drive before removing the SD card media.
+        $ cp /home/soceds/datastorm_daq/linux/arch/arm/boot/zImage /media/soceds/BOOT
 
 ## Update the devicetree file on the SD card
 
-1. Insert the SD card into the host computer
 
-1. Open a File browser. Navigate to the SD card FAT partition in the browser.
+        $ mv /home/soceds/datastorm_daq/linux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_arrow_ghrd.dtb /home/soceds/datastorm_daq/linux/arch/arm/boot/dts/soc_system.dtb 
 
-1. Open a second File browser. Navigate to the devicetree image folder located at __/home/soceds/datastorm_daq/linux/arch/arm/boot/dts__
+        $ cp /home/soceds/datastorm_daq/linux/arch/arm/boot/dts/soc_system.dtb /media/soceds/BOOT
 
-1. Rename the file **socfpga_cyclone5_tei0022_arrow_ghrd.dtb** to **soc_system.dtb**
+## Eject the SD card adapter
 
-1. Drop and drag the **soc_system.dtb** file to the FAT partition of the SD card.
+**Note : Never remove the SD card media from the Linux host before it has been ejected.** 
 
-1. Eject the mounted drive before removing the SD card media.
+To Eject the media :
+
+- Click on the eject button in the file manager partition named BOOT
 
 <br><br>
 
