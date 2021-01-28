@@ -2,9 +2,11 @@
   
 - Open a shell (Ctrl+Alt+T)
 
-- navigate to the datastorm_daq directory  
+- navigate to the datastorm_daq directory 
   
         $ cd ~/datastorm_daq
+
+- if the repository has previously been cloned then skip the next two steps and then copy the completed_design files
 
 - clone the HDL repository 
 
