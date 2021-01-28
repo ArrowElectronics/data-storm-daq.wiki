@@ -66,5 +66,5 @@ To Eject the media :
 
 <br><br>
 
-**[Back to FMC Card Reference Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/FMC-Card-Reference-Design)**  
+**[Back to Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)**  
 **[Back to Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)**
