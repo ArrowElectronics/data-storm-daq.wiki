@@ -4,7 +4,7 @@
 
 # Overview
 
-This site provides content on how to create new FMC Card reference designs or access to completed reference designs for the DataStorm DAQ platform. 
+This site provides content on how to create new FMC Card reference designs or access to completed reference designs for the DataStorm DAQ platform. The DataStorm DAQ features an Intel&reg; Cyclone&trade; V SoC FPGA with a dual core ARM Cortex&trade;-A9 processors and logic. 
 
 Developers of new FMC Card reference designs are provided with step by step instruction for both hardware and software build flows.
 
