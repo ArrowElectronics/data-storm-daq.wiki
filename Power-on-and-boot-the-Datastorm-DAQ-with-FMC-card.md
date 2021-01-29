@@ -31,14 +31,6 @@ The default desktop will appear on the HDMI display. The IIO Oscilloscope applic
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/desktop.png" width="800" hspace="40"/>
 
-### Shutting down the demo
-
-* Power down the target. Launch a Root Terminal. Type the following  
-  
-        $ poweroff  
-
-* Wait 30 seconds and then you can safely power down the DataStorm DAQ
-
 <br><br>  
 #### [Next - Run the Demonstration](Run-the-Demonstration)
 
