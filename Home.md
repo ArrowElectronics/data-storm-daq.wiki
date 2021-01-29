@@ -1,14 +1,15 @@
 # Arrow DataStorm DAQ Development Platform featuring technology from Analog Devices&reg; & Intel&reg;
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_1.png" width="900" />
-
 # Overview
 
 This site provides content on how to create new FMC Card reference designs or access to completed reference designs for the DataStorm DAQ platform. The DataStorm DAQ features an Intel&reg; Cyclone&trade; V SoC FPGA with a dual core ARM Cortex&trade;-A9 processors and logic. 
 
 Developers of new FMC Card reference designs are provided with step by step instruction for both hardware and software build flows.
 
-Completed reference designs are provided with a Quick Start guide, Platform Architectural descriptions, and instructions on how to rebuild the design. Complete bootable SD card images are also provided for each reference design.  
+Completed reference designs are provided with a Quick Start guide, Platform Architectural descriptions, and instructions on how to rebuild the design. Complete bootable SD card images are also provided for each reference design. 
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_1.png" width="700" />
+
 
 # Table of Contents
 1. [Introduction](#introduction) 
