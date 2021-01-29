@@ -4,7 +4,7 @@
 
 # Overview
 
-This site provides content on how to create new FMC Card reference designs and completed reference designs. 
+This site provides content on how to create new FMC Card reference designs or access to completed reference designs. 
 
 Developers of new FMC Card reference designs are provided with step by step instruction for both hardware and software build flows.
 
