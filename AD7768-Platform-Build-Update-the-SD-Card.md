@@ -75,19 +75,19 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 1. Convert the FPGA image file to the RBF format
 
-        $ cd ~/ad7768/hdl/projects/ad7768_fmc/tei0022
+        $ cd ~/ad7768/hdl/projects/ad7768evb/tei0022
 
-        $ quartus_cpf -c -o bitstream_compression=on ad7768_fmc_tei0022_timing.sof soc_system.rbf
+        $ quartus_cpf -c -o bitstream_compression=on ad7768evb_tei0022_timing.sof soc_system.rbf
 
 ### Copy the RBF file to the SD card
 
         $ mkdir /media/soceds/BOOT/output_files
 
-        $ cp /home/soceds/ad7768/hdl/projects/ad40xx_fmc/tei0022/soc_system.rbf /media/soceds/BOOT/output_files
+        $ cp /home/soceds/ad7768/hdl/projects/ad7768evb/tei0022/soc_system.rbf /media/soceds/BOOT/output_files
 
 ## Copy the Linux kernel image to the SD card
 
-        $ cp /home/soceds/ad7768xx/linux/arch/arm/boot/zImage /media/soceds/BOOT
+        $ cp /home/soceds/ad7768/linux/arch/arm/boot/zImage /media/soceds/BOOT
 
 ## Copy the devicetree file to the SD card
 
