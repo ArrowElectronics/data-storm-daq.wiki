@@ -54,11 +54,11 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 1. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=~/ad7768/hdl/projects/ad7768_fmc/tei0022/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
+        $ sudo dd if=~/ad7768/hdl/projects/ad7768evb/tei0022/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
 
 1. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=~/ad7768/hdl/projects/ad7768_fmc/tei0022/software/spl_bsp/uboot-socfpga/u-boot.img of=/dev/sdx3 bs=64k seek=4 
+        $ sudo dd if=~/ad7768/hdl/projects/ad7768evb/tei0022/software/spl_bsp/uboot-socfpga/u-boot.img of=/dev/sdx3 bs=64k seek=4 
 
 1. Use _sync_ utility to flush the changes to the SD card.  
   
