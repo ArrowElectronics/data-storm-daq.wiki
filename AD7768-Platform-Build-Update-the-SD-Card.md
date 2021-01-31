@@ -91,7 +91,7 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 ## Copy the devicetree file to the SD card
 
-        $ mv /home/soceds/ad7768/linux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_02_axi_hdmi_ad7768.dtb /home/soceds/ad7768xx/linux/arch/arm/boot/dts/soc_system.dtb 
+        $ mv /home/soceds/ad7768/linux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_02_axi_hdmi_ad7768.dtb /home/soceds/ad7768/linux/arch/arm/boot/dts/soc_system.dtb 
 
         $ cp /home/soceds/ad7768/linux/arch/arm/boot/dts/soc_system.dtb /media/soceds/BOOT
 
