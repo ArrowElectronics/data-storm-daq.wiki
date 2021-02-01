@@ -42,7 +42,7 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 2. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
   
-        `Since the file is a tar.gz, two passes of 7-Zip will be required to extract the SD card image file.` 
+      `Since the file is a tar.gz, two passes of 7-Zip will be required to extract the SD card image file.` 
 
 3. Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
 
