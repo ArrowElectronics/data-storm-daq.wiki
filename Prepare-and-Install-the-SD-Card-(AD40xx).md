@@ -40,9 +40,9 @@ Follow the instructions included in the case in which your kit was shipped to de
 ### Copy the bootable image to the SD card using a Windows host
 1. Download the SD card image [ad40xx_tei0022_02_20200505.tar.gz](https://s3.amazonaws.com/arrow_sjk/ad40xx_tei0022_02_20200505.tar.gz)
 
-2. Extract the SD card image from the binaries archive using a _BASH_ shell  
+2. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
   
-        $ tar -xvzf ad40xx_tei0022_02_20200505.tar.gz  
+        Since the file is a tar.gz two passes of 7-Zip will be required to extract the SD card image file.  
 
 3. Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
 
