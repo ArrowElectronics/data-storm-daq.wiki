@@ -15,7 +15,7 @@ Completed reference designs are provided with a Quick Start guide, Platform Arch
 1. [Introduction](#introduction) 
 1. [Prerequisites for Developers *** Do this first if intentions are to build any of the designs ***](prerequisites-for-developers)
 1. [Developer Starter Guides](#developer-starter-guides)
-1. [Additional Developer Documentation](additional-developer-documentation)
+1. [Additional Developer Documentation](#additional-developer-documentation)
 1. [Completed Reference Designs](#completed-reference-designs)
 1. [Terms of Use](#terms-of-use)
 
