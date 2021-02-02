@@ -31,7 +31,7 @@
 
 - Rename it **spi_engine_pll**.
 - Connect its **refclk** port to the **sys_hps/h2f_user1_clock** spine.
-- Connect its **reset** port to the **clk_reset** spine.
+- Connect its **reset** port to the **sys_clk/clk_reset** spine.
 - **outclk0 will be connected later**.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_pll_connections.png" width="800" /> 
@@ -122,7 +122,7 @@
 
 - Rename it __axi_spi_engine_0__.
 - Connect its **s_axi_aclk**  port to the **sys_hps/h2f_user1_clock** spine.
-- Connect its **s_axi_aresetn** port to the **clk_reset** spine.
+- Connect its **s_axi_aresetn** port to the **sys_clk/clk_reset** spine.
 - connect its **spi_engine_ctrl** port to the **spi_engine_interconnect_0/s1_ctrl** port.
 - connect its **spi_engine_offload_ctrl0** port to the **spi_engine_offload_0/spi_engine_offload_ctrl** port.
 - connect its **s_axi** port to the **sys_hps/h2f_lw_axi_master** port.
