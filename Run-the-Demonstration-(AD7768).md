@@ -13,7 +13,10 @@ A signal generator with 2 outputs is used to generate the differential signals d
 * Set up the first channel to generate the desired signal
 * Set up the second channel for tracking the first channel
 * Set up the Second channel for signal inversion.
-* Offset the Common mode voltage with 2.5V. Connect a 2.5V source to the AVDD1 pin header on the AD7768 board, or use the VCM_OUT from the AD7768 device via jumpers.
+* Set the jumper SL15 position B to offset the Common mode voltage (VCOM) using the VCM output (set to (AVDD1-AVSS)/2) from the AD7768 device.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/time_domain_noise_ad7768.png" width="700" hspace="40"/><br>
+
 
 ## Run the demonstration locally
 
