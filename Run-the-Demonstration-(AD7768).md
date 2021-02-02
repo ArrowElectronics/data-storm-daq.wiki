@@ -15,7 +15,7 @@ A signal generator with 2 outputs is used to generate the differential signals d
 * Set up the Second channel for signal inversion.
 * Set the jumper SL15 position B to offset the Common mode voltage (VCOM) using the VCM output (set to (AVDD1-AVSS)/2) from the AD7768 device.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/time_domain_noise_ad7768.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_vcom.png" width="700" hspace="40"/><br>
 
 
 ## Run the demonstration locally
