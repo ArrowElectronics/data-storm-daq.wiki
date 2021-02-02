@@ -1,12 +1,4 @@
-# Table of Contents
-
-1. [EVAL-AD400x-FMCZ overview](#eval-ad400x-fmcz-overview)
-1. [Add SPI Engine IP](Add-SPI-Engine-IP)
-1. [Modify Top Level HDL and Compile Design](Datastorm-DAQ-GHRD-modify-top)
-  
-<br> 
-
-## EVAL-AD400x-FMCZ overview
+# EVAL-AD400x-FMCZ overview
 
 The AD4000/AD4001/AD4002/AD4003/AD4020 family of evaluation boards enables quick, simplified evaluation of the AD4000 family of 16-/18-/20-bit, precision successive approximation register (SAR) analog-to-digital converters (ADCs). The AD4000/AD4001/AD4002/AD4003/AD4020 devices are low power, 16-bit/18-bit/20-bit, precision SAR ADCs that offer high performance with throughputs up to 2 MSPS (1.8 MSPS for the AD4020). The evaluation board demonstrates the performance of the AD4000/AD4001/AD4002/AD4003/AD4020 family of ADCs and provides a simplified interface for a variety of system applications.
 
