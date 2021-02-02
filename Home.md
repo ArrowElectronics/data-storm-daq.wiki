@@ -50,20 +50,23 @@ The Trenz Electronic TE0022-02 is a SoC board based on Intel Cyclone V FPGA, an 
 #### __Power__
 - 12 V Input supply voltage
 
-## Developer Resources
+## Developer Starter Guides
 
-The following resources are available for developers creating reference designs for the DataStorm DAQ
+These starter guides guide developers through the process of creating their own reference designs for the DataStorm DAQ and act as a starting point for future customization.
 
 * [Golden System Reference Design (GSRD)](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))
-* [Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)
+* [Add FMC interface support to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)
+
+## Additional Developer Documentation
+
 * [Board Block Diagrams](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-schematics)
 * [Connector Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-fmc-pinout)
 * [TEI0022 Resources](https://wiki.trenz-electronic.de/display/PD/TEI0022)
 
-## Reference Designs
+## Completed Reference Designs
 
-The following platforms are available
+The following platforms are ready to be used in their existing state and do not require additional development effort 
 
 * [AD40xx/ADAQ40xx Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Reference-Platform)
 * [AD7768 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)
