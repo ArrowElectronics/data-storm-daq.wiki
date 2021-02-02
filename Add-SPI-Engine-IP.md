@@ -21,7 +21,7 @@
 ### Add spi_engine_pll
 - Find the **PLL Intel FPGA** IP in the IP Catalog,
 - Double click it to add it to the System Contents. 
-- In the wizard, make the following settings:
+- In the wizard, confirm or update the following settings:
    - In the **General** tab, set the **Reference Clock Frequency** to 100.0 MHz,
    - Check the **Enable locked output port**,
    - Change the **outclk0** **Desired Frequency** to 166.667 MHz,
