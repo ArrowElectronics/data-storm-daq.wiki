@@ -111,8 +111,8 @@
    - **MM_IF_TYPE:** = 0,
    - **ASYNC_SPI_CLK:** = 1,
    - **NUM_OFFLOAD:** = 1,
-   - **OFFLOAD_CMD_MEM_ADDRESS_WIDTH:** = 4,
-   - **OFFLOAD_SDO_MEM_ADDRESS_WIDTH:** = 4,
+   - **OFFLOAD0_CMD_MEM_ADDRESS_WIDTH:** = 4,
+   - **OFFLOAD0_SDO_MEM_ADDRESS_WIDTH:** = 4,
    - **ID:** = 0,
    - **DATA_WIDTH:** = 20,
    - **NUM_OF_SDI:** = 1.
