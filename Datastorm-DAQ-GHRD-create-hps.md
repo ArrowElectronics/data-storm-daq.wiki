@@ -34,14 +34,14 @@ This action opens the **HPS** configuration window.
 <br><br>  
 
 - Select the **Peripheral Pins** tab and set the peripheral pins as follows:  
-     | | | |
-     |---|---|---|  
-     | Ethernet Media Access Controller |_EMAC1 pin_ to **HPS I/O Set 0**| _EMAC1 mode_ to **RGMII**|  
-     | Quad SPI Flash Controller | _QSPI pin_ to **HPS I/O set 0** | _QSPI mode_ to **1SS**|  
-     | SD/MMC Controller | _SDIO pin_ to **HPS I/O Set 0** | _SDIO mode_ to **4-bit Data** |  
-     | USB Controller | _USB1 pin_ to **HPS I/O Set 0** | _USB1 PHY interface mode_ to **SDR with PHY clock output mode** |  
-     | UART Controller | _UART0 pin_ to **HPS I/O set 0** | _UART0 mode_ to **No Flow Control** |  
-     | I2C Controller | _I2C0 pin_ to **HPS I/O Set 1** | _I2C1 pin_ to **HPS I/O Set 0** |  
+     | Controller | Pin | Setting | Mode | Setting |
+     |:---|:---|:---|:---|:--|  
+     | Ethernet Media Access Controller |_EMAC1 pin_ | `HPS I/O Set 0`| _EMAC1 mode_ | `RGMII` |  
+     | Quad SPI Flash Controller | _QSPI pin_ | `HPS I/O Set 0` | _QSPI mode_ | `1SS` |  
+     | SD/MMC Controller | _SDIO pin_ | `HPS I/O Set 0` | _SDIO mode_ | `4-bit Data` |  
+     | USB Controller | _USB1 pin_ | `HPS I/O Set 0` | _USB1 PHY interface mode_ | `SDR with PHY clock output mode` |  
+     | UART Controller | _UART0 pin_ | `HPS I/O Set 0` | _UART0 mode_ | `No Flow Control` |  
+     | I2C Controller | _I2C0 pin_ | `HPS I/O Set 1` | _I2C1 pin_ | `HPS I/O Set 0` |  
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/peripheral_pins_VM.png" width="700" />  
 <br><br>   
@@ -80,9 +80,11 @@ This action opens the **HPS** configuration window.
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_phy_settings_VM.png" width="500" />  
 <br><br>  
 
-- Select the **Memory Parameters** sub-tab and set the following: 
-   |||  
-   |--|--|  
+- Select the **Memory Parameters** sub-tab and set the following:  
+  
+
+   | Parameter | Setting |  
+   |:--|:--|  
    | **Memory device speed grade** | 800.0 MHz |
    | **Total interface width** | 32 (which will automatically update the Number of DQS groups to 4)| 
    | **Row address width** | 16 | 
@@ -108,23 +110,23 @@ This action opens the **HPS** configuration window.
 - Click **Finish** in the bottom right corner of the window.
 
 In the **System Contents** tab do the following:
-- Rename the **clk_0** module to **sys_clk** by right click the name -> Rename,
+- Rename the **clk_0** module to **sys_clk** by right-clicking the name -> Rename,
 - Rename the **hps_0** module to **sys_hps**, 
 - Double-click in the **memory** row **Export** column and call it **sys_hps_memory**,
 - Double-click in the **hps_io** row **Export** column and call it **sys_hps_hps_io**,
 - Double-click in the **h2f_reset** row **Export** column and call it **sys_hps_h2f_reset**,
-- Double-click in the **sys_clk/clk_in** Export column and rename it **sys_clk**,
-- Double-click in the **sys_clk/clk_in_reset** Export column and rename it **sys_rst**,
+- Under **sys_clk** row, double-click the **Export** column in **clk_in** row and rename it **sys_clk**,
+- Still under **sys_clk**, double-click in **Export** column in **clk_in_reset** row and rename it **sys_rst**,
 - Form signal connections. \
 __Note:__ For this and future steps, all signals with possible connection paths are shown with light grey line segments. Each possible connection point is shown as an empty bubble at the vertex of the line segments. Form a connection by clicking on this bubble and then the line turns dark black to show the completed connection. Hover the mouse over the vertex to see the names of the signals of the connection. 
 
-   - Now connect the **sys_hps/h2f_user1_clock** to the following signals:
-      - **sys_hps/f2h_sdram0_clock** 
-      - **sys_hps/f2h_sdram1_clock**
-      - **sys_hps/f2h_sdram2_clock**
-      - **sys_hps/h2f_axi_clock**
-      - **sys_hps/f2h_axi_clock**
-      - **sys_hps/h2f_lw_axi_clock**
+   - Now connect the **sys_hps_h2f_user1_clock** to the following signals under the Hard Processor System **sys_hps**:
+      - **f2h_sdram0_clock** 
+      - **f2h_sdram1_clock**
+      - **f2h_sdram2_clock**
+      - **h2f_axi_clock**
+      - **f2h_axi_clock**
+      - **h2f_lw_axi_clock**
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sys_hps_VM.png" width="700" />  
   
