@@ -30,9 +30,9 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_pll.png" width="500" /> 
 
 - Rename it **spi_engine_pll**.
-- Connect its **refclk** port to the **sys_hps/h2f_user1_clock** spine.
-- Connect its **reset** port to the **sys_clk/clk_reset** spine.
-- **outclk0 will be connected later**.
+- Connect the **spi_engine_pll.refclk** port to the **sys_hps.h2f_user1_clock** spine.
+- Connect the **spi_engine_pll.reset** port to the **sys_clk.clk_reset** spine.
+- **spi_engine_pll.outclk0** will be connected later.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_pll_connections.png" width="800" /> 
 
@@ -53,7 +53,7 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_execution.png" width="500" /> 
 
 - Rename it **spi_engine_execution_0**.
-- Connect its **clk** port to the **spi_engine_pll/outclk0** port.
+- Connect the **spi_engine_execution_0.clk** port to the **spi_engine_pll.outclk0** port.
 - Double-click the __Export__ column of the ___spi___ port and name it ___spi_engine_execution_0_spi_out___.
 - More connections will be made later.
 
@@ -71,8 +71,8 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_interconnect.png" width="500" /> 
 
 - Rename it **spi_engine_interconnect_0**.
-- Connect its **clk** port to the **spi_engine_pll/outclk0** port.
-- connect its **m_ctrl** port to the **spi_engine_execution_0/ctrl** port.
+- Connect the **spi_engine_interconnect_0.clk** port to the **spi_engine_pll.outclk0** port.
+- connect the **spi_engine_interconnect_0.m_ctrl** port to the **spi_engine_execution_0.ctrl** port.
 - More connections will be made later.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_interconnect_connections.png" width="800" /> 
@@ -93,8 +93,8 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_offload.png" width="500" /> 
 
 - Rename it __spi_engine_offload_0__.
-- Connect its **ctrl_clk** and **spi_clk** ports to the **spi_engine_pll/outclk0** port.
-- connect its **spi_engine_ctrl** port to the **spi_engine_interconnect_0/s0_ctrl** port.
+- Connect the **spi_engine_offload_0.ctrl_clk** and **spi_clk** ports to the **spi_engine_pll.outclk0** port.
+- connect the **spi_engine_offload_0.spi_engine_ctrl** port to the **spi_engine_interconnect_0.s0_ctrl** port.
 - More connections will be made later.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_offload_connections.png" width="800" /> 
@@ -121,13 +121,13 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/axi_spi_engine.png" width="500" /> 
 
 - Rename it __axi_spi_engine_0__.
-- Connect its **s_axi_aclk**  port to the **sys_hps/h2f_user1_clock** spine.
-- Connect its **s_axi_aresetn** port to the **sys_clk/clk_reset** spine.
-- connect its **spi_engine_ctrl** port to the **spi_engine_interconnect_0/s1_ctrl** port.
-- connect its **spi_engine_offload_ctrl0** port to the **spi_engine_offload_0/spi_engine_offload_ctrl** port.
-- connect its **s_axi** port to the **sys_hps/h2f_lw_axi_master** port.
-- Connect its **spi_clk** port to the **spi_engine_pll/outclk0** port.
-- Connect its __irq__ port to both the __sys_hps/f2h_irq0__ and __sys_hps/f2h_irq1__ ports.
+- Connect the **axi_spi_engine_0.s_axi_aclk**  port to the **sys_hps.h2f_user1_clock** spine.
+- Connect the **axi_spi_engine_0.s_axi_aresetn** port to the **sys_clk.clk_reset** spine.
+- connect the **axi_spi_engine_0.spi_engine_ctrl** port to the **spi_engine_interconnect_0.s1_ctrl** port.
+- connect the **axi_spi_engine_0.spi_engine_offload_ctrl0** port to the **spi_engine_offload_0.spi_engine_offload_ctrl** port.
+- connect the **axi_spi_engine_0.s_axi** port to the **sys_hps.h2f_lw_axi_master** port.
+- Connect the **axi_spi_engine_0.spi_clk** port to the **spi_engine_pll.outclk0** port.
+- Connect the __axi_spi_engine_0.irq__ port to both the __sys_hps.f2h_irq0__ and __sys_hps.f2h_irq1__ ports.
 - More connections will be made later.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/axi_spi_engine_connections.png" width="800" /> 
@@ -145,12 +145,12 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_dmac.png" width="500" /> 
 
 - Rename it __spi_dmac_0__.
-- Connect its __s_axi_clock__ and __m_dest_axi_clock__ ports to the __sys_hps/h2f_user1_clock__ port. 
-- Connect its __s_axi_reset__, and __m_dest_axi_reset__  ports to the __sys_clk/clk_reset__ spine. 
-- Connect its __s_axi__ bus to the __sys_hps/h2f_lw_axi_master__ port. 
-- Connect its __if_s_axis_aclk__ ports to the __spi_engine_pll/outclk0__ port.
-- Connect its __interrupt_sender__ port to both the __sys_hps/f2h_irq0__ and __sys_hps/f2h_irq1__ ports.
-- Connect its **m_dest_axi** port to the **sys_hps/f2h_sdram1_data** port,
+- Connect the __spi_dmac_0.s_axi_clock__ and __spi_dmac_0.m_dest_axi_clock__ ports to the __sys_hps.h2f_user1_clock__ port. 
+- Connect the __spi_dmac_0.s_axi_reset__, and __spi_dmac_0.m_dest_axi_reset__  ports to the __sys_clk.clk_reset__ spine. 
+- Connect the __spi_dmac_0.s_axi__ bus to the __sys_hps.h2f_lw_axi_master__ port. 
+- Connect the __spi_dmac_0.if_s_axis_aclk__ ports to the __spi_engine_pll.outclk0__ port.
+- Connect the __spi_dmac_0.interrupt_sender__ port to both the __sys_hps.f2h_irq0__ and __sys_hps.f2h_irq1__ ports.
+- Connect the __spi_dmac_0.m_dest_axi__ port to the __sys_hps.f2h_sdram1_data__ port,
 - More connections will be made later.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_dmac_connections.png" width="800" /> 
@@ -168,9 +168,9 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/upscale_converter.png" width="500" /> 
 
 - Rename it __upscale_converter_0__.
-- Connect its __s_axis__ bus to the __spi_engine_offload_0/offload_sdi__ port. 
-- Connect its __clk__ port to the __spi_engine_pll/outclk0__ port.
-- Connect its __m_axis__ port to the __spi_dmac_0/s_axis__ port. 
+- Connect the __upscale_converter_0.s_axis__ bus to the __spi_engine_offload_0.offload_sdi__ port. 
+- Connect the __upscale_converter_0.clk__ port to the __spi_engine_pll.outclk0__ port.
+- Connect the __upscale_converter_0.m_axis__ port to the __spi_dmac_0.s_axis__ port. 
 - Double-click in the **export** column of the **dfmt_enable** port and name it **upscale_converter_0_dfmt_enable**,
 - Double-click in the **export** column of the **dfmt_type** port and name it **upscale_converter_0_dfmt_type**,
 - Double-click in the **export** column of the **dfmt_se** port and name it **upscale_converter_0_dfmt_se**,
@@ -190,8 +190,8 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/trigger_gen.png" width="500" /> 
 
 - Rename it __trigger_gen_0__.
-- Connect its __clk__ port to the __spi_engine_pll/outclk0__ port.
-- Connect its __pulse__ port to the __spi_engine_offload_0/trigger__ port. 
+- Connect the __trigger_gen_0.clk__ port to the __spi_engine_pll.outclk0__ port.
+- Connect the __trigger_gen_0.pulse__ port to the __spi_engine_offload_0.trigger__ port. 
 - Double-click in the **export** column of the **pulse_width** port and name it **trigger_gen_0_pulse_width**,
 - Double-click in the **export** column of the **pulse_period** port and name it **trigger_gen_0_pulse_period**,
 - Double-click in the **export** column of the **load_config** port and name it **trigger_gen_0_load_config**,
@@ -200,7 +200,7 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/trigger_gen_connections.png" width="800" /> 
 
 ### Complete Connections and set Base Addresses
-- Connect **axi_spi_engine_0/spi_resetn** port to **spi_engine_offload_0/spi_resetn**, **spi_engine_interconnect_0/resetn**, **spi_engine_execution_0/resetn**, **upscale_converter_0/resetn**, and **trigger_gen_0/rstn** ports,
+- Connect **axi_spi_engine_0.spi_resetn** port to **spi_engine_offload_0.spi_resetn**, **spi_engine_interconnect_0.resetn**, **spi_engine_execution_0.resetn**, **upscale_converter_0.resetn**, and **trigger_gen_0.rstn** ports,
 
 - Set the **axi_spi_engine_0** Base Address to 0x4_0000 and lock it,
 - Set the **axi_spi_engine_0** IRQ number to 6,
