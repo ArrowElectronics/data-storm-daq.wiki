@@ -156,6 +156,8 @@ The block diagram of the EVAL-AD7768FMCZ&reg; Eval board (below) shows the major
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/eval-ad7768_bd.png" hspace="40" width="500" />
 
+The EVAL-AD7768FMCZ evaluation kit features the AD7768 24-bit, 256 kSPS, analog-to-digital converter (ADC). It incorporates the [ADA4896-2] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs.
+
 
 
 
