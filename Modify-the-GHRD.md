@@ -5,8 +5,6 @@ The DataStorm DAQ supports the addition of [FMC](https://en.wikipedia.org/wiki/F
 ## Reference Design Block Diagram
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/ad40xx_bd.png" width="700" /> 
 
-# Table of Contents
-
 The user can either __Create the Design__ from scratch or __Utilize the Completed Design__
 
 Follow these steps to add an AD40xx FMC Evaluation card to the GHRD
