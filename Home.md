@@ -70,7 +70,8 @@ These starter guides guide developers through the process of creating their own 
 The following platforms are ready to be used in their existing state and do not require additional development effort 
 
 * [AD40xx/ADAQ40xx Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Reference-Platform)
-* [AD7768 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)
+* [AD7768 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Reference-Platform)
+
 
 <!--  
 * [ADRV9001/2 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Platform) 
