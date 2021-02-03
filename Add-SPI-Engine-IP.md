@@ -202,9 +202,9 @@
 ### Complete Connections and set Base Addresses
 - Connect **axi_spi_engine_0.spi_resetn** port to **spi_engine_offload_0.spi_resetn**, **spi_engine_interconnect_0.resetn**, **spi_engine_execution_0.resetn**, **upscale_converter_0.resetn**, and **trigger_gen_0.rstn** ports,
 
-- Set the **axi_spi_engine_0** Base Address to 0x4_0000 and lock it,
+- Set the **axi_spi_engine_0** Base Address to 0x0004_0000 and lock it,
 - Set the **axi_spi_engine_0** IRQ number to 6,
-- Set the **spi_dmac_0** Base Address to 0x5_0000 and lock it,
+- Set the **spi_dmac_0** Base Address to 0x0005_0000 and lock it,
 - Set the **spi_dmac_0** IRQ number to 5,
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_connectiuons.png" width="800" /> 
