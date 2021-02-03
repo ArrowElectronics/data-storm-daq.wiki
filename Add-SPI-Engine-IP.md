@@ -72,7 +72,7 @@
 
 - Rename it **spi_engine_interconnect_0**.
 - Connect the **spi_engine_interconnect_0.clk** port to the **spi_engine_pll.outclk0** port.
-- connect the **spi_engine_interconnect_0.m_ctrl** port to the **spi_engine_execution_0.ctrl** port.
+- connect the **spi_engine_interconnect_0.m_ctrl** port to the **spi_engine_execution_0.ctrl** port. (In addition to clicking on the node of the spi_engine_interconnect_0.m_ctrl port you must return to the spi_engine_execution_0 component to click on the node of the ctrl port as well.)
 - More connections will be made later.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/spi_engine_interconnect_connections.png" width="800" /> 
