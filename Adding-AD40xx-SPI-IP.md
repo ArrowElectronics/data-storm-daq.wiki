@@ -8,7 +8,7 @@ The EVAL-AD4000FMCZ/EVAL-AD4001FMCZ/EVAL-AD4002FMCZ/EVAL-AD4003FMCZ/EVAL-AD4020F
 
 The EVAL board uses the SPI interface via the FMC connector to interface to the FPGA/SoC.
 
-Analog Devices provides all the components needed for the ["SPI Engine"](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine) which are added to the [Quartus](https://www.youtube.com/watch?v=Ah6XQUHTumo) Library.
+Analog Devices provides all the components needed for the ["SPI Engine"](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture) which are added to the [Quartus](https://www.youtube.com/watch?v=Ah6XQUHTumo) Library.
 
 The SPI Engine adds to the memory map and interrupt structure:
 
