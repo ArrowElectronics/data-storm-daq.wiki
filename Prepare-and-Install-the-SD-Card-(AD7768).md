@@ -37,9 +37,9 @@ Follow the instructions included in the case in which your kit was shipped to de
 ### Copy the bootable image to the SD card using a Windows host
 1. Download the SD card image [ad7768_tei0022_02_adi_hdmi_20210204.tar.gz](https://s3.amazonaws.com/arrow_sjk/ad7768_tei0022_02_adi_hdmi_20210204.tar.gz)
 
-2. Extract the SD card image from the binaries archive using a _BASH_ shell  
+2. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
   
-        $ tar -xvzf ad7768_tei0022_02_adi_hdmi_20210204.tar.gz  
+ `Since the file is a tar.gz, two passes of 7-Zip will be required to extract the SD card image file.` 
 
 3. Get disk imaging software [Win32diskimager](http://sourceforge.net/projects/win32diskimager)
 
