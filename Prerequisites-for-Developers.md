@@ -27,7 +27,15 @@ You should see the Ubuntu 64-bit VM in the image below:
 5. The password for this Virtual Machine is *soceds1*
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/Ubuntu.png" width="700" hspace="40"/> 
 
-<br><br>  
+<br><br>
+
+## Install the Arrow USB Programmer
+
+The Arrow USB Programmer provides a JTAG path to the Cyclone V SoC device. It supports programming and debug capability for developers. In order to use it with the Intel FPGA tools in the VM, the Windows drivers must be installed.
+
+[Download and install the Arrow USB Blaster](https://shop.trenz-electronic.de/trenzdownloads/Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer/Arrow_USB_Programmer_2.4/Arrow_USB_Programmer_2.4_win64.zip)
+  
+<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/arrow_blaster" width="700" hspace="40"/>
 
 ## Open a web browser in the VM
 
