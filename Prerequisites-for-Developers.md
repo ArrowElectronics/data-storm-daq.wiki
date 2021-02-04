@@ -33,9 +33,11 @@ You should see the Ubuntu 64-bit VM in the image below:
 
 The Arrow USB Programmer provides a JTAG path to the Cyclone V SoC device. It supports programming and debug capability for developers. In order to use it with the Intel FPGA tools in the VM, the Windows drivers must be installed.
 
-[Download and install the Arrow USB Blaster](https://shop.trenz-electronic.de/trenzdownloads/Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer/Arrow_USB_Programmer_2.4/Arrow_USB_Programmer_2.4_win64.zip)
+[Download and install the Arrow USB Programmer Windows Drivers](https://shop.trenz-electronic.de/trenzdownloads/Trenz_Electronic/Software/Drivers/Arrow_USB_Programmer/Arrow_USB_Programmer_2.4/Arrow_USB_Programmer_2.4_win64.zip)
+
+Connect the Arrow USB Programmer to the Virtual Machine. The image below will be visible after the DataStorm DAQ JTAG port is connected to the host computer. 
   
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/arrow_blaster.png" width="700" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/arrow_blaster.png" width="300" hspace="40"/>
 
 ## Open a web browser in the VM
 
