@@ -156,7 +156,13 @@ The block diagram of the EVAL-AD7768FMCZ&reg; Eval board (below) shows the major
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/eval-ad7768_bd.png" hspace="40" width="500" />
 
-The EVAL-AD7768FMCZ evaluation kit features the AD7768 24-bit, 256 kSPS, analog-to-digital converter (ADC). It incorporates the [ADA4896-2] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs.
+The EVAL-AD7768FMCZ evaluation kit features the AD7768 24-bit, 256 kSPS, analog-to-digital converter (ADC). It incorporates the [ADA4896-2] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. 
+The AD7768 expects the input signals to swing between AVSS and AVDD1. However, the EVAL-AD7768FMCZ board is set up to use the ADA4896 buffers to have their input offset by __VCOM__. __VCOM__ starts out as an output from the AD7768 at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) SL19 and SL15, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
+
+By default, SL19 and SL15 are set to position A.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_vcom.png" hspace="40" width="800" />
+
 
 
 
