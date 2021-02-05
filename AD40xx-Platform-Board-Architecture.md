@@ -131,7 +131,7 @@ Full descriptions of these products are available in their respective data sheet
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_n.png" width="1100" hspace="40"/>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD4003]&reg; - Easy Drive, Differential SAR ADC
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD4020]&reg; - Easy Drive, Differential SAR ADC
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [ADR4550]&reg; -  High precision buffered band gap 5.0 V reference
 
@@ -173,7 +173,7 @@ On-board components include a high precision buffered band gap 5.0 V reference (
 
 __[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
 
-[AD4003]: <https://www.analog.com/en/products/ad4003.html>
+[AD4020]: <https://www.analog.com/en/products/ad4020.html>
 [ADR4550]: <https://www.analog.com/en/products/adr4550.html>
 [ADA4807-1]: <https://www.analog.com/en/products/ada4807-1.html>
 [Intel Cyclone-V SoC]: <https://www.intel.com/content/www/us/en/products/programmable/soc/cyclone-v.html>
