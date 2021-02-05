@@ -1,6 +1,6 @@
 ## Introduction
 
-This document describes the No-OS operation to control the AD4003 device on the FMC card and includes an example of how to initialize a AD4003 part.
+This document describes the AD4003 device on the FMC card and includes an example of how to initialize a AD4003 part.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_dk.png" width="900" />
 
