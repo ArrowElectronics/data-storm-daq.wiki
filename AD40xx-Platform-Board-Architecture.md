@@ -100,6 +100,7 @@ On-board components include a high precision buffered band gap 5.0 V reference (
 
 The EVAL-AD4000FMCZ, EVAL-AD4001FMCZ, EVAL-AD4002FMCZ, EVAL-AD4003FMCZ, and EVAL-AD4020FMCZ are populated with the AD4000, AD4001, AD4002, AD4003, and AD4020, respectively. However, these boards can be used to evaluate the performance of the AD4004, AD4005, AD4006, AD4007, AD4008, AD4010, AD4011, AD4021, and AD4022 by limiting the sample rate in the evaluation software to the maximum sample rate of the specific ADC. For example, the AD4000 on the EVAL-AD4000FMCZ can be used to evaluate the performance of the AD4004 if the sample rate is limited to 1 MSPS. See the data sheet of each product for the corresponding evaluation board.
 
+
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/EVAL-AD400XFMCZ_n.png" width="1100" hspace="40"/>
@@ -134,6 +135,9 @@ The [EVAL-AD400xFMCZ](https://www.analog.com/en/design-center/evaluation-hardwar
 The EVAL-AD4000FMCZ/EVAL-AD4001FMCZ/EVAL-AD4002FMCZ/EVAL-AD4003FMCZ/EVAL-AD4020FMCZ evaluation boards support the [AD4000BRMZ], [AD4001BRMZ], [AD4002BRMZ], [AD4003BRMZ], and [AD4020BRMZ] devices respectively. However, these boards can be used to evaluate the performance of the AD4004, AD4005, AD4006, AD4007, AD4008, AD4010, AD4011, AD4021, and AD4022 by limiting the sample rate in the evaluation software to the maximum sample rate of the specific ADC. For example, the AD4000 on the EVAL-AD4000FMCZ can be used to evaluate the performance of the AD4004 if the sample rate is limited to 1 MSPS. See the data sheet of each product for the corresponding evaluation board.
 
 On-board components include a high precision buffered band gap 5.0 V reference ([ADR4550]), a reference buffer ([ADA4807-1]), a common-mode buffer ([ADA4807-1]), a signal conditioning circuit with two op amps ([ADA4807-1]), and a power supply to derive the necessary voltage levels to supply all voltage needs.
+
+The AD4020 expects the input signals to swing between GND and VREF. However, the EVAL-AD4020FMCZ board is set up to use the ADA4807 buffers which offset the inputs by __VCM__. __VCM__ is generated from a 5V source and goes through a voltage follower buffer  (**What is the Output??**). This means that the user is expected to provide a true differential input centered at GND, and the VCOM takes care of shifting it up.
+
 
 ***
 
