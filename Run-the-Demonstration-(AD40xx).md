@@ -8,12 +8,13 @@
 
 ## Signal Source
 
-A signal generator with 2 outputs is used to generate the differential signals driving the AD40xx inputs. The AD4020, in its default configuration, requires the input signal to be centered around 2.5V.
+A signal generator with 2 outputs is used to generate the differential signals driving the AD40xx inputs. The AD4020, in its default configuration, requires the input signal to be centered around 2.5V.  \
+__Adding More stuff here__
 
 * Set up the first channel to generate the desired signal
 * Set up the second channel for tracking the first channel
 * Set up the Second channel for signal inversion.
-* Offset the Common mode voltage with 2.5V. Connect a 2.5V source to the VCM pin header on the AD40XX board.
+
 
 Show picture of VCM header here.
 
