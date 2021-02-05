@@ -136,7 +136,7 @@ The EVAL-AD4000FMCZ/EVAL-AD4001FMCZ/EVAL-AD4002FMCZ/EVAL-AD4003FMCZ/EVAL-AD4020F
 
 On-board components include a high precision buffered band gap 5.0 V reference ([ADR4550]), a reference buffer ([ADA4807-1]), a common-mode buffer ([ADA4807-1]), a signal conditioning circuit with two op amps ([ADA4807-1]), and a power supply to derive the necessary voltage levels to supply all voltage needs.
 
-The AD4020 expects the input signals to swing between GND and VREF. However, the EVAL-AD4020FMCZ board is set up to use the ADA4807 buffers which offset the inputs by __VCM__. __VCM__ is generated from a 5V source and goes through a voltage follower buffer  (**What is the Output??**). This means that the user is expected to provide a true differential input centered at GND, and the VCOM takes care of shifting it up.
+The AD4020 expects the input signals to swing between GND and VREF. However, the EVAL-AD4020FMCZ board is set up to use the ADA4807 buffers which offset the inputs by __VCM__. __VCM__ can be either +5V or +2.5V source and goes through a voltage follower buffer  (**HOW to Select??**). This means that the user is expected to provide a true differential input centered at GND, and the VCOM takes care of shifting it up.
 
 
 ***
