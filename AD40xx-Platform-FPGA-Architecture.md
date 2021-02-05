@@ -60,6 +60,8 @@ This list contains cores that are not part of the core *SPI Engine* framework bu
   * Presentation: <a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/spi-engine3.pdf" download>SPI Engine Design Philosophy</a>  
 
 
+***
+
 <br><br>
 
 [**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
