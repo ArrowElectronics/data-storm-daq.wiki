@@ -1,6 +1,6 @@
 ## Introduction
 
-This document describes the No-OS operation to control the [AD7768] device on the FMC card and includes an example of how to initialize it.
+This document describes the [AD7768] device on the FMC card and includes an example of how to initialize it.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_dk.png" width="900" />
 
