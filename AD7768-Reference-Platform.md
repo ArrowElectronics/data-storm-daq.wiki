@@ -1,6 +1,6 @@
 ## Introduction
 
-This document describes the [AD7768] device on the FMC card and includes an example of how to initialize it.
+This document describes the DataStorm DAQ Platform when connected to an EVAL-7768FMCZ board containing the [AD7768] device, and includes an example of how to initialize it.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_dk.png" width="900" />
 
