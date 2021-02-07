@@ -28,8 +28,7 @@ The AD7768 also offers sinc response via a sinc5 filter, a low latency path for 
 <br>
 
 A platform is typically comprised of:
-* SoC FPGA SOM
-* Carrier card with FMC LPC connector
+* Carrier card with SoC FPGA and FMC LPC connector
 * ADI&reg; FMC converter board
 
 Example designs include:
