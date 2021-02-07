@@ -1,6 +1,16 @@
 ## Modify Top-Level HDL
 
-Now that the spi_engine has been added in the lower level ___system_bd___, its I/O pins need to be added to the instantantiation and the top-level I/O ring.
+Now that the spi_engine has been added in the lower level ___system_bd___, its I/O pins need to be added to the instantantiation and the top-level I/O ring. If the Quartus project is not already open, follow the next two steps:
+
+- Open [Quartus&reg; 20.1](https://www.youtube.com/watch?v=Ah6XQUHTumo)
+
+        $ ~/intelFPGA_lite/20.1/quartus/bin/quartus &
+
+- Use the **New Project Wizard** to create a new project.
+
+        File --> Open Project
+        Enter the path to the project file /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/system_top.qpf
+
 
 - Open the __system_top.v__ in Quartus and look for __"uncomment"__,
 - Search for the 2 commented sections. Remove the lines containing "/\*" and "\*/",
