@@ -20,7 +20,7 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 2. Extract the SD card image from the binaries archive.  
   
-        $ tar -xvzf ad40xx_tei0022_02_20200505.tar.gz  
+        $ tar -xvzf ~/Downloads/ad40xx_tei0022_02_20200505.tar.gz  
   
 
 3. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc)  
@@ -29,7 +29,7 @@ Follow the instructions included in the case in which your kit was shipped to de
  
 4. Use _dd_ utility to write the SD image to the SD card. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=ad40xx_tei0022_02_20200505.img of=/dev/sdx bs=512  
+        $ sudo dd if=~/Downloads/ad40xx_tei0022_02_20200505.img of=/dev/sdx bs=512  
 
 5. Use _sync_ utility to flush the changes to the SD card.  
   
