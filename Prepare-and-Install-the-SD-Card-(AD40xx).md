@@ -20,7 +20,7 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 2. Extract the SD card image from the binaries archive.  
   
-        $ tar -xvzf ~/Downloads/ad40xx_tei0022_02_20200505.tar.gz  
+        $ tar -xvzf ~/Downloads/ad40xx_tei0022_02_20200505.tar.gz -C ~/Downloads
   
 
 3. Determine the device associated with the SD card on the host. Run the command below before and after inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc)  
