@@ -65,11 +65,11 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 - Type `axi_hdmi_tx` in the _IP Catalog_ search bar to find it in the ___Analog Devices___ Library, 
 - Double-click it to add it to the __System Contents__, accept all default settings in the wizard, and Click __Finish__. 
 
-- Connect its __s_axi_clock__, and __vdma_clock__ ports to the __sys_hps/h2f_user1_clock__ port. 
-- Connect its __s_axi_reset__, and __vdma_reset__  ports to the __sys_clk/clk_reset__ spine. 
-- Connect its __vdma_if__ bus to the __hdmi_dmac_0/m_axis__ bus.
-- Connect its __s_axi__ bus to the __sys_hps/h2f_lw_axi_master__ bus.
-- Connect its __hdmi_clock__ to the __hdmi_pll/outclk0__ port.
+- Under **sys_hps**, connect its __s_axi_clock__, and __vdma_clock__ ports to the __h2f_user1_clock__ port. 
+- Under **sys_clk**,  connect its __s_axi_reset__, and __vdma_reset__  ports to the __clk_reset__ spine. 
+- Under **hdmi_dmac_0**, connect its __vdma_if__ bus to the __m_axis__ bus.
+- Under **sys_hps**,  connect its __s_axi__ bus to the __h2f_lw_axi_master__ bus.
+- Under **hdmi_pll**, connect its __hdmi_clock__ to the __outclk0__ port.
 
 - Double-click the __Export__ column of the ___hdmi_if___ and name it ___hdmi_out___.
 
