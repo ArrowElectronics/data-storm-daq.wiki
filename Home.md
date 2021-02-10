@@ -56,7 +56,7 @@ The Trenz Electronic TE0022-02 is a SoC board based on Intel Cyclone V FPGA, an 
 These starter guides guide developers through the process of creating their own reference designs for the DataStorm DAQ and act as a starting point for future customization.
 
 * [Golden System Reference Design (GSRD)](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))
-* [Add FMC interface support to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)
+* [Add FMC interface support to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-FMC-interface-support-to-the-GSRD)
 
 ## Additional Developer Documentation
 
