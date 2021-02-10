@@ -56,7 +56,6 @@ Note the information in the Marker window. This capture shows a signal source of
   
 <br><br>  
 
-**[Return to - Power on and boot the Datastorm DAQ with FMC card](Power-on-and-boot-the-Datastorm-DAQ-with-FMC-card)**  
 **[Return to - Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)**
 
 
