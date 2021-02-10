@@ -1,3 +1,7 @@
+This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Design_.
+
+In addition, this Guide instructs the user how to view Analog signals converted by the AD40xx device using the _IIO Oscilloscope_.  
+
 # Table of Contents
 
 Follow the steps in the order shown below.
@@ -8,11 +12,8 @@ Follow the steps in the order shown below.
 4. [Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD40xx))
 5. [Run the Demonstration](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-(AD40xx))
 
-## Introduction
 
-This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Design_.
 
-In addition, this Guide instructs the user how to view Analog signals converted by the AD40xx device using the _IIO Oscilloscope_.  
 <br>  
 
 ***
