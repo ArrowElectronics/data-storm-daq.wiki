@@ -7,10 +7,11 @@ In addition, this Guide instructs the user how to view Analog signals converted 
 Follow the steps in the order shown below.
 
 1. [Introduction](#introduction)
-2. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD40xx))
-3. [Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx))
-4. [Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD40xx))
-5. [Run the Demonstration](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-(AD40xx))
+1. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD40xx))
+1. [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD40xx))
+1. [Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx))
+1. [Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD40xx))
+1. [Run the Demonstration](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-(AD40xx))
 
 
 
