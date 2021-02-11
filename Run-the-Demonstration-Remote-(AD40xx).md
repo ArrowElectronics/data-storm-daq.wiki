@@ -125,21 +125,14 @@ Note the information in the Marker window.
 
 __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
 
-
-<br><br>
+<br>
 
 <!--
 * #### Connect the microUSB cable (#X) between the J600 ___CONSOLE___  and a PC.
 -->
-  
-<br><br> 
-  
-***
-
+    
 [EVAL-AD400x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD400x-FMCZ&r=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
-
-
 [BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
 
 
