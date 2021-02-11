@@ -11,7 +11,7 @@ Follow the steps in the order shown below.
 1. [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD40xx))
 1. [Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx))
 1. [Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD40xx))
-1. [Run the Demonstration](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-(AD40xx))
+1. [Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-(AD40xx))
 
 
 
