@@ -6,7 +6,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD400x-FMCZ] data converter board
-* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
+* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh) (includes 12VDC power supply) 
 * Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
 * Two (2) [BNC to SMA] Cables
 * Monitor with HDMI input
