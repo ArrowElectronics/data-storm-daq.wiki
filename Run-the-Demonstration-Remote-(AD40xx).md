@@ -29,7 +29,7 @@ Follow the steps in the order shown below.
 
 ### Signal Source
 
-A signal generator with 2 outputs is used to generate the differential signals driving the AD40xx inputs.
+A signal generator with 2 outputs is used to generate the differential signals driving the AD40xx inputs. The AD4020, in its default configuration, requires the input signal to be centered around 2.5V.
 
 * Set up the first channel to generate the desired signal
 * Set up the second channel for tracking the first channel
