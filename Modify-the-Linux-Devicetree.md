@@ -14,4 +14,4 @@ Search for the keywords **_uncomment_**. Remove the comments around those sectio
 <br><br>  
 #### [Next - Update the Bootable SD Card image](https://github.com/ArrowElectronics/data-storm-daq/wiki/Update-the-Bootable-SD-Card-image)
 #### [ Return to - Modify the Linux Kernel](Modify-the-Linux-Kernel)
-#### [ Return to - Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)
+#### [ Return to - Add FMC interface support to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-FMC-interface-support-to-the-GSRD)
