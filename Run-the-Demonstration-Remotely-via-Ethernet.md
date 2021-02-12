@@ -1,5 +1,3 @@
-## Run the Demonstration Remotely via Ethernet
-
 In addition to the DataStorm DAQ development kit running in standalone mode, it can also run while connected to computer remotely via an Ethernet cable.
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
