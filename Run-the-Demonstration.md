@@ -56,7 +56,7 @@ Note the information in the Marker window. This capture shows a signal source of
   
 <br><br>  
 
-**[Return to - Add an FMC Card to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-an-FMC-Card-to-the-GSRD)**
+**[Return to - Add FMC interface support to the GSRD](https://github.com/ArrowElectronics/data-storm-daq/wiki/Add-FMC-interface-support-to-the-GSRD)**
 
 
 <br><br>
