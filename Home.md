@@ -8,7 +8,7 @@ Developers of new FMC Card reference designs are provided with step by step inst
 
 Completed reference designs are provided with a Quick Start guide, Platform Architectural descriptions, and instructions on how to rebuild the design. Complete bootable SD card images are also provided for each reference design. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_1.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_tei0022_1.png" width="500" />
 
 
 # Table of Contents
