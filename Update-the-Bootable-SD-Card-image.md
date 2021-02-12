@@ -37,8 +37,6 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 ### Copy the RBF file to the SD card
 
-        $ mkdir /media/soceds/BOOT/output_files 
-
         $ cp /home/soceds/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source/output_files/soc_system.rbf /media/soceds/BOOT/output_files
 
 ## Update the Linux kernel image on the SD card
