@@ -1,16 +1,7 @@
-<!--  
-
-## Prepare and Install the SD Card (AD40xx)
-
-# Table of Contents
-1. [Copy the bootable image to the SD card using a Linux host](#copy-the-bootable-image-to-the-sd-card-using-a-linux-host)
-2. [Copy the bootable image to the SD card using a Windows host](#copy-the-bootable-image-to-the-sd-card-using-a-windows-host)
--->  
-
 ## Prepare and Install the SD Card
 
 This can be done with a Windows host.
-Follow the instructions included in the case in which your kit was shipped to determine whether this step is required. Or check the contents of the SD card on your host file system.  If you don't see the image already installed, then proceed with the instructions below.  Otherwise you may skip this step and go to __[Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx))__  
+Follow the instructions included in the case in which your kit was shipped to determine whether this step is required. Or check the contents of the SD card on your host file system.  If you don't see the image already installed, then proceed with the instructions below.
 
 ### Copy the bootable image to the SD card using a Windows host
 1. Download the SD card image [ad40xx_tei0022_02_20200505.tar.gz](https://s3.amazonaws.com/arrow_sjk/ad40xx_tei0022_02_20200505.tar.gz)
