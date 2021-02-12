@@ -9,10 +9,6 @@ The following section assumes that the reader has previously created a [Bootable
 
 ## Insert the SD card adapter
 
-Determine the device associated with the SD card on the host. Run the command below **before and after** inserting the SD card. The new drive letter will show up as _/dev/sdx/_ where ___x___ represents the actual letter (_a,b,c,d_ etc). Substitute the letter x with the actual letter in the dd commands listed below. 
-  
-        $ cat /proc/partitions
-
 - Insert the Micro SD Card into the USB to Micro SD card Adapter. 
 - Plug the USB Adapter into the host PC. 
 - The VM will detect the Adapter and ask the user to choose where it should be connected   
