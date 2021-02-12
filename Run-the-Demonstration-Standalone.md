@@ -1,5 +1,3 @@
-## Run the Demonstration Standalone
-
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 
 ### Configuration for local IIO Oscilloscope access
