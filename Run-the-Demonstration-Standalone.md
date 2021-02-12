@@ -84,3 +84,6 @@ __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-
 
 <br><br>
 
+[EVAL-AD400x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD400x-FMCZ&r=true>
+[TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
+[BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
