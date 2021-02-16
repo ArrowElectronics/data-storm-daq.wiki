@@ -1,5 +1,3 @@
-# Table of Contents
-
 As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-HDL) and referenced when creating a custom version of uboot.
 
 1. Open a shell(Ctrl+Alt+T)
@@ -18,13 +16,13 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 1. Reference the Preloader settings directory  
 
-        Navigate to the /home/soceds/ad40xx/hdl/projects/ad7768evb/tei0022/hps_isw_handoff/system_bd_sys_hps directory. 
+        Navigate to the /home/soceds/ad7768/hdl/projects/ad7768evb/tei0022/hps_isw_handoff/system_bd_sys_hps directory. 
 
         Select "Open", then select "OK".
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff.png" width="400" hspace="50" /> 
 
-6. Generate the Preloader 
+1. Generate the Preloader 
 
         Select "Generate" to create the Preloader project. Select "Exit" to close bsp-editor.
 
@@ -42,7 +40,9 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 1. u-boot.img is located in the spl_bsp/uboot-socfpga directory
   
  
-<br><br>
+<br>
+
+***
 
 **[Next - Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-Update-the-SD-Card)**
 
