@@ -4,7 +4,7 @@
   
 2. Clone the git repo 
 
-        $ cd ~/ad7768evb
+        $ cd ~/ad7768
         $ git clone https://github.com/ArrowElectronics/linux.git 
   
 3. Change into the new repo  
