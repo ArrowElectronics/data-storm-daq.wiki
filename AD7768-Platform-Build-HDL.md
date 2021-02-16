@@ -13,7 +13,7 @@ Create a directory where all the project repositories can be cloned from github.
 - Open a shell in the VM player (Ctrl+Alt+T)
 
         $ cd ~
-        $ mkdir ad7768
+        $ mkdir ad7768evb
   
 ### 2 - Launch a Nios II Command Shell  
 
