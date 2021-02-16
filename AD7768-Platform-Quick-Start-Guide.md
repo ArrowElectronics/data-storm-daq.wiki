@@ -9,6 +9,7 @@ Follow the steps in the order shown below.
 1. [Introduction](#introduction)
 1. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD7768))
 1. [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768))
+1. [Run the Demonstration Remotely via Ethernet]()
 1. [Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD7768))
 1. [Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD7768))
 1. [Run the Demonstration](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-(AD7768))
