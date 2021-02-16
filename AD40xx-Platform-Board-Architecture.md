@@ -140,8 +140,6 @@ The AD4020 expects the input signals to swing between GND and VREF. However, the
 
 
 ***
-
-<br><br>  
   
 [**Return to AD40XX Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Board-Architecture#table-of-contents)  \
 [**Return to AD40XX Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)  \
