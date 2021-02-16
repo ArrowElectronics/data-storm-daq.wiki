@@ -4,9 +4,9 @@
 1. [Board architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Board-Architecture)
 2. [FPGA architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture)
 
+<br> 
   
-  
-<br>  
+***
   
 __[Return to AD7768 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)__
 
