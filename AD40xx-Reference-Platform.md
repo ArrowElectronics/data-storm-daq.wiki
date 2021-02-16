@@ -50,7 +50,6 @@ The following platforms are available
   
 **[Return to Data Storm DAQ Wiki Home](https://github.com/ArrowElectronics/data-storm-daq/wiki)**  
 **[Return to Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)**  
-**[Return to Top of Page](https://github.com/ArrowElectronics/data-storm-daq/wiki)**  
   
 <br><br>  
 
