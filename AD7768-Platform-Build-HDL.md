@@ -34,7 +34,7 @@ Create a directory where all the project repositories can be cloned from github.
 
         $ make ad7768evb.tei0022  
   
-The build can take a significant period of time to complete. Open and regularly refresh the ad7768evb_tei0022_quartus.txt file in a text editor to monitor progress. This is located in the hdl/projects/ad7768evb/tei0022 subdirectory.
+The build can take a significant period of time to complete. Open and regularly refresh the ad7768evb_tei0022_quartus.log file in a text editor to monitor progress. This is located in the hdl/projects/ad7768evb/tei0022 subdirectory.
 
   
 <br>  
