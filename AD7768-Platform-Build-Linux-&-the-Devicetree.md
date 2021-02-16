@@ -27,8 +27,9 @@
 
         $ make socfpga_cyclone5_tei0022_02_axi_hdmi_ad7768.dtb 
 
-
 <br><br>
+
+***
 
 **[Next - Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-uboot)**
   
