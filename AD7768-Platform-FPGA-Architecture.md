@@ -129,12 +129,10 @@ The toplevel ports for the fpga are as follows:
 
   
 <br>  
-   
-<br><br>
 
 ***
 
-**[Return to Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Architecture)**
+**[Return to AD7768 Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Architecture)**
 
 [1]: https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/AD7768-7768-4.pdf   
 [2]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Board-Architecture#analog-devices-ad7768-development-board
