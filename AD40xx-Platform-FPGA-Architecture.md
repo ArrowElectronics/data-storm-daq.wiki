@@ -63,4 +63,4 @@ This list contains cores that are not part of the core *SPI Engine* framework bu
 
 ***
 
-[**Return to AD40xx Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
+[**Return to AD40xx Platform Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
