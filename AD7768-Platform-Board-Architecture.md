@@ -1,4 +1,11 @@
 
+# Table of Contents
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-vs-development-kit)
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD7768FMCZ  Development Board](#analog-devices-ad7768-development-board)  
+ 
+<br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_n.png" width="900" hspace="40"/>
 
@@ -9,16 +16,6 @@ The AD7768 Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 
 <br><br>
 
-# Table of Contents
-
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-vs-development-kit)
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD7768FMCZ  Development Board](#analog-devices-ad7768-development-board)  
- 
-
-
-<br><br>
 
 
 ## [Trenz Cyclone-V SoC Development Kit (P/N: TEI0022 )](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) 
@@ -163,18 +160,11 @@ By default, SL19 and SL15 are set to position A.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_vcom.png" hspace="40" width="800" />
 
-
-
-
-
-<br><br>  
+***
   
-[**Return to AD7768 Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Board-Architecture#table-of-contents)  
-  
-
-[**Return to AD7768 Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Architecture)
-
-__[Return to Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
+[**Return to AD7768 Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Board-Architecture#table-of-contents)  \
+[**Return to AD7768 Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Architecture)  \
+__[Return to Data Storm DAQ Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
 
 [AD7768]: <https://www.analog.com/en/products/ad7768.html>
 [ADA4896-2]: <https://www.analog.com/en/products/ada4896-2.html#>
