@@ -1,6 +1,6 @@
 In addition to the DataStorm DAQ development kit running in standalone mode, it can also run while connected to computer remotely via an Ethernet cable.
 
-## Configuration for remote IIO Oscilloscope access via ethernet
+### Configuration for remote IIO Oscilloscope access via ethernet
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Ext.png" width="1000" hspace="40"/>
 
@@ -15,7 +15,7 @@ The AD7768 Evaluation Platform in this configuration is comprised of the followi
 * Two (2) [BNC to SMA] Cables
 
 
-## Assemble the Hardware
+### Assemble the Hardware
 
 Follow the steps in the order shown below.
 1. Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
@@ -25,7 +25,7 @@ Follow the steps in the order shown below.
 5. Connect the power supply to the TEI0022
 6. Plug the AC-DC adapter into an AC outlet
 
-## Signal Source
+### Signal Source
 
 A signal generator with 2 outputs is used to generate the differential signals driving the AD7768 inputs. The AD7768 expects the input signals to swing between AVSS and AVDD1. However, the EVAL-AD7768FMCZ board is set up to use the ADA4896 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output __(VCM_OUT)__ from the AD7768 at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) SL19 and SL15, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
 
@@ -37,19 +37,17 @@ By default, SL19 and SL15 are set to position A.
 * Set up the second channel for tracking the first channel
 * Set up the Second channel for signal inversion.
 
-## Software for remote IIO Oscilloscope access via ethernet
+### Software for remote IIO Oscilloscope access via ethernet
 
 There are a few software components which need to be installed in order to run this demo successfully:
 
 1. [IIO Oscilloscope&trade;](#iio-oscilloscope)
 2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/) 
 
-### IIO Oscilloscope&trade;
+#### IIO Oscilloscope&trade;
 
 IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded for Windows or Linux from this web site: 
 https://github.com/analogdevicesinc/iio-oscilloscope/releases (Download and install v0.11)
-
-## Run the demonstration via ethernet
 
 ### Define the host PC IP address
 
