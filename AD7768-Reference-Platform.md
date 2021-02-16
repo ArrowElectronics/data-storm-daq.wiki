@@ -46,8 +46,9 @@ The following platforms are available
 <br>  
 
 ***
-**[Return - Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)** \
-**[Return - Top of Page](https://github.com/ArrowElectronics/data-storm-daq/wiki)**  
+**[Return to Data Storm DAQ Wiki Home](https://github.com/ArrowElectronics/data-storm-daq/wiki)**  
+**[Return to Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)** \
+**[Return to Top of Page](https://github.com/ArrowElectronics/data-storm-daq/wiki)**  
 
 [AD7768]: <https://www.analog.com/en/products/ad7768.html>
 [EVAL-AD7768-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768.html#eb-overview>
