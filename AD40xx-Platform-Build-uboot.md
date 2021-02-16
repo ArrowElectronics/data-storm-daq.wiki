@@ -1,5 +1,3 @@
-# Table of Contents
-
 As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-HDL) and referenced when creating a custom version of uboot.
 
 1. Open a shell (Ctrl+Alt+T)
@@ -24,7 +22,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/hps_isw_handoff.png" width="400" hspace="50" /> 
 
-6. Generate the Preloader 
+1. Generate the Preloader 
 
         Select "Generate" to create the Preloader project. Select "Exit" to close bsp-editor.
 
@@ -46,5 +44,6 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 ***  
 
 **[Next - Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-Update-the-SD-Card)**  
-**[Return - Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)**  
-**[Return - AD40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)**  
+
+**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)**  
+**[Return to AD40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)**  
