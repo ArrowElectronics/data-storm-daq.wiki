@@ -1,5 +1,7 @@
 # AD7768 DMA  
 
+There are 2 instances of the DMA controller in this design. One operates at a data width of 256 bits driven by the __PACK__ module, and the other one is driven by a 32-bit ad7768_interface.
+ 
 ## High-Speed DMA Controller Peripheral    
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_dma.png" width="350" />  
