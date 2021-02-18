@@ -81,7 +81,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 * Select the Discoverable/Scan option and click the ___Refresh___ button..
 * A successful connection results in discovery of the IIO devices. Press OK to continue. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows_ad7768_remote.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows_ad7768_remote.png" width="400" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 
@@ -92,12 +92,6 @@ Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check bo
 ### Capture Time Domain Signals
 
 Press the Capture / Stop button to begin the capture process.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_time_capture_noise__ad7768_windows.png" width="700" hspace="40"/><br>
-
-### Capture Frequency Domain Signals
-
-Select an appropriate number of Time Domain samples in the Plot Type window. Press the Capture / Stop button to begin the capture process.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_time_capture_ad7768_remote.png" width="700" hspace="40"/><br>
 
