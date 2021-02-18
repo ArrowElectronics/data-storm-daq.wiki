@@ -10,4 +10,5 @@
 &nbsp;&nbsp;&nbsp;&nbsp;[Terms of Use](#terms-of-use)<br>
 <br>
 [AD40xx Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)<br>
+[AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)<br>
 
