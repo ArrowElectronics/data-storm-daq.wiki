@@ -2,3 +2,11 @@ The ad7768_adc_pack module receives the 8 channels of 32-bit `adc_data_n` along 
 
 The packing is dependent on which channels are enabled. The enables are driven from memory-mapped registers in the __axi_ad7768_adc__ module.
 
+
+
+
+<br>
+
+***
+
+__[Return to AD7768 FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture)__
