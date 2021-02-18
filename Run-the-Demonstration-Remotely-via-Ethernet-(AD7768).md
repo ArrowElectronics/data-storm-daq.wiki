@@ -81,7 +81,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 * Select the Discoverable/Scan option and click the ___Refresh___ button..
 * A successful connection results in discovery of the IIO devices. Press OK to continue. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows_ad7768_remote.png" width="1200" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows_ad7768_remote.png" width="900" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 
