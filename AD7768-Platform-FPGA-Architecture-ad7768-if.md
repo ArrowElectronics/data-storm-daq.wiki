@@ -23,9 +23,9 @@ This module receives 8 channels of conversion data from the AD7768 on the `data_
 
 | Name  | Description |
 |:--|:--|
-| data_in[7] | ADC conversion Data In 7. Unused when `up_format` is `01`, `10`, or `11`, and *daisy-chaining* is not used. |
-| data_in[6] | ADC conversion Data In 6. Unused when `up_format` is `01`, `10`, or `11`, and *daisy-chaining* is not used. |
-| data_in[5:0] | ADC conversion Data In 5 down to 0 |
+| data_in[7] | ADC conversion Data In channel 7. Unused when `up_format` is `01`, `10`, or `11`, and *daisy-chaining* is not used. |
+| data_in[6] | ADC conversion Data In channel 6. Unused when `up_format` is `01`, `10`, or `11`, and *daisy-chaining* is not used. |
+| data_in[5:0] | ADC conversion Data In channel 5 down to 0 |
 | ready_in | Data Ready In. A periodic signal framing the conversion results from the eight ADCs, synchronous to clk_in and data_in[7:0] |
 | clk_in |  ADC conversion data clock. Clocks the conversion data from the AD7768 to the digital host (FPGA). It is synchronous with `ready_in` and any conversion data signal on `data_in[7:0]` derived from the `MCLK` signal (on AD7768), as either 1/2, 1/4, 1/8, or full rate clock. |
 | adc_valid | Channel data valid,  interleaved and aligned |
