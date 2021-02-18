@@ -6,9 +6,9 @@ converter (ADC), with a Σ-Δ modulator and digital filter per channel, enabling
 
 The interface for the AD7768's digital host is the ad7768_if module in the Cyclone V FPGA.  The block diagram is shown here: 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_if.png" width="350" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_if.png" hspace="40" width="350" />  
 
-This module receives 8 channels of conversion data from the AD7768 on the `data_in` bus.  This data is synchronous to `clk_in `and framed by `ready_in`.    
+This module receives 8 channels of conversion data from the AD7768 on the `data_in` bus.  This data is synchronous to `clk_in `and framed by `ready_in`. The serial data from each channel is collected and presented in a 32-bit sign-extended parallel bus framed with a valid signal.   
 
 ## Files 
 | Name |  Description | 
@@ -31,6 +31,8 @@ This module receives 8 channels of conversion data from the AD7768 on the `data_
 | adc_valid | Channel data valid,  interleaved and aligned |
 | adc_clk | ADC conversion data clock, from `clk_in` reassigned |
 | adc_data[31:0] | Interleaved/sequenced and aligned ADC channel data, sent to the embedded ad7768 dma controller |
+| adc_data_0[31:0] | |
+| adc_valid_0 | |
 | up_status_clr[35:0] | Channel Status Clear |
 | up_status[35:0] | Channel Status (gated by an enable and valid) |
 | up_crc_enable | Enable Cyclic Redundancy Check, when in SPI control mode |
