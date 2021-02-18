@@ -3,7 +3,7 @@ This can be done with a Windows host. Follow the instructions included in the ca
 
 ### Copy the bootable image to the SD card using a Windows host
 
-1. Download the SD card image [ad7768_tei0022_02_adi_hdmi_20210218.tar.gz](https://s3.amazonaws.com/arrow_sjk/ad7768_tei0022_02_adi_hdmi_20210218.tar.gz)
+1. Download the SD card image [ad7768_tei0022_02_adi_hdmi_20210218.tar.gz](https://s3.amazonaws.com/arrow_sjk/ad7768_tei0022_02_adi_hdmi_20210218.img.tar.gz)
 
 1. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
   
