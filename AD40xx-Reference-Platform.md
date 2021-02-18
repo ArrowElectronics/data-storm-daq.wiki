@@ -40,7 +40,8 @@ Example designs include:
 
 Each platform is provided with a unique _Quick Start Guide_, ensuring a good out-of-box experience. Complete example design source code is provided in repositories. This includes source for Linux and FPGA HDL code. 
 
-The following platforms are available
+
+## User Guides for the following platforms are available below
 
 * [AD40xx/ADAQ40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)
 
