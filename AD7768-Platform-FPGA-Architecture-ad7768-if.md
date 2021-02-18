@@ -79,11 +79,11 @@ In one-shot mode, all ADCs run continuously; however, the rising edge of the `SY
 The AD7768 delivers 32 bits per channel as standard, which by default consists of 8 status header bits and 24 bits of data.  However, there is also the option to employ a CRC check on the ADC conversion data. This functionality is available only when operating in SPI control mode.  When employed, the CRC message is calculated on a per channel basis. The CRC then replaces the 8-bit header every four samples or every 16 samples.  
 An 8-bit CRC polynomial used is to calculate the CRC message:  x^8 + x^2 + x + 1.  
 
-<br><br>    
+<br>
 
 ***
 
-**[Back to FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture)**
+__[Return to AD7768 FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture)__
 
 [4]: https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/AD7768-7768-4.pdf  
 [2]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7768evb/common/ad7768_if.v
