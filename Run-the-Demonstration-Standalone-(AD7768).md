@@ -24,11 +24,11 @@ Follow the steps in the order shown below.
 * Attach the monitor to the TEI0022 using an HDMI cable
 * Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
 * Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors
-* Connect the power supply to the TEI0022
 * Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
 
+* Connect the power supply to the TEI0022
 * Plug the AC-DC adapter into an AC outlet
 
 ## Signal Source
