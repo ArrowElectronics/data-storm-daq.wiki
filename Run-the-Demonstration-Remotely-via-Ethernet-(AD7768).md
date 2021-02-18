@@ -12,7 +12,7 @@ The AD7768 Evaluation Platform in this configuration is comprised of the followi
 * Ethernet Cable
 * Micro USB cable
 * Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
-* Two (2) [BNC to SMA] Cables
+* Two (2) [BNC to SMB] Cables
 
 
 ### Assemble the Hardware
@@ -126,4 +126,4 @@ __[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-
 
 [EVAL-AD7768FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD7768FMCZ&r=true>
 [TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
-[BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
+[BNC to SMB]: <https://www.arrow.com/en/products/245103-05-18.00/amphenol>
