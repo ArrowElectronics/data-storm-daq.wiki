@@ -20,16 +20,16 @@ The AD7768 Evaluation Platform in this configuration is comprised of the followi
 
 Follow the steps in the order shown below.
 
-1. Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
-1. Attach the monitor to the TEI0022 using an HDMI cable
-1. Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
-1. Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors
-1. Connect the power supply to the TEI0022
-1. Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
+* Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
+* Attach the monitor to the TEI0022 using an HDMI cable
+* Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
+* Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors
+* Connect the power supply to the TEI0022
+* Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
 
-1. Plug the AC-DC adapter into an AC outlet
+* Plug the AC-DC adapter into an AC outlet
 
 ## Signal Source
 
