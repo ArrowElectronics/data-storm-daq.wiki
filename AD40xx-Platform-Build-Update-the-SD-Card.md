@@ -77,7 +77,7 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
         $ cd ~/ad40xx/hdl/projects/ad40xx_fmc/tei0022
 
-        $ quartus_cpf -c -o bitstream_compression=on ad40xx_fmc_tei0022_timing.sof soc_system.rbf
+        $ quartus_cpf -c -o bitstream_compression=on ad40xx_fmc_tei0022.sof soc_system.rbf
 
 ### Copy the RBF file to the SD card
 
