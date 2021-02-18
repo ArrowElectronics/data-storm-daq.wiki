@@ -10,14 +10,14 @@
 
 The Intel Cyclone V SoC FPGA serves as the digital host for the AD7768 ADCs.  It also implements various interfaces and modules for configuration, control, status, dma, as well as conversion data processing and host processing. Additionally, there are external data/control and video peripheral interfaces implemented in the FPGA for use on the [TEI0022 eval kit](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Board-Architecture#trenz-cyclone-vs-development-kit).  
 
-The FPGA receives the ADCs conversion data over the `data_in` serial bus (1 serial channel per pin) and provides configuration and control over GPIO and SPI buses.  The interfaces implemented are described below.  For details on the [AD7768 datasheet][1] and full details of its operation as well as the [EVAL-AD7768FMCZ dev board][2] section of this site.
+The FPGA receives the ADCs conversion data over the `data_in` serial bus (1 serial channel per pin) and provides configuration and control over GPIO and SPI buses.  The interfaces implemented are described below.  For details, consult the [AD7768 datasheet][1] and its operation on the [EVAL-AD7768FMCZ dev board][2].
 
 <br>  
 
  ## Interfaces
 
 * [AD7768 I/F module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-ad7768-if)
-*  [SPI controller](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-spi_interface)  
+* [SPI controller](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-spi_interface)  
 * [DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-ad7768-dma)
   
 <br>  
@@ -117,17 +117,6 @@ The toplevel ports for the fpga are as follows:
 | as_rst | inout | |
 | qspi_rst | inout | |
 
-## Files
-
-| Name | Description |
-|:--|:----|
-| [system_top.v][3]  | Top-level verilog file that defines the ports and instantiates all of the subsystems |
-| [ad7768_if.v][4]   | AD7768 interface verilog module that handles the conversion data |
-| [system_constr.sdc][5] | Top-level timing constraints file for the Quartus build |  
-| [system_project.tcl][6] | TCL file for the FPGA project|  
-| [system_qsys.tcl][7] | TCL file for Platform Designer system build |  
-
-  
 <br>  
 
 ***
