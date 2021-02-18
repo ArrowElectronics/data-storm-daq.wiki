@@ -18,12 +18,16 @@ The AD7768 Evaluation Platform in this configuration is comprised of the followi
 ### Assemble the Hardware
 
 Follow the steps in the order shown below.
-1. Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
-2. Attach PC via ethernet cable
-3. Attach the Micro USB cable
-4. Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors
-5. Connect the power supply to the TEI0022
-6. Plug the AC-DC adapter into an AC outlet
+   - Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
+   - Attach PC via ethernet cable
+   - Attach the Micro USB cable
+   - Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors
+   - Connect the power supply to the TEI0022
+   - Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
+
+   - Plug the AC-DC adapter into an AC outlet
 
 ### Signal Source
 
