@@ -31,8 +31,8 @@ This module receives 8 channels of conversion data from the AD7768 on the `data_
 | adc_valid | Channel data valid,  interleaved and aligned |
 | adc_clk | ADC conversion data clock, from `clk_in` reassigned |
 | adc_data[31:0] | Interleaved/sequenced and aligned ADC channel data, sent to the embedded ad7768 dma controller |
-| adc_data_0[31:0] | |
-| adc_valid_0 | |
+| adc_data_n[31:0] | Parallel data collected from ADC channel n|
+| adc_valid_n | Valid signal for data from ADC channel n |
 | up_status_clr[35:0] | Channel Status Clear |
 | up_status[35:0] | Channel Status (gated by an enable and valid) |
 | up_crc_enable | Enable Cyclic Redundancy Check, when in SPI control mode |
