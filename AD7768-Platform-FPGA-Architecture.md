@@ -12,6 +12,10 @@ The Intel Cyclone V SoC FPGA serves as the digital host for the AD7768 ADCs.  It
 
 The FPGA receives the ADCs conversion data over the `data_in` serial bus (1 serial channel per pin) and provides configuration and control over GPIO and SPI buses.  The interfaces implemented are described below.  For details, consult the [AD7768 datasheet][1] and its operation on the [EVAL-AD7768FMCZ dev board][2].
 
+<br>
+ 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_interface_bd.png" width="900" />  
+  
 <br>  
 
  ## Interfaces
