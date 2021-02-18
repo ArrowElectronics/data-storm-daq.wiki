@@ -1,6 +1,6 @@
 # AD7768 FPGA Architecture  
 
- The AD7768 digital host consists of DSP (digital signal processor), or an FPGA (Field Programmable Gate Array). In this case we use the Intel Cyclone V SoC FPGA with a dual core ARM Cortex A9 hard processor system (HPS) with the embedded Analog Devices ad7768_if IP block as depicted here.
+ The AD7768 digital host consists of DSP (digital signal processor), or an FPGA (Field Programmable Gate Array). In this case we use the Intel Cyclone V SoC FPGA with a dual core ARM Cortex A9 hard processor system (HPS) with the embedded Analog Devices ad7768_interface IP block as depicted here.
   
 <br>
  
@@ -10,7 +10,7 @@
 
 The Intel Cyclone V SoC FPGA serves as the digital host for the AD7768 ADCs.  It also implements various interfaces and modules for configuration, control, status, dma, as well as conversion data processing and host processing. Additionally, there are external data/control and video peripheral interfaces implemented in the FPGA for use on the [TEI0022 eval kit](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Board-Architecture#trenz-cyclone-vs-development-kit).  
 
-The FPGA receives the ADCs conversion data over the `data_in` serial bus and provides configuration and control over GPIO and SPI buses.  The interfaces implemented are described below.  For details on the [AD7768 datasheet][1] for full details of its operation as well as the [EVAL-AD7768FMCZ dev board][2] section of this site.
+The FPGA receives the ADCs conversion data over the `data_in` serial bus (1 serial channel per pin) and provides configuration and control over GPIO and SPI buses.  The interfaces implemented are described below.  For details on the [AD7768 datasheet][1] and full details of its operation as well as the [EVAL-AD7768FMCZ dev board][2] section of this site.
 
 <br>  
 
