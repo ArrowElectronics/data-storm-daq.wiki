@@ -21,9 +21,9 @@ The FPGA receives the ADCs conversion data over the `data_in` serial bus (1 seri
  ## Interfaces
 
 * [AD7768 Interface module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-ad7768-if)
-* [PACK](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-pack)  
-* [DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-ad7768-dma)
-* [ADC](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-adc)  
+* [AD7768 PACK](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-pack)  
+* [AD7768 DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-ad7768-dma)
+* [AD7768 ADC](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture-adc)  
   
 <br>  
 
