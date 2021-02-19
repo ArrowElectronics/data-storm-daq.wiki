@@ -4,7 +4,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 1. Setup the environment for the Bootloader build. 
 
-        $ ./intelFPGA/18.0/embedded/embedded_command_shell.sh  
+        $ ./intelFPGA_lite/18.0/embedded/embedded_command_shell.sh  
   
 1. Launch bsp-editor  
 
