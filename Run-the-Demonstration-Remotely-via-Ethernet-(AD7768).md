@@ -18,6 +18,7 @@ The AD7768 Evaluation Platform in this configuration is comprised of the followi
 ### Assemble the Hardware
 
 Follow the steps in the order shown below.
+   - Insert the Micro SD card into the SD card slot
    - Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
    - Attach PC via ethernet cable
    - Attach the Micro USB cable
