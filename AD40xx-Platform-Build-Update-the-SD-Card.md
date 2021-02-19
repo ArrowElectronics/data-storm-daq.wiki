@@ -109,7 +109,6 @@ To Eject the media :
   
 *** 
 
-Run the Demonstration Standalone 
 **[Next - Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone)**  
 **[Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet)**
 
