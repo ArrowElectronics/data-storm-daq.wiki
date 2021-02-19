@@ -18,12 +18,13 @@ The AD40xx Evaluation Platform in this configuration is comprised of the followi
 
 Follow the steps in the order shown below.
 
+1. Insert the Micro SD card into the SD card slot
 1. Insert the EVAL-AD400x-FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
-2. Attach the monitor to the TEI0022 using an HDMI cable
-3. Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
-3. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
-4. Connect the power supply to the TEI0022
-5. Plug the AC-DC adapter into an AC outlet
+1. Attach the monitor to the TEI0022 using an HDMI cable
+1. Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
+1. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
+1. Connect the power supply to the TEI0022
+1. Plug the AC-DC adapter into an AC outlet
 
 
 ### Signal Source
