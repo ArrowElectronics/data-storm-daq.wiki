@@ -20,6 +20,7 @@ The AD7768 Evaluation Platform in this configuration is comprised of the followi
 
 Follow the steps in the order shown below.
 
+* Insert the Micro SD card into the SD card slot
 * Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
 * Attach the monitor to the TEI0022 using an HDMI cable
 * Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
