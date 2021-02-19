@@ -14,7 +14,7 @@ The FPGA receives the ADCs conversion data over the `data_in` serial bus (1 seri
 
 <br>
  
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_interface_bd.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_interface_bd.png" width="600" />  
   
 <br>  
 
