@@ -5,7 +5,7 @@ This board has a single LPC FMC Connector.
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/fmc_lpc_l.png" width="300">
 
 <br><br>
-## FMC Pinout
+## FMC (J4) Pinout
 
 | FMC Pin | FPGA Ball |Signal Name | | FMC Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
