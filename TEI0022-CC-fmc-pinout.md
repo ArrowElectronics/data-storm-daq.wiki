@@ -38,11 +38,11 @@ This board has a single LPC FMC Connector.
 | C27 | AJ29 | LA27_N | | D27 | AK30 | LA26_N |
 | C28 | | GND | | D28 | | GND |
 | C29 | | GND | | D29 | | FMC_TCK |
-| C30 | | SCL | | D30 | | FMC_TDI |
-| C31 | | SDA | | D31 | | FMC_TDO |
+| C30 | N12 | FMC_SCL | | D30 | | FMC_TDI |
+| C31 | M13 | FMC_SDA | | D31 | | FMC_TDO |
 | C32 | | GND | | D32 | | 3.3V_AUX |
 | C33 | | GND | | D33 | | FMC_TMS |
-| C34 | | GA0 | | D34 | | FMC_TRST_L |
+| C34 | | GND | | D34 | | FMC_TRST_L |
 | C35 | | 12.0V_FMC | | D35 | | GND |
 | C36 | | GND | | D36 | | 3.3V_FMC |
 | C37 | | 12.0V_FMC | | D37 | | GND |
