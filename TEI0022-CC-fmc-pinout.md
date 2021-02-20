@@ -19,30 +19,30 @@ This board has a single LPC FMC Connector.
 | C8 | | GND | | D8 | F15 | LA01_P_CC |
 | C9 | | GND | | D9 | AF23 | LA01_N_CC |
 | C10 | C12 | LA06_P | | D10 | | GND |
-| C11 | B11 | LA06_N | | H13 | AG22 | LA05_P |
-| C12 | | GND | | D12 | AH22 | LA05_N |
+| C11 | B11 | LA06_N | | D11| H13 | LA05_P |
+| C12 | | GND | | D12 | H12 | LA05_N |
 | C13 | | GND | | D13 | | GND |
 | C14 | E8 | LA10_P | | D14 | E9 | LA09_P |
 | C15 | D7 | LA10_N | | D15 | D9 | LA09_N |
 | C16 | | GND | | D16 | | GND |
-| C17 | | GND | | D17 | AB24 | LA13_P |
-| C18 | AD21 | LA14_P | | D18 | AC25 | LA13_N |
-| C19 | AE21 | LA14_N | | D19 | | GND |
-| C20 | | GND | | D20 | AB27 | LA17_P_CC |
-| C21 | | GND | | D21 | AC27 | LA17_N_CC |
-| C22 | AD27 | LA18_P_CC | | D22 | | GND |
-| C23 | AD28 | LA18_N_CC | | D23 | AH26 | LA23_P |
-| C24 | | GND | | D24 | AH27 | LA23_N |
+| C17 | | GND | | D17 | B6 | LA13_P |
+| C18 | C8| LA14_P | | D18| B5| LA13_N |
+| C19 | B8| LA14_N | | D19 | | GND |
+| C20 | | GND | | D20 | F13| LA17_CC_P |
+| C21 | | GND | | D21 | E13| LA17_CC_N |
+| C22 | D6| LA18_CC_P | | D22 | | GND |
+| C23 | C5| LA18_CC_N | | D23 | G12| LA23_P |
+| C24 | | GND | | D24 | G11| LA23_N |
 | C25 | | GND | | D25	 | | GND |
-| C26 | AJ28 | LA27_P | | D26 | AK29 | LA26_P |
-| C27 | AJ29 | LA27_N | | D27 | AK30 | LA26_N |
+| C26 | G10| LA27_P | | D26 | A4| LA26_P |
+| C27 | F10| LA27_N | | D27 | A3| LA26_N |
 | C28 | | GND | | D28 | | GND |
-| C29 | | GND | | D29 | | FMC_TCK |
-| C30 | N12 | FMC_SCL | | D30 | | FMC_TDI |
-| C31 | M13 | FMC_SDA | | D31 | | FMC_TDO |
+| C29 | | GND | | D29 | M8 | FMC_TCK |
+| C30 | N12 | FMC_SCL | | D30 | M9 | FMC_TDI |
+| C31 | M13 | FMC_SDA | | D31 | M10 | FMC_TDO |
 | C32 | | GND | | D32 | | 3.3V_AUX |
-| C33 | | GND | | D33 | | FMC_TMS |
-| C34 | | GND | | D34 | | FMC_TRST_L |
+| C33 | | GND | | D33 | M11 | FMC_TMS |
+| C34 | | GND | | D34 | M12 | FMC_TRST_L |
 | C35 | | 12.0V_FMC | | D35 | | GND |
 | C36 | | GND | | D36 | | 3.3V_FMC |
 | C37 | | 12.0V_FMC | | D37 | | GND |
@@ -53,8 +53,8 @@ This board has a single LPC FMC Connector.
 
 | FMC Pin | FPGA Ball |Signal Name | | FMC Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
-| G1 | | GND | | H1 | | FMC_VREF_A_M2C |
-| G2 | | CLK1_M2C_P | | H2 | | FMC_PRSNT_M2C_L |
+| G1 | | GND | | H1 | B10 | FMC_VREF_A_M2C |
+| G2 | | CLK1_M2C_P | | H2 | J7 | FMC_PRSNT_M2C_L |
 | G3 | | CLK1_M2C_N | | H3 | | GND |
 | G4 | | GND | | H4 | K14 | CLK0_M2C_P |
 | G5 | | GND | | H5 | J14 | CLK0_M2C_N |
@@ -62,35 +62,35 @@ This board has a single LPC FMC Connector.
 | G7 | B12 | LA00_CC_N | | H7 | A11 | LA02_P |
 | G8 | | GND | | H8 | A10 | LA02_N |
 | G9 | K12 | LA03_P | | H9 | | GND |
-| G10 | J12 | LA03_N | | H10 | AH21 | LA04_P |
+| G10 | J12 | LA03_N | | H10 | B13| LA04_P |
 | G11 | | GND | | H11 | A13 | LA04_N |
 | G12 | C10 | LA08_P | | H12 | | GND |
 | G13 | C9 | LA08_N | | H13 | F11 | LA07_P |
 | G14 | | GND | | H14 | E11 | LA07_N |
-| G15 | AA20 | LA12_P | | H15 | | GND |
-| G16 | AB20 | LA12_N | | H16 | F9 | LA11_P |
+| G15 | A9 | LA12_P | | H15 | | GND |
+| G16 | A8 | LA12_N | | H16 | F9 | LA11_P |
 | G17 | | GND | | H17 | F8 | LA11_N |
-| G18 | AC22 | LA16_P | | H18 | | GND |
-| G19 | AD22 | LA16_N | | H19 | AC24 | LA15_P |
-| G20 | | GND | | H20 | AD24 | LA15_N |
-| G21 | AF26 | LA20_P | | H21 | | GND |
-| G22 | AF27 | LA20_N | | H22 | AJ26 | LA19_P |
-| G23 | | GND | | H23 | AK26 | LA19_N |
-| G24 | AJ27 | LA22_P | | H24 | | GND |
-| G25 | AK28 | LA22_N | | H25 | AG27 | LA21_P |
-| G26 | | GND | | H26 | AG28 | LA21_N |
-| G27 | AC26 | LA25_P | | H27 | | GND |
-| G28 | AD26 | LA25_N | | H28 | AG30 | LA24_P |
-| G29 | | GND | | H29 | AH30 | LA24_N |
-| G30 | AE28 | LA29_P | | H30 | | GND |
-| G31 | AF28 | LA29_N | | H31 | AE30 | LA28_P |
-| G32 | | GND | | H32 | AF30 | LA28_N |
-| G33 | AD29 | LA31_P | | H33 | | GND |
-| G34 | AE29 | LA31_N | | H34 | AB29 | LA30_P |
-| G35 | | GND | | H35 | AB30 | LA30_N |
-| G36 | AC29 | LA33_P | | H36 | | GND |
-| G37 | AC30 | LA33_N | | H37 | Y30 | LA32_P |
-| G38 | | GND | | H38 | AA30 | LA32_N |
+| G18 | C7 | LA16_P | | H18 | | GND |
+| G19 | B7 | LA16_N | | H19 | H14| LA15_P |
+| G20 | | GND | | H20 | G13| LA15_N |
+| G21 | A6 | LA20_P | | H21 | | GND |
+| G22 | A5 | LA20_N | | H22 | E12| LA19_P |
+| G23 | | GND | | H23 | D12| LA19_N |
+| G24 | D5| LA22_P | | H24 | | GND |
+| G25 | C4| LA22_N | | H25 | D11| LA21_P |
+| G26 | | GND | | H26 | D10| LA21_N |
+| G27 | H8 | LA25_P | | H27 | | GND |
+| G28 | G8 | LA25_N | | H28 | C3| LA24_P |
+| G29 | | GND | | H29 | B3| LA24_N |
+| G30 | J7 | LA29_P | | H30 | | GND |
+| G31 | H7 | LA29_N | | H31 | B2| LA28_P |
+| G32 | | GND | | H32 | B1| LA28_N |
+| G33 | J10 | LA31_P | | H33 | | GND |
+| G34 | J9| LA31_N | | H34 | D2 | LA30_P |
+| G35 | | GND | | H35 | C2 | LA30_N |
+| G36 | K7| LA33_P | | H36 | | GND |
+| G37 | K8| LA33_N | | H37 | E1| LA32_P |
+| G38 | | GND | | H38 | D1| LA32_N |
 | G39 | | FMC_VADJ | | H39 | | GND |
 | G40 | | GND | | H40 | | FMC_VADJ |
 
