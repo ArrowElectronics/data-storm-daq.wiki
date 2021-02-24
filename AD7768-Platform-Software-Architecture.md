@@ -1,6 +1,6 @@
 ## Overview
 
-The architecture employed on this platform is designed to provide a widely accessible Application Programming Interface (API) for software and hardware developers. The DataStorm DAQ is designed to run the Linux operating system. Product evaluation and application development can be done locally on the DataStorm DAQ or remotely via a PC connection
+The architecture employed on this platform is designed to provide a widely accessible Application Programming Interface (API) for software and hardware developers. The DataStorm DAQ is designed to run the Linux operating system. Product evaluation and application development can be done locally on the DataStorm DAQ or remotely via a PC connection using readily available open-source tools.
 
 ## IIO & LibIIO
 
@@ -33,12 +33,44 @@ The diagram below shows an example of the DataStorm DAQ software stack based on 
 
 The embedded stack also fully supports interoperability with remote connected PCs. A typical stack on a PC is shown in the diagram below. Readily available Middleware and drivers allow the use of familiar PC development tools to develop custom applications.
 
-Applications built in MATLAB, Python, or C/C++ can use the LibIIO drivers to access ADI devices that are connected to the DataStorm DAQ
+Applications built in MATLAB, Python, or C/C++ can use the LibIIO drivers to access ADI devices that are connected to the DataStorm DAQ.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/host_pc_sw_stack.png" width="900" />
 
+## Remote Development Configuration
 
+The diagram below shows Python application development on a remote PC.
 
+The DataStorm DAQ is configured with
+
+* Linux kernel and IIO subsystem
+* AD7768 IIO driver
+* IIOD server for network communication
+
+The host PC is configured with
+
+* Windows (or Linux) LibIIO library
+* PyADI-IIO library
+* Python 3.7 (Command shell or IDE)
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/remote_configuration.png" width="700" />
+
+## Local Development Configuration
+
+The diagram below shows Python application development locally on a DataStorm DAQ.
+
+The DataStorm DAQ is configured with
+
+* Linux kernel and IIO subsystem
+* AD7768 IIO driver
+* IIOD server for network communication
+* PyADI-IIO library
+* Python 3.7 (Command shell or IDE)
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/local_configuration.png" width="700" />
+
+<br>
+<br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dsd_python_capture2.png" width="700" />  
 
