@@ -53,7 +53,7 @@ The host PC is configured with
 * PyADI-IIO library
 * Python 3.7 (Command shell or IDE)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/remote_configuration.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/remote_configuration_ad40xx.png" width="700" />
 
 ## Local Development Configuration
 
@@ -67,7 +67,7 @@ The DataStorm DAQ is configured with
 * PyADI-IIO library
 * Python 3.7 (Command shell or IDE)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/local_configuration.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/local_configuration_ad40xx.png" width="700" />
 
 <br>
 <br>
