@@ -1,7 +1,7 @@
 [Arrow Data Storm DAQ Development Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki)
 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Introduction](#introduction)<br>
-&nbsp;&nbsp;&nbsp;&nbsp;[Developer Resources](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-resources)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Developer Starter Guides](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-starter-guides)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[AD40xx Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[AD7768 Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[IIO Oscilloscope](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)<br>
