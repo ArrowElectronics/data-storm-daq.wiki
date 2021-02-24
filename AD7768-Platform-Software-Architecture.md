@@ -2,10 +2,18 @@ The architecture employed on this platform is designed to provide a widely acces
 
 ## Embedded Linux Software Stack
 
-The diagram below shows an example of the DataStorm DAQ software stack based on the Linux kernel. This is a full capability, standalone system, based on the Linux kernel, with services for networking, data management, and multi-media. It supports a 1080p HDMI display, keyboard, and mouse.
+The diagram below shows an example of the DataStorm DAQ software stack based on the Linux kernel. This is a full capability, standalone system, based on the Linux kernel, with services for networking, data management, and multi-media. It supports a 1080p HDMI display, keyboard, and mouse. 
 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dsd_linux_sw_stack4.png" width="900" /> 
+
+## Host PC Software Stack
+
+The embedded stack also fully supports interoperability with remote connected PCs. A typical stack on a PC is shown in the diagram below. Readily available Middleware and drivers allow the use of familiar PC development tools to develop custom applications.
+
+Applications built in MATLAB, Python, or C/C++ can use the LibIIO drivers to access ADI devices that are connected to the DataStorm DAQ
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/host_pc_sw_stack.png" width="900" />
 
 ## IIO & libiio
 
