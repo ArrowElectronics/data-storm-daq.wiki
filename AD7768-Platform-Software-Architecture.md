@@ -1,4 +1,26 @@
-The architecture employed on this platform is designed to provide a widely accessible Application Programming Interface (API) for software and hardware developers. The DataStorm DAQ is designed to run the Linux operating system. Every reference design (such as the AD7768) is complete with converter-specific device driver support. 
+## Overview
+
+The architecture employed on this platform is designed to provide a widely accessible Application Programming Interface (API) for software and hardware developers. The DataStorm DAQ is designed to run the Linux operating system. Product evaluation and application development can be done locally on the DataStorm DAQ or remotely via a PC connection
+
+## IIO & LibIIO
+
+Linux provides an [Industrial I/O (IIO) subsystem](https://wiki.analog.com/software/linux/docs/iio/iio) for analog-to-digital or digital-to-analog converters (ADCs, DACs). Linux for the DataStorm DAQ includes full IIO driver support. 
+
+[LibIIO](https://wiki.analog.com/resources/tools-software/linux-software/libiio) is a library that has been developed by Analog Devices to ease the development of software interfacing to Linux Industrial I/O (IIO) devices. This library provides an  open-source set of services that can be used by a customer application to access a data converter for data streaming and register configuration
+
+The following third party tools have APIs that support IIO.
+
+* Python
+* LabVIEW
+* MATLAB
+* IIO Oscilloscope
+* ACE
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/iio_3rd_party_support2.PNG" width="500" /> 
+
+## Python support for IIO
+
+[Python for ADI Industrial I/O devices](https://wiki.analog.com/resources/tools-software/linux-software/pyadi-iio) (PyADI-IIO) provides device specific Python Interfaces for IIO Drivers. Python developers can access converter data using the PyADI-IIO libraries.
 
 ## Embedded Linux Software Stack
 
@@ -15,25 +37,7 @@ Applications built in MATLAB, Python, or C/C++ can use the LibIIO drivers to acc
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/host_pc_sw_stack.png" width="900" />
 
-## IIO & libiio
 
-Linux provides an [Industrial I/O (IIO) subsystem](https://wiki.analog.com/software/linux/docs/iio/iio) for analog-to-digital or digital-to-analog converters (ADCs, DACs). Linux for the DataStorm DAQ includes full IIO driver support. 
-
-[libiio](https://wiki.analog.com/resources/tools-software/linux-software/libiio) is a library that has been developed by Analog Devices to ease the development of software interfacing to Linux Industrial I/O (IIO) devices. 
-
-The following third party tools have APIs that support IIO.
-
-* Python
-* LabVIEW
-* MATLAB
-* IIO Oscilloscope
-* ACE
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/iio_3rd_party_support2.PNG" width="500" /> 
-
-## Python support for IIO
-
-[Python for ADI Industrial I/O devices](https://wiki.analog.com/resources/tools-software/linux-software/pyadi-iio) (PyADI-IIO) provides device specific Python Interfaces for IIO Drivers. Python developers can access converter data using the PyADI-IIO libraries.
 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dsd_python_capture2.png" width="700" />  
