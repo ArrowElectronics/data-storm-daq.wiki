@@ -54,7 +54,7 @@ This board has a single LPC FMC Connector.
 | FMC Pin | FPGA Ball |Signal Name | | FMC Pin | FPGA Ball | Signal Name |
 | --- | --- | --- | --- | --- | --- | --- |
 | G1 | | GND | | H1 | B10 | FMC_VREF_A_M2C |
-| G2 | | CLK1_M2C_P | | H2 | J7 | FMC_PRSNT_M2C_L |
+| G2 | G15 | CLK1_M2C_P | | H2 | J7 | FMC_PRSNT_M2C_L |
 | G3 | H15 | CLK1_M2C_N | | H3 | | GND |
 | G4 | | GND | | H4 | K14 | CLK0_M2C_P |
 | G5 | | GND | | H5 | J14 | CLK0_M2C_N |
