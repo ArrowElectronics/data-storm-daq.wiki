@@ -17,7 +17,7 @@ This board has a single LPC FMC Connector.
 | C6 | | DP0_M2C_P | | D6 | | GND |
 | C7 | | DP0_M2C_N | | D7 | | GND |
 | C8 | | GND | | D8 | F15 | LA01_P_CC |
-| C9 | | GND | | D9 | AF23 | LA01_N_CC |
+| C9 | | GND | | D9 | F14 | LA01_N_CC |
 | C10 | C12 | LA06_P | | D10 | | GND |
 | C11 | B11 | LA06_N | | D11| H13 | LA05_P |
 | C12 | | GND | | D12 | H12 | LA05_N |
