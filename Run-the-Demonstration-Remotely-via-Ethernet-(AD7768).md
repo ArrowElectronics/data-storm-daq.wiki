@@ -112,9 +112,29 @@ Note the information in the Marker window. This capture shows a signal source of
 
 There are a few software components that need to be installed in order to run this demonstration successfully:
 
-1. Install [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe)
-1. Install [LibIIO](https://ci.appveyor.com/api/projects/analogdevicesinc/libiio/artifacts/libiio-setup.exe?branch=master) - API library for IIO
-1. Install PyADI-IIO - Python binding for IIO. Open a CMD shell. Type 'pip install pyadi-iio'
+#### Install Python 3.7
+
+- Download [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) and run the installer
+
+- A typical installation location will be C:\Users\username\AppData\Local\Programs\Python
+
+- Edit the Windows System PATH Environment PATH variable to add the path to the Python directory
+
+- Edit the Windows System PATH Environment PATH variable to add the path to the Python\Scripts directory
+
+#### Install PIP
+
+- Use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
+
+#### Install [LibIIO](https://wiki.analog.com/resources/tools-software/linux-software/libiio) - API library for IIO
+
+- Download and run the [LibIIO](https://ci.appveyor.com/api/projects/analogdevicesinc/libiio/artifacts/libiio-setup.exe?branch=master) installer
+ 
+#### Install PyADI-IIO - Python binding for IIO. 
+
+- Open a CMD shell. 
+
+        > pip install pyadi-iio
 
 ### Run the Python script
 
