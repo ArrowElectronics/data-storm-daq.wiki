@@ -34,15 +34,11 @@ Follow the steps in the order shown below.
 
 ## Signal Source
 
-A signal generator with 2 outputs is used to generate the differential signals driving the AD7768 inputs. The AD7768 expects the input signals to swing between AVSS and AVDD1. However, the EVAL-AD7768FMCZ board is set up to use the ADA4896 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output __(VCM_OUT)__ from the AD7768 at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) SL19 and SL15, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
-
-By default, SL19 and SL15 are set to position A.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_vcom.png" hspace="40" width="800" />
+A signal generator with 2 outputs is used to generate the differential signals driving the AD7768 inputs. The AD7768 expects the input signals to swing between AVSS and AVDD1. This means that the user is expected to provide a true differential input centered at VCOM (AVDD1-AVSS)/2.
 
 * Set up the first channel to generate the desired signal
 * Set up the second channel for tracking the first channel
-* Set up the Second channel for signal inversion.
+* Offset both channels with VCOM.
 
 ## Run the demonstration standalone
 
