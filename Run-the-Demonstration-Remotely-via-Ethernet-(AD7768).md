@@ -130,11 +130,13 @@ There are a few software components that need to be installed in order to run th
 
 - Download and run the [LibIIO](https://ci.appveyor.com/api/projects/analogdevicesinc/libiio/artifacts/libiio-setup.exe?branch=master) installer
  
-#### Install PyADI-IIO - Python binding for IIO. 
+#### Install PyADI-IIO and matplotlib 
 
 - Open a CMD shell. 
 
         > pip install pyadi-iio
+        > python -m pip install -U matplotlib
+
 
 ### Run the Python script
 
