@@ -112,7 +112,7 @@ Note the information in the Marker window. This capture shows a signal source of
 
 There are a few software components that need to be installed in order to run this demonstration successfully:
 
-1. Install [Python 3.7  ](https://www.python.org/ftp/python/3.7.10/Python-3.7.10.tgz) - Unzip and install
+1. Install [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe)
 1. Install [LibIIO](https://ci.appveyor.com/api/projects/analogdevicesinc/libiio/artifacts/libiio-setup.exe?branch=master) - API library for IIO
 1. Install PyADI-IIO - Python binding for IIO. Open a CMD shell. Type 'pip install pyadi-iio'
 
