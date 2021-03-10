@@ -112,6 +112,33 @@ Note the information in the Marker window. This capture shows a signal source of
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers_ad7768_remote.png" width="700" hspace="40"/><br>
 
+### Run the Python script
+
+The LibIIO library API enables access to the converter data from C code, Python code, or Matlab. A small sample of Python code is provided for the reader and can be run natively on the DataStorm DAQ.
+
+#### Review the Python source code
+
+- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+
+        $ cd examples
+        $ thunar
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/python_terminal_emulator1.png" width="400" hspace="40"/><br>
+
+- Review the Python source code
+
+        Double click on the file ad7768evb.py to review in the text editor
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/python_file_manager.png" width="400" hspace="40"/><br>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/python_source_code.png" width="400" hspace="40"/><br>
+
+- Run the Python source code
+
+        $ python3 ad7768evb.py
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/python_run_snapshot.png" width="500" hspace="40"/><br>
+
 ### Shutting down the demo
 
 * Power down the target. Type the following at the terminal prompt  
