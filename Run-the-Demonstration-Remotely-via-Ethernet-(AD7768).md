@@ -146,10 +146,6 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 - Download the [python source code](https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768evb.py) from the github repository
 
-
-        $ cd examples
-        $ thunar
-
 - Run the Python source code. Open a CMD shell
 
         $ python3 ad7768evb.py
