@@ -108,6 +108,14 @@ Note the information in the Marker window. This capture shows a signal source of
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers_ad7768_remote.png" width="700" hspace="40"/><br>
 
+### Software for the Python demonstration
+
+There are a few software components that need to be installed in order to run this demonstration successfully:
+
+1. Install [Python 3.7  ](https://www.python.org/ftp/python/3.7.10/Python-3.7.10.tgz) - Unzip and install
+1. Install [LibIIO](https://ci.appveyor.com/api/projects/analogdevicesinc/libiio/artifacts/libiio-setup.exe?branch=master) - API library for IIO
+1. Install PyADI-IIO - Python binding for IIO. Open a CMD shell. Type 'pip install pyadi-iio'
+
 ### Run the Python script
 
 The LibIIO library API enables access to the converter data from C code, Python code, or Matlab. A small sample of Python code is provided for the reader and can be run natively on the DataStorm DAQ.
