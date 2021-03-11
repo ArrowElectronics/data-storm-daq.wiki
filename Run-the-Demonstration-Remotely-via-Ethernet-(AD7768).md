@@ -22,7 +22,7 @@ Follow the steps in the order shown below.
    - Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
    - Attach PC via ethernet cable
    - Attach the Micro USB cable
-   - Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors
+   - Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors (channel 0)
    - Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
