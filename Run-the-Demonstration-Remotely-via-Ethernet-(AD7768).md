@@ -118,9 +118,9 @@ There are a few software components that need to be installed in order to run th
 
 - A typical installation location will be C:\Users\username\AppData\Local\Programs\Python
 
-- Edit the Windows System PATH Environment PATH variable to add the path to the Python directory
+- [Edit the Windows System PATH environment variable](https://datatofish.com/add-python-to-windows-path/) to add the path to the Python directory
 
-- Edit the Windows System PATH Environment PATH variable to add the path to the Python\Scripts directory
+- Edit the Windows System PATH environment variable to add the path to the Python\Scripts directory
 
 #### Install PIP
 
