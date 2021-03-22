@@ -7,5 +7,6 @@
   
 <br>  
 
+***
 
 **[Return to ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Platform)**
