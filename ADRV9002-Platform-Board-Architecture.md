@@ -1,4 +1,12 @@
 
+# Table of Contents
+
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-vs-development-kit)
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-ADRV9002NP/W1/PCBZ Development Board](#analog-devices-adrv9002-development-board)  
+  
+<br><br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_n.png" width="900" hspace="40"/>
 
@@ -8,14 +16,6 @@ The ADRV9002 Platform uses 2 boards. These are the Cyclone-V SoC Development Kit
 
 
 <br><br>
-
-# Table of Contents
-
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-vs-development-kit)
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-ADRV9002NP/W1/PCBZ Development Board](#analog-devices-adrv9002-development-board)  
-  
 
 
 <br><br>
