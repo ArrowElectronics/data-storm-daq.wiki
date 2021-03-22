@@ -3,11 +3,11 @@
 Follow the steps in the order shown below.
 
 1. [Introduction](#introduction)
-2. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(ADRV9002))
-3. [Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(ADRV9002))
-4. [Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(ADRV9002))
-5. [Run the Demonstration](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-(ADRV9002))
-
+1. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(ADRV9002))
+1. [Install Required Hardware](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(ADRV9002))
+1. [Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(ADRV9002))
+1. [Run the Demonstration](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-(ADRV9002))
+1. [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-Standalone)
 ## Introduction
 
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Design_.
