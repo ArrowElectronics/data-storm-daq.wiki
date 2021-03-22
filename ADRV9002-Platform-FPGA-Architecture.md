@@ -427,7 +427,5 @@ Input delays of the ADRV9001 can be tuned by software for optimize sampling.
 
 ***
 
-__[Return to Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Architecture)__\
-__[Return to ADRV9002 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Platform)__\
-__[Return to Arrow Data Storm DAQ Platforms Home](https://github.com/ArrowElectronics/data-storm-daq/wiki#arrow-high-speed-converter-platforms-featuring-technology-from-analog-devices--intel-psg)__
+__[Return to ADRV9002 Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Architecture)__
 
