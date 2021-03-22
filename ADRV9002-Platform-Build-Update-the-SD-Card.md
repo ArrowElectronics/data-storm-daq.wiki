@@ -109,8 +109,8 @@ To Eject the media :
   
 *** 
 
-**[Next - Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone)**  
-**[Next - Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet)**
+**[Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-Standalone)**
+**[Run the Demonstration via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-via-Ethernet)**
 
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/adrv9002-Platform-Build-the-Example-Design)**  
 **[Return to adrv9002Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/adrv9002-Platform-User-Guide)**  
