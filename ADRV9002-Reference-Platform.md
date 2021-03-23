@@ -53,7 +53,7 @@ Each platform is provided with a unique _Quick Start Guide_, ensuring a good out
 
 ## User Guides for the following platforms are available below
 
-* [ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)
+* [ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide)
 
 
 <br>  
