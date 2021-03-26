@@ -2,7 +2,7 @@
 
 This document describes the DataStorm DAQ Platform when connected to an EVAL-7768-1FMCZ board containing the [AD7768-1] device, and includes an example of how to initialize it.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_dk.png" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768_1_dk.png" width="900" />
 
 The [AD7768-1]  is a low power, high performance, Σ-Δ analog-to-digital converter (ADC), with a Σ-Δ modulator and digital filter for precision conversion of both ac and dc signals. The AD7768-1 is a single channel version of the AD7768, an 8-channel, simultaneously sampling, Σ-Δ ADC. The AD7768 has three modes: fast mode (256 kSPS maximum, 52.2 kHz input bandwidth, 26.4 mW per channel), median mode (128 kSPS maximum, 55.4 kHz input bandwidth, 19.7 mW per channel) and low power mode (32 kSPS maximum, 13.85 kHz input bandwidth, 6.75 mW per channel).It offers extensive digital filtering capabilities such as a wideband, low ±0.005 dB pass-band ripple, A low latency sinc5 filter, low latency sinc3 filter that is fully programmable, with 50 Hz/60 Hz rejection capabilities.
 The AD7768-1 achieves a 108.5 dB dynamic range when using the low ripple, finite impulse response (FIR) digital filter at 256 kSPS, giving 110.8 kHz input bandwidth (BW), combined with ±1.1 ppm integral nonlinearity (INL), ±30 µV offset error, and ±30 ppm gain error.
