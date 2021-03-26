@@ -7,4 +7,4 @@
 &nbsp;&nbsp;[ADRV9001/2 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide)  
 
 
-[Contact Us](mailto:gc.na,fpga_platform_support@arrow.com)
+[Contact Us](mailto:gc.na.fpga_platform_support@arrow.com)
