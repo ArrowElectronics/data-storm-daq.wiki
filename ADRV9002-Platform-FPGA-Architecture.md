@@ -45,20 +45,20 @@ The register map of the core contains instances of several generic register maps
 |DWORD |BYTE | | |
 |0x0000 |0x0000 |RX1 BASE |See the [Base (common to all cores)](#base_common_to_all_cores) table for more detail |
 |0x0000 |0x0000 |RX1 COMMON | See the [ADC Common](#adc-common-axi_ad) table for more detail |
-|0x0000 |0x0000 |RX1 CHANNELS | See the [ADC Channel](#adc-channel-axi-ad) table for more detail |
-|0x0200 |0x0800 |RX1 Delay control | See the [IO Delay Control](#io-delay-control-axi-ad) table for more detail |
+|0x0000 |0x0000 |RX1 CHANNELS | See the [ADC Channel](#adc-channel-axi_ad) table for more detail |
+|0x0200 |0x0800 |RX1 Delay control | See the [IO Delay Control](#io-delay-control-axi_ad) table for more detail |
 |0x0400 |0x1000 |RX2 BASE |See the [Base (common to all cores)](#base_common_to_all_cores) table for more detail |
 |0x0400 |0x1000 |RX2 COMMON | See the [ADC Common](#adc-common-axi_ad) table for more detail |
-|0x0400 |0x1000 |RX2 CHANNELS | See the [ADC Channel](#adc-channel-axi-ad) table for more detail |
-|0x0600 |0x1800 |RX2 Delay control | See the [IO Delay Control](#io-delay-control-axi-ad) table for more detail |
+|0x0400 |0x1000 |RX2 CHANNELS | See the [ADC Channel](#adc-channel-axi_ad) table for more detail |
+|0x0600 |0x1800 |RX2 Delay control | See the [IO Delay Control](#io-delay-control-axi_ad) table for more detail |
 |0x0800 |0x2000 |TX1 BASE |See the [Base (common to all cores)](#base_common_to_all_cores) table for more detail |
-|0x0800 |0x2000 |TX1 COMMON | See the [DAC Common](#dac-common-axi-ad) table for more detail |
-|0x0800 |0x2000 |TX1 CHANNELS | See the [DAC Channel](#dac-channel-axi-ad) table for more detail |
+|0x0800 |0x2000 |TX1 COMMON | See the [DAC Common](#dac-common-axi_ad) table for more detail |
+|0x0800 |0x2000 |TX1 CHANNELS | See the [DAC Channel](#dac-channel-axi_ad) table for more detail |
 |0x1000 |0x4000 |TX2 BASE |See the [Base (common to all cores)](#base_common_to_all_cores) table for more detail |
-|0x1000 |0x4000 |TX2 COMMON | See the [DAC Common](#dac-common-axi-ad) table for more detail |
-|0x1000 |0x4000 |TX2 CHANNELS | See the [DAC Channel](#dac-channel-axi-ad) table for more detail |
-|0x1200 |0x4800 |TDD1 | See the [Transceiver TDD Control](#transceiver-tdd-control-axi-ad) table for more detail |
-|0x1300 |0x4C00 |TDD2 | See the [Transceiver TDD Control](#transceiver-tdd-control-axi-ad) table for more detail |
+|0x1000 |0x4000 |TX2 COMMON | See the [DAC Common](#dac-common-axi_ad) table for more detail |
+|0x1000 |0x4000 |TX2 CHANNELS | See the [DAC Channel](#dac-channel-axi_ad) table for more detail |
+|0x1200 |0x4800 |TDD1 | See the [Transceiver TDD Control](#transceiver-tdd-control-axi_ad) table for more detail |
+|0x1300 |0x4C00 |TDD2 | See the [Transceiver TDD Control](#transceiver-tdd-control-axi_ad) table for more detail |
 
 
 ### Base (common to all cores)
