@@ -387,6 +387,28 @@ The following operation modes are supported by the physical layer.  CMOS (CSSI) 
 | LSSI 1-lane   | 1  | 32      | 983.04  | 491.52  | 30.72  | DDR      | 4 |
 | LSSI 2-lane   | 2  | 16      | 983.04  | 491.52  | 61.44  | DDR      | 2 |
 
+Columns description:
+
+   - A - SSI Modes
+   - B - Data Lanes Per Channel
+   - C - Serialization factor Per data lane
+   - D - Max data lane rate(MHz)
+   - E - Max Clock rate (MHz)
+   - F - Max Sample Rate for I/Q (MHz)
+   - G - Data Type
+   - H - User Interface Clock to Sample Clock ratio (aka DDS Rate) for Xilinx devices
+
+The following equations apply:
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/PI_equations.png" width="800" hspace="40"/>
+
+where:
+   - _MaxDataLaneRate_ - number of bits transferred in a second per active lane
+   - _MaxClockRate_ - represents the source synchronous interface clock frequency
+   - _UserInterfaceClock_ - represents the frequency of the clock the user interface logic is connected
+   - _InternalDivider_ - epresents the division factor the source synchronous interface clock is divided to get the user interface clock. This is implementation specific. CMOS = 1
+
+Since the _UserInterfaceClock_ is an integer multiple (column H) of the _MaxSampleRateForIQ_ the interface toward the user logic has a valid qualifier which is not active on every clock cycle.
 
 ### Configure DAC common interface 
 
