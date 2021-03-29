@@ -32,6 +32,8 @@ The design supports SDR or DDR modes in CMOS mode with one of four lanes, as in 
 
 ## AXI_ADRV9001/AXI_ADRV9002 Interface Core
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/axi_9001_bd.png" width="400" hspace="20"/>
+
 ### Interface Core Register Map
 
 The register map of the core contains instances of several generic register maps like ADC common, ADC channel, DAC common, DAC channel etc. The following table presents the base addresses of each instance, after that can be found the detailed description of each generic register map. The absolute address of a register should be calculated by adding the instance base address to the registers relative address.
