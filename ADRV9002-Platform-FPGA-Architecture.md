@@ -1,6 +1,6 @@
 # ADRV9002 Platform FPGA Architecture
 
-The kit is configured to allow the user to receive data in the Cyclone&reg; V SoC from the AD40xx's ADC using a serial SPI interface over the FMC LPC connector.
+The kit is configured to interchange data between the Cyclone&reg; V SoC and the ADRV9002's using an LVDS interface over the FMC LPC connector.
  
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_fpga_bd.png" width="800" hspace="20"/>
