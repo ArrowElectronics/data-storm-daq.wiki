@@ -1,6 +1,6 @@
 This Quick Start Guide describes the hardware and software setup needed to run the Example Design.
 
-In addition, this Guide instructs the user how to view Analog signals converted by the AD7768 device using the IIO Oscilloscope.
+In addition, this Guide instructs the user how to view Analog signals converted by the AD7768_1 device using the IIO Oscilloscope.
 
 # Table of Contents
 
