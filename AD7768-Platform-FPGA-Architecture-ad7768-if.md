@@ -85,6 +85,11 @@ An 8-bit CRC polynomial used is to calculate the CRC message:  x^8 + x^2 + x + 1
 
 __[Return to AD7768 FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture)__
 
+<br>  
+
+<table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
+<a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
+
 [4]: https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/AD7768-7768-4.pdf  
 [2]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7768evb/common/ad7768_if.v
 [3]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7768evb/common/ad7768_qsys.tcl
