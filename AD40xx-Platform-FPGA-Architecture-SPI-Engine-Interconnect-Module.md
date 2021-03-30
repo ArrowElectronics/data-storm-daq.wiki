@@ -53,10 +53,12 @@ Combining multiple command stream generators in a design and connecting them to 
 
 The *SPI Engine Interconnect* module has multiple [SPI Engine Control Interface][1] *slave* ports and a single [SPI Engine Control Interface][1] *master* port. It can be used to connect multiple command stream generators to a single command execution engine. Arbitration between the streams is done on a priority basis, streams with a lower index have higher priority. This means if commands are present on two streams arbitration will be granted to the one with the lower index. Once arbitration has been granted the port it was granted to stays in control until it sends a *SYNC* command. When the interconnect module sees a *SYNC* command arbitration will be re-evaluated after the SYNC command has been completed. This makes sure that once a *SPI* transaction consisting of multiple commands has been started it is able to complete without being interrupted by a higher priority stream.
 
-<br><br>  
+<br>
+
+***
+<br>
 
 **[Return to AD40XX Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)**  
-
 [**Return to AD40XX Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)  
 
 <br>
