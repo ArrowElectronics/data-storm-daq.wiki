@@ -41,10 +41,16 @@ Each of the streams has a _valid_, _ready_ and _data_ signal. They follow the ha
 | | sync_valid | Input | Valid signal of the SYNC stream | |
 |  [7:0] | sync_data | Input | Data signal of the sync stream | |
 
-<br><br>
+<br>
 
+***
 
-[**Back to AD40XX Platform FPGA Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)  
+<br>
 
+[**Return to AD40XX Platform FPGA Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)  
 [**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)  
 
+<br>
+
+<table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
+<a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
