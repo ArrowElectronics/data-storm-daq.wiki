@@ -56,3 +56,8 @@ spi@@44a00000 {
   *  [[resources:fpga:peripherals:spi_engine|SPI Engine Framework]]
 
 {{page>resources/tools-software/linux-drivers/need_help#need help&noheader&firstseconly&noeditbtn}}
+
+<br>
+
+<table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
+<a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
