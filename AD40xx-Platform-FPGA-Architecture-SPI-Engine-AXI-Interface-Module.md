@@ -153,11 +153,12 @@ The FIFO threshold interrupt is asserted when then FIFO level rises above the wa
 The `SYNC_EVENT` interrupt is asserted when a new sync event is received from the sync stream. An application that generated a `SYNC` instruction on the command stream can use this interrupt to be notified when the sync instruction has been completed. To de-assert, the `SYNC_EVENT` interrupt the reception of the interrupt needs to be acknowledged by the application by writing a _1_ to the `SYNC_EVENT` bit in the `IRQ_PENDING` register.
 
 
-<br><br>
+<br>
 
+***
+<br>
 
-[**Back to AD40XX Platform FPGA Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)  
-
+[**Return to AD40XX Platform FPGA Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)  
 [**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)  
 
 <br>
