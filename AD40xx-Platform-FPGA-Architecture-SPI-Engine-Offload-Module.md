@@ -53,7 +53,7 @@ The _SPI Engine Offload_ peripheral enables storing a _SPI Engine_ command and _
 -->  
 
 ***
-<br><br>
+<br>
 
 
 [**Return to AD40XX Platform FPGA Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture)  
