@@ -6,7 +6,7 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 The AD7768-1&reg; Evaluation Platform in this configuration is comprised of the following components:
 The AD7768 Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD7768FMCZ-1] data converter board
+* Analog Devices [EVAL-AD7768-1-FMCZ] data converter board
 * Trenz Intel Cyclone V SoC [TEI0022 Development Board] (includes 12VDC power supply)
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
