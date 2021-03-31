@@ -370,24 +370,25 @@ root@analog:/sys/bus/iio/devices/iio:device1# cat out_altvoltage2_TX1_LO_frequen
 ```
 
 ### Filter and Signal Path Configuration
-####Profiles
 
-```
-Profiles are specific to the versions of ADRV9001/2 API that the driver uses. Therefore, they must be generated from the TES software that coincides with that API version. Unfortunately, profiles themselves are not versioned so it is recommended to note the API version in the generated profile filenames when created. The driver will print the API version during boot for reference.
-```
+#### Profiles
+
+__Caution:__ Profiles are specific to the versions of ADRV9001/2 API that the driver uses. Therefore, they must be generated from the TES software that coincides with that API version. Unfortunately, profiles themselves are not versioned so it is recommended to note the API version in the generated profile filenames when created. The driver will print the API version during boot for reference.
+
 
 ADRV9002 uses profiles to designate different device configuration settings for the Tx/Rx channels. The profile dictates how the digital filters, analog filters, clock rates, and clock dividers are configured in the device. Some specific parameters set by profiles include the IQ data rate, ADC clock rate, analog filter corners, FIR filter coefficients, and interpolation/decimation factors in the half-band filters. Several profiles can be examined in the ADRV9002 Transceiver Evaluation Software for given device clock frequencies. If the desired profile exists in the software, it is recommended to set up the desired profile in and use the generated JSON file by pressing the `Generate Profile File` button. Custom profiles can be generated using other ADI software tools not described here [MATLAB Profile/Filter Generator for ADRV9002](https://www.analog.com/en/design-center/landing-pages/001/transceiver-evaluation-software.html).
 
 There are some constraints with the loaded profiles due to the architecture of the reference design:
 
 
-__Note:__ TX cannot be enabled if the corresponding RX is also not enabled (eg: TX2 enabled and RX2 disabled). The driver will reject such a profile. The reason is that the TX SSI clock is derived from RX. This applies for all device modes!
+__Caution:__ TX cannot be enabled if the corresponding RX is also not enabled (eg: TX2 enabled and RX2 disabled). The driver will reject such a profile. The reason is that the TX SSI clock is derived from RX. This applies for all device modes!
 
 
-__Note:__ In MIMO mode, RX1 cannot be disabled. In this mode, RX2 cannot be enabled without RX1!
+__Caution:__ In MIMO mode, RX1 cannot be disabled. In this mode, RX2 cannot be enabled without RX1!
 
 
 ##### Loading a Stream Binary
+
 For each profile generated, there must be a correspondent stream binary that also must be loaded. To load a stream:
 
 This specifies any shell prompt running on the target
@@ -397,9 +398,9 @@ root@analog:/sys/bus/iio/devices/iio:device1# cat stream.bin > stream_config
 root@analog:/sys/bus/iio/devices/iio:device1# 
 ```
 
-__Note:__ The interface is already supported on the driver, but there's still no easy way provided by [TES software](https://www.analog.com/en/design-center/landing-pages/001/transceiver-evaluation-software.html) or some other tool to generate the stream file for a given profile. This is expected to be supported soon…
+__Caution:__ The interface is already supported on the driver, but there's still no easy way provided by [TES software](https://www.analog.com/en/design-center/landing-pages/001/transceiver-evaluation-software.html) or some other tool to generate the stream file for a given profile. This is expected to be supported soon…
 
-__Note:__The stream must be loaded before loading a new profile! The new stream is only configured in the device after loading the correspondent profile…
+__Caution:__ The stream must be loaded before loading a new profile! The new stream is only configured in the device after loading the correspondent profile…
 
 ##### Loading a Profile
 This specifies any shell prompt running on the target
@@ -426,83 +427,112 @@ root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_rf_bandwidth
 10000000
 ```
 
-RX Gain Control
+##### RX Gain Control
+
 The ADRV9002 receivers (Rx1/Rx2) feature automatic and manual gain control modes for flexible gain control in a wide array of applications. Automatic Gain Control (AGC) allows for receivers to autonomously adjust the receiver gain depending on variations of the input signal. It controls the gain of the device based on the information from a number of signal detectors named peak detector and power detector. The use can also control the gain using API functions through SPI communications or using external PINs to increment/decrement the gain.
 
-Gain Control Modes
+###### Gain Control Modes
 
-Mode	Description
-spi	Provides the user full control over the current gain index. Gain controlled through sysfs file
-automatic	The AGC will determine when gain changes should be made. To setup the AGC block there are a vast number of properties the user can configure. This is done through devicetree. More info at ADRV9001/ADRV9002 Device Driver Customization
-pin	The gain is controlled trough external pins. The user can also select which pins to use through devicetree. More in ADRV9001/ADRV9002 Device Driver Customization
+|Mode|Description|
+|---|---|
+|spi|Provides the user full control over the current gain index. Gain controlled through sysfs file|
+|automatic|The AGC will determine when gain changes should be made. To setup the AGC block there are a vast number of properties the user can configure. This is done through devicetree. More info at [ADRV9001/ADRV9002 Device Driver Customization](https://wiki.analog.com/resources/tools-software/linux-drivers/iio-transceiver/adrv9002-customization)|
+|pin|The gain is controlled trough external pins. The user can also select which pins to use through devicetree. More in [ADRV9001/ADRV9002 Device Driver Customization](https://wiki.analog.com/resources/tools-software/linux-drivers/iio-transceiver/adrv9002-customization)|
+
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_gain_control_mode_available
 spi pin automatic
 root@analog:/sys/bus/iio/devices/iio:device1# echo pin > in_voltage0_gain_control_mode
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_gain_control_mode
 pin
-Manually control the Gain
+```
+
+###### Manually control the Gain
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_hardwaregain 
 36.000000 dB
 root@analog:/sys/bus/iio/devices/iio:device1# echo 25 > in_voltage0_hardwaregain
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_hardwaregain 
 25.000000 dB
-This will only work if gain_control_mode is set to spi
-Digital Gain Control
+```
+
+__Caution:__ This will only work if gain_control_mode is set to spi
+
+##### Digital Gain Control
 The digital gain control has two major purposes, one for gain correction which is to correct the small step size inaccuracy in analog front-end attenuation and the other for gain compensation which is to compensate for the entire analog front-end attenuation. The digital gain block is controlled by the Rx gain table. Different digital gain will be applied when configured in gain correction or gain compensation mode. The Rx gain table has a unique front-end attenuator setting, with a corresponding amount of digital gain, programmed at each index of the table. In the end of the Rx data path, the interface gain could be further applied by using a “Slicer” block for 2 major purposes. One is to avoid digital saturation in gain compensation mode. The other one is to ensure the overall SNR is limited only by analog noise and unaffected by quantization noise.
 
-Gain Control Modes
+###### Gain Control Modes
 
-Mode	Description
-Gain_Correction_manual_control	The digital gain block is used. It applies a small amount of digital gain/attenuation to provide consistent gain steps in a gain table.
-Gain_Compensation_manual_control	In this mode gain compensation is used and the interface gain is determined manually by the user.
-Gain_Correction_automatic_control	Similar to 1 except that the device controls the interface gain automatically.
-Gain_Compensation_automatic_control	Similar to 2 except that the device controls the interface gain automatically
+|Mode|Description|
+|---|---|
+|Gain_Correction_manual_control|The digital gain block is used. It applies a small amount of digital gain/attenuation to provide consistent gain steps in a gain table.|
+|Gain_Compensation_manual_control|In this mode gain compensation is used and the interface gain is determined manually by the user.|
+|Gain_Correction_automatic_control|Similar to 1 except that the device controls the interface gain automatically.|
+|Gain_Compensation_automatic_control|Similar to 2 except that the device controls the interface gain automatically|
+
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_digital_gain_control_mode
 Gain_Correction_manual_control
 root@analog:/sys/bus/iio/devices/iio:device1# echo Gain_Compensation_manual_control > in_voltage0_digital_gain_control_mode
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_digital_gain_control_mode
 Gain_Compensation_manual_control
-Manually change the Interface Gain
+```
+
+###### Manually change the Interface Gain
 
 The available values can be seen with:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_interface_gain_available 
 18dB 12dB 6dB 0dB -6dB -12dB -18dB -24dB -30dB -36dB
+```
+
 Ranges for setting the Slicer gain are:
 
-[0dB 18dB]	NB and Correction table
-[0dB 0dB]	WB and Correction table
-[-36dB 18dB]	NB and Compensation table
-[-36dB 0dB]	WB and Compensation table
+[0dB 18dB]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;NB and Correction table   \
+[0dB 0dB]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WB and Correction table   \
+[-36dB 18dB]&nbsp;&nbsp;&nbsp;&nbsp;NB and Compensation table   \
+[-36dB 0dB]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;WB and Compensation table   
+
 Setting the value:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_interface_gain
 0dB
 root@analog:/sys/bus/iio/devices/iio:device1# echo -6dB > in_voltage0_interface_gain
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_interface_gain
 -6dB
-This will only work if digital_gain_control_mode is set to one of the manual options. Furthermore, the port Enable State must be rf_enabled for this to take effect
-RSSI and Decimated power
+```
+
+__Caution:__ This will only work if digital_gain_control_mode is set to one of the manual options. Furthermore, the port Enable State must be rf_enabled for this to take effect
+
+###### RSSI and Decimated power
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_decimated_power 
 60.750 dB
+```
+
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_rssi
 65.535 dB
-NCO frequency
+```
+
+###### NCO frequency
 In the Rx data chain, a frequency offset correction block is provided as an option to further correct small carrier frequency offset in both NB and WB modes.
 
 This specifies any shell prompt running on the target
