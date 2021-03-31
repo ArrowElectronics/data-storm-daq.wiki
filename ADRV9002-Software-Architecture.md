@@ -95,8 +95,8 @@ Required devicetree properties:
 |__Function__|__File__|
 |---|---|
 |ADRV9002 Device Tree|adi-adrv9002.dtsi
-|ADRV9002 Device Tree|zynqmp-zcu102-rev10-adrv9002.dts
-|ADRV9002 Device Tree MIMO|zynqmp-zcu102-rev10-adrv9002-rx2tx2.dts
+|ADRV9002 Device Tree|socfpga_cyclone5_adrv9002.dts
+|ADRV9002 Device Tree MIMO|socfpga_cyclone5_adrv9002-rx2tx2.dts
 |ADRV9002 Bindings|adi,adrv9002.yaml (TBD)
 
 ## Enabling Linux driver support
