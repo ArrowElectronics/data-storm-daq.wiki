@@ -4,7 +4,7 @@ This document describes the DataStorm DAQ Platform when connected to an EVAL-776
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768_1_dk.png"  width="900" />
 
-The [AD7768-1] is a low power, high performance, Σ-Δ analog-to-digital converter(ADC), with a Σ-Δ modulator and digital filter for precision conversion of both ac and dc signals. The AD7768-1 is a single channel version of the AD7768, an 8-channel, simultaneously sampling, Σ-Δ ADC. The AD7768 has three modes: fast mode (256 kSPS maximum, 52.2 kHz input bandwidth, 26.4 mW per channel), median mode (128 kSPS maximum, 55.4 kHz input bandwidth, 19.7 mW per channel) and low power mode (32 kSPS maximum, 13.85 kHz input bandwidth, 6.75 mW per channel). It offers extensive digital filtering capabilities such as a wideband, low ±0.005 dB pass-band ripple, A low latency sinc5 filter, low latency sinc3 filter that is fully programmable, with 50 Hz/60 Hz rejection capabilities.
+The [AD7768-1] is a low power, high performance, Σ-Δ analog-to-digital converter(ADC), with a Σ-Δ modulator and digital filter for precision conversion of both ac and dc signals. The AD7768-1 is a single channel version of the AD7768, an 8-channel, simultaneously sampling, Σ-Δ ADC. The AD7768-1 has three modes: fast mode (256 kSPS maximum, 52.2 kHz input bandwidth, 26.4 mW per channel), median mode (128 kSPS maximum, 55.4 kHz input bandwidth, 19.7 mW per channel) and low power mode (32 kSPS maximum, 13.85 kHz input bandwidth, 6.75 mW per channel). It offers extensive digital filtering capabilities such as a wideband, low ±0.005 dB pass-band ripple, A low latency sinc5 filter, low latency sinc3 filter that is fully programmable, with 50 Hz/60 Hz rejection capabilities.
 
 The AD7768-1 achieves a 108.5 dB dynamic range when using the low ripple, finite impulse response (FIR) digital filter at 256 kSPS, giving 110.8 kHz input bandwidth (BW), combined with ±1.1 ppm integral nonlinearity (INL), ±30 µV offset error, and ±30 ppm gain error. Wider bandwidth, up to 500 kHz Nyquist, 204 kHz, −3 dB, is available using the sinc5 filter, enabling a view of signals over an extended range.
 
@@ -24,7 +24,7 @@ The AD7768-1 achieves a 108.5 dB dynamic range when using the low ripple, finite
 
 ## Evaluation Boards
 
-   * [EVAL-AD7768-1-FMCZ]
+   * [EVAL-AD7768-1FMCZ]
 
 <br>
 
@@ -50,8 +50,13 @@ The following platforms are available
 **[Return to Data Storm DAQ Wiki Home](https://github.com/ArrowElectronics/data-storm-daq/wiki)**  
 **[Return to Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)** 
 
+<br><br> 
+
+<table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
+<a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
+
 [AD7768-1]: <https://www.analog.com/en/products/ad7768-1.html>
-[EVAL-AD7768-1-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
+[EVAL-AD7768-1FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
 [IIO Oscilloscope]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope>
 [IIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio>
 [LibIIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio>
