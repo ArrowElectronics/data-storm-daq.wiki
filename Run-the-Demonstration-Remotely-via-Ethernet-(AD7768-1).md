@@ -2,11 +2,11 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Ext.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_Ext.png" width="1000" hspace="40"/>
 
 The AD7768-1&reg; Evaluation Platform in this configuration is comprised of the following components:
-The AD7768 Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD7768-1-FMCZ] data converter board
+The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
+* Analog Devices [EVAL-AD7768-1FMCZ] data converter board
 * Trenz Intel Cyclone V SoC [TEI0022 Development Board] (includes 12VDC power supply)
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
@@ -19,20 +19,20 @@ The AD7768 Evaluation Platform in this configuration is comprised of the followi
 
 Follow the steps in the order shown below.
    - Insert the Micro SD card into the SD card slot
-   - Insert the EVAL-AD7768-1-FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
+   - Insert the EVAL-AD7768-1FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
    - Attach PC via ethernet cable
    - Attach the Micro USB cable
-   - Connect the Signal Generator to the EVAL-AD7768-1-FMCZ SMA connectors (channel 0)
-   - Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768-1 board, for it to be powered via the FMC connector
+   - Connect the Signal Generator to the EVAL-AD7768-1FMCZ SMA connectors (channel 0)
+   - Ensure that Jumper VINSEL is in position B on the EVAL-AD7768-1 board, for it to be powered via the FMC connector.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/power_source_jumpers.png" hspace="20" width="300" />
 
    - Connect the power supply to the TEI0022
    - Plug the AC-DC adapter into an AC outlet
 
 ### Signal Source
 
-A signal generator with 2 outputs is used to generate the differential signals driving the AD7768 inputs. The AD7768-1 expects the input signals to swing between AVSS and AVDD1. This means that the user is expected to provide a true differential input centered at VCOM (AVDD1-AVSS)/2.
+A signal generator with 2 outputs is used to generate the differential signals driving the AD7768-1 inputs. The AD7768-1 expects the input signals to swing between AVSS and AVDD1. This means that the user is expected to provide a true differential input centered at VCOM (AVDD1-AVSS)/2.
 
 * Set up the first channel to generate the desired signal
 * Set up the second channel for tracking the first channel
@@ -82,19 +82,19 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 * Select the Discoverable/Scan option and click the ___Refresh___ button..
 * A successful connection results in discovery of the IIO devices. Press OK to continue. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows_ad7768_remote.png" width="400" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/settings_windows_ad7768-1_remote.png" width="400" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad7768-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
+Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on ad7768-1 in the Plot Channels window. Select voltage0 .
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0_trigger_ad7768_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_enable_voltage0_ad7768-1.png" width="700" hspace="40"/><br>
 
 ### Capture Time Domain Signals
 
 Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_time_capture_ad7768_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_time_capture_ad7768-1_remote.png" width="700" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
@@ -144,15 +144,15 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 #### Download Python source code
 
-- Download the [python source code](https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768evb.py) from the github repository
+- Download the [python source code](https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad77681evb.py) from the github repository
 
 - Run the Python source code. Open a CMD shell
 
-        $ python3 ad7768evb.py
+        $ python3 ad77681evb.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/dsd_python_capture_remote2.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/dsd_python_capture_remote2_ad7768-1.png" width="500" hspace="40"/><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/dsd_python_capture_remote.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/dsd_python_capture_remote_ad7768-1.png" width="500" hspace="40"/><br>
 
 ### Shutting down the demo
 
@@ -171,6 +171,6 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 __[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Quick-Start-Guide)__
 
-[EVAL-AD7768-1-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
+[EVAL-AD7768-1FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
 [TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
 [BNC to SMB]: <https://www.arrow.com/en/products/245103-05-18.00/amphenol>
