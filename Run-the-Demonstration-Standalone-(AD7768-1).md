@@ -4,7 +4,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 <br><br>
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768_1_platform_int.png" width="1000" hspace="40"/>
 
 The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768-1-FMCZ] data converter board
@@ -25,9 +25,9 @@ Follow the steps in the order shown below.
 * Attach the monitor to the TEI0022 using an HDMI cable
 * Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
 * Connect the Signal Generator to the EVAL-AD7768-1-FMCZ SMA connectors
-* Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
+* Ensure that Jumper VINSEL is in position B EVAL-AD7768-1 board, for it to be powered via the FMC connector
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/power_source_jumpers.png" hspace="20" width="300" />
 
 * Connect the power supply to the TEI0022
 * Plug the AC-DC adapter into an AC outlet
@@ -46,25 +46,25 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 _IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default_ad7768.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/boot_default_ad7768-1.png" width="700" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad7768-1-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
+Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0_trigger_ad7768.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_enable_voltage0_ad7768-1.png" width="700" hspace="40"/><br>
 
 ### Capture Time Domain Signals
 
 Select an appropriate number of Time Domain samples in the Plot Type window. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_1kHz_admx1002.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/time_domain_100khz_ad7768-1.png" width="700" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_10kHz_fft_admx1002.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768_10kHz_fft_admx1002.png" width="700" hspace="40"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
@@ -97,7 +97,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
         $ python3 ad7768-1evb.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/python_run_snapshot.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/python_run_snapshot_ad7768-1.png" width="500" hspace="40"/><br>
 
 ### Shutting down the demo
 
