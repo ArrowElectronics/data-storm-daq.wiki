@@ -61,6 +61,7 @@ This was added to make sure the signal path is not disrupted when ARM crashes an
 The stream binary `NavassaStream.bin` must be stored in the /lib/firmware folder, or compiled into the kernel using the CONFIG_FIRMWARE_IN_KERNEL, CONFIG_EXTRA_FIRMWARE config options. Multiple stream binaries can be added. However a unique name must be given.
 
 |__Function__ | __File__ |
+|---|---|
 |Stream	| firmware/Navassa_Stream.bin |
 
 For early versions of TES (before v0.14) streams were only made available in text form. However, the driver requires binary streams. To create the necessary binary stream, (1) generated the C Sample Code from TES and (2) pass the initialize.c file produced to this python helper script. This python script will extract the stream array and convert it to a binary file for the driver to consume.
@@ -68,37 +69,46 @@ For early versions of TES (before v0.14) streams were only made available in tex
 ## Arm Binary Configuration
 The device incorporates an ARM processor that needs to be loaded with firmware during boot/setup phase. The processor is responsible, for example, to run the initial and the on the fly calibrations. The ARM binary is also loaded using the kernel firmware framework. Hence, the firmware image needs to be placed in the /lib/firmware folder or compiled into the kernel using the CONFIG_FIRMWARE_IN_KERNEL, CONFIG_EXTRA_FIRMWARE config options. The driver expects the file to have the following name:
 
-Function	File
-ARM firmware	firmware/Navassa_EvaluationFw.bin
-Gain Tables
+|__Function__ | __File__|
+|---|---|
+|ARM firmware|firmware/Navassa_EvaluationFw.bin|
+
+## Gain Tables
 The Gain tables for the RX, ORX and TX paths must also be loaded durint boot/setup phase. They are also loaded using the firmware framework.
 
-Function	File
-RX Gain table	firmware/RxGainTable.csv
-ORX Gain table	firmware/ORxGainTable.csv
-TX Gain table	firmware/TxAttenTable.csv
-Example Linux Device-Tree Initialization
+|__Function__|__File__|
+|---|---|
+|RX Gain table|firmware/RxGainTable.csv
+|ORX Gain table|firmware/ORxGainTable.csv
+|TX Gain table|firmware/TxAttenTable.csv
+
+
+## Example Linux Device-Tree Initialization
 The ADRV9002 driver is a spi-bus driver and can currently only be instantiated via device tree.
 
 Required devicetree properties:
 
-compatible: Should always be “adi,adrv9002” or “adi,adrv9002-rx2tx2”
-reg: SPI slave select number
-clocks: Device reference clock
-Function	File
-ADRV9002 Device Tree	adi-adrv9002.dtsi
-ADRV9002 Device Tree	zynqmp-zcu102-rev10-adrv9002.dts
-ADRV9002 Device Tree MIMO	zynqmp-zcu102-rev10-adrv9002-rx2tx2.dts
-ADRV9002 Bindings	adi,adrv9002.yaml (TBD)
-Enabling Linux driver support
+   * compatible: Should always be “adi,adrv9002” or “adi,adrv9002-rx2tx2”
+   * reg: SPI slave select number
+   * clocks: Device reference clock
+
+|__Function__|__File__|
+|---|---|
+|ADRV9002 Device Tree|adi-adrv9002.dtsi
+|ADRV9002 Device Tree|zynqmp-zcu102-rev10-adrv9002.dts
+|ADRV9002 Device Tree MIMO|zynqmp-zcu102-rev10-adrv9002-rx2tx2.dts
+|ADRV9002 Bindings|adi,adrv9002.yaml (TBD)
+
+## Enabling Linux driver support
 Configure kernel with “make menuconfig” (alternatively use “make xconfig” or “make qconfig”)
 
-The ADRV9002 driver depends on CONFIG_SPI
+```The ADRV9002 driver depends on CONFIG_SPI```
 
-Adding Linux driver support
+## Adding Linux driver support
 Configure kernel with “make menuconfig” (alternatively use “make xconfig” or “make qconfig”)
 
 Linux Kernel Configuration
+
 	Device Drivers  --->
 	<*>     Industrial I/O support --->
 	    --- Industrial I/O support
@@ -124,27 +134,29 @@ Linux Kernel Configuration
     		Direct Digital Synthesis  --->
 	 		<*> Analog Devices CoreFPGA AXI DDS driver			
 	
-Hardware configuration
-Device Modes
+## Hardware configuration
+### Device Modes
 Depending on the devicetree compatible string used, the driver will behave differently in some aspects. There are two main modes of operaton:
 
 compatible	Mode	Devicetree
+|---|---|---|
 adi,adrv9002-rx2tx2	MIMO	zynqmp-zcu102-rev10-adrv9002-rx2tx2.dts
 adi,adrv9002	Independent	zynqmp-zcu102-rev10-adrv9002.dts
 In “MIMO” mode, only one DMA buffer is used and both RX1/RX2 physical ports are mapped into the RX1 channel in the hdl axi core. The same happens for TX. For the hdl core is as TX2/RX2 don't exist. As the name implies, this is useful for use cases as MIMO/Diversity. Naturally, in this case, both RX1/RX2 must have the same baseband sample rate.
 
 In the Independent mode both channels are treated separately by the hdl core, each one with it's own DMA buffer. Useful for TDD applications for example.
 
-Driver testing / API
+### Driver testing / API
 Each and every IIO device, typically a hardware chip, has a device folder under /sys/bus/iio/devices/iio:deviceX. Where X is the IIO index of the device. Under every of these directory folders reside a set of files, depending on the characteristics and features of the hardware device in question. These files are consistently generalized and documented in the IIO ABI documentation. In order to determine which IIO deviceX corresponds to which hardware device, the user can read the name file /sys/bus/iio/devices/iio:deviceX/name. In case the sequence in which the iio device drivers are loaded/registered is constant, the numbering is constant and may be known in advance.
 
-02 Mar 2011 15:16
+```
 TIP: An example program which uses the interface can be found here:
 
-IIO Oscilloscope
-ADRV9002 Control IIO Scope Plugin
+   - IIO Oscilloscope
+   - ADRV9002 Control IIO Scope Plugin
+```
 
-General attribute naming convention:
+#### General attribute naming convention:
 IIO sysfs attribute naming prefix	Target
 Transceiver	
 in_temp0_input	Device Temperature
