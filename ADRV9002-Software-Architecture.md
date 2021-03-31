@@ -537,120 +537,155 @@ In the Rx data chain, a frequency offset correction block is provided as an opti
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_nco_frequency 
 0
 root@analog:/sys/bus/iio/devices/iio:device1# echo 1200 > in_voltage0_nco_frequency
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_nco_frequency
 1200
-BBDC
+```
+
+###### BBDC
 The main difference between this setting and the bbdc tracking calibration is that disabling this setting will completely disable the bbdc algorithm and set the correction value to 0. Disabling the tracking calibration, just disables the algorithm but the last used correction value is still applied.
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_bbdc_rejection_en
 1
 root@analog:/sys/bus/iio/devices/iio:device1# echo 0 > in_voltage0_bbdc_rejection_en
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_bbdc_rejection_en
 0
-Dynamic ADC switch
+```
+
+###### Dynamic ADC switch
 The device provides 2 pairs of ADCs, a pair of high performance ADC's for high dynamic range and a pair of low performance ADC's for lower power consumption. This setting enables the dynamic switch between this ADC's.
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_dynamic_adc_switch_en
 0
 root@analog:/sys/bus/iio/devices/iio:device1# echo 1 > in_voltage0_dynamic_adc_switch_en
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_dynamic_adc_switch_en
 1
-TX Signal Path
+```
+
+#### TX Signal Path
+
 The ADRV9001 device integrates dual direct-conversion (Zero-IF) transmitters. It supports both time division duplexing (TDD) and frequency division duplexing (FDD) modes and is capable of transmitting both narrowband (NB) and wideband (WB) signal. Each transmitter consists of an independent I and Q signal path with separate digital filters, DACs, analog Tx low pass filters (LPF) and upconversion mixers. After mixers, an analog attenuator is employed to control the Tx output signal power. There are several signal conditioning functions, such as TX gain control, PA protection, PA digital pre-distortion (DPD), Tx quadrature error correction (QEC) and Tx LO leakage handling, before the data is passed on to the DACs.
 
-Sample Rate and Primary Signal Bandwidth
+##### Sample Rate and Primary Signal Bandwidth
 To query the RX Sample Rate and Primary Signal Bandwidth:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat out_voltage0_sampling_frequency 
 15360000
 root@analog:/sys/bus/iio/devices/iio:device1# cat out_voltage0_rf_bandwidth 
 10000000
-TX Attenuation Control
+```
+
+##### TX Attenuation Control
 The Tx attenuation block controls the Tx output power. A Tx gain table with 840 entries is loaded into the ADRV9002’s memory during initialization. Each entry equals a 0.05dB gain step giving a range of 42dB.
 
-Gain Control Modes
+###### Gain Control Modes
 
-Mode	Description
-spi	Provides the user full control over the current gain index. Gain controlled through sysfs file
-bypass	In this mode, the Tx attenuation functionality is not used which means 0dB total Tx attenuation
-pin	The gain is controlled trough external pins. The user can also select which pins to use through devicetree. More in ADRV9001/ADRV9002 Device Driver Customization
+|Mode|Description|
+|---|---|
+|spi|Provides the user full control over the current gain index. Gain controlled through sysfs file|
+|bypass|In this mode, the Tx attenuation functionality is not used which means 0dB total Tx attenuation|
+|pin|The gain is controlled trough external pins. The user can also select which pins to use through devicetree. More in ADRV9001/ADRV9002 Device 
+Driver Customization|
+
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat out_voltage0_atten_control_mode_available 
 bypass spi pin
 root@analog:/sys/bus/iio/devices/iio:device1# echo bypass > out_voltage0_atten_control_mode
 root@analog:/sys/bus/iio/devices/iio:device1# cat out_voltage0_atten_control_mode
 bypass
-Manually control the Gain
+```
+
+###### Manually control the Gain
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat out_voltage0_hardwaregain 
 0.000000 dB
 root@analog:/sys/bus/iio/devices/iio:device1# echo -10 > out_voltage0_hardwaregain
 root@analog:/sys/bus/iio/devices/iio:device1# cat out_voltage0_hardwaregain 
 -10.000000 dB
+```
+
 This will only work if gain_control_mode is set to spi
-NCO frequency
+
+##### NCO frequency
 As for the RX signal chain, it is also possible to apply a nco correction frequency on TX.
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat out_voltage0_nco_frequency 
 0
 root@analog:/sys/bus/iio/devices/iio:device1# echo 1200 > out_voltage0_nco_frequency
 root@analog:/sys/bus/iio/devices/iio:device1# cat out_voltage0_nco_frequency
 1200
-Tracking calibrations
+```
+
+#### Tracking calibrations
 In ADRV9002, to achieve optimal performance, an internal microcontroller performs calibrations which can be classified into two categories: initial calibrations performed at the initialization time before the device is operational; and tracking calibrations performed regularly while the device is operational. The following attributes control on the fly tracking calibrations.
 
-Attribute	Data Path
-in_voltage[01]_agc_tracking_en	RX1/RX2
-in_voltage[01]_bbdc_rejection_tracking_en	RX1/RX2
-in_voltage[01]_hd_tracking_en	RX1/RX2
-in_voltage[01]_quadrature_fic_tracking_en	RX1/RX2
-in_voltage[01]_quadrature_w_poly_tracking_en	RX1/RX2
-in_voltage[01]_rfdc_tracking_en	RX1/RX2
-in_voltage[01]_rssi_tracking_en	RX1/RX2
-out_voltage[01]_close_loop_gain_tracking_en	TX1/TX2
-out_voltage[01]_lo_leakage_tracking_en	TX1/TX2
-out_voltage[01]_loopback_delay_tracking_en	TX1/TX2
-out_voltage[01]_pa_correction_tracking_en	TX1/TX2
-out_voltage[01]_quadrature_tracking_en	TX1/TX2
+|Attribute|Data Path|
+|---|---|
+|in_voltage[01]_agc_tracking_en|RX1/RX2|
+|in_voltage[01]_bbdc_rejection_tracking_en|RX1/RX2|
+|in_voltage[01]_hd_tracking_en|RX1/RX2|
+|in_voltage[01]_quadrature_fic_tracking_en|RX1/RX2|
+|in_voltage[01]_quadrature_w_poly_tracking_en|RX1/RX2|
+|in_voltage[01]_rfdc_tracking_en|RX1/RX2|
+|in_voltage[01]_rssi_tracking_en|RX1/RX2|
+|out_voltage[01]_close_loop_gain_tracking_en|TX1/TX2|
+|out_voltage[01]_lo_leakage_tracking_en|TX1/TX2|
+|out_voltage[01]_loopback_delay_tracking_en|TX1/TX2|
+|out_voltage[01]_pa_correction_tracking_en|TX1/TX2|
+|out_voltage[01]_quadrature_tracking_en|TX1/TX2|
+
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_agc_tracking_en
 1
 root@analog:/sys/bus/iio/devices/iio:device1# echo 0 > in_voltage0_agc_tracking_en
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_agc_tracking_en
 0
-Advanced Debug Facilities
+```
+
+### Advanced Debug Facilities
 The ADRV9002 driver supports advanced debug controls via the kernel debugfs. These controls are mostly to debug which settings are currently configured in the device. How these device files/controls can be used is described here.
 
-Runtime Device Driver Customization
+#### Runtime Device Driver Customization
 There's a large number of options available. Through these controls, the user can debug if the device is properly configured with the wanted options or to test/tweak some features at runtime and then add them to the devicetree (if applicable). In order to identify if the IIO device in question (adrv9002-phy) you first need to identify the IIO device number. Therefore read the name attribute of each IIO device
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:~# grep "" /sys/bus/iio/devices/iio\:device*/name
 /sys/bus/iio/devices/iio:device0/name:ams
 /sys/bus/iio/devices/iio:device1/name:adrv9002-phy
 /sys/bus/iio/devices/iio:device2/name:axi-adrv9002-rx-lpc
 /sys/bus/iio/devices/iio:device3/name:axi-adrv9002-tx-lpc
 root@analog:~# 
-Change directory to /sys/kernel/debug/iio/ iio:deviceX.
+```
+
+Change directory to __/sys/kernel/debug__/iio/ iio:deviceX.
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# ls -la
 total 0
 drwxr-xr-x 2 root root 0 Jan  1  1970 .
@@ -670,11 +705,14 @@ drwxr-xr-x 5 root root 0 Jan  1  1970 ..
 -r-------- 1 root root 0 Jan  1  1970 tx1_attenuation_pin_control
 -r-------- 1 root root 0 Jan  1  1970 tx1_dac_boost_en
 -rw------- 1 root root 0 Jan  1  1970 tx1_nco_frequency_hz
-Example of changing AGC
+```
+
+##### Example of changing AGC
 All the options available to tweak the automatic gain control are exposed through debugfs files for each RX.
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# ls | grep rx0_agc
 rx0_agc_agcMode
 rx0_agc_attackDelay_us
@@ -731,15 +769,21 @@ rx0_agc_power.underRangeLowPowerThresh
 rx0_agc_resetOnRxon
 rx0_agc_resetOnRxonGainIndex
 rx0_agc_slowLoopSettlingDelay
+```
+
 The user can read/write on these files before committing the changes. For the changes to be applied, the user must do:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# echo 1 > rx0_agc_config
+```
+
 The configurations can be read afterwards by reading the file:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# cat rx0_agc_config 
 peakWaitTime: 4
 maxGainIndex: 255
@@ -796,36 +840,50 @@ peak.hbUnderRangeMidThreshExceededCount: 3
 peak.hbUnderRangeLowThreshExceededCount: 3
 peak.feedback_low_threshold_counter_exceeded: 0
 peak.feedback_high_threshold_counter_exceeded: 0
-Example of configuring SSI test modes
+```
+
+##### Example of configuring SSI test modes
 The data mode available can be different depending on whether CMOS or LVDS is being used. To check the available modes:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# cat rx_ssi_test_mode_data_available 
 TESTMODE_DATA_NORMAL
 TESTMODE_DATA_FIXED_PATTERN
 TESTMODE_DATA_RAMP_16_BIT
 TESTMODE_DATA_PRBS15
 TESTMODE_DATA_PRBS7
+```
+
 We then, set the desired mode:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# echo TESTMODE_DATA_PRBS15 > rx0_ssi_test_mode_data 
 root@analog:/sys/kernel/debug/iio/iio:device1# 
+```
+
 To start the test:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# echo 1 > rx0_ssi_test_mode_configure
 root@analog:/sys/kernel/debug/iio/iio:device1# 
-For TESTMODE_DATA_FIXED_PATTERN, there is an additional file (rx[0/1]_ssi_test_mode_fixed_pattern) that can be written to set the pattern
-For TX, the process is identical.
-Example of configuring SSI delays
+```
+
+__Note:__ For TESTMODE_DATA_FIXED_PATTERN, there is an additional file (rx[0/1]_ssi_test_mode_fixed_pattern) that can be written to set the pattern
+
+__Note:__ For TX, the process is identical.
+
+##### Example of configuring SSI delays
 The available configurations for the SSI delays are:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# ls | egrep [rt]x*.*_delay
 rx0_ssi_clk_delay
 rx0_ssi_i_data_delay
@@ -845,20 +903,30 @@ tx1_ssi_i_data_delay
 tx1_ssi_q_data_delay
 tx1_ssi_refclk_delay
 tx1_ssi_strobe_delay_dela
+```
+
 After doing the wanted changes to the previous files, we apply them by:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# echo 1 > ssi_delays 
 root@analog:/sys/kernel/debug/iio/iio:device1#
-Writing on ssi_delays will have effect on all ports
-Example of reinitialize the device
+```
+
+__Caution:__ Writing on ssi_delays will have effect on all ports
+
+##### Example of reinitialize the device
 This specifies any shell prompt running on the target
 
+```
 echo 1 > initialize
-Example of reading RX Gain Pin Control settings
+```
+
+##### Example of reading RX Gain Pin Control settings
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# cat rx0_gain_control_pin_mode
 min_gain_index: 183
 max_gain_index: 255
@@ -866,10 +934,13 @@ increment_step_size: 1
 decrement_step_size: 1
 increment_pin: dgpio2
 decrement_pin: dgpio1
-Low level register access via debugfs (direct_reg_access)
+```
+
+#### Low level register access via debugfs (direct_reg_access)
 Some IIO drivers feature an optional debug facility, allowing users to read or write registers directly. Special care needs to be taken when using this feature, since you can modify registers on the back of the driver.
 
-To simplify direct register access you may want to use the libiio iio_reg command line utility.
+__Tip:__ To simplify direct register access you may want to use the libiio [iio_reg](https://wiki.analog.com/resources/tools-software/linux-software/libiio/iio_reg) command line utility.
+
 Accessing debugfs requires root privileges.
 
 In order to identify if the IIO device in question feature this option you first need to identify the IIO device number.
@@ -878,6 +949,7 @@ Therefore read the name attribute of each IIO device
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:~# grep "" /sys/bus/iio/devices/iio\:device*/name
 /sys/bus/iio/devices/iio:device0/name:ad7291
 /sys/bus/iio/devices/iio:device1/name:ad9361-phy
@@ -887,44 +959,57 @@ root@analog:~# grep "" /sys/bus/iio/devices/iio\:device*/name
 /sys/bus/iio/devices/iio:device5/name:cf-ad9361-dds-core-lpc
 /sys/bus/iio/devices/iio:device6/name:cf-ad9361-lpc
 root@analog:~# 
-Change directory to /sys/kernel/debug/iio/ iio:deviceX and check if the direct_reg_access file exists.
+```
+
+Change directory to __/sys/kernel/debug__/iio/ iio:deviceX and check if the direct_reg_access file exists.
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:~# cd /sys/kernel/debug/iio/iio\:device1
 root@analog:/sys/kernel/debug/iio/iio:device1# ls direct_reg_access 
 direct_reg_access
-Reading
+```
+
+##### Reading
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# echo 0x7 > direct_reg_access                                                                                                                                 
 root@analog:/sys/kernel/debug/iio/iio:device1# cat direct_reg_access 
 0x40
-Writing
+```
+
+##### Writing
 
 Write ADDRESS VALUE
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device1# echo 0x7 0x50  > direct_reg_access                                                                                                                            
 root@analog:/sys/kernel/debug/iio/iio:device1# cat direct_reg_access 
 0x50
-Accessing HDL CORE registers
+```
+
+##### Accessing HDL CORE registers
 
 Special ADI device driver convention for devices that have both:
-a SPI/I2C control interface
-and some sort of HDL Core with registers (AXI)
+   - a SPI/I2C control interface
+   - and some sort of HDL Core with registers (AXI)
+
 In this case when accessing the HDL Core Registers always set BIT31.
 
 The register map for typical ADI HDL cores can be found here: Register Map
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/kernel/debug/iio/iio:device6# echo 0x80000000 > direct_reg_access                                                                                                                           
 root@analog:/sys/kernel/debug/iio/iio:device6# cat direct_reg_access 
 0x80062
-02 Mar 2011 15:16
+```
 
 <br>
 
