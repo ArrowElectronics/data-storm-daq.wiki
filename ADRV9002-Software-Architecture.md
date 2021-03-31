@@ -138,10 +138,11 @@ Linux Kernel Configuration
 ### Device Modes
 Depending on the devicetree compatible string used, the driver will behave differently in some aspects. There are two main modes of operaton:
 
-compatible	Mode	Devicetree
+|__compatible__|__Mode__|__Devicetree__|
 |---|---|---|
-adi,adrv9002-rx2tx2	MIMO	zynqmp-zcu102-rev10-adrv9002-rx2tx2.dts
-adi,adrv9002	Independent	zynqmp-zcu102-rev10-adrv9002.dts
+|adi,adrv9002-rx2tx2|MIMO|zynqmp-zcu102-rev10-adrv9002-rx2tx2.dts
+|adi,adrv9002|Independent|zynqmp-zcu102-rev10-adrv9002.dts
+
 In “MIMO” mode, only one DMA buffer is used and both RX1/RX2 physical ports are mapped into the RX1 channel in the hdl axi core. The same happens for TX. For the hdl core is as TX2/RX2 don't exist. As the name implies, this is useful for use cases as MIMO/Diversity. Naturally, in this case, both RX1/RX2 must have the same baseband sample rate.
 
 In the Independent mode both channels are treated separately by the hdl core, each one with it's own DMA buffer. Useful for TDD applications for example.
@@ -157,19 +158,23 @@ TIP: An example program which uses the interface can be found here:
 ```
 
 #### General attribute naming convention:
-IIO sysfs attribute naming prefix	Target
-Transceiver	
-in_temp0_input	Device Temperature
-in_voltage0_[…]	RX1
-in_voltage1_[…]	RX2
-out_voltage0_[…]	TX1
-out_voltage1_[…]	TX2
-out_altvoltage0_[…]	RX1 LO
-out_altvoltage1_[…]	RX2 LO
-out_altvoltage2_[…]	TX1 LO
-out_altvoltage3_[…]	TX2 LO
+
+|__IIO sysfs attribute naming prefix__|__Target__|
+|---|---|
+|__Transceiver__||	
+|in_temp0_input	Device Temperature
+|in_voltage0_[…] | RX1
+|in_voltage1_[…] | RX2
+|out_voltage0_[…] | TX1
+|out_voltage1_[…] | TX2
+|out_altvoltage0_[…] | RX1 LO
+|out_altvoltage1_[…] | RX2 LO
+|out_altvoltage2_[…] | TX1 LO
+|out_altvoltage3_[…] | TX2 LO
+
 This specifies any shell prompt running on the target
 
+```
 cd /sys/bus/iio/devices/
 root@analog:/sys/bus/iio/devices# ls
 iio:device0  iio:device1  iio:device2  iio:device3  iio_sysfs_trigger
@@ -270,39 +275,52 @@ drwxrwxrwx 2 root root     0 Jun  9 09:04 power
 -rw-rw-rw- 1 root root 73728 Jun  9 09:04 profile_config
 lrwxrwxrwx 1 root root     0 Jun  9 09:06 subsystem -> ../../../../../../../../bus/iio
 -rw-rw-rw- 1 root root  4096 Jun  9 09:04 uevent
-Show device name
+```
+
+### Show device name
 This specifies any shell prompt running on the target
 
+```
 root:/sys/bus/iio/devices/iio:device1> cat name
 adrv9002-phy
-Show device temperature
-This specifies any shell prompt running on the target
+```
 
+### Show device temperature
+This specifies any shell prompt running on the target
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_temp0_input 
 58000
-Channel Enable/Powerdown Controls
+```
+
+### Channel Enable/Powerdown Controls
 For use cases where pin control mode is not used or required, these attributes can be used to enable/disable the Rx/Tx signal paths while in the ENSM radio_on state.
 
-in_voltage0_en
-in_voltage1_en
-out_voltage0_en
-out_voltage1_en
+   * in_voltage0_en
+   * in_voltage1_en
+   * out_voltage0_en
+   * out_voltage1_en
+
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_en
 1
 root@analog:/sys/bus/iio/devices/iio:device1# echo 0 > in_voltage0_en
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_en
 0
-Enable State Machine Controls
+```
+
+#### Enable State Machine Controls
 The ADRV9002 transceiver includes an Enable State Machine (ENSM), allowing real time control over the current state of the device. The ENSM has two possible control methods – SPI control (writing ensm_mode), and pin control. For pin control the below attributes can be inspected:
 
-[in|out]_voltage[0|1]_port_en_mode_available
-[in|out]_voltage[0|1]_port_en_mode
+   * [in|out]_voltage[0|1]_port_en_mode_available
+   * [in|out]_voltage[0|1]_port_en_mode
+
 There are a pair of these attributes for all RX/TX channels.
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_port_en_mode_available
 spi pin
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_port_en_mode
@@ -310,12 +328,16 @@ spi
 root@analog:/sys/bus/iio/devices/iio:device1# echo pin > in_voltage0_port_en_mode
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_port_en_mode
 pin
+```
+
 For controlling the ENSM attribute there are also a pair of attributes for all the RX/TX channels:
 
-[in|out]_voltage[0|1]_ensm_mode_available
-[in|out]_voltage[0|1]_ensm_mode
+   * [in|out]_voltage[0|1]_ensm_mode_available
+   * [in|out]_voltage[0|1]_ensm_mode
+
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_ensm_mode_available 
 calibrated primed rf_enabled
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_ensm_mode
@@ -323,58 +345,87 @@ calibrated
 root@analog:/sys/bus/iio/devices/iio:device1# echo rf_enabled > in_voltage0_ensm_mod
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_ensm_mode
 rf_enabled
-The above commands will only have any effect if the port_en_mode is set to spi
-Local Oscillator Control (LO)
+```
+
+__Note:__ The above commands will only have any effect if the `port_en_mode` is set to spi
+
+### Local Oscillator Control (LO)
 The device contains two RF PLLs. Each RF PLL uses the PLL block common to all synthesizers in the device and employ a 4 core VCO block which provides a 6dB phase noise improvement over the single core VCO. The tuneable range of the RF LO is 30-6000 MHz.It is possible to set the LO frequency independently for each port.
 
-Attribute	Port
-out_altvoltage0_RX1_LO_frequency	RX1
-out_altvoltage1_RX2_LO_frequency	RX2
-out_altvoltage2_TX1_LO_frequency	TX1
-out_altvoltage3_TX2_LO_frequency	TX2
+|__Attribute__|__Port__|
+|---|---|
+|out_altvoltage0_RX1_LO_frequency|RX1
+|out_altvoltage1_RX2_LO_frequency|RX2
+|out_altvoltage2_TX1_LO_frequency|TX1
+|out_altvoltage3_TX2_LO_frequency|TX2
+
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat out_altvoltage2_TX1_LO_frequency
 2700000000
 root@analog:/sys/bus/iio/devices/iio:device1# echo 2400000000 > out_altvoltage2_TX1_LO_frequency
 root@analog:/sys/bus/iio/devices/iio:device1# cat out_altvoltage2_TX1_LO_frequency
 2400000000
-Filter and Signal Path Configuration
-Profiles
+```
+
+### Filter and Signal Path Configuration
+####Profiles
+
+```
 Profiles are specific to the versions of ADRV9001/2 API that the driver uses. Therefore, they must be generated from the TES software that coincides with that API version. Unfortunately, profiles themselves are not versioned so it is recommended to note the API version in the generated profile filenames when created. The driver will print the API version during boot for reference.
-ADRV9002 uses profiles to designate different device configuration settings for the Tx/Rx channels. The profile dictates how the digital filters, analog filters, clock rates, and clock dividers are configured in the device. Some specific parameters set by profiles include the IQ data rate, ADC clock rate, analog filter corners, FIR filter coefficients, and interpolation/decimation factors in the half-band filters. Several profiles can be examined in the ADRV9002 Transceiver Evaluation Software for given device clock frequencies. If the desired profile exists in the software, it is recommended to set up the desired profile in and use the generated JSON file by pressing the Generate Profile File button. Custom profiles can be generated using other ADI software tools not described here MATLAB Profile/Filter Generator for ADRV9002.
+```
+
+ADRV9002 uses profiles to designate different device configuration settings for the Tx/Rx channels. The profile dictates how the digital filters, analog filters, clock rates, and clock dividers are configured in the device. Some specific parameters set by profiles include the IQ data rate, ADC clock rate, analog filter corners, FIR filter coefficients, and interpolation/decimation factors in the half-band filters. Several profiles can be examined in the ADRV9002 Transceiver Evaluation Software for given device clock frequencies. If the desired profile exists in the software, it is recommended to set up the desired profile in and use the generated JSON file by pressing the `Generate Profile File` button. Custom profiles can be generated using other ADI software tools not described here [MATLAB Profile/Filter Generator for ADRV9002](https://www.analog.com/en/design-center/landing-pages/001/transceiver-evaluation-software.html).
 
 There are some constraints with the loaded profiles due to the architecture of the reference design:
 
-TX cannot be enabled if the corresponding RX is also not enabled (eg: TX2 enabled and RX2 disabled). The driver will reject such a profile. The reason is that the TX SSI clock is derived from RX. This applies for all device modes!
-In MIMO mode, RX1 cannot be disabled. In this mode, RX2 cannot be enabled without RX1!
-Loading a Stream Binary
+
+__Note:__ TX cannot be enabled if the corresponding RX is also not enabled (eg: TX2 enabled and RX2 disabled). The driver will reject such a profile. The reason is that the TX SSI clock is derived from RX. This applies for all device modes!
+
+
+__Note:__ In MIMO mode, RX1 cannot be disabled. In this mode, RX2 cannot be enabled without RX1!
+
+
+##### Loading a Stream Binary
 For each profile generated, there must be a correspondent stream binary that also must be loaded. To load a stream:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat stream.bin > stream_config 
 root@analog:/sys/bus/iio/devices/iio:device1# 
-The interface is already supported on the driver, but there's still no easy way provided by TES software or some other tool to generate the stream file for a given profile. This is expected to be supported soon…
-The stream must be loaded before loading a new profile! The new stream is only configured in the device after loading the correspondent profile…
-Loading a Profile
+```
+
+__Note:__ The interface is already supported on the driver, but there's still no easy way provided by [TES software](https://www.analog.com/en/design-center/landing-pages/001/transceiver-evaluation-software.html) or some other tool to generate the stream file for a given profile. This is expected to be supported soon…
+
+__Note:__The stream must be loaded before loading a new profile! The new stream is only configured in the device after loading the correspondent profile…
+
+##### Loading a Profile
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat LTE_2_4G_40BW_61MSPS.json > profile_config 
 root@analog:/sys/bus/iio/devices/iio:device1# 
-The user can completely disable some channels with the profile. For example, the generated profile might just want to use RX1/TX1. In that case, all attributes related with RX2/TX2 will return error (No such device) if someone tries to access them
-RX Signal Path
+```
+
+__Note:__ The user can completely disable some channels with the profile. For example, the generated profile might just want to use RX1/TX1. In that case, all attributes related with RX2/TX2 will return error (No such device) if someone tries to access them.
+
+#### RX Signal Path
 The ADRV9002 offers dual receive channels. With a minimum number of external components, each receive channel could build a complete RF-to-bits signal chain which serves as RF front end for a wide range of applications. It supports both time division duplexing (TDD) and frequency division duplexing (FDD) modes and reception of both narrowband (NB) and wideband (WB) signals up to 40MHz. Each receive path RX1 or RX2 contains 2 major subsystems, the Analog Front End (AFE) and a Digital Front End (DFE). The AFE contains the programmable attenuator, matched I and Q mixer, Low pass filter and ADC. The device provides 2 pairs of ADCs, a pair of high performance ADC's for high dynamic range and a pair of low performance ADC's for lower power consumption. The DFE subsystem contains a series of digital signal processing components such as sample rate decimation (DEC), dc offset correction (DC), quadrature error correction (QEC), digital down conversion (DDC) with numerically controlled oscillator (NCO), a programmable 128-tap FIR filter (PFIR), receiver signal strength indicator (RSSI), frequency offset correction, phase offset correction and overload detectors.
 
-Sample Rate and Primary Signal Bandwidth
+##### Sample Rate and Primary Signal Bandwidth
 To query the RX Sample Rate and Primary Signal Bandwidth:
 
 This specifies any shell prompt running on the target
 
+```
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_sampling_frequency 
 15360000
 root@analog:/sys/bus/iio/devices/iio:device1# cat in_voltage0_rf_bandwidth 
 10000000
+```
+
 RX Gain Control
 The ADRV9002 receivers (Rx1/Rx2) feature automatic and manual gain control modes for flexible gain control in a wide array of applications. Automatic Gain Control (AGC) allows for receivers to autonomously adjust the receiver gain depending on variations of the input signal. It controls the gain of the device based on the information from a number of signal detectors named peak detector and power detector. The use can also control the gain using API functions through SPI communications or using external PINs to increment/decrement the gain.
 
