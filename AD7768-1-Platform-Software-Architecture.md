@@ -53,7 +53,7 @@ The host PC is configured with
 * PyADI-IIO library
 * Python 3.7 (Command shell or IDE)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/remote_configuration.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/remote_configuration-ad7768-1.png" width="700" />
 
 ## Local Development Configuration
 
@@ -67,16 +67,24 @@ The DataStorm DAQ is configured with
 * PyADI-IIO library
 * Python 3.7 (Command shell or IDE)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/local_configuration.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/local_configuration_ad7768-1.png" width="700" />
 
 <br>
 <br>
 
 A snapshot of local Python development on the DataStorm DAQ is shown below.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dsd_python_capture2.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/dsd_python_capture2_ad7768-1.png" width="700" />  
 
 <br>
+
+*** 
+
 <br>
 
 **[Return to AD7768-1 Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Architecture)**
+
+<br>  
+
+<table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
+<a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
