@@ -1,1 +1,136 @@
-sad
+
+# Table of Contents
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-vs-development-kit)
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD7768-1FMCZ  Development Board](#analog-devices-ad7768-1-development-board)  
+ 
+<br>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_n.png" width="900" hspace="40"/>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_bd.png" width="800"/>
+
+The AD7768-1 Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD7768-1FMCZ board connects via an FMC interface.
+
+
+<br><br>
+
+
+
+## [Trenz Cyclone-V SoC Development Kit (P/N: TEI0022 )](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) 
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_trenz.png" width="700" hspace="40"/>
+
+
+The Trenz Electronics TEI0022 SoC Development Kit is based on the Intel Cyclone V SoC FPGA. It features, 1GB DDR3 each for the HPS and FPGA, 32MB QSPI memory each for the HPS and FPGA, Ethernet, and Power.
+For details, visit the Trenz Electronics [Technical Reference Manual](https://wiki.trenz-electronic.de/display/PD/TEI0022+TRM) Wiki page.
+
+The major components of the Trenz Cyclone-V SoC Development Kit are identified by numbers:
+
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
+  - SX Processor:
+    -	Single or Dual ARM Cortex&reg; A9 MPU
+    -	Up to 925 MHz max clock speed
+    -	32KB L1 Program Cache (per core)
+    -	32KB L1 Data Cache (per core)
+    -	512 KB L2 Cache (shared)
+    -	181 HPS I/O pins
+    -   1 Hard Memory Controller (LPDDR2, DDR2, DDR3)
+  - FPGA Fabric:
+    - Up to 110K Logic Elements (LE)
+    - Up to 5.5Mb M10K Memory
+    - Up to 621Kb MLAB Memory
+    - Up To 112 Variable Precision DSP blocks 
+    - Up to 224 18x18 multipliers 
+    - Up to 288 User FPGA I/O pins
+    - 1 Hard Memory Controller (LPDDR2, DDR2, DDR3)
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  FPGA DDR3   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" />  HPS DDR3   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" />  FMC LPC Connector   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" />  PMOD x4   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" />  microSD Card Connector   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" />  Ethernet PHY   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" />  RJ-45 Ethernet Connector   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" />  USB PHY   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_10.png" valign="middle" />  USB HUB   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_11.png" valign="middle" />  dual USB-A Connector   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_12.png" valign="middle" />  HDMI Transmitter   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_13.png" valign="middle" />  HDMI Connector   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_14.png" valign="middle" />  Intel MAX10   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_15.png" valign="middle" />  micro-USB to UART Connector for HPS Console   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_16.png" valign="middle" />  USB to JTAG and UART FTDI Bridge   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_17.png" valign="middle" />  micro-USB to JTAG and UART Connector for FPGA   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_18.png" valign="middle" />  SMA Connector   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_19.png" valign="middle" />  Push Button   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_20.png" valign="middle" />  LED   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_21.png" valign="middle" />  4-bit DIP Switch   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_22.png" valign="middle" />  12 VDC Power Jack   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_23.png" valign="middle" />  Clock Generator   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_24.png" valign="middle" />  Programmable Clock Generator   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_25.png" valign="middle" />  QSPI for HPS   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_26.png" valign="middle" />  QSPI for FPGA   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_27.png" valign="middle" />  Temperature Sensor   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_28.png" valign="middle" />  EEPROM   
+
+
+<br><br>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/trenz_c5soc_bd.png" width="900" hspace="40"/>
+
+<br><br>
+
+## [Analog Devices AD7768-1 Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad7768-1.html#eb-overview)
+
+The EVAL-AD7768-1FMCZ evaluation kit features the AD7768-1 24-bit, 256 kSPS, analog-to-digital converter (ADC). A 7V to 9V external bench top supply is regulated to 5V and 3.3V to supply the AD7768-1 and support components. 
+
+The EVAL-AD7768-1FMCZ is an evaluation board that allows the user to evaluate the features of the ADC.
+
+Full specifications on the AD7768-1 are available in the product data sheet, which should be consulted in conjunction with this user guide when working with the evaluation board.
+
+Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/eval-ad7768-1fmcz_n.png" width="1100" hspace="40"/>
+
+<br><br>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD7768-1]&reg; - Precision simultaneous single channel 24-bit Sigma-Delta ADC   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [ADR4540] - High Precision, Low Power, Low Noise Voltage Reference for AD7768-1   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADA4807-2] - Low Power Rail-to-Rail Input and Output, Voltage Feedback Amplifiers   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [ADA4940] - Low Noise, Low Distortion Fully 
+Differential Amplifiers for AIN inputs   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> [ADP7118] - CMOS, Low Dropout Linear LDO for +3.3V, +5V, +7V Voltage supply.   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> EEPROM   
+
+
+### Analog Devices AD7768-1 Block Diagram
+
+The block diagram of the EVAL-AD7768-1FMCZ&reg; Eval board (below) shows the major components.  Each analog input has the option of using the ADA4940 amplifier with a gain of 1 or bypassing it using jumpers. conversion results from the AD7768-1 are communicated to the FPGA via the FMC-LPC connector using 8 source synchronous serial streams. There is also an SPI interface for Control functions.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/eval-ad7768_1_bd.png" hspace="40" width="500" />
+
+The EVAL-AD7768-1FMCZ evaluation kit features the AD7768-1 24-bit, 256 kSPS, analog-to-digital converter (ADC). It incorporates the [ADA4940] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. 
+The AD7768-1 expects the input signals to swing between AVSS and AVDD1. However, the EVAL-AD7768-1FMCZ board is set up to use the ADA4807 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output from the AD7768_1 __(VCM_OUT)__ at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) VCM, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
+
+By default, VCM is set to position A.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_vcom.png" hspace="40" width="800" />
+
+***
+  
+[**Return to AD7768-1 Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Board-Architecture#table-of-contents)  \
+[**Return to AD7768 Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Architecture)  \
+__[Return to Data Storm DAQ Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
+
+<br>  
+
+<table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
+<a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
+
+[AD7768-1]: <https://www.analog.com/en/products/ad7768-1.html>
+[ADA4940]: <https://www.analog.com/en/products/ada4940-1.html>
+[ADR4540]: <https://www.analog.com/en/products/adr4540.html>
+[ADA4807-2]: <https://www.analog.com/en/products/ADA4807-2.html>
+[ADP7118]: <https://www.analog.com/en/products/ADP7118.html>
