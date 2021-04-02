@@ -3,7 +3,7 @@
 # Table of Contents
 1. [Board architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Board-Architecture)
 2. [FPGA architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-FPGA-Architecture)
-3. [Software architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Software-Architecture)
+3. [Software architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Software-Architecture)
   
 <br>  
 
