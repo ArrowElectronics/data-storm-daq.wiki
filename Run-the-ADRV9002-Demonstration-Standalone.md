@@ -30,13 +30,6 @@ Follow the steps in the order shown below.
 6. Connect the power supply to the TEI0022
 7. Plug the AC-DC adapter into an AC outlet
 
-### Signal Source
-
-A signal generator with 2 outputs is used to generate the differential signals driving the ADRV9002 inputs.
-
-* Set up the first channel to generate the desired signal
-* Set up the second channel for tracking the first channel
-* Set up the Second channel for signal inversion.
 
 ## Run the demonstration standalone
 
