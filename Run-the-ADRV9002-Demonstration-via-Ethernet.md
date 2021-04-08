@@ -2,15 +2,12 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_ext.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_loopback_ext.png" width="1000" hspace="40"/>
 
 The ADRV9002 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-ADRV9002NP/W1/PCBZ] data converter board
 * Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
-* Signal Generator for input signal
-* Optional Signal Generator for Reference Clock
-* Signal Analyzer
-* Two (2) [BNC to SMA] Cables
+* Two (2) [RG316 SMA RF Cables]
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
 * Micro USB cable
@@ -22,17 +19,14 @@ Follow the steps in the order shown below.
 1. Insert the EVAL-ADRV9002NP/W1/PCBZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
 2. Attach PC via ethernet cable
 3. Attach the Micro USB cable
-3. Connect the Signal Generator to the EVAL-ADRV9002NP/W1/PCBZ SMA connectors
-4. Connect the power supply to the TEI0022
-5. Plug the AC-DC adapter into an AC outlet
+4. Connect an RG316 RF Cable between RX2A_IN and RX2_OUT SMA connectors
+5. Connect an RG316 RF Cable between RX1A_IN and RX1_OUT SMA connectors
 
-### Signal Source
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/ADRV9002_loopback.png" width="300" hspace="40"/>
 
-A signal generator with 2 outputs is used to generate the differential signals driving the ADRV9002 inputs.
+6. Connect the power supply to the TEI0022
+7. Plug the AC-DC adapter into an AC outlet
 
-* Set up the first channel to generate the desired signal
-* Set up the second channel for tracking the first channel
-* Set up the Second channel for signal inversion.
 
 ### Software for remote IIO Oscilloscope access via ethernet
 
@@ -125,5 +119,4 @@ __[Return to ADRV9002 Quick Start Guide](https://github.com/ArrowElectronics/dat
 
 [EVAL-ADRV9002NP/W1/PCBZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-adrv9002.html#eb-overview>
 [TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
-[BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
-
+[RG316 SMA RF Cables]: <https://www.arrow.com/en/products/135101-01-m0.25/amphenol-rf>
