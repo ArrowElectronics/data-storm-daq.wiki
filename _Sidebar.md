@@ -2,10 +2,10 @@
 &nbsp;&nbsp;[Introduction](#introduction)  
 &nbsp;&nbsp;[Developer Starter Guides](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-starter-guides)  
 &nbsp;&nbsp;[Additional Developer Docs](https://github.com/ArrowElectronics/data-storm-daq/wiki#additional-developer-documentation)  
-&nbsp;&nbsp;[AD40xx User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)    
-&nbsp;&nbsp;[AD7768 User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)    
-&nbsp;&nbsp;[AD7768-1 User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-User-Guide)    
-&nbsp;&nbsp;[ADRV9001/2 User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide)  
+&nbsp;&nbsp;[AD40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)    
+&nbsp;&nbsp;[AD7768 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)    
+&nbsp;&nbsp;[AD7768-1 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-User-Guide)    
+&nbsp;&nbsp;[ADRV9001/2 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide)  
 
 
 [Purchase DataStorm DAQ](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)  
