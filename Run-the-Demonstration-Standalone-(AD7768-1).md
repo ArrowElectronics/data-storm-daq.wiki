@@ -109,7 +109,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 ***
 
-__[Return to AD7768_1 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Quick-Start-Guide)__
+__[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Quick-Start-Guide)__
 
 [EVAL-AD7768-1-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
 [TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
