@@ -64,7 +64,7 @@ This list contains cores that are not part of the core *SPI Engine* framework bu
 
 <br>   
 
-[**Return to AD7768-1 Platform Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Architecture)
+[**Return to AD7768-1 Platform Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Architecture)
 
 <br>
 
