@@ -72,24 +72,24 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 * Select the Remote Devices option and enter the IP address 192.168.0.2 and click the ___Refresh___ button..
 * A successful connection results in discovery of the IIO devices. Press OK to continue. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows_adrv9001.png" width="1200" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows_adrv9001.png" width="600" hspace="40"/><br>
 
 ### Receiver / Transmitter settings
 
 Set the Local Oscillator for the receiver and transmitter to be 2400 MHz. Set the transmitter attenuation to -24 dB.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/rx_tx_settings.png" width="1200" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/rx_tx_settings.png" width="600" hspace="40"/><br>
 
 ### Transmit DDS Waveforms
 
-The IIO Oscilloscope includes _Transmit_ / _Direct Digital Synthesis_ (DDS) waveform controls. Users specify, through the GUI, a selection of waveforms to be transmitted. Simpler waveforms are created and sent from the AD9009 device, while more complex waveforms are sent via the JESD interface from the FPGA to the AD9009.
+The IIO Oscilloscope includes _Transmit_ / _Direct Digital Synthesis_ (DDS) waveform controls. Users specify, through the GUI, a selection of waveforms to be transmitted. 
 
 ## Transmit a One CW tone
 
 * Select the __One CW Tone__ option in the _DDS mode_ pulldown menu
-* Select an appropriate frequency in MHz. 10 kHz is suitable for the 1.92 MSPS sample rate.
+* Select an appropriate frequency. 10 kHz is suitable for the 1.92 MSPS sample rate.
 * Select a _Scale_ of **-18 dB** (default)
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/one_cw_tone_adrv9001.png" width="400" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/one_cw_tone_adrv9001.png" width="400" hspace="40"/>
 
 ## View the waveform
 
@@ -100,7 +100,7 @@ View the wave in the time domain:
 * In the _Plot Type_ section select the __Time Domain__ mode
 * Press the __Capture / Stop__ button for a continuous waveform. Press the __Single Shot capture__ to obtain a snapshot.
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/one_cw_tone_capture_adrv9001.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/one_cw_tone_capture_adrv9001.png" width="800" hspace="40"/><br>
 
 View the wave in the frequency domain:
 
@@ -110,14 +110,14 @@ View the wave in the frequency domain:
 * Right click in the display plot and select __Peak Markers__  
 _(Note that your peak marker values may differ from those shown in the image.
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/one_cw_tone_fft_capture_adrv9001.png" width="600" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/one_cw_tone_fft_capture_adrv9001.png" width="800" hspace="40"/>
 
 ## Transmit Two CW tones
 
 * Select the __Two CW Tones__ option in the _DDS mode_ pulldown menu
-* Select appropriate frequencies in MHz. 10 and __30 kHz__ are suitable choices.
+* Select appropriate frequencies. __10__ and __30 kHz__ are suitable choices.
 * Select a Scale of **-18 dB** (default)
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/two_cw_tones_adrv9001.png" width="400" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/two_cw_tones_adrv9001.png" width="400" hspace="40"/>
 
 ## View the waveform
 
@@ -128,7 +128,7 @@ View the wave in the time domain:
 * In the _Plot Type_ section select the __Time Domain__ mode
 * Press the __Capture / Stop__ button for a continuous waveform. Press the __Single Shot__ capture to obtain a snapshot.
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/two_cw_tones_capture_adrv9001.png" width="600"  hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/two_cw_tones_capture_adrv9001.png" width="800"  hspace="40"/>
 
 View the wave in the frequency domain:
 
@@ -136,7 +136,7 @@ View the wave in the frequency domain:
 * Select a __4096 FFT Size__ and set _Average_ to __10__.
 * Press the __Capture / Stop__ button for a continuous display of the spectrum.
 * Right click in the display plot and select __Peak Markers__
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/two_cw_tones_fft_capture_adrv9001.png" width="600" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/two_cw_tones_fft_capture_adrv9001.png" width="800" hspace="40"/>
 
 ## Transmit Complex waveforms
 
@@ -144,7 +144,7 @@ View the wave in the frequency domain:
 * Select __qam16_20M__ waveform
 * Select DAC Channels __voltage0__ and __voltage1__
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/dac_buffer_output_adrv9001.png" width="400" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dac_buffer_output_adrv9001.png" width="400" hspace="40"/>
 
 View the wave in the frequency domain:
 
@@ -152,15 +152,15 @@ View the wave in the frequency domain:
 * Select a __4096 FFT Size__ and set _Average_ to __10__.
 * Press the __Capture / Stop__ button for a continuous display of the spectrum.
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/qam16_20M_fft_capture_adrv9001.png" width="600" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/qam16_20M_fft_capture_adrv9001.png" width="800" hspace="40"/>
 
 Change the file selection to __LTE20__
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/lte20_fft_capture_adrv9001.png" width="600" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/lte20_fft_capture_adrv9001.png" width="800" hspace="40"/>
 
 Change the file selection to __Tx_20MHz_245.76Msps_PeakScaling3.0dBFS_ETM1.1_PAR7.5db_Offset0MHz_4Carrier__
 
-<img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/4carrier_fft_capture_adrv9001.png" width="600"  hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/4carrier_fft_capture_adrv9001.png" width="800"  hspace="40"/>
 
 ### Shutting down the demo
 
