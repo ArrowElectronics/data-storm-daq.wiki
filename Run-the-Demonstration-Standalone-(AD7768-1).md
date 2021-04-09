@@ -91,7 +91,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/python_file_manager.png" width="400" hspace="40"/><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/python_source_code.png" width="400" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/python_source_code.png" width="400" hspace="40"/><br>
 
 - Run the Python source code
 
