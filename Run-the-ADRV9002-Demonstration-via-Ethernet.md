@@ -38,7 +38,7 @@ There are a few software components which need to be installed in order to run t
 #### IIO Oscilloscope&trade;
 
 IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded for Windows or Linux from this web site: 
-https://github.com/analogdevicesinc/iio-oscilloscope/releases (Download and install v0.11)
+https://github.com/analogdevicesinc/iio-oscilloscope/releases (Download and install v0.14)
 
 ### Define the host PC IP address
 
