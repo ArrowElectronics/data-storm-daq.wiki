@@ -133,7 +133,7 @@ View the wave in the time domain:
 View the wave in the frequency domain:
 
 * In the _Plot Type_ section select the __Frequency Domain__ mode.
-* Select a __4096 FFT Size__ and set _Average_ to __10__.
+* Select a __16384 FFT Size__ and set _Average_ to __10__.
 * Press the __Capture / Stop__ button for a continuous display of the spectrum.
 * Right click in the display plot and select __Peak Markers__
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/two_cw_tones_fft_capture_adrv9001.png" width="800" hspace="40"/>
