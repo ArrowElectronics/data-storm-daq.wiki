@@ -7,8 +7,8 @@ The AD7768-1 Platform is a complete development platform for applications for si
 
 ## Table of Contents
 1. [Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Quick-Start-Guide)
-2. [Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Architecture)
-3. [Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Build-the-Example-Design)
+2. [Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Architecture)
+3. [Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Build-the-Example-Design)
 
 
 
