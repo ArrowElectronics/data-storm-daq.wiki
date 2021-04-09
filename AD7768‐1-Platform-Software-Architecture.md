@@ -82,7 +82,7 @@ A snapshot of local Python development on the DataStorm DAQ is shown below.
 
 <br>
 
-**[Return to AD7768-1 Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Architecture)**
+**[Return to AD7768-1 Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Architecture)**
 
 <br>  
 
