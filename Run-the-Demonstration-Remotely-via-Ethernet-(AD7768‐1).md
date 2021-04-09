@@ -1,1 +1,176 @@
-s
+In addition to the DataStorm DAQ development kit running in standalone mode, it can also run while connected to computer remotely via an Ethernet cable.
+
+### Configuration for remote IIO Oscilloscope access via ethernet
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_Ext.png" width="1000" hspace="40"/>
+
+The AD7768-1&reg; Evaluation Platform in this configuration is comprised of the following components:
+The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
+* Analog Devices [EVAL-AD7768-1FMCZ] data converter board
+* Trenz Intel Cyclone V SoC [TEI0022 Development Board] (includes 12VDC power supply)
+* Computer with IIO Oscilloscope installed
+* Ethernet Cable
+* Micro USB cable
+* Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
+* Two (2) [BNC to SMB] Cables
+
+
+### Assemble the Hardware
+
+Follow the steps in the order shown below.
+   - Insert the Micro SD card into the SD card slot
+   - Insert the EVAL-AD7768-1FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
+   - Attach PC via ethernet cable
+   - Attach the Micro USB cable
+   - Connect the Signal Generator to the EVAL-AD7768-1FMCZ SMA connectors (channel 0)
+   - Ensure that Jumper VINSEL is in position B on the EVAL-AD7768-1 board, for it to be powered via the FMC connector.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/power_source_jumpers.png" hspace="20" width="300" />
+
+   - Connect the power supply to the TEI0022
+   - Plug the AC-DC adapter into an AC outlet
+
+### Signal Source
+
+A signal generator with 2 outputs is used to generate the differential signals driving the AD7768-1 inputs. The AD7768-1 expects the input signals to swing between AVSS and AVDD1. This means that the user is expected to provide a true differential input centered at VCOM (AVDD1-AVSS)/2.
+
+* Set up the first channel to generate the desired signal
+* Set up the second channel for tracking the first channel
+* Offset both channels with VCOM.
+
+### Software for remote IIO Oscilloscope access via ethernet
+
+There are a few software components that need to be installed in order to run this demo successfully:
+
+1. [IIO Oscilloscope&trade;](#iio-oscilloscope)
+2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/) 
+
+#### IIO Oscilloscope&trade;
+
+IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded for Windows or Linux from this web site: 
+https://github.com/analogdevicesinc/iio-oscilloscope/releases (Download and install v0.13)
+
+### Define the host PC IP address
+
+A wired ethernet point-to-point connection between the host PC and the embedded target is required. __[Use this link for instructions on how to assign a static IP address](https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/)__ to the host Ethernet adapter. Set the following values
+
+* IP address : 192.168.0.1
+
+* Subnet mask : 255.255.255.0
+
+* No entries required for the other fields
+
+### Connect to the target terminal
+
+* A wired Micro USB serial port connection between the host PC and the embedded target is required
+* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Select __115200__ baud
+* __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
+
+### Define the target IP address
+
+Type the following at the terminal prompt to set the target IP address
+
+* $ ifconfig eth0 192.168.0.2 up 
+
+### Launch IIO Oscilloscope
+
+___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserName/Appdata/Local directory. The next time IIO Oscilloscope is opened, the existence of this file delays connection to the target. It is recommended to delete the .osc_profile.ini (if it exists) prior to launching IIO Oscilloscope.
+
+### Connect to the target
+
+* Select the Discoverable/Scan option and click the ___Refresh___ button..
+* A successful connection results in discovery of the IIO devices. Press OK to continue. 
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/settings_windows_ad7768-1_remote.png" width="400" hspace="40"/><br>
+
+### Enable voltage0 ADC channel
+
+Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on ad7768-1 in the Plot Channels window. Select voltage0 .
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_enable_voltage0_ad7768-1.png" width="700" hspace="40"/><br>
+
+### Capture Time Domain Signals
+
+Press the Capture / Stop button to begin the capture process.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_time_capture_ad7768-1_remote.png" width="700" hspace="40"/><br>
+
+### Capture Frequency Domain Signals with Frequency Markers enabled
+
+Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_freq_capture_ad7768_1_remote.png" width="700" hspace="40"/><br>
+
+Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
+
+Note the information in the Marker window. This capture shows a signal source of 10 khz with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_freq_capture_w_markers_ad7768_1_remote.png" width="700" hspace="40"/><br>
+
+### Software for the Python demonstration
+
+There are a few software components that need to be installed in order to run this demonstration successfully:
+
+#### Install Python 3.7
+
+- Download [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) and run the installer
+
+- A typical installation location will be C:\Users\username\AppData\Local\Programs\Python
+
+- [Edit the Windows System PATH environment variable](https://datatofish.com/add-python-to-windows-path/) to add the path to the Python directory
+
+- Edit the Windows System PATH environment variable to add the path to the Python\Scripts directory
+
+#### Install PIP
+
+- Use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
+
+#### Install [LibIIO](https://wiki.analog.com/resources/tools-software/linux-software/libiio) - API library for IIO
+
+- Download and run the [LibIIO](https://ci.appveyor.com/api/projects/analogdevicesinc/libiio/artifacts/libiio-setup.exe?branch=master) installer
+ 
+#### Install PyADI-IIO and matplotlib 
+
+- Open a CMD shell. 
+
+        > pip install pyadi-iio
+        > python -m pip install -U matplotlib
+
+
+### Run the Python script
+
+The LibIIO library API enables access to the converter data from C code, Python code, or Matlab. A small sample of Python code is provided for the reader and can be run natively on the DataStorm DAQ.
+
+#### Download Python source code
+
+- Download the [python source code](https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad77681evb.py) from the github repository
+
+- Run the Python source code. Open a CMD shell
+
+        $ python3 ad77681evb.py
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/dsd_python_capture_remote2_ad7768-1.png" width="500" hspace="40"/><br>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/dsd_python_capture_remote_ad7768-1.png" width="500" hspace="40"/><br>
+
+### Shutting down the demo
+
+* Power down the target. Type the following at the terminal prompt  
+  
+        $ poweroff  
+
+* Wait until the linux terminal shows
+
+        $ reboot : System Halted
+
+* Close out IIO Oscilloscope and all associated windows  
+
+
+***
+
+__[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Quick-Start-Guide)__
+
+[EVAL-AD7768-1FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
+[TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
+[BNC to SMB]: <https://www.arrow.com/en/products/245103-05-18.00/amphenol>
