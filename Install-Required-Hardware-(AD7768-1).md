@@ -74,7 +74,7 @@ Follow the steps in the order shown below.
 
 __[Next- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD7768-1))__
 <br>  
-__[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Quick-Start-Guide__
+__[Return- to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Quick-Start-Guide)__
 
 [EVAL-AD7768-1FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD7768-1FMCZ&r=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
