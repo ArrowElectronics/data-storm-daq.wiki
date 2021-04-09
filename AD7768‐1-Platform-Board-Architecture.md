@@ -120,8 +120,8 @@ By default, VCM is set to position A.
 
 ***
   
-[**Return to AD7768-1 Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Board-Architecture#table-of-contents)  \
-[**Return to AD7768 Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Architecture)  \
+[**Return to AD7768-1 Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Board-Architecture#table-of-contents)  \
+[**Return to AD7768 Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Architecture)  \
 __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
 
 <br>  
