@@ -41,10 +41,10 @@ The build can take a significant period of time to complete. Open and regularly 
    
 ***  
 
-**[Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Build-Linux-&-the-Devicetree)**  
+**[Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Build-Linux-&-the-Devicetree)**  
 
-**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Build-the-Example-Design)**  
-**[Return to AD7768-1 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-User-Guide)**  
+**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Build-the-Example-Design)**  
+**[Return to AD7768-1 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-User-Guide)**  
 
 
 
