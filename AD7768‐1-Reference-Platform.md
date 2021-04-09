@@ -42,7 +42,7 @@ Each platform is provided with a unique _Quick Start Guide_, ensuring a good out
 
 The following platforms are available
 
-* [AD7768-1 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-User-Guide)
+* [AD7768-1 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-User-Guide)
 
 <br>  
 
