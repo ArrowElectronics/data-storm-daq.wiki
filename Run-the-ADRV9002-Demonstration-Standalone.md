@@ -22,8 +22,8 @@ Follow the steps in the order shown below.
 1. Insert the EVAL-ADRV9002NP/W1/PCBZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
 2. Attach the monitor to the TEI0022 using an HDMI cable
 3. Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
-4. Connect the RG316 RF Cables between RX2A_IN and RX2_OUT SMA connectors
-5. Connect the RG316 RF Cables between RX1A_IN and RX1_OUT SMA connectors
+4. Connect the RG316 RF Cables between RX2A_IN and TX2_OUT SMA connectors
+5. Connect the RG316 RF Cables between RX1A_IN and TX1_OUT SMA connectors
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/ADRV9002_loopback.png" width="300" hspace="40"/>
 
@@ -75,5 +75,5 @@ __[Return to ADRV9002 Quick Start Guide](https://github.com/ArrowElectronics/dat
 
 
 [EVAL-ADRV9002NP/W1/PCBZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-adrv9002.html#eb-overview>
-[TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
+[TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 [RG316 SMA RF Cables]: <https://www.arrow.com/en/products/135101-01-m0.25/amphenol-rf>
