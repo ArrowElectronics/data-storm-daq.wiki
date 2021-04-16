@@ -14,7 +14,7 @@ The ADRV9002 Evaluation Platform in this configuration is comprised of the follo
 
 Set the 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/vid_sw.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw.png" width="1000" hspace="40"/>
 
 ### Assemble the Hardware
 
