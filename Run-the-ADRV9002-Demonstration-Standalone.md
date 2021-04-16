@@ -39,27 +39,93 @@ _IIO Oscilloscope_ will be automatically launched on the system desktop. No conf
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
 
-### Enable voltage0 ADC channel
+### Receiver / Transmitter settings
 
-Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0
+Set the Local Oscillator for the receiver and transmitter to be 2400 MHz. Set the transmitter attenuation to -24 dB.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/rx_tx_settings.png" width="600" hspace="40"/><br>
 
-### Capture Time Domain Signals
+### Transmit DDS Waveforms
 
-Press the Capture / Stop button to begin the capture process.
+The IIO Oscilloscope includes _Transmit_ / _Direct Digital Synthesis_ (DDS) waveform controls. Users specify, through the GUI, a selection of waveforms to be transmitted. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/time_domain_100khz.png" width="700" hspace="40"/><br>
+## Transmit a One CW tone
 
-### Capture Frequency Domain Signals with Frequency Markers enabled
+* Select the __One CW Tone__ option in the _DDS mode_ pulldown menu
+* Select an appropriate frequency. 10 kHz is suitable for the 1.92 MSPS sample rate.
+* Select a _Scale_ of **-18 dB** (default)
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/one_cw_tone_adrv9001.png" width="400" hspace="40"/>
 
-Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
+## View the waveform
 
-Right click in the _IIO Oscilloscope_ plot area. Select a marker option. Press the Capture / Stop button to begin the capture process with markers.
+View the wave in the time domain:
 
-Note the information in the Marker window. This capture shows a signal source of 100 khz with harmonic components.
+* Switch to the _Plot_ window. Add a Plot window if necessary. __File --> New Plot__
+* In the _Plot Channels_ section select __voltage0_i__ and __voltage0_q__
+* In the _Plot Type_ section select the __Time Domain__ mode
+* Press the __Capture / Stop__ button for a continuous waveform. Press the __Single Shot capture__ to obtain a snapshot.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/fre_domain_100khz.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/one_cw_tone_capture_adrv9001.png" width="800" hspace="40"/><br>
+
+View the wave in the frequency domain:
+
+* In the _Plot Type_ section select the __Frequency Domain__ mode.
+* Select a __16384 FFT Size__ and set Average to __10__.
+* Press the __Capture / Stop__ button for a continuous display of the spectrum.
+* Right click in the display plot and select __Peak Markers__  
+_(Note that your peak marker values may differ from those shown in the image.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/one_cw_tone_fft_capture_adrv9001.png" width="800" hspace="40"/>
+
+## Transmit Two CW tones
+
+* Select the __Two CW Tones__ option in the _DDS mode_ pulldown menu
+* Select appropriate frequencies. __10__ and __30 kHz__ are suitable choices.
+* Select a Scale of **-18 dB** (default)
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/two_cw_tones_adrv9001.png" width="400" hspace="40"/>
+
+## View the waveform
+
+View the wave in the time domain:
+
+* Switch to the _Plot_ window. Add a Plot window if necessary. __File --> New Plot__
+* In the _Plot Channels_ section select __voltage0_i__ and __voltage_q__
+* In the _Plot Type_ section select the __Time Domain__ mode
+* Press the __Capture / Stop__ button for a continuous waveform. Press the __Single Shot__ capture to obtain a snapshot.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/two_cw_tones_capture_adrv9001.png" width="800"  hspace="40"/>
+
+View the wave in the frequency domain:
+
+* In the _Plot Type_ section select the __Frequency Domain__ mode.
+* Select a __16384 FFT Size__ and set _Average_ to __10__.
+* Press the __Capture / Stop__ button for a continuous display of the spectrum.
+* Right click in the display plot and select __Peak Markers__
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/two_cw_tones_fft_capture_adrv9001.png" width="800" hspace="40"/>
+
+## Transmit Complex waveforms
+
+* Select the __DAC Buffer Output__ option in the _DDS mode_ pulldown menu
+* Select __qam16_20M__ waveform
+* Select DAC Channels __voltage0__ and __voltage1__
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dac_buffer_output_adrv9001.png" width="400" hspace="40"/>
+
+View the wave in the frequency domain:
+
+* In the _Plot Type_ section select the __Frequency Domain__ mode.
+* Select a __4096 FFT Size__ and set _Average_ to __10__.
+* Press the __Capture / Stop__ button for a continuous display of the spectrum.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/qam16_20M_fft_capture_adrv9001.png" width="800" hspace="40"/>
+
+Change the file selection to __LTE20__
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/lte20_fft_capture_adrv9001.png" width="800" hspace="40"/>
+
+Change the file selection to __Tx_20MHz_245.76Msps_PeakScaling3.0dBFS_ETM1.1_PAR7.5db_Offset0MHz_4Carrier__
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/4carrier_fft_capture_adrv9001.png" width="800"  hspace="40"/>
 
 ### Shutting down the demo
 
