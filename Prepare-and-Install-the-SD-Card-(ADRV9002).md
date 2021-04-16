@@ -1,6 +1,8 @@
 This can be done with a Windows host.
 Follow the instructions included in the case in which your kit was shipped to determine whether this step is required, or check the contents of the SD card on your host file system.  If you don't see the image already installed, then proceed with the instructions below. 
 
+**Note : This requires a 16GB micro-SD card**
+
 ### Copy the bootable image to the SD card using a Windows host
 1. Download the SD card image [adrv9002_tei0022_02_20210416.tar.gz](https://s3.amazonaws.com/arrow_sjk/adrv9002_tei0022_02_20210416.tar.gz)
 
