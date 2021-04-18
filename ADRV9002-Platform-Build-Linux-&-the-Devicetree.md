@@ -12,9 +12,9 @@
   
         $ cd linux  
 
-4. Check out the Altera 4.19 branch  
+4. Check out the Altera 5.4 branch  
   
-        $ git checkout altera_4.19 
+        $ git checkout altera_5.4 
   
 5. Set the defconfig  
 
@@ -26,7 +26,7 @@
   
 7. Build the device tree blob  
 
-        $ make socfpga_cyclone5_tei0022_adrv9002.dtb 
+        $ make socfpga_cyclone5_tei0022_02_axi_hdmi_adrv9002_rx2tx2.dtb 
 
 <br><br>
 
