@@ -41,7 +41,7 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 
 Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(ADRV9002)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
 
-Double click on the desktop icon to launch _IIO Oscilloscope_.
+Double click on the desktop icon to launch _IIO Oscilloscope_. A password will be required. It is _**analog**_
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default_local.png" width="700" hspace="40"/><br>
 
