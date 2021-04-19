@@ -148,7 +148,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 - Run the Python source code. Open a CMD shell
 
-        $ python3 ad7768evb.py
+        $ python ad7768evb.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/dsd_python_capture_remote2.png" width="500" hspace="40"/><br>
 
