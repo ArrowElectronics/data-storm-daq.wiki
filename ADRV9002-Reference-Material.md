@@ -7,4 +7,4 @@ The following are useful for platform developers
 1. [ADRV9002 Design File Package](https://form.analog.com/Form_Pages/Catalina/CatalinaDesign.aspx?prodid=ADRV9002)
 <br>  
   
-__[Return to ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide#table-of-contents)__\
+__[Return to ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide#table-of-contents)__
