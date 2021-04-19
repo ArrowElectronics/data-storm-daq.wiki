@@ -9,9 +9,10 @@ The ADRV9002 Platform is a complete development platform for applications that r
 
 ## Table of Contents
 1. [Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Quick-Start-Guide)
-2. [Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Architecture)
-3. [Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-the-Example-Design)
-4. [Software Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Software-Architecture)
+1. [Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Architecture)
+1. [Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-the-Example-Design)
+1. [Software Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Software-Architecture)
+1. [Reference Material](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Material)
 
 <br>  
   
