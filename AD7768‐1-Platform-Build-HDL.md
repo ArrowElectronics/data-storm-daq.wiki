@@ -28,7 +28,7 @@ Create a directory where all the project repositories can be cloned from github.
 - then do the following to update the files in the working tree...  
 
         $ cd hdl  
-        $ git checkout R18.1_TE_DSD_1.3
+        $ git R20.1_TE_DSD_1.0
 
 ### 3 - Execute the build  
 
