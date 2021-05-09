@@ -30,13 +30,15 @@ Follow the steps in the order shown below.
 6. Connect the power supply to the TEI0022
 7. Plug the AC-DC adapter into an AC outlet
 
-### Configure BOOTSEL
+### Configure BOOTSEL Dip Switches
 
-### Configure FMC_VADJ
+### Configure FMC_VADJ DIP Switches
 
 The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FMC interface. This is an adjustable voltage. It must be set to 1.8V. **Failure to do so can potentially cause damage** to the EVAL-ADRV9002NP/W1/PCBZ. Modify the VID_SW DIP switch settings to select 1.8V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw.png" width="700" hspace="40"/>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_vid_1p8" width="700" hspace="40"/>
 
 
 ## Run the demonstration standalone
