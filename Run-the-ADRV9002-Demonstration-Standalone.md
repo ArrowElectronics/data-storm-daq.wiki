@@ -32,11 +32,11 @@ Follow the steps in the order shown below.
 
 ### Configure BOOTSEL DIP Switches
 
-SEt the processor to boot from the SD card.
+Select the SD card as the boot source for the processor.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/bootsel_sw.png" width="600" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/bootsel_sw.png" width="600" hspace="40"/><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_bootsel.png" width="400" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_bootsel.png" width="400" hspace="40"/><br>
 
 ### Configure FMC_VADJ DIP Switches
 
