@@ -14,6 +14,21 @@ The AD7768-1 Evaluation Platform in this configuration is comprised of the follo
 * Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
 * Two (2) [BNC to SMB] Cables
 
+### Configure BOOTSEL DIP Switches
+
+Select the SD card as the boot source for the processor.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/bootsel_sw.png" width="600" hspace="40"/><br>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_bootsel.png" width="400" hspace="40"/><br>
+
+### Configure FMC_VADJ DIP Switches
+
+The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FMC interface. This is an adjustable voltage. It must be set to 1.8V. **Failure to do so can potentially cause damage** to the EVAL-ADRV9002NP/W1/PCBZ. Modify the VID_SW DIP switch settings to select 1.8V.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw.png" width="700" hspace="40"/>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_vid_1p8.png" width="400" hspace="40"/>
 
 ### Assemble the Hardware
 
