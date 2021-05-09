@@ -32,7 +32,9 @@ Follow the steps in the order shown below.
 
 ### Configure BOOTSEL DIP Switches
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/bootsel_sw.png" width="700" hspace="40"/>
+SEt the processor to boot from the SD card.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/bootsel_sw.png" width="600" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_bootsel.png" width="400" hspace="40"/>
 
