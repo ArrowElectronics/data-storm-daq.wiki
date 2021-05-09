@@ -30,9 +30,11 @@ Follow the steps in the order shown below.
 6. Connect the power supply to the TEI0022
 7. Plug the AC-DC adapter into an AC outlet
 
-### Configure BOOTSEL Dip Switches
+### Configure BOOTSEL DIP Switches
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_bootsel.png" width="700" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/bootsel_sw.png" width="700" hspace="40"/>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_bootsel.png" width="400" hspace="40"/>
 
 ### Configure FMC_VADJ DIP Switches
 
@@ -40,7 +42,7 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw.png" width="700" hspace="40"/>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_vid_1p8.png" width="700" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_vid_1p8.png" width="400" hspace="40"/>
 
 
 ## Run the demonstration standalone
