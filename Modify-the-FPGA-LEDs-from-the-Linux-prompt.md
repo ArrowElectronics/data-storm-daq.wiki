@@ -61,7 +61,7 @@ leds is instantiated with the generic gpio-leds driver. It in turn declares two 
 
 The Linaro XFCE desktop is shown below. XFCE [documentation](https://docs.xfce.org/) is available.
 
-Open a shell by double clicking on the Terminal Emulator icon on the desktop.
+Open a shell by double clicking on the Root Terminal Emulator icon on the desktop.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/desktop_clear.png" width="800" hspace="40"/>
 
@@ -72,8 +72,6 @@ View the Device Tree from Linux
 Examine the led devices
 
         $ ls /sys/class/leds
-
-__Note:__ before you can execute the commands below, you need to be logged in as root. Type "su"\<CR\> and use "analog" for the password.
 
 Turn fpga_led0 on from the linux prompt
 
