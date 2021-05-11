@@ -33,7 +33,7 @@ Create a directory where the hdl and linux repositories can be cloned from githu
 - then do the following to update the files in the working tree...  
 
         $ cd hdl  
-        $ git checkout R18.1_TE_DSD_1.3
+        $ git checkout R20.1_TE_DSD_1.0
 
 - The 4 files listed in the table above are in __~/datastorm_daq/hdl/projects/arrow_ghrd/tei0022/partial_source__
 
