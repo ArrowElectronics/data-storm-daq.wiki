@@ -1,6 +1,6 @@
 # Modify and build the Device Tree 
 
-1. Edit the [/home/soceds/datastorm_daqlinux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_03_arrow_ghrd.dts](https://github.com/ArrowElectronics/linux/blob/altera_4.19/arch/arm/boot/dts/socfpga_cyclone5_tei0022_arrow_ghrd.dts) [device tree](https://en.wikipedia.org/wiki/Device_tree#:~:text=In%20computing%2C%20a%20device%20tree,the%20buses%20and%20the%20peripherals.).
+1. Edit the [/home/soceds/datastorm_daqlinux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_03_arrow_ghrd.dts](https://github.com/ArrowElectronics/linux/blob/altera_4.19/arch/arm/boot/dts/socfpga_cyclone5_tei0022_03_arrow_ghrd.dts) [device tree](https://en.wikipedia.org/wiki/Device_tree#:~:text=In%20computing%2C%20a%20device%20tree,the%20buses%20and%20the%20peripherals.).
 
         $ gedit /home/soceds/datastorm_daq/linux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_03_arrow_ghrd.dts
 
