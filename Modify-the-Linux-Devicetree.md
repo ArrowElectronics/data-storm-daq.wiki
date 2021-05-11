@@ -8,7 +8,7 @@ Search for the keywords **_uncomment_**. Remove the comments around those sectio
 
 2. Build the modified device tree blob  
 
-        $ make socfpga_cyclone5_tei0022_arrow_ghrd.dtb 
+        $ make socfpga_cyclone5_tei0022_03_arrow_ghrd.dtb 
 
 
 <br><br>  
