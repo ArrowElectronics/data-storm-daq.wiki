@@ -93,7 +93,7 @@ This action opens the **HPS** configuration window.
    | **ODT Rtt nominal value** | RZQ/6 |   
    | **Memory write CAS latency setting** | 5 |
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_parameters_VM.png" width="500" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/sdram_memory_parameters_VM_rev03_hw.png" width="500" />  
 <br><br>  
 
 - Select the **Memory Timing** sub-tab and set the values as shown in the figure below:
