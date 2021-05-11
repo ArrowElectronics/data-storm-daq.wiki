@@ -21,7 +21,7 @@ Make note of the hps_bridge from the HPS to the FPGA on line 213. This allows FP
 
 2. Build the device tree blob  
 
-        $ make socfpga_cyclone5_tei0022_arrow_ghrd.dtb 
+        $ make socfpga_cyclone5_tei0022_03_arrow_ghrd.dtb 
 
 <br>
 
