@@ -1,5 +1,3 @@
-# Under Construction
-
 ## Introduction
 
 The ADRV9002 Platform is a complete development platform for applications that require  highly integrated, RF transceiver that has dual-channel transmitters, dual-channel receivers, integrated synthesizers, and digital signal processing functions interfaced to an FPGA.
