@@ -9,6 +9,15 @@ The following components are needed to Boot the DataStorm DAQ:
 * Keyboard and Mouse with USB connectors
 * Micro SD card
 
+### Configure BOOTSEL DIP Switches
+
+Select the SD card as the boot source for the processor.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/bootsel_sw.png" width="600" hspace="40"/><br>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_bootsel.png" width="400" hspace="40"/><br>
+
+### Configure FMC_VADJ DIP Switches
 
 ### Assemble the Hardware
 
