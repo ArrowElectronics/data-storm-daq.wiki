@@ -26,7 +26,7 @@
   
 7. Build the device tree blob  
 
-        $ make socfpga_cyclone5_tei0022_02_axi_hdmi_adrv9002_rx2tx2.dtb 
+        $ make socfpga_cyclone5_tei0022_03_axi_hdmi_adrv9002_rx2tx2.dtb 
 
 <br><br>
 
