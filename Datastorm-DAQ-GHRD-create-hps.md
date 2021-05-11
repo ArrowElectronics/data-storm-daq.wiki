@@ -87,7 +87,7 @@ This action opens the **HPS** configuration window.
    |:--|:--|  
    | **Memory device speed grade** | 800.0 MHz |
    | **Total interface width** | 32 (which will automatically update the Number of DQS groups to 4)| 
-   | **Row address width** | 16 | 
+   | **Row address width** | 15 | 
    | **Column address width** | 10 |   
    | **Memory CAS latency setting** | 5 | 
    | **ODT Rtt nominal value** | RZQ/6 |   
