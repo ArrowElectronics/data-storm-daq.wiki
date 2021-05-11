@@ -25,7 +25,7 @@
   
 7. Build the device tree blob  
 
-        $ make socfpga_cyclone5_tei0022_02_axi_hdmi_ad7768-1.dtb 
+        $ make socfpga_cyclone5_tei0022_03_axi_hdmi_ad7768-1.dtb 
 
 <br><br>
 
