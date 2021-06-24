@@ -4,7 +4,7 @@ Follow the instructions included in the case in which your kit was shipped to de
 **Note : This requires a 16GB micro-SD card**
 
 ### Copy the bootable image to the SD card using a Windows host
-1. Download the SD card image [adrv9002_tei0022_03_20210511.tar.gz](https://s3.amazonaws.com/arrow_sjk/adrv9002_tei0022_03_20210511.tar.gz)
+1. Download the SD card image [adrv9002_tei0022_03_20210511.tar.gz](https://s3.amazonaws.com/arrow_sjk/adrv9002_tei0022_03_20200511.tar.gz)
 
 2. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
   
