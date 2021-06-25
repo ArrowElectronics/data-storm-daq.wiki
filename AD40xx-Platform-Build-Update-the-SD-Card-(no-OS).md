@@ -9,8 +9,7 @@ In the previous sections methods are described to build the FPGA image, the Linu
 1. [Prepare and Install the SD Card](#prepare-and-install-the-sd-card)
 1. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
 1. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
-1. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
-1. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
+1. [Copy the no-OS application image to the SD card](#copy-the-no-os-application-image-to-the-sd-card)
 1. [Eject the SD card adapter](#eject-the-sd-card-adapter)
 
 ## Insert the SD card adapter
@@ -88,15 +87,9 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
         $ cp /home/soceds/ad40xx/hdl/projects/ad40xx_fmc/tei0022/soc_system.rbf /media/soceds/BOOT/output_files
 
-## Copy the Linux kernel image to the SD card
+## Copy the no-OS application image to the SD card
 
         $ cp /home/soceds/ad40xx/linux/arch/arm/boot/zImage /media/soceds/BOOT
-
-## Copy the devicetree file to the SD card
-
-        $ mv /home/soceds/ad40xx/linux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_03_axi_hdmi_ad4020.dtb /home/soceds/ad40xx/linux/arch/arm/boot/dts/soc_system.dtb 
-
-        $ cp /home/soceds/ad40xx/linux/arch/arm/boot/dts/soc_system.dtb /media/soceds/BOOT
 
 ## Eject the SD card adapter
 
