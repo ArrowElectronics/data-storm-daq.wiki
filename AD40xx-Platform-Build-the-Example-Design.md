@@ -1,10 +1,10 @@
-The DataStorm DAQ can support both BareMetal (no-OS) or Linux software applications. To build for either of these chose the appropriate flow listed below. The first two steps are common to both flows.
+The DataStorm DAQ can support both BareMetal (no-OS) or Linux software applications. To build for either of these chose the appropriate flow listed below. The first two steps are common to both flows. Chose either step 3 OR step 4 (Linux or no-OS) for rest of the build.
 
 # Table of Contents 
 
 1. [Build HDL](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-HDL)
 1. [Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-uboot)
-1. Linux **OR**
+1. Linux
     1. [Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-Linux-&-the-Devicetree)
     1. [Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-Update-the-SD-Card)
 1. no-OS 
