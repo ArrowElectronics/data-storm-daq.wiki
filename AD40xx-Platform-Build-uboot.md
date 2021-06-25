@@ -45,6 +45,10 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 **[Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-Linux-&-the-Devicetree)**
 
+OR
+
+**[Next - Build no-OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-no-OS)**
+
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)**  
 **[Return to AD40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)**  
 
