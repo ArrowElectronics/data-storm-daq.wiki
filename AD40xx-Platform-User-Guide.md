@@ -7,10 +7,8 @@ The AD40XX Platform is a complete development platform for applications that req
 
 ## Table of Contents
 1. [Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)
-2. [Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
-3. [Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)
-
-
+1. [Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)
+1. [Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)
 
 <br>  
   
