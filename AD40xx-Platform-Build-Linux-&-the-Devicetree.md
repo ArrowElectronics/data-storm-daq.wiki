@@ -31,7 +31,7 @@
   
 ***  
 
-**[Next - Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-uboot)**  
+**[Next - Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-Update-the-SD-Card)**
 
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)**  
 **[Return to AD40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)**  
