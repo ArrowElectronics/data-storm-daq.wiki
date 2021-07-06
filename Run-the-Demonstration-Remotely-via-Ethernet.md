@@ -122,6 +122,119 @@ Note the information in the Marker window.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers_windows.png" width="700" hspace="40"/><br>
 
+### Software for the Python demonstration
+
+There are a few software components that need to be installed in order to run this demonstration successfully:
+
+#### Install Python 3.7 (on Windows platform only)
+
+- Download [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) and run the installer
+
+- A typical installation location will be C:\Users\username\AppData\Local\Programs\Python
+
+- [Edit the Windows System PATH environment variable](https://datatofish.com/add-python-to-windows-path/) to add the path to the Python directory
+
+- Edit the Windows System PATH environment variable to add the path to the Python\Scripts directory
+
+#### Install PIP
+
+- For Linux platforms, use the relevant package managers to install python3 pip packages. For Debian-based distributions, follow [this](https://www.geeksforgeeks.org/how-to-install-pip-in-linux/) tutorial to install the same.
+- For Windows platforms, use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
+
+#### Install LibIIO - API library for IIO
+
+- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
+- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+ 
+#### Install PyADI-IIO and matplotlib 
+
+- Open a CMD shell. 
+
+        > pip install pyadi-iio
+        > python -m pip install -U matplotlib
+
+
+#### Download Python source code
+
+- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad4020evb.py) from the github repository
+
+- Run the Python source code. Open a CMD shell
+
+        $ python3 ad4020evb.py
+
+This capture shows a signal source of 25 kHz with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_remote_terminal_script_run_2.png" width="500" hspace="40"/><br>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_remote_output_3.png" width="500" hspace="40"/><br>
+
+### Software for the C demonstration
+
+There are a few software components that need to be installed in order to run this demonstration successfully:
+
+#### Install GCC
+
+- For Windows machines, follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your windows machine
+- For Linux machines, run the relevant commands depending on distribution to install GCC and its related dependencies
+
+#### Install LibIIO - API library for IIO
+
+- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
+- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+
+#### Run the C programs
+- Download the C source code
+
+        Download the C source code from the github repository
+
+- Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
+
+        $ gcc ad4020-iiostream.c -o ad4020-iiostream -liio
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_c_remote_compile_1.png" width="600" hspace="40"/><br>
+
+- Run the C executable (use your relevant target IP address here)
+
+        $ ./ad4020-iiostream ip:192.168.0.2
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_c_remote_output_2.png" width="600" hspace="40"/><br>
+
+### Software for the MATLAB demonstration
+
+**NOTE**: This demonstration requires a licensed version of MATLAB and Simulink along with the Communication Toolbox installed.
+
+There are a few software components that need to be installed in order to run this demonstration successfully:
+
+#### Install MATLAB
+
+- Follow [these](https://in.mathworks.com/help/install/ug/install-products-with-internet-connection.html) instructions to install MATLAB and Simulink
+- Use Add-On Manager to install [Communication Toolbox](https://www.mathworks.com/products/communications.html) in MATLAB
+
+#### Install LibIIO - API library for IIO
+
+- Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+
+### Run MATLAB
+- Review the MATLAB source code
+
+        Download the MATLAB source code from the github repository
+
+- Open the Simulink model AD4020.slx file
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/simulink_model_ad4020.png" width="600" hspace="40"/><br>
+
+- Double click on the system object block of ad4020. Set your relevant target IP Address in the "IP Address".
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/system_object_configuration_ad4020.png" width="600" hspace="40"/><br>
+
+- Set your preferred stop time and run the simulation to see waveforms
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_matlab_remote_output_timescope_1.png" width="600" hspace="40"/><br>
+
+This capture shows a signal source of 25 kHz with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_matlab_remote_output_spectrum_2.png" width="600" hspace="40"/><br>
+
 ### Shutting down the demo
 
 * Power down the target. Type the following at the terminal prompt  
