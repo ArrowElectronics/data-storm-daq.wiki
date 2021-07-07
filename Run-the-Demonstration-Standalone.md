@@ -105,6 +105,9 @@ The LibIIO library API enables access to the converter data from C code, Python 
         $ python3 ad4020evb.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_local_terminal_script_run_3.png" width="600" hspace="40"/><br>
+
+This capture shows a signal source of 25 kHz with harmonic components.
+
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_local_output_4.png" width="600" hspace="40"/><br>
 
 #### Review the C source code
@@ -144,14 +147,10 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 
 ***
-  
-<br><br>  
-
 
 __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
 
-
-<br><br>
+<br>
 
 [EVAL-AD400x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD400x-FMCZ&r=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
