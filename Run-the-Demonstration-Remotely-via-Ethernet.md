@@ -183,9 +183,7 @@ There are a few software components that need to be installed in order to run th
 - For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 #### Run the C programs
-- Download the C source code
-
-        Download the C source code from the github repository
+- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad4020-iiostream.c) from the github repository
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
@@ -215,9 +213,7 @@ There are a few software components that need to be installed in order to run th
 - Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 ### Run MATLAB
-- Review the MATLAB source code
-
-        Download the MATLAB source code from the github repository
+- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/ad4020) from the github repository
 
 - Open the Simulink model AD4020.slx file
 
