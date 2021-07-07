@@ -39,6 +39,8 @@ Applications built in MATLAB, Python, or C/C++ can use the LibIIO drivers to acc
 
 ## Remote Development Configuration
 
+### Python Application Development
+
 The diagram below shows Python application development on a remote PC.
 
 The DataStorm DAQ is configured with
@@ -55,7 +57,43 @@ The host PC is configured with
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/remote_configuration-ad7768-1.png" width="700" />
 
+### C Application Development
+
+The diagram below shows C application development on a remote host PC.
+
+The DataStorm DAQ is configured with
+* Linux kernel and IIO subsystem
+* AD7768-1 IIO driver
+* IIOD server for network communication
+
+The host PC is configured with
+
+* Windows (or Linux) LibIIO library
+* GCC for C program compilation
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/c_remote_configuration-ad7768-1.png" width="700" />
+
+### MATLAB Application Development
+
+The diagram below shows MATLAB application development on a remote host PC.
+
+The DataStorm DAQ is configured with
+
+* Linux kernel and IIO subsystem
+* AD7768-1 IIO driver
+* IIOD server for network communication
+
+The host PC is configured with
+
+* Windows (or Linux) LibIIO library
+* Licensed version of MATLAB and Simulink
+* Communication Toolbox Add-On Installed
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/matlab_remote_configuration-ad7768-1.png" width="700" />
+
 ## Local Development Configuration
+
+### Python Application Development
 
 The diagram below shows Python application development locally on a DataStorm DAQ.
 
@@ -74,7 +112,28 @@ The DataStorm DAQ is configured with
 
 A snapshot of local Python development on the DataStorm DAQ is shown below.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/dsd_python_capture2_ad7768-1.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/dsd_ad7768-1_python_local_demo.png" width="700" />  
+
+<br>
+
+### C Application Development
+
+The diagram below shows C application development locally on a DataStorm DAQ.
+
+The DataStorm DAQ is configured with
+
+* Linux kernel and IIO subsystem
+* AD7768-1 IIO driver
+* IIOD server for network communication
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/c_local_configuration-ad7768-1.png" width="700" />
+
+<br>
+<br>
+
+A snapshot of local C application development on the DataStorm DAQ is shown below.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/dsd_ad7768-1_c_local_demo.png" width="700" />  
 
 <br>
 
