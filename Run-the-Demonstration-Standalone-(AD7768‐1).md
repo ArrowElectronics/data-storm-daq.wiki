@@ -1,7 +1,7 @@
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 
 ## Configuration for local IIO Oscilloscope access
-<br><br>
+<br>
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768_1_platform_int.png" width="1000" hspace="40"/>
@@ -87,32 +87,61 @@ Note the information in the Marker window. This capture shows a signal source of
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_10kHz_markers_admx1002.png" width="700" hspace="40"/><br>
 
-### Run the Python script
+### Run the Example Applications
 
-The LibIIO library API enables access to the converter data from C code, Python code, or Matlab. A small sample of Python code is provided for the reader and can be run natively on the DataStorm DAQ.
+The LibIIO library API enables access to the converter data from C code, Python code, or MATLAB. A small sample of C and Python codes are provided for the reader and can be run natively on the DataStorm DAQ.
 
 #### Review the Python source code
 
 - Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
 
-        $ cd examples
+        $ cd examples/python-examples
         $ thunar
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/python_terminal_emulator1.png" width="400" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
 
 - Review the Python source code
 
-        Double click on the file ad7768-1evb.py to review in the text editor
+        Double click on the file ad7768evb-1.py to review in the text editor
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/python_file_manager.png" width="400" hspace="40"/><br>
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/python_source_code.png" width="400" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_file_manager_2.png" width="800" hspace="40"/><br>
 
 - Run the Python source code
 
-        $ python3 ad7768-1evb.py
+        $ python3 ad7768evb-1.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/python_run_snapshot_ad7768-1.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_terminal_output_3.png" width="600" hspace="40"/><br>
+
+This capture shows a signal source of 10 kHz with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_output_4.png" width="600" hspace="40"/><br>
+
+#### Review the C source code
+
+- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+
+        $ cd examples/c-examples
+        $ thunar
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+
+- Review the C source code
+
+        Double click on the file ad7768-1-iiostream.c to review in the text editor
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_file_manager_2.png" width="600" hspace="40"/><br>
+
+- Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
+
+        $ gcc ad7768-1-iiostream.c -o ad7768-1-iiostream -liio
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_source_compile_3.png" width="600" hspace="40"/><br>
+
+- Run the C executable
+
+        $ ./ad7768-1-iiostream
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_output_4.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
@@ -125,6 +154,8 @@ The LibIIO library API enables access to the converter data from C code, Python 
 ***
 
 __[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Quick-Start-Guide)__
+
+<br>
 
 [EVAL-AD7768-1-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
 [TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
