@@ -127,7 +127,7 @@ Note the information in the Marker window. This capture shows a signal source of
 
 There are a few software components that need to be installed in order to run this demonstration successfully:
 
-#### Install Python 3.7
+#### Install Python 3.7 (on Windows platform only)
 
 - Download [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) and run the installer
 
@@ -139,11 +139,13 @@ There are a few software components that need to be installed in order to run th
 
 #### Install PIP
 
-- Use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
+- For Linux platforms, use the relevant package managers to install python3 pip packages. For Debian-based distributions, follow [this](https://www.geeksforgeeks.org/how-to-install-pip-in-linux/) tutorial to install the same.
+- For Windows platforms, use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
 
-#### Install [LibIIO](https://wiki.analog.com/resources/tools-software/linux-software/libiio) - API library for IIO
+#### Install LibIIO - API library for IIO
 
-- Download and run the [LibIIO](https://ci.appveyor.com/api/projects/analogdevicesinc/libiio/artifacts/libiio-setup.exe?branch=master) installer
+- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
+- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
  
 #### Install PyADI-IIO and matplotlib 
 
@@ -153,21 +155,80 @@ There are a few software components that need to be installed in order to run th
         > python -m pip install -U matplotlib
 
 
-### Run the Python script
-
-The LibIIO library API enables access to the converter data from C code, Python code, or Matlab. A small sample of Python code is provided for the reader and can be run natively on the DataStorm DAQ.
-
 #### Download Python source code
 
-- Download the [python source code](https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768evb.py) from the github repository
+- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad7768evb.py) from the github repository
 
 - Run the Python source code. Open a CMD shell
 
-        $ python ad7768evb.py
+        $ python3 ad7768evb.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/dsd_python_capture_remote2.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_terminal_2.png" width="500" hspace="40"/><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/dsd_python_capture_remote.png" width="500" hspace="40"/><br>
+This capture shows a signal source of 10 kHz with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_output_1.png" width="500" hspace="40"/><br>
+
+### Software for the C demonstration
+
+There are a few software components that need to be installed in order to run this demonstration successfully:
+
+#### Install GCC
+
+- For Windows machines, follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your windows machine
+- For Linux machines, run the relevant commands depending on distribution to install GCC and its related dependencies
+
+#### Install LibIIO - API library for IIO
+
+- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
+- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+
+#### Run the C programs
+- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad7768-iiostream.c) from the github repository
+
+- Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
+
+        $ gcc ad7768-iiostream.c -o ad7768-iiostream -liio
+
+- Run the C executable (use your relevant target IP address here)
+
+        $ ./ad7768-iiostream ip:192.168.0.2
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_remote_compile_output_1.png" width="600" hspace="40"/><br>
+
+### Software for the MATLAB demonstration
+
+**NOTE**: This demonstration requires a licensed version of MATLAB and Simulink along with the Communication Toolbox installed.
+
+There are a few software components that need to be installed in order to run this demonstration successfully:
+
+#### Install MATLAB
+
+- Follow [these](https://in.mathworks.com/help/install/ug/install-products-with-internet-connection.html) instructions to install MATLAB and Simulink
+- Use Add-On Manager to install [Communication Toolbox](https://www.mathworks.com/products/communications.html) in MATLAB
+
+#### Install LibIIO - API library for IIO
+
+- Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+
+### Run MATLAB
+- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/ad7768) from the github repository
+
+- Open the Simulink model DAQ7768.slx file
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/simulink_model_with_spectrum_ad7768.png" width="600" hspace="40"/><br>
+
+- Double click on the system object block of axi-ad7768-adc. Set your relevant target IP Address in the "IP Address".
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/system_object_configuration_ad7768.png" width="600" hspace="40"/><br>
+
+- Set your preferred stop time and run the simulation to see waveforms
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_matlab_remote_timescope-2.png" width="600" hspace="40"/><br>
+
+This capture shows a signal source of 10 kHz with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_matlab_remote_spectrum-1.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
