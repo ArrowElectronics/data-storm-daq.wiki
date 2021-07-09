@@ -163,11 +163,11 @@ There are a few software components that need to be installed in order to run th
 
         $ python3 ad7768evb.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_terminal_2.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_remote_script_run_2.png" width="500" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz with harmonic components.
+This capture shows a signal source of 5 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_output_1.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_remote_output_3.png" width="500" hspace="40"/><br>
 
 ### Software for the C demonstration
 
@@ -190,11 +190,13 @@ There are a few software components that need to be installed in order to run th
 
         $ gcc ad7768-iiostream.c -o ad7768-iiostream -liio
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_remote_compile_3.png" width="600" hspace="40"/><br>
+
 - Run the C executable (use your relevant target IP address here)
 
         $ ./ad7768-iiostream ip:192.168.0.2
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_remote_compile_output_1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_remote_output_4.png" width="600" hspace="40"/><br>
 
 ### Software for the MATLAB demonstration
 
@@ -222,13 +224,15 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/system_object_configuration_ad7768.png" width="600" hspace="40"/><br>
 
-- Set your preferred stop time and run the simulation to see waveforms
+- Set your preferred stop time and run the simulation to see waveforms. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_matlab_remote_timescope-2.png" width="600" hspace="40"/><br>
+**NOTE:** Channels are arranged top-down with channels 0 to 3 on the left and channels 4 to 7 on the right.
 
-This capture shows a signal source of 10 kHz with harmonic components.
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_matlab_remote_demo_timescope_1.png" width="600" hspace="40"/><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_matlab_remote_spectrum-1.png" width="600" hspace="40"/><br>
+This capture shows a signal source of 5 kHz in Channel 3 with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_matlab_remote_demo_spectrum_2.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
