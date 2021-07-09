@@ -1,7 +1,7 @@
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 
 ## Configuration for local IIO Oscilloscope access
-<br><br>
+
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int.png" width="1000" hspace="40"/>
@@ -102,19 +102,20 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 - Review the Python source code
 
-        Double click on the file ad7768evb.py to review in the text editor
+        - Double click on the file ad7768evb.py to review in the text editor
+        - Select your preferred channel (line 58/59 in image) to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_file_manager_2.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
 
 - Run the Python source code
 
         $ python3 ad7768evb.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_terminal_output_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_script_run_3.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz with harmonic components.
+This capture shows a signal source of 5 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_output_4.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_output_4.png" width="600" hspace="40"/><br>
 
 #### Review the C source code
 
@@ -127,21 +128,22 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 - Review the C source code
 
-        Double click on the file ad7768-iiostream.c to review in the text editor
+        - Double click on the file ad7768-iiostream.c to review in the text editor
+        - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_file_manager_2.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_file_explorer_2.png" width="900" hspace="40"/><br>
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
         $ gcc ad7768-iiostream.c -o ad7768-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_source_compile_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_compile_3.png" width="600" hspace="40"/><br>
 
 - Run the C executable
 
         $ ./ad7768-iiostream
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_output_4.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_output_3.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
