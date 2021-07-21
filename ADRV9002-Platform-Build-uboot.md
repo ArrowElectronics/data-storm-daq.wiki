@@ -30,7 +30,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 1. Build Preloader
 
-        $ cd /home/soceds/adrv9002/hdl/project/adrv9002_fmc/tei0022/software/spl_bsp
+        $ cd /home/soceds/adrv9002/hdl/project/adrv9001/tei0022/software/spl_bsp
         $ make  
   
 1. preloader-mkpimage.bin is located in the spl_bsp directory 
