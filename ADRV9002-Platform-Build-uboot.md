@@ -1,6 +1,6 @@
 # Table of Contents
 
-As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-HDL) and referenced when creating a custom version of uboot.
+As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-HDL) and referenced when creating a custom version of uboot.
 
 1. Open a shell (Ctrl+Alt+T)
   
