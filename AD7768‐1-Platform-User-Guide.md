@@ -1,6 +1,6 @@
 ## Introduction
 
-The AD7768-1 Platform is a complete development platform for applications for single channel, 24-bit, simultaneous sampling Σ-Δ ADC with sampling rates of up to 256 KSPS using either a serial SPI or parallel interface connected to an FPGA.
+The AD7768-1 Platform is a complete development platform for applications for single channel, 24-bit, simultaneous sampling Σ-Δ ADC with sampling rates of up to 256 KSPS using either a serial SPI interface connected to an FPGA.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768_1_dk.png" width="900" />
 
