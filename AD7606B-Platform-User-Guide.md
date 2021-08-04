@@ -2,7 +2,7 @@
 
 The AD7606B Platform is a complete development platform for applications for eight channel, 16-bit, successive approximation register (SAR) ADC with sampling rates of up to 800 KSPS using either a serial SPI or parallel interface connected to an FPGA.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_dk.png" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_dk.jpg" width="900" />
 
 
 ## Table of Contents
