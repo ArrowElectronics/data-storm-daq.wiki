@@ -7,8 +7,8 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7606B-FMCZ] data converter board
 * Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
-* Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
-* Two (2) [BNC to SMA] Cables
+* Signal Generator with single ended output or bipolar output
+* one (1) [BNC to SMA] Cables
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
@@ -38,20 +38,17 @@ Follow the steps in the order shown below.
 * Attach the monitor to the TEI0022 using an HDMI cable
 * Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
 * Connect the Signal Generator to the EVAL-AD7606B-FMCZ SMA connectors
-* Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7606B-FMCZ board, for it to be powered via the FMC connector
+* Ensure that Jumper JP5 is removed, Jumper JP1 is in position A to remove standby, Jumper JP6 is in position B to get internal voltage reference on ad7606b and Jumper JP2 is in position A to get +12V from FMC on the EVAL-AD7606B-FMCZ board, for it to be powered via the FMC connector.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/power_source_jumpers.png" hspace="20" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/source_jumpers.png" hspace="20" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/source_jumpers_1.png" hspace="20" width="300" />
 
 * Connect the power supply to the TEI0022
 * Plug the AC-DC adapter into an AC outlet
 
 ## Signal Source
 
-A signal generator with 2 outputs is used to generate the differential signals driving the AD7606B inputs. The AD7606B expects the input signals to swing between AVSS and AVDD1. This means that the user is expected to provide a true differential input centered at VCOM (AVDD1-AVSS)/2.
-
-* Set up the first channel to generate the desired signal
-* Set up the second channel for tracking the first channel
-* Offset both channels with VCOM.
+A signal generator with 1 outputs is used to generate the single ended or bipolar signal signals driving the AD7606B inputs. The AD7606B expects the input signals to swing between AGND and +/-AVCC. This means that the user is expected to provide a single ended bipolar input within +VCC to -VCC respect to AGND.
 
 ## Run the demonstration standalone
 
