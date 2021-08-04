@@ -2,7 +2,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 ## Configuration for local IIO Oscilloscope access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int.png" width="1000"/>
 
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7606B-FMCZ] data converter board
@@ -38,7 +38,7 @@ Follow the steps in the order shown below.
 * Attach the monitor to the TEI0022 using an HDMI cable
 * Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
 * Connect the Signal Generator to the EVAL-AD7606B-FMCZ SMA connectors
-* Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
+* Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7606B-FMCZ board, for it to be powered via the FMC connector
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
 
