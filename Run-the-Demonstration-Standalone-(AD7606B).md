@@ -1,0 +1,162 @@
+The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
+
+## Configuration for local IIO Oscilloscope access
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int.png" width="1000" hspace="40"/>
+
+The AD7606B Evaluation Platform in this configuration is comprised of the following components:
+* Analog Devices [EVAL-AD7606B-FMCZ] data converter board
+* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
+* Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
+* Two (2) [BNC to SMA] Cables
+* Monitor with HDMI input
+* HDMI cable
+* Keyboard and Mouse with USB connectors
+
+### Configure BOOTSEL DIP Switches
+
+Select the SD card as the boot source for the processor.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/bootsel_sw.png" width="600" hspace="40"/><br>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_bootsel.png" width="400" hspace="40"/><br>
+
+### Configure FMC_VADJ DIP Switches
+
+The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_vid_3p3.png" width="400" hspace="40"/>
+
+### Assemble the Hardware
+
+Follow the steps in the order shown below.
+
+* Insert the Micro SD card into the SD card slot
+* Insert the EVAL-AD7606B-FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
+* Attach the monitor to the TEI0022 using an HDMI cable
+* Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
+* Connect the Signal Generator to the EVAL-AD7606B-FMCZ SMA connectors
+* Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
+
+* Connect the power supply to the TEI0022
+* Plug the AC-DC adapter into an AC outlet
+
+## Signal Source
+
+A signal generator with 2 outputs is used to generate the differential signals driving the AD7606B inputs. The AD7606B expects the input signals to swing between AVSS and AVDD1. This means that the user is expected to provide a true differential input centered at VCOM (AVDD1-AVSS)/2.
+
+* Set up the first channel to generate the desired signal
+* Set up the second channel for tracking the first channel
+* Offset both channels with VCOM.
+
+## Run the demonstration standalone
+
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
+
+_IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default_ad7768.png" width="700" hspace="40"/><br>
+
+### Enable voltage0 ADC channel
+
+Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad7606-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0_trigger_ad7768.png" width="700" hspace="40"/><br>
+
+### Capture Time Domain Signals
+
+Select an appropriate number of Time Domain samples in the Plot Type window. Press the Capture / Stop button to begin the capture process.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_1kHz_admx1002.png" width="700" hspace="40"/><br>
+
+### Capture Frequency Domain Signals with Frequency Markers enabled
+
+Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_10kHz_fft_admx1002.png" width="700" hspace="40"/><br>
+
+Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
+
+Note the information in the Marker window. This capture shows a signal source of 10 khz with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_10kHz_markers_admx1002.png" width="700" hspace="40"/><br>
+
+### Run the Example Applications
+
+The LibIIO library API enables access to the converter data from C code, Python code, or MATLAB. A small sample of C and Python codes are provided for the reader and can be run natively on the DataStorm DAQ.
+
+#### Review the Python source code
+
+- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+
+        $ cd examples/python-examples
+        $ thunar
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+
+- Review the Python source code
+
+        - Double click on the file ad7606b-fmcz.py to review in the text editor
+        - Select your preferred channel to obtain readings from that specific channel
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
+
+- Run the Python source code
+
+        $ python3 ad7606b-fmcz.py
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_script_run_3.png" width="600" hspace="40"/><br>
+
+This capture shows a signal source of 10 kHz with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_output_4.png" width="600" hspace="40"/><br>
+
+#### Review the C source code
+
+- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+
+        $ cd examples/c-examples
+        $ thunar
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+
+- Review the C source code
+
+        - Double click on the file ad7606b-iiostream.c to review in the text editor
+        - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_file_explorer_2.png" width="900" hspace="40"/><br>
+
+- Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
+
+        $ gcc ad7606b-iiostream.c -o ad7606b-iiostream -liio
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_compile_3.png" width="600" hspace="40"/><br>
+
+- Run the C executable
+
+        $ ./ad7606b-iiostream
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_output_3.png" width="600" hspace="40"/><br>
+
+### Shutting down the demo
+
+* Power down the target. Launch a Root Terminal. Type the following  
+  
+        $ poweroff  
+
+* Wait 30 seconds and then you can safely power down the DataStorm DAQ
+
+***
+
+__[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Quick-Start-Guide)__
+
+[EVAL-AD7606B-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD7768FMCZ&r=true>
+[TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
+
+[BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
+
