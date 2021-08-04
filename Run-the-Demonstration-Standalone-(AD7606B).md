@@ -2,7 +2,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 ## Configuration for local IIO Oscilloscope access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_Int.png" width="1000"/>
 
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7606B-FMCZ] data converter board
@@ -40,7 +40,7 @@ Follow the steps in the order shown below.
 * Connect the Signal Generator to the EVAL-AD7606B-FMCZ SMA connectors
 * Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7606B-FMCZ board, for it to be powered via the FMC connector
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/power_source_jumpers.png" hspace="20" width="300" />
 
 * Connect the power supply to the TEI0022
 * Plug the AC-DC adapter into an AC outlet
@@ -59,31 +59,31 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 _IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default_ad7768.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/boot_default_ad7606b.png" width="700" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 
 Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad7606-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0_trigger_ad7768.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_enable_voltage0_trigger_ad7768.png" width="700" hspace="40"/><br>
 
 ### Capture Time Domain Signals
 
 Select an appropriate number of Time Domain samples in the Plot Type window. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_1kHz_admx1002.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_10kHz_admx1002.png" width="700" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_10kHz_fft_admx1002.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_10kHz_fft_admx1002.png" width="700" hspace="40"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
 Note the information in the Marker window. This capture shows a signal source of 10 khz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_10kHz_markers_admx1002.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_10kHz_markers_admx1002.png" width="700" hspace="40"/><br>
 
 ### Run the Example Applications
 
@@ -96,24 +96,24 @@ The LibIIO library API enables access to the converter data from C code, Python 
         $ cd examples/python-examples
         $ thunar
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
 
 - Review the Python source code
 
         - Double click on the file ad7606b-fmcz.py to review in the text editor
         - Select your preferred channel to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
 
 - Run the Python source code
 
         $ python3 ad7606b-fmcz.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_script_run_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_script_run_3.png" width="600" hspace="40"/><br>
 
 This capture shows a signal source of 10 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_output_4.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_output_4.png" width="600" hspace="40"/><br>
 
 #### Review the C source code
 
@@ -122,26 +122,26 @@ This capture shows a signal source of 10 kHz with harmonic components.
         $ cd examples/c-examples
         $ thunar
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
 
 - Review the C source code
 
         - Double click on the file ad7606b-iiostream.c to review in the text editor
         - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_file_explorer_2.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_file_explorer_2.png" width="900" hspace="40"/><br>
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
         $ gcc ad7606b-iiostream.c -o ad7606b-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_compile_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_compile_3.png" width="600" hspace="40"/><br>
 
 - Run the C executable
 
         $ ./ad7606b-iiostream
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_output_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_output_3.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
@@ -155,7 +155,7 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 __[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Quick-Start-Guide)__
 
-[EVAL-AD7606B-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD7768FMCZ&r=true>
+[EVAL-AD7606B-FMCZ]: <https://www.arrow.com/en/products/eval-ad7606bfmcz/analog-devices>
 [TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
 
 [BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
