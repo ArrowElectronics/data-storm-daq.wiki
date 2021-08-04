@@ -2,7 +2,7 @@
 
 This document describes the DataStorm DAQ Platform when connected to a [EVAL-AD7606B-FMCZ] board containing the [AD7606B] device, and includes an example of how to initialize it.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_dk.png"  width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_dk.jpg"  width="900" />
 
 The [AD7606B] is a is a 16-bit, simultaneous sampling, analog-to-digital data acquisition system (DAS) with eight channels, each channel containing analog input clamp protection, a programable gain amplifier (PGA), a low-pass filter, and a 16-bit successive approximation register (SAR), analog-to-digital converter (ADC). The AD7606B also contains a flexible digital filter, low drift, 2.5 V precision reference and reference buffer to drive the ADC and flexible parallel and serial interfaces.
 
