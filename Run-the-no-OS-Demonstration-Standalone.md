@@ -1,1 +1,157 @@
-test page
+The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
+
+### Configuration for local IIO Oscilloscope access
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="1000" hspace="40"/>
+
+The AD40xx Evaluation Platform in this configuration is comprised of the following components:
+* Analog Devices [EVAL-AD400x-FMCZ] data converter board
+* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh) (includes 12VDC power supply) 
+* Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
+* Two (2) [BNC to SMA] Cables
+* Monitor with HDMI input
+* HDMI cable
+* Keyboard and Mouse with USB connectors
+
+### Configure BOOTSEL DIP Switches
+
+Select the SD card as the boot source for the processor.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/bootsel_sw.png" width="600" hspace="40"/><br>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_bootsel.png" width="400" hspace="40"/><br>
+
+### Configure FMC_VADJ DIP Switches
+
+The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_vid_3p3.png" width="400" hspace="40"/>
+
+### Assemble the Hardware
+
+Follow the steps in the order shown below.
+
+1. Insert the Micro SD card into the SD card slot
+1. Insert the EVAL-AD400x-FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
+1. Attach the monitor to the TEI0022 using an HDMI cable
+1. Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
+1. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
+1. Connect the power supply to the TEI0022
+1. Plug the AC-DC adapter into an AC outlet
+
+
+### Signal Source
+
+A signal generator with 2 outputs is used to generate the differential signals driving the AD40xx inputs. The AD4020, in its default configuration, requires the input signal to be centered around 2.5V.
+
+* Set up the first channel to generate the desired signal
+* Set up the second channel for tracking the first channel
+* Set up the Second channel for signal inversion.
+
+
+## Run the demonstration standalone
+
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
+
+_IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
+
+### Enable voltage0 ADC channel
+
+Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_enable_voltage0.png" width="700" hspace="40"/><br>
+
+### Capture Time Domain Signals
+
+Press the Capture / Stop button to begin the capture process. After viewing the waveform press the button again to stop the capture.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/time_domain_100khz.png" width="700" hspace="40"/><br>
+
+### Capture Frequency Domain Signals with Frequency Markers enabled
+
+Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process. An FFT is continuously plotted. Note that larger FFT sizes provide a higher resolution but the screen updates more slowly. The x-axis is labeled “MHz” in the top right corner and the maximum frequency depends on the sampling frequency which is independent of the selected FFT size. After viewing the FFT press the button again to stop the capture.
+
+Right click in the _IIO Oscilloscope_ plot area. Select a marker option. Press the Capture / Stop button to begin the capture process with markers.
+
+Note the information in the Marker window. This capture shows a signal source of 100 khz with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/fre_domain_100khz.png" width="700" hspace="40"/><br>
+
+### Run the Example Applications
+
+The LibIIO library API enables access to the converter data from C code, Python code, or MATLAB. A small sample of C and Python codes are provided for the reader and can be run natively on the DataStorm DAQ.
+
+#### Review the Python source code
+
+- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+
+        $ cd examples/python-examples
+        $ thunar
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+
+- Review the Python source code
+
+        Double click on the file ad4020evb.py to review in the text editor
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_local_file_explorer_2.png" width="800" hspace="40"/><br>
+
+- Run the Python source code
+
+        $ python3 ad4020evb.py
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_local_terminal_script_run_3.png" width="600" hspace="40"/><br>
+
+This capture shows a signal source of 25 kHz with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_local_output_4.png" width="600" hspace="40"/><br>
+
+#### Review the C source code
+
+- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+
+        $ cd examples/c-examples
+        $ thunar
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_c_terminal_emulator_1.png" width="600" hspace="40"/><br>
+
+- Review the C source code
+
+        Double click on the file ad4020-iiostream.c to review in the text editor
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_c_local_file_explorer_2.png" width="600" hspace="40"/><br>
+
+- Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
+
+        $ gcc ad4020-iiostream.c -o ad4020-iiostream -liio
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_c_local_source_compile_2.png" width="600" hspace="40"/><br>
+
+- Run the C executable
+
+        $ ./ad4020-iiostream
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_c_local_output_3.png" width="600" hspace="40"/><br>
+
+### Shutting down the demo
+
+* Power down the target. Launch a Root Terminal. Type the following  
+  
+        $ poweroff  
+
+* Wait 30 seconds and then you can safely power down the DataStorm DAQ
+
+
+***
+
+__[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
+
+<br>
+
+[EVAL-AD400x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD400x-FMCZ&r=true>
+[TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
+[BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
