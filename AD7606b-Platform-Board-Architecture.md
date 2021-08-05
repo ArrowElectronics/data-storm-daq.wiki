@@ -7,7 +7,7 @@
  
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_n.png" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7768-1_platform_n.png" width="900" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_bd_n.png" width="800"/>
 
@@ -110,8 +110,8 @@ The block diagram of the EVAL-AD7606B-FMCZ&reg; Eval board (below) shows the maj
 
 The EVAL-AD7606B-FMCZ evaluation kit features the AD7606B 16-bit,8 channel with 800 kSPS each, analog-to-digital converter (ADC). The AD7606B expects the input signals to swing between +AVCC and -AVCC. Analog input is bipolar with CHx- pin connected to AGND. Reference voltage can be given through both internal and external option through JP6, default at position B. interface type can be selected through SER/PAR pin through JP5 , default connected at position A. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_in.png" hspace="40" width="800" />
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_in_1.png" hspace="40" width="800" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_in.PNG" hspace="20" width="400" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_in_1.PNG" hspace="20" width="400" />
 
 ***
   
