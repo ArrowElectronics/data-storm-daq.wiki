@@ -2,7 +2,7 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 
 In addition, this Guide instructs the user how to view Analog signals converted by the AD40xx device using the _IIO Oscilloscope_.
 
-There are two example environments available. The first is for Linux OS running on the DataStorm DAQ platform. The second is for when the DataStorm DAQ runs no-OS.
+There are two example environments available. The first is for a Linux OS running on the DataStorm DAQ platform. The second is for when the DataStorm DAQ runs no-OS.
 
 # Table of Contents
 
