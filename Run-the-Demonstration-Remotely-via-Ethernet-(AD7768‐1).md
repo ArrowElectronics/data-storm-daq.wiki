@@ -109,19 +109,19 @@ Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check bo
 
 Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_time_capture_ad7768-1_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_time_capture_ad7768-1_remote.png" width="900" hspace="50"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_freq_capture_ad7768_1_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_freq_capture_ad7768_1_remote.png" width="900" hspace="50"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
 Note the information in the Marker window. This capture shows a signal source of 10 khz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_freq_capture_w_markers_ad7768_1_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/iio_freq_capture_w_markers_ad7768_1_remote.png" width="900" hspace="50"/><br>
 
 ### Software for the Python demonstration
 
