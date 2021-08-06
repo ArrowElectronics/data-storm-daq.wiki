@@ -61,7 +61,7 @@ There are a few software components that need to be installed in order to run th
 
 
 ## Run the demonstration standalone for NO‐OS (AD4020)
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD4020)#configuration-for-no-os-software-access) hardware configuration.
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD40xx)#configuration-for-no-os-software-access) hardware configuration.
 
 Application will be automatically run on the system boot up. No configuration is required.
 
