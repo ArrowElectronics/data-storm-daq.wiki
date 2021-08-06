@@ -56,13 +56,13 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 _IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/boot_default_ad7606b.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/boot_default_ad7606b.png.png" width="700" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 
 Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad7606-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_enable_voltage0_trigger_ad7768.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_enable_voltage0_trigger_ad7606b.png" width="700" hspace="40"/><br>
 
 ### Capture Time Domain Signals
 
@@ -93,7 +93,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
         $ cd examples/python-examples
         $ thunar
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
 
 - Review the Python source code
 
@@ -119,7 +119,7 @@ This capture shows a signal source of 10 kHz with harmonic components.
         $ cd examples/c-examples
         $ thunar
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
 
 - Review the C source code
 
