@@ -1,4 +1,7 @@
 In addition to the DataStorm DAQ development kit running either  in standalone mode or remotely via Ethernet cable, it can also run for NO OS software while connected to computer via an usb cable.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/data_storm_daq_platform_NOOS.png" width="1000" hspace="40"/>
+
 ### Configuration for NO OS software access
 The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768-1-FMCZ] data converter board
