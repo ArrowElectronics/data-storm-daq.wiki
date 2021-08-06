@@ -106,19 +106,19 @@ Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check bo
 
 Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_time_capture_ad7606b_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_time_capture_ad7606b_remote.png" width="700" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_ad7606b_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_freq_capture_ad7606b_remote.png" width="700" hspace="40"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
 Note the information in the Marker window. This capture shows a signal source of 10 khz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers_ad7606b_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_freq_capture_w_markers_ad7606b_remote.png" width="700" hspace="40"/><br>
 
 ### Software for the Python demonstration
 
@@ -154,11 +154,11 @@ There are a few software components that need to be installed in order to run th
 
 #### Download Python source code
 
-- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples) from the github repository
+- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad7606b-fmcz.py) from the github repository
 
 - Run the Python source code. Open a CMD shell
 
-        $ python3 ad7606b-fmz.py
+        $ python3 ad7606b-fmcz.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_script_run_2.png" width="500" hspace="40"/><br>
 
@@ -181,19 +181,19 @@ There are a few software components that need to be installed in order to run th
 - For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 #### Run the C programs
-- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples) from the github repository
+- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad7606b-iiostream.c) from the github repository
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
         $ gcc ad7606b-iiostream.c -o ad7606b-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_compile_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_compile_3.png" width="800" hspace="40"/><br>
 
 - Run the C executable (use your relevant target IP address here)
 
         $ ./ad7606b-iiostream ip:192.168.0.2
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_output_4.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_output_4.png" width="800" hspace="40"/><br>
 
 ### Software for the MATLAB demonstration
 
@@ -211,7 +211,7 @@ There are a few software components that need to be installed in order to run th
 - Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 ### Run MATLAB
-- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples) from the github repository
+- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/ad7606b) from the github repository
 
 - Open the Simulink model DAQ7606B.slx file
 
@@ -229,7 +229,7 @@ There are a few software components that need to be installed in order to run th
 
 This capture shows a signal source of 10 kHz in Channel 0 with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7606b_matlab_remote_demo_spectrum_2.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_matlab_remote_demo_spectrum_2.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
@@ -249,5 +249,5 @@ This capture shows a signal source of 10 kHz in Channel 0 with harmonic componen
 __[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Quick-Start-Guide)__
 
 [EVAL-AD7606B-FMCZ]: <https://www.arrow.com/en/products/eval-ad7606bfmcz/analog-devices>
-[TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
+[TEI0022 Development Board]: <https://wiki.trenz-electronic.de/display/PD/TEI0022>
 [BNC to SMB]: <https://www.arrow.com/en/products/245103-05-18.00/amphenol>
