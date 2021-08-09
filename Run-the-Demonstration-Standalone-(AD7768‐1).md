@@ -104,7 +104,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
         Double click on the file ad7768evb-1.py to review in the text editor
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_file_manager_2.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_file_manager_2.png" width="1000" hspace="40"/><br>
 
 - Run the Python source code
 
@@ -129,7 +129,7 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
         Double click on the file ad7768-1-iiostream.c to review in the text editor
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_file_manager_2.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_file_manager_2.png" width="1000" hspace="40"/><br>
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
@@ -158,7 +158,7 @@ __[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/dat
 <br>
 
 [EVAL-AD7768-1-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
-[TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
+[TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
 
