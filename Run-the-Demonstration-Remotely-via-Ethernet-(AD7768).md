@@ -2,7 +2,7 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Ext.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Ext.png" width="1000"/>
 
 The AD7768&reg; Evaluation Platform in this configuration is comprised of the following components:
 The AD7768 Evaluation Platform in this configuration is comprised of the following components:
@@ -252,5 +252,5 @@ This capture shows a signal source of 5 kHz in Channel 3 with harmonic component
 __[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)__
 
 [EVAL-AD7768FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD7768FMCZ&r=true>
-[TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
+[TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 [BNC to SMB]: <https://www.arrow.com/en/products/245103-05-18.00/amphenol>
