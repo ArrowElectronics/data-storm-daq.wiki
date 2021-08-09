@@ -60,8 +60,8 @@ The SPI Engine Execution peripheral forms the heart of the SPI Engine framework.
 | spi | [SPI bus interface][7] master | Low-level SPI bus interface that is controlled by peripheral. |
 
 <!-- Reference links to help with table formatting-->
-[6]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-FPGA-Architecture-SPI-Engine-Control-Interface>  
-[7]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-FPGA-Architecture-SPI-Engine-SPI-Bus-Interface>  
+[6]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-SPI-Engine-Control-Interface>  
+[7]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-SPI-Engine-SPI-Bus-Interface>  
   
 <br>  
 
