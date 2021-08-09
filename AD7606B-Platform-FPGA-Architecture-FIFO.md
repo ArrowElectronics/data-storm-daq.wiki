@@ -10,6 +10,15 @@ The axi_ad7616_maxis2wrfifo module receives 128-bit parallel 8channel adc_data o
 |:--|:--|  
 | [axi_ad7616_maxis2wrfifo.v][2] | Verilog source | 
 
+<br>
+
+## Interface parameters  
+
+| Name  | Description |
+|:--|:--|
+| DATA_WIDTH  | Setting data width of data channel |
+| ADC_TYPE | selecting ADC type for data allingment, `1` selects ADC AD7606B|
+
 
 <br>
 
