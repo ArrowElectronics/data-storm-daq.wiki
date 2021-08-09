@@ -153,7 +153,7 @@ This capture shows a signal source of 10 kHz with harmonic components.
 __[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Quick-Start-Guide)__
 
 [EVAL-AD7606B-FMCZ]: <https://www.arrow.com/en/products/eval-ad7606bfmcz/analog-devices>
-[TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
+[TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
 
