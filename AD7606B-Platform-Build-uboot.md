@@ -1,0 +1,50 @@
+As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Build-HDL) and referenced when creating a custom version of uboot.
+
+1. Open a shell(Ctrl+Alt+T)
+
+1. Setup the environment for the Bootloader build. 
+
+        $ ./intelFPGA_lite/18.1/embedded/embedded_command_shell.sh  
+  
+1. Launch bsp-editor  
+
+        $ bsp-editor 
+  
+1. Create a new BSP  
+  
+        File --> New HPS BSP  
+
+1. Reference the Preloader settings directory  
+
+        Navigate to the /home/soceds/ad7606b/hdl/projects/ad7606b_fmc/tei0022/hps_isw_handoff/system_bd_sys_hps directory. 
+
+        Select "Open", then select "OK".
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/settings_bsp_editor_ad7606b.png" width="500" hspace="50" /> 
+
+1. Generate the Preloader 
+
+        Select "Generate" to create the Preloader project. Select "Exit" to close bsp-editor.
+
+1. Build Preloader
+
+        $ cd /home/soceds/ad7606b/hdl/projects/ad7606b_fmc/tei0022/software/spl_bsp
+        $ make  
+  
+1. preloader-mkpimage.bin is located in the spl_bsp directory 
+
+1. Build uboot
+
+        $ make uboot
+  
+1. u-boot.img is located in the spl_bsp/uboot-socfpga directory
+  
+ 
+<br>
+
+***
+
+**[Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Build-Linux-&-the-Devicetree)**  
+
+**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Build-the-Example-Design)**  
+**[Return to AD7606B Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-User-Guide)**  
