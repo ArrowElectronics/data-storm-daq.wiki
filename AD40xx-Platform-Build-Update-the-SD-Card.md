@@ -109,7 +109,7 @@ To Eject the media :
   
 *** 
 
-**[Next - Run the Demonstration Standalone (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD40xx))**  
+**[Next - Run the Demonstration Standalone (Linux)](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone)**  
 
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)**  
 **[Return to AD40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)**  
