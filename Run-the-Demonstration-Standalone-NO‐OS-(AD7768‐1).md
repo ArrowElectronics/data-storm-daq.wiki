@@ -62,7 +62,7 @@ There are a few software components that need to be installed in order to run th
 
 
 ## Run the demonstration standalone for NO‐OS (AD7768‐1)
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO-OS-(AD7768-1)#configuration-for-local-iio-oscilloscope-access) hardware configuration.
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD7768%E2%80%901)#configuration-for-local-iio-oscilloscope-access) hardware configuration.
 
 Application will be automatically run on the system boot up. No configuration is required.
 
@@ -71,7 +71,7 @@ __[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/dat
 <br>
 
 [EVAL-AD7768-1-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
-[TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
+[TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
 
