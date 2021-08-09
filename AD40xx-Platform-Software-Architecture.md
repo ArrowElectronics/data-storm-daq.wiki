@@ -142,7 +142,7 @@ A snapshot of local C development on the DataStorm DAQ is shown below.
 
 <br>
 
-**[Return to AD7768 Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Architecture)**
+**[Return to AD40xx Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Architecture)**
 
 <br>
 
