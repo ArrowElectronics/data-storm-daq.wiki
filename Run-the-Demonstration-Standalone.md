@@ -2,7 +2,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 ### Configuration for local IIO Oscilloscope access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="1000"/>
 
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD400x-FMCZ] data converter board
@@ -98,7 +98,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
         Double click on the file ad4020evb.py to review in the text editor
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_local_file_explorer_2.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_local_file_explorer_2.png" width="1000" hspace="40"/><br>
 
 - Run the Python source code
 
