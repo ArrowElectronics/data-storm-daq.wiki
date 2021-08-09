@@ -24,7 +24,7 @@ The axi_ad7616_pif module controls parallel interface of AD7606B. it generated=s
 
 ***
 
-__[Return to AD7606B FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture)__
+__[Return to AD7606B FPGA axi_ad7606b Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-axi_ad7606b)__
 
 <br>  
 
