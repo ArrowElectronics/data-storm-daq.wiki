@@ -30,7 +30,7 @@
   
 ***  
 
-**[Next - Update the SD Card (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-Update-the-SD-Card)**
+**[Next - Update the SD Card (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-Update-the-SD-Card-(no%E2%80%90OS))**
 
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Build-the-Example-Design)**  
 **[Return to AD40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-User-Guide)**  
