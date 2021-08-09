@@ -89,6 +89,7 @@ The module has an optional programmable *pre-scaler* register that can be used t
 
 **[Return to AD7606B Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture)**
 
+**[Return to AD7606B FPGA axi_ad7606b Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-axi_ad7606b)**
 <br>
 
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
