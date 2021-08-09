@@ -1,4 +1,4 @@
-# AD7768 FPGA Architecture  
+# AD7606B FPGA Architecture  
 
  The AD7606B digital host consists of DSP (digital signal processor), or an FPGA (Field Programmable Gate Array). In this case we use the Intel Cyclone V SoC FPGA with a dual core ARM Cortex A9 hard processor system (HPS) with the embedded Analog Devices axi_ad7616_06b IP block as depicted here.
   
