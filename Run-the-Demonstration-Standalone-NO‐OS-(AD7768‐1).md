@@ -5,7 +5,7 @@ In addition to the DataStorm DAQ development kit running either  in standalone m
 ### Configuration for NO OS software access
 The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768-1-FMCZ] data converter board
-* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
+* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)(includes 12VDC power supply) 
 * Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
 * Two (2) [BNC to SMA] Cables
 * USB connectors
@@ -62,7 +62,7 @@ There are a few software components that need to be installed in order to run th
 
 
 ## Run the demonstration standalone for NO‐OS (AD7768‐1)
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD7768%E2%80%901)#configuration-for-local-iio-oscilloscope-access) hardware configuration.
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD7768%E2%80%901)#configuration-for-no-os-software-access) hardware configuration.
 
 Application will be automatically run on the system boot up. No configuration is required.
 
