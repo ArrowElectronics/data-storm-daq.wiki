@@ -1,6 +1,12 @@
 
 All the FPGA IP cores contains multiple AXI register map modules, which control a well specified part of the IP. To avoid complicated interconnections inside the IP, using the up_axi module, the AXI Memory Mapped interface is converted into a so called Microprocessor interface or uP interface. This interface has an independent write and read channel, and each channel contains an address bus, a data bus, a request (driven by master) and an acknowledge (driven by slave) control signals. All the uP interface signals names have a up_ prefix, this differentiate themselves clearly from other internal signals.
 
+## Files 
+| Name |  Description | 
+|:--|:--|  
+| [axi_ad7606b.v][2] | Verilog source | 
+
+
 ## Interfaces
 | Name  | Type	 | Description |
 |:--|:--|:--|	
@@ -28,3 +34,5 @@ __[Return to AD7606B FPGA Architecture](https://github.com/ArrowElectronics/data
 
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
+
+[2]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/library/common/up_axi.v
