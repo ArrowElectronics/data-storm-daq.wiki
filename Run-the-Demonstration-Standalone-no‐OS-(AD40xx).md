@@ -65,6 +65,8 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 Application will be automatically run on the system boot up. No configuration is required.
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/tree/master/ad4020/ad4020_offload_adc_data_noos.png" width="700" hspace="40"/><br>
+
 __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-Quick-Start-Guide)__
 
 <br>
