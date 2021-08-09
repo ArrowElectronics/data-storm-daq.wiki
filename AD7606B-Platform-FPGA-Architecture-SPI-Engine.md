@@ -2,7 +2,7 @@
 
 The Module allow the axi_ad7606b to receive data in the FPGA from the AD7606B ADC using a serial SPI interface over the FMC LPC connector.
  
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606B/spi_engine_bd_ad7606b.png" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/spi_engine_bd_ad7606b.png" width="900" />
 
 ## SPI Engine
 
@@ -27,7 +27,7 @@ _from right to left_
 
 <br>   
 
-[**Return to AD7606B Platform Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Architecture)
+[**Return to AD7606B FPGA axi_ad7606b Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-axi_ad7606b)
 
 <br>
 
