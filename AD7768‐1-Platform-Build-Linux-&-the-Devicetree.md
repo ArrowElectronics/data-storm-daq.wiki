@@ -31,7 +31,7 @@
 
 ***
 
-**[Next - Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Build-uboot)**
+**[Next - Update the SD Card (Linux)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768%E2%80%901-Platform-Build-Update-the-SD-Card)**
   
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Build-the-Example-Design)**  
 **[Return to AD7768-1 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-User-Guide)**  
