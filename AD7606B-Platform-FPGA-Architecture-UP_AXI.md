@@ -28,7 +28,7 @@ All the FPGA IP cores contains multiple AXI register map modules, which control 
 
 ***
 
-__[Return to AD7606B FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture)__
+__[Return to AD7606B FPGA axi_ad7606b Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-axi_ad7606b)__
 
 <br>  
 
