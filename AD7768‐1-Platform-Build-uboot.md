@@ -1,4 +1,4 @@
-As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Build-HDL) and referenced when creating a custom version of uboot.
+As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768%E2%80%901-Platform-Build-HDL) and referenced when creating a custom version of uboot.
 
 1. Open a shell(Ctrl+Alt+T)
 
@@ -44,7 +44,11 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 ***
 
-**[Next - Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Build-Update-the-SD-Card)**
+**[Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768%E2%80%901-Platform-Build-Linux-&-the-Devicetree)**
+
+OR
+
+**[Next - Build no-OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768%E2%80%901-Platform-Build-no%E2%80%90OS)**
 
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Build-the-Example-Design)**  
 **[Return to AD7768-1 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-User-Guide)**  
