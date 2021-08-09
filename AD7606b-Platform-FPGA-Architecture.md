@@ -16,7 +16,7 @@ The [AD7606B] can be use in either a serial interface or parallel interface for 
 
  ## Interfaces
 
-* [axi_ad7606b module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-axi-ad7606b)
+* [axi_ad7606b](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-axi_ad7606b)
 * [AD7606B PACK](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-pack)  
 * [AD7606B DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-ad7606b-dma)
 * [AD7606B ADC](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD760B-Platform-FPGA-Architecture-adc)  
