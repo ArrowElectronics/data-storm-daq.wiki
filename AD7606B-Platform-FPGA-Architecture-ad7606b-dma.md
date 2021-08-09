@@ -337,7 +337,7 @@ Software must program the `X_LENGTH` register to be multiple of the widest data 
 
 ***
 
-__[Return to AD7768 FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-FPGA-Architecture)__
+__[Return to AD7606B FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture)__
 
 <br>  
 
