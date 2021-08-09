@@ -13,7 +13,7 @@ This module receives 8 channels of conversion data from the AD7606b on the `spi 
 | Name |  Description | 
 |:--|:--|  
 | [axi_ad7606b.v][2] | Verilog source | 
-| [axi_ad7606b_hw][3] | Platform designer tcl file for ad7606B IP subsystem |
+| [axi_ad7606b_hw.tcl][3] | Platform designer tcl file for ad7606B IP subsystem |
 
 
 <br>  
