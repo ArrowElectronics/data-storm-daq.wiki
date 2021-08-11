@@ -44,5 +44,8 @@ __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-
 <br>
 __[Next- Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone)__    or
 <br> 
-__[Next- Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet)__
+__[Next- Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet)__    or
+<br> 
+__[Next- Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no-OS-(AD40xx))__
+https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD40xx)
 
