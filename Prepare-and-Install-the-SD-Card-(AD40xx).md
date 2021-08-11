@@ -18,6 +18,24 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/win32diskimager.jpg" hspace="40"/>
 
+### Modify the SD card image to boot Linux or no-OS
+
+The SD card can boot into a no-OS application or the Linux operating system. This is done by providing selectable u-boot script files on the SD card. 
+
+Open the SD card file system in Windows explorer.
+
+#### Linux bootable SD card image
+
+       make a copy of the u-boot-linux file and rename it u-boot
+
+#### no-OS bootable SD card image
+
+       make a copy of the u-boot-no-os file and rename it u-boot
+
+
+
+
+
 <br><br>
 
 ***
