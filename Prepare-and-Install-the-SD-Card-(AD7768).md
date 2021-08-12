@@ -19,12 +19,31 @@ This can be done with a Windows host. Follow the instructions included in the ca
 
 <img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/win32diskimager.jpg" hspace="40"/>
 
+### Modify the SD card image to boot Linux or no-OS
+
+The SD card can boot into a no-OS application or the Linux operating system. This is done by providing selectable u-boot script files on the SD card. 
+
+Open the SD card file system in Windows explorer.
+
+#### Linux bootable SD card image
+
+       make a copy of the u-boot-linux file and rename it u-boot
+
+#### no-OS bootable SD card image
+
+       make a copy of the u-boot-no-os file and rename it u-boot
+
+
+
+
+
+<br><br>
+
 ***
-
-__[Next - Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768))__  \
-__[Next - Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD7768))__
-
-
 __[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)__
+<br>
+__[Next - Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768))__  \
+__[Next - Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD7768))__ \
+__[Next- Run the Demonstration Standalone no-OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD7768))__
 <br>
 
