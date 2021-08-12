@@ -1,8 +1,8 @@
-In addition to the DataStorm DAQ development kit running either  in standalone mode or remotely via Ethernet cable, it can also run for NO OS software while connected to computer via an usb cable.
+In addition to the DataStorm DAQ development kit running either  in standalone mode or remotely via Ethernet cable, it can also run for no-OS software while connected to computer via an usb cable.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_NOOS.png" width="1000" hspace="40"/>
 
-### Configuration for NO OS software access
+### Configuration for no-OS software access
 
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD400x-FMCZ] data converter board
@@ -46,7 +46,7 @@ A signal generator with 2 outputs is used to generate the differential signals d
 * Set up the second channel for tracking the first channel
 * Set up the Second channel for signal inversion.
 
-### Software for NO OS access 
+### Software for no-OS access 
 
 There are a few software components that need to be installed in order to run this demo successfully:
 
@@ -60,8 +60,8 @@ There are a few software components that need to be installed in order to run th
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
 
-## Run the demonstration standalone for NO‐OS (AD4020)
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD40xx)#configuration-for-no-os-software-access) hardware configuration.
+## Run the demonstration standalone for no‐OS (AD4020)
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(AD40xx)#configuration-for-no-os-software-access) hardware configuration.
 
 Application will be automatically run on the system boot up. No configuration is required.
 
