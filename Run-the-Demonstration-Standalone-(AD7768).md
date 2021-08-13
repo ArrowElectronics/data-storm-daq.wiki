@@ -57,7 +57,7 @@ A signal generator with 2 outputs is used to generate the differential signals d
 
 ## Run the demonstration standalone
 
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD7768)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
 
 _IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
 
