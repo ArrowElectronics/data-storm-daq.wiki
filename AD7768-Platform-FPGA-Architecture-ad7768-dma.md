@@ -170,7 +170,7 @@ An interrupt event that has been recorded and is enabled propagates to the `IRQ_
 
 A recorded interrupt event can be cleared (or acknowledged) by writing a 1 to the corresponding bit to either the `IRQ_SOURCE` or `IRQ_PENDING` register. It is possible to clear multiple interrupt events at the same time by setting multiple bits in a single write operation.
 
-For more details regarding interrupt operation see the [[#interrupts|interrupts section]] of this document.
+For more details regarding interrupt operation see the [interrupts](#interrupts) of this document.
 
 #### Transfer Configuration
 
@@ -187,7 +187,7 @@ The `SRC_STRIDE` (`0x420`) and `DEST_STRIDE` (`0x424`) registers contain the num
 The total number of bytes transferred is equal to (`X_LENGTH` + `1`) * (`Y_LENGTH` + `1`).
 
 The `FLAGS` (`0x40C`) register controls the behavior of the transfer.
-  * If the `CYCLIC` (`[0]`) bit is set the transfer will run in [[#cyclic_transfers|cyclic mode]].
+  * If the `CYCLIC` (`[0]`) bit is set the transfer will run in [Cyclic Transfers](#Cyclic-Transfers).
   * If the `TLAST` (`[1]`) bit is set the TLAST signal will be asserted during the last beat of the AXI Stream transfer.
 
 #### Transfer Submission  
