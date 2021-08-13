@@ -1,4 +1,4 @@
-## Install Required Hardware (AD40xx)
+## Install Required Hardware (AD7768)
 
 # Table of Contents
 
@@ -70,7 +70,7 @@ Follow the steps in the order shown below.
 <br><br>  
 __[Next- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD7768))__
 <br>  
-__[Return to AD7768Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)__
+__[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)__
 
 [EVAL-AD7768FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD7768FMCZ&r=true>
 [TEI0022 Development Board]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/Developr-Resources>
