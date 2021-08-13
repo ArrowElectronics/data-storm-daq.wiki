@@ -24,7 +24,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD7606B-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -48,7 +48,7 @@ Follow the steps in the order shown below.
 
 ### Signal Source
 
-A signal generator with 1 outputs is used to generate the single ended or bipolar signal signals driving the AD7606B inputs. The AD7606B expects the input signals to swing between AGND and +/-AVCC. This means that the user is expected to provide a single ended bipolar input within +VCC to -VCC respect to AGND.
+A signal generator is used to generate the single ended or bipolar signal, driving the AD7606B inputs. The AD7606B expects the input signals to swing between AGND and +/-AVCC. This means that the user is expected to provide a single ended bipolar input signal with max amplitude within +AVCC to -AVCC respected to AGND.
 
 ### Software for remote IIO Oscilloscope access via ethernet
 
@@ -250,4 +250,4 @@ __[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data
 
 [EVAL-AD7606B-FMCZ]: <https://www.arrow.com/en/products/eval-ad7606bfmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
-[BNC to SMB]: <https://www.arrow.com/en/products/245103-05-18.00/amphenol>
+[BNC to SMA]: <https://www.arrow.com/en/products/245103-05-18.00/amphenol>
