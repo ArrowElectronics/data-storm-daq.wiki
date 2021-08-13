@@ -29,7 +29,6 @@ This module receives 8 channels of conversion data from the AD7606b on the `spi 
 | ADC_TYPE  | ADC type used in AD76xx family, `0` - for AD7606B |
 | ADC_RESOLUTION  | Size of ADC data per sample for each channel|
 | DATA_WIDTH  | Data size for Data bus within axi_ad7606B module |
-| SDI_DELAY  | Setting internal sdi delay in axi_ad7606b module for data sampling `1` enables, `0` - disable |
 
 <br>  
 
