@@ -7,7 +7,7 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 The AD7768-1&reg; Evaluation Platform in this configuration is comprised of the following components:
 The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768-1FMCZ] data converter board
-* Trenz Intel Cyclone V SoC [TEI0022 Development Board] (includes 12VDC power supply)
+* DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
 * Micro USB cable
@@ -34,7 +34,7 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 
 Follow the steps in the order shown below.
    - Insert the Micro SD card into the SD card slot
-   - Insert the EVAL-AD7768-1FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
+   - Insert the EVAL-AD7768-1FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
    - Attach PC via ethernet cable
    - Attach the Micro USB cable
    - Connect the Signal Generator to the EVAL-AD7768-1FMCZ SMA connectors (channel 0)
@@ -42,7 +42,7 @@ Follow the steps in the order shown below.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/power_source_jumpers.png" hspace="20" width="300" />
 
-   - Connect the power supply to the TEI0022
+   - Connect the power supply to the DataStorm DAQ
    - Plug the AC-DC adapter into an AC outlet
 
 ### Signal Source
