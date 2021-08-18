@@ -8,7 +8,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 The AD7768 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768FMCZ] data converter board
-* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
+* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
 * Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
 * Two (2) [BNC to SMA] Cables
 * Monitor with HDMI input
@@ -36,15 +36,15 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
-* Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
-* Attach the monitor to the TEI0022 using an HDMI cable
-* Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
+* Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+* Attach the monitor to the DataStorm DAQ using an HDMI cable
+* Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
 * Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors
 * Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
 
-* Connect the power supply to the TEI0022
+* Connect the power supply to the DataStorm DAQ
 * Plug the AC-DC adapter into an AC outlet
 
 ## Signal Source
