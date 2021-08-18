@@ -2,7 +2,7 @@
 ## Table of Contents
 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Trenz Cyclone-V SoC Development Kit (TEI0022)](#trenz-cyclone-v-soc-development-kit)  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#trenz-cyclone-v-soc-development-kit)  
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD400x-FMCZ Development Board](#analog-devices-ad400x-development-board)    
  
@@ -20,7 +20,7 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 
 <br><br>
 
-## Trenz Cyclone V SoC Development Kit   
+## DataStorm DAQ (Trenz Cyclone V SoC Development Kit)   
  
 
  
@@ -28,10 +28,10 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_trenz.png" width="700" hspace="40"/>
 
 
-The [Trenz Electronics TEI0022 SoC Development Kit](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) is based on the Intel Cyclone V SoC FPGA. It features, 1GB DDR3 each for the HPS and FPGA, 32MB QSPI memory each for the HPS and FPGA, Ethernet, and Power.
+The [DataStorm DAQ](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) is based on the Intel Cyclone V SoC FPGA. It features, 1GB DDR3 each for the HPS and FPGA, 32MB QSPI memory each for the HPS and FPGA, Ethernet, and Power.
 For details, visit the Trenz Electronics [Technical Reference Manual](https://wiki.trenz-electronic.de/display/PD/TEI0022+TRM) Wiki page.
 
-The major components of the Trenz Cyclone-V SoC Development Kit are identified by numbers:
+The major components of the DataStorm DAQ are identified by numbers:
 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
