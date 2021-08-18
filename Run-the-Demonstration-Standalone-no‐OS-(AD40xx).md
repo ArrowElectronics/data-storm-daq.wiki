@@ -6,7 +6,7 @@ In addition to the DataStorm DAQ development kit running either  in standalone m
 
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD400x-FMCZ] data converter board
-* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh) (includes 12VDC power supply) 
+* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)) (includes 12VDC power supply) 
 * Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
 * Two (2) [BNC to SMA] Cables
 * USB connectors
@@ -32,9 +32,9 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 Follow the steps in the order shown below.
 
 1. Insert the Micro SD card into the SD card slot
-1. Insert the EVAL-AD400x-FMCZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
+1. Insert the EVAL-AD400x-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 1. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
-1. Connect the power supply to the TEI0022
+1. Connect the power supply to the DataStorm DAQ
 1. Plug the AC-DC adapter into an AC outlet
 
 
