@@ -20,7 +20,7 @@ Completed reference designs are provided with a Quick Start guide, Platform Arch
 1. [Terms of Use](#terms-of-use)
 
 ## Introduction
-The Trenz Electronic TE0022-03 (DataStorm DAQ) is an SoC board based on Intel Cyclone V FPGA, an ethernet PHY, 1 GB DDR3 SDRAM per HPS and FPGA, and one 32 MB Quad SPI Flash memory for configuration and operation per HPS and FPGA, and powerful switching-mode power supplies for all on-board voltages.
+The DataStorm DAQ (Trenz Electronic TE0022-03)  is an SoC board based on Intel Cyclone V FPGA, an ethernet PHY, 1 GB DDR3 SDRAM per HPS and FPGA, and one 32 MB Quad SPI Flash memory for configuration and operation per HPS and FPGA, and powerful switching-mode power supplies for all on-board voltages.
 
 ### Key Features
 
@@ -63,7 +63,7 @@ These starter guides guide developers through the process of creating their own 
 * [Board Block Diagrams](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-schematics)
 * [Connector Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-fmc-pinout)
-* [TEI0022 Resources](https://wiki.trenz-electronic.de/display/PD/TEI0022)
+* [DataStorm DAQ (TEI0022) Resources](https://wiki.trenz-electronic.de/display/PD/TEI0022)
 * [IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)
 * [LibIIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio)
 * [IIO Oscilloscope](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope)
