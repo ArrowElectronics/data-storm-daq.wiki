@@ -6,7 +6,7 @@ This can be done with a Windows host. Follow the instructions included in the ca
 1. Download the SD card image as per one of below desired interface: \
 For using AD7606B serial interface [ad7606b_tei0022_02_adi_hdmi_20210813_serial.tar.gz](https://arrowelectronics-my.sharepoint.com/:u:/r/personal/shweta_potekar_einfochips_com/Documents/Machine_Backup/Projects/ADI%20DataStorm/ADI%20DataStormDAQ_Milestone/M2/Linux%20images/ad7606b_tei0022_02_adi_hdmi_20210813_serial.tar.gz?csf=1&web=1&e=X7IgYi) \
                                                           _**or**_ \
-For using AD7606B parallel interface [ad7606b_tei0022_02_adi_hdmi_20210813_parallel.tar.gz](https://arrowelectronics-my.sharepoint.com/:u:/r/personal/shweta_potekar_einfochips_com/Documents/Machine_Backup/Projects/ADI%20DataStorm/ADI%20DataStormDAQ_Milestone/M2/Linux%20images/ad7606b_tei0022_02_adi_hdmi_20210813_parallel.tar.gz?csf=1&web=1&e=4jZMEL)
+For using AD7606B parallel interface [ad7606b_tei0022_02_adi_hdmi_20210813_parallel.tar.gz](https://arrowelectronics-my.sharepoint.com/personal/shweta_potekar_einfochips_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fshweta%5Fpotekar%5Feinfochips%5Fcom%2FDocuments%2FMachine%5FBackup%2FProjects%2FADI%20DataStorm%2FADI%20DataStormDAQ%5FMilestone%2FM2%2FLinux%20images%2Fad7606b%5Ftei0022%5F02%5Fadi%5Fhdmi%5F20210813%5Fparallel%2Etar%2Egz&parent=%2Fpersonal%2Fshweta%5Fpotekar%5Feinfochips%5Fcom%2FDocuments%2FMachine%5FBackup%2FProjects%2FADI%20DataStorm%2FADI%20DataStormDAQ%5FMilestone%2FM2%2FLinux%20images)
 
 1. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
   
