@@ -44,7 +44,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 ***
 
-**[Next - Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-Update-the-SD-Card)**
+**[Next - Build Linux & the Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-Linux-&-the-Devicetree)**
 
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-the-Example-Design)**  
 **[Return to AD7768 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)**  
