@@ -46,5 +46,9 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 **[Next - Build Linux & the Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-Linux-&-the-Devicetree)**
 
+OR
+
+**[Next - Build no-OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-no%E2%80%90OS)**
+
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-the-Example-Design)**  
 **[Return to AD7768 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)**  
