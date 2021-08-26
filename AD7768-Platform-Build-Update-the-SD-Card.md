@@ -112,4 +112,4 @@ To Eject the media :
 **[Next - Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD7768))**
 
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-the-Example-Design)**  
-**[Return to AD40xx Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)**  
+**[Return to AD7768 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)**  
