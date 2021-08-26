@@ -67,7 +67,7 @@ There are a few software components that need to be installed in order to run th
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
 
-## Run the demonstration standalone for no‐OS (AD7606B)
+## Run the demonstration standalone for no‐OS
 Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(AD7768)#configuration-for-no-os-software-access) hardware configuration.
 
 Application will be automatically run on the system boot up. No configuration is required.
