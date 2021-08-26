@@ -5,7 +5,7 @@ The DataStorm DAQ can support both BareMetal (no-OS) or Linux software applicati
 1. [Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-uboot)
 1. Linux
     1. [Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-Linux-&-the-Devicetree)
-    1. [Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-Update-the-SD-Card)
+    1. [Update the SD Card (Linux)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-Update-the-SD-Card)
 1. no-OS
     1. [Build no-OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-no%E2%80%90OS)
     1. [Update the SD Card (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-Update-the-SD-Card-no%E2%80%90OS)
