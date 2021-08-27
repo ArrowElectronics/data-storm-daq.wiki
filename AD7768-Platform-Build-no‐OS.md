@@ -6,16 +6,17 @@
 
  $ cd ~/ad7768
  $ git clone https://github.com/ArrowElectronics/no-OS.git
+
 3.Change into the new repo
-
  $ cd no-OS  
+
 4.Checkout the 2021_R1 branch
-
  $ git checkout 2021_R1 
-5.Navigate to the ad7768-1fmcz project folder
 
+5.Navigate to the ad7768fmcz project folder
  $ cd projects/ad7768fmcz
-6.Build the project
 
+6.Build the project
  $ ./build.sh
-7.The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad7768-1fmcz/src folder.
+
+7.The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad7768-fmcz/src folder.
