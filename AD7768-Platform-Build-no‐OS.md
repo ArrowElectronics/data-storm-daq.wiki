@@ -14,7 +14,21 @@
 4.Checkout the 2021_R1 branch
    $ git checkout 2021_R1 
 
-5.Navigate to the ad7768fmcz project folder
+5.Navigate to the ad7768fmcz project folder.
+
+<br>
+  
+***  
+
+**[Next - Update the SD Card (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768%E2%80%901-Platform-Build-Update-the-SD-Card-no%E2%80%90OS)**
+
+**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Build-the-Example-Design)**  
+**[Return to AD7768-1 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-User-Guide)**  
+
+<br>
+
+<table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
+<a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
    $ cd projects/ad7768fmcz
 
