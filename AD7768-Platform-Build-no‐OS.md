@@ -16,6 +16,14 @@
 
 5.Navigate to the ad7768fmcz project folder.
 
+   $ cd projects/ad7768fmcz
+
+6.Build the project
+
+  $ ./build.sh
+
+7.The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad7768-fmcz/src folder.
+
 <br>
   
 ***  
@@ -29,11 +37,3 @@
 
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
-
-   $ cd projects/ad7768fmcz
-
-6.Build the project
-
-  $ ./build.sh
-
-7.The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad7768-fmcz/src folder.
