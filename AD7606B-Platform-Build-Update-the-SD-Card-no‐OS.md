@@ -54,11 +54,11 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 1. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=~/ad7768/hdl/projects/ad77681evb/tei0022/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
+        $ sudo dd if=~/ad7606/hdl/projects/ad7606Bevb/tei0022/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
 
 1. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=~/ad7768/hdl/projects/ad77681evb/tei0022/software/spl_bsp/uboot-socfpga/u-boot.img of=/dev/sdx3 bs=64k seek=4 
+        $ sudo dd if=~/ad7606B/hdl/projects/ad7606Bevb/tei0022/software/spl_bsp/uboot-socfpga/u-boot.img of=/dev/sdx3 bs=64k seek=4 
 
 1. Use _sync_ utility to flush the changes to the SD card.  
   
@@ -75,23 +75,23 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 1. Convert the FPGA image file to the RBF format
 
-        $ cd ~/ad7768/hdl/projects/ad77681evb/tei0022
+        $ cd ~/ad7606B/hdl/projects/ad7606Bevb/tei0022
 
-        $ quartus_cpf -c -o bitstream_compression=on ad7768_fmc_tei0022.sof soc_system.rbf
+        $ quartus_cpf -c -o bitstream_compression=on ad7606B_fmc_tei0022.sof soc_system.rbf
 
 ### Copy the RBF file to the SD card
 
         $ mkdir /media/soceds/BOOT/output_files
 
-        $ cp /home/soceds/ad7768/hdl/projects/ad77681evb/tei0022/soc_system.rbf /media/soceds/BOOT/output_files
+        $ cp /home/soceds/ad7606B/hdl/projects/ad7606Bevb/tei0022/soc_system.rbf /media/soceds/BOOT/output_files
 
 ## Copy the custom uboot script to the SD card
 
-        $ cp /home/soceds/ad7768/no-OS/ad7768fmcz/u-boot.scr /media/soceds/BOOT
+        $ cp /home/soceds/ad7606B/no-OS/ad7606Bfmcz/u-boot.scr /media/soceds/BOOT
 
 ## Copy the bootable binary file to the SD card
 
-        $ cp /home/soceds/ad7768/no-OS/ad7768fmcz/src/hwlib.bin /media/soceds/BOOT
+        $ cp /home/soceds/ad7606B/no-OS/ad7606Bfmcz/src/hwlib.bin /media/soceds/BOOT
 
 ## Eject the SD card adapter
 
@@ -106,7 +106,7 @@ To Eject the media :
 <br><br>
   
 ***  
-**[Next - Run the no-OS Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD7768%E2%80%901))**  
+**[Next - Run the no-OS Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD7606B))**  
 
-**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Build-the-Example-Design)**  
-**[Return to ad7768 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-User-Guide)**  
+**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Build-the-Example-Design)**  
+**[Return to ad7606B Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-User-Guide)**  
