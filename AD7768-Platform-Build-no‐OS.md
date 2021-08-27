@@ -1,37 +1,39 @@
-1.Setup up the environment for the project build. Ignore the DS-5 installation warning. It will not be utilized here.
+1. Setup up the environment for the project build. Ignore the DS-5 installation warning. It will not be utilized here.
 
-    $ sudo su
-    $ /home/soceds/intelFPGA_lite/18.1/embedded/embedded_command_shell.sh  
+         $ sudo su
+         $ /home/soceds/intelFPGA_lite/18.1/embedded/embedded_command_shell.sh  
 
-2.Clone the git repo
+2. Clone the git repo
 
-    $ cd ~/ad7768
-    $ git clone https://github.com/ArrowElectronics/no-OS.git
+         $ cd ~/ad7768
+         $ git clone https://github.com/ArrowElectronics/no-OS.git
 
-3.Change into the new repo
-    $ cd no-OS  
+3. Change into the new repo
 
-4.Checkout the 2021_R1 branch
-   $ git checkout 2021_R1 
+         $ cd no-OS
 
-5.Navigate to the ad7768fmcz project folder.
+4. Checkout the 2021_R1 branch
 
-   $ cd projects/ad7768fmcz
+         $ git checkout 2021_R1 
 
-6.Build the project
+5. Navigate to the ad7768fmcz project folder.
 
-  $ ./build.sh
+         $ cd projects/ad7768fmcz
 
-7.The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad7768-fmcz/src folder.
+6. Build the project
+
+         $ ./build.sh
+
+7. The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad7768-fmcz/src folder.
 
 <br>
   
 ***  
 
-**[Next - Update the SD Card (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768%E2%80%901-Platform-Build-Update-the-SD-Card-no%E2%80%90OS)**
+**[Next - Update the SD Card (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-Update-the-SD-Card-no%E2%80%90OS)**
 
-**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Build-the-Example-Design)**  
-**[Return to AD7768-1 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-User-Guide)**  
+**[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Build-the-Example-Design)**  
+**[Return to AD7768 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-User-Guide)**  
 
 <br>
 
