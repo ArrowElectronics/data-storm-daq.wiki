@@ -40,6 +40,7 @@ Follow the steps in the order shown below.
 1. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
 1. Connect the power supply to the DataStorm DAQ
 1. Plug the AC-DC adapter into an AC outlet
+1. Install (if not already done) the [Digilent Waveforms] App.
 
 
 ### Signal Source
@@ -58,6 +59,8 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> For Channel 2, Match the Channel 1 settings   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> Select the __Phase__ to 180 degrees for Inverse signal   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click __Run All__
+
+
 ## Run the demonstration standalone
 
 Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
@@ -162,3 +165,4 @@ __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-
 [EVAL-AD400x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD400x-FMCZ&r=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
 [BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
+[Digilent Waveforms]: <https://digilent.com/shop/software/digilent-waveforms/>
