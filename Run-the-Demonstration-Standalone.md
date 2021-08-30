@@ -41,12 +41,13 @@ Follow the steps in the order shown below.
 1. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
 1. Connect the power supply to the DataStorm DAQ
 1. Plug the AC-DC adapter into an AC outlet
-1. Install (if not already done) the [Digilent Waveforms] App.
 
 
 ### Signal Source
 
 The AD4020 requires a Differential signal from a signal source. It accepts input voltage  from -Vref to Vref centered around VCM, and differential input full swing equal to Vref, above which the ADC conversion will saturate. The AD4020, in its default configuration, is setup with Vref equal to VDD i.e 5v and converts VCM = VDD/2 through onboard register dividers. So, the AD4020 requires the input signal to be centered around VCM=2.5V. Connect the Differential signal source to VIN+ and VIN- input of AD4020. 
+
+Install (if not already done) the [Digilent WaveForms] App.
 
 Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform widow
 
@@ -166,6 +167,6 @@ __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-
 [EVAL-AD400x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD400x-FMCZ&r=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
 [BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
-[Digilent Waveforms]: <https://digilent.com/shop/software/digilent-waveforms/>
+[Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
