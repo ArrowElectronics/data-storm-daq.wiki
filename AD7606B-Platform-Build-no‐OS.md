@@ -5,7 +5,7 @@
   
 2. Clone the git repo  
 
-        $ cd ~/ad7606B
+        $ cd ~/ad7606b
         $ git clone https://github.com/ArrowElectronics/no-OS.git
   
 3. Change into the new repo  
@@ -16,15 +16,37 @@
   
         $ git checkout 2021_R1 
     
-5. Navigate to the ad7606B-fmcz project folder
+5. Navigate to the ad7606b-fmcz project folder
   
-        $ cd projects/ad7606Bfmcz
+        $ cd projects/ad7606b-fmcz
 
-6. Build the project
+6. Navigate to src/ to open hwlib.c file using the preferred editor of your choice.
+  
+        $ cd src/
+        $ gedit hwlib.c
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_fileexplore.png" width="900" />
+<br>
+
+7. Choose to build either Parallel Interface or Serial Interface operation by defining the macro **PARALLEL_SERIAL** as _0_ or _1_ respectively.
+
+_NOTE: Choosing either of the interfaces requires its specific [HDL](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Build-HDL) to be built as well._
+
+**Parallel Interface**
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_parallel_build.png" width="600" />
+<br>
+
+**Serial Interface**
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_serial_build.png" width="600" />
+<br>
+
+8. Build the project
   
         $ ./build.sh
 
-7. The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad7606B-fmcz/src folder.
+9. The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad7606b-fmcz/src folder.
 
 <br>
   
