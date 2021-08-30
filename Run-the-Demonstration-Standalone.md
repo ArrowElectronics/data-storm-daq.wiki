@@ -46,8 +46,17 @@ Follow the steps in the order shown below.
 
 The AD4020 requires a Differential signal from a signal source. It accepts input voltage  from -Vref to Vref centered around VCM, and differential input full swing equal to Vref, above which the ADC conversion will saturate. The AD4020, in its default configuration, is setup with Vref equal to VDD i.e 5v and converts VCM = VDD/2 through onboard register dividers. So, the AD4020 requires the input signal to be centered around VCM=2.5V. Connect the Differential signal source to VIN+ and VIN- input of AD4020. 
 
-* 
+Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform widow
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_wavegen.png" width="700" hspace="30"/>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> Click on __Channels__ and select 2   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> Select __Type__ as Sine   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> Select __Frequency__ or __Period__  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> Set __Amplitude__ to 2V   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> Set __Offset__ (Common Mode Voltage) to 2.5V   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> For Channel 2, Match the Channel 1 settings   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> Select the __Phase__ to 180 degrees for Inverse signal
 
 ## Run the demonstration standalone
 
