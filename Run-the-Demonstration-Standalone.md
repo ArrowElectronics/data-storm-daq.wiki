@@ -2,7 +2,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 ### Configuration for local IIO Oscilloscope access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int_digilent.png" width="1000"/>
 
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD400x-FMCZ] data converter board
@@ -44,11 +44,9 @@ Follow the steps in the order shown below.
 
 ### Signal Source
 
- The AD4020 requires a Differential signal from a signal source. AD4020 accepts input voltage  from -Vref to Vref centered around VCM, and differential input full swing equal to Vref, above which  ADC conversion will saturate. The AD4020, in its default configuration, is setup with Vref equal to VDD i.e 5v and converts VCM = VDD/2 through onboard register dividers. So AD4020 requires the input signal to be centered around VCM=2.5V. Connect the Differential signal source to VIN+ and VIN- input of AD4020. A single ended signal generator with 2 outputs can be used to generate the differential signals driving the AD40xx inputs.
+The AD4020 requires a Differential signal from a signal source. It accepts input voltage  from -Vref to Vref centered around VCM, and differential input full swing equal to Vref, above which the ADC conversion will saturate. The AD4020, in its default configuration, is setup with Vref equal to VDD i.e 5v and converts VCM = VDD/2 through onboard register dividers. So, the AD4020 requires the input signal to be centered around VCM=2.5V. Connect the Differential signal source to VIN+ and VIN- input of AD4020. 
 
-* Set up the first channel to generate the desired signal
-* Set up the second channel for tracking the first channel
-* Set up the Second channel for signal inversion.
+* 
 
 
 ## Run the demonstration standalone
