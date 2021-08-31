@@ -72,7 +72,7 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 Application will be automatically run on the system boot up. No configuration is required.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_adcdata_noos.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_no-OS_output.png?raw=true" width="900"/><br>
 
 __[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)__
 
