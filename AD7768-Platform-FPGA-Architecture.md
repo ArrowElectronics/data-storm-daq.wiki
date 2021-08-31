@@ -8,7 +8,7 @@
   
 <br><br>    
 
-The Intel Cyclone V SoC FPGA serves as the digital host for the AD7768 ADCs.  It also implements various interfaces and modules for configuration, control, status, dma, as well as conversion data processing and host processing. Additionally, there are external data/control and video peripheral interfaces implemented in the FPGA for use on the [TEI0022 eval kit](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Board-Architecture#trenz-cyclone-vs-development-kit).  
+The Intel Cyclone V SoC FPGA serves as the digital host for the AD7768 ADCs.  It also implements various interfaces and modules for configuration, control, status, dma, as well as conversion data processing and host processing. Additionally, there are external data/control and video peripheral interfaces implemented in the FPGA for use on the [DataStorm DAQ](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Board-Architecture#trenz-cyclone-vs-development-kit).  
 
 The FPGA receives the ADCs conversion data over the `data_in` serial bus (1 serial channel per pin) and provides configuration and control over GPIO and SPI buses.  The interfaces implemented are described below.  For details, consult the [AD7768 datasheet][1] and its operation on the [EVAL-AD7768FMCZ dev board][2].
 
