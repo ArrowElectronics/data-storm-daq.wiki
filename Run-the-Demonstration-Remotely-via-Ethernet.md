@@ -272,4 +272,5 @@ __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-
 [BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
+[Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 
