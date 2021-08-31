@@ -1,7 +1,7 @@
 
 # Table of Contents
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#trenz-cyclone-vs-development-kit)
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#datastorm-daq-trenz-cyclone-v-soc-development-kit-pn-tei0022)
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD7768-1FMCZ  Development Board](#analog-devices-ad7768-1-development-board)  
  
@@ -18,7 +18,7 @@ The AD7768-1 Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the 
 
 
 
-## [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (P/N: TEI0022 ))](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) 
+## [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (P/N: TEI0022))](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_trenz.png" width="700" hspace="40"/>
 
@@ -29,7 +29,7 @@ For details, visit the Trenz Electronics [Technical Reference Manual](https://wi
 The major components of the DataStorm DAQ are identified by numbers:
 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC](https://www.intel.com/content/www/us/en/products/details/fpga/cyclone/v.html)
   - SX Processor:
     -	Single or Dual ARM Cortex&reg; A9 MPU
     -	Up to 925 MHz max clock speed
