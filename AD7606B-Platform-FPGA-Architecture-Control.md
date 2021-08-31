@@ -57,4 +57,4 @@ __[Return to AD7606B FPGA axi_ad7606b Architecture](https://github.com/ArrowElec
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
-[2]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/library/axi_ad7616_06b/axi_ad7616_control.v
+[2]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad7616_06b/axi_ad7616_control.v
