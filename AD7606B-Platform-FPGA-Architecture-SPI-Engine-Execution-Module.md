@@ -26,12 +26,12 @@ makes SPI Engine Execution to work as per original HDL code flow, while `ONE_BIT
 
 <!-- Reference links to help with table formatting -->      
 [1]: 
- <https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/library/axi_ad7616_06b/spi_engine_execution_1.v>
+ <https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad7616_06b/spi_engine_execution_1.v>
 
-[2]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_execution/spi_engine_execution_ip.tcl>  
+[2]: <https://github.com/ArrowElectronics/hdl/tree/R20.1_TE_DSD_1.0/library/spi_engine/spi_engine_execution/spi_engine_execution_ip.tcl>  
 
-[3]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_execution/spi_engine_execution_v1_0_hw.tcl>  
-[8]: <https://github.com/ArrowElectronics/hdl/tree/R18.1_TE_DSD_1.0/library/spi_engine/spi_engine_execution/spi_engine_execution.v>  
+[3]: <https://github.com/ArrowElectronics/hdl/tree/R20.1_TE_DSD_1.0/library/spi_engine/spi_engine_execution/spi_engine_execution_v1_0_hw.tcl>  
+[8]: <https://github.com/ArrowElectronics/hdl/tree/R20.1_TE_DSD_1.0/library/spi_engine/spi_engine_execution/spi_engine_execution.v>  
 <br>  
 
 ### Configuration Parameters  
@@ -47,8 +47,8 @@ makes SPI Engine Execution to work as per original HDL code flow, while `ONE_BIT
 | ONE_BIT_SHIFT | For getting one bit shifting for SDI data capture time closure required in some ADC for SCLK > 40Mhz   | 1 |
 
 <!-- Reference links to help with table formatting -->
-[4]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#spi-configuration-register>
-[5]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40xx-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#prescaler-configuration-register>  
+[4]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#spi-configuration-register>
+[5]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#prescaler-configuration-register>  
   
 <br>  
 
