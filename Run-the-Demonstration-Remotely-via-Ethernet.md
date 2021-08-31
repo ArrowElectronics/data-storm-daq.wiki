@@ -2,7 +2,7 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Ext.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Ext_digilent.png" width="1000"/>
 
 The AD40xx&reg; Evaluation Platform in this configuration is comprised of the following components:
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
@@ -11,7 +11,8 @@ The AD40xx Evaluation Platform in this configuration is comprised of the followi
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
 * Micro USB cable
-* Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
+* Digilent [Analog Discovery 2] Signal Generator with dual outputs 
+* Digilent [Discovery BNC adapter board]
 * Two (2) [BNC to SMA] Cables
 
 ### Configure BOOTSEL DIP Switches
@@ -43,11 +44,23 @@ Follow the steps in the order shown below.
 
 ### Signal Source
 
-The AD4020 requires a Differential signal from a signal generator. AD4020 accepts input voltage from -Vref to Vref centered around VCM, and input full swing equal to Vref, above which  ADC conversion will saturate. The AD4020, in its default configuration, is setup with Vref equal to VDD i.e 5v and converts VCM = VDD/2 through onboards register dividers. So AD4020 requires the input signal to be centered around VCM=2.5V. Connect the Differential signal source to VIN+ and VIN- input of AD4020. A single ended signal generator with 2 outputs can be used to generate the differential signals driving the AD40xx inputs.
+The AD4020 requires a Differential signal from a signal source. It accepts input voltage  from -Vref to Vref centered around VCM, and differential input full swing equal to Vref, above which the ADC conversion will saturate. The AD4020, in its default configuration, is setup with Vref equal to VDD i.e 5v and converts VCM = VDD/2 through onboard register dividers. So, the AD4020 requires the input signal to be centered around VCM=2.5V. Connect the Differential signal source to VIN+ and VIN- input of AD4020. 
 
-* Set up the first channel to generate the desired signal
-* Set up the second channel for tracking the first channel
-* Set up the Second channel for signal inversion.
+Install (if not already done) the [Digilent WaveForms] App.
+
+Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform widow
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_wavegen.png" width="700" hspace="30"/>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> Click on __Channels__ and select 2   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> Select __Type__ as Sine   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> Select __Frequency__ or __Period__  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> Set __Amplitude__ to 2V   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> Set __Offset__ (Common Mode Voltage) to 2.5V   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> For Channel 2, Match the Channel 1 settings   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> Select the __Phase__ to 180 degrees for Inverse signal   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click __Run All__
+
 
 
 ### Software for remote IIO Oscilloscope access via ethernet
@@ -257,5 +270,6 @@ __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-
 [EVAL-AD400x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD400x-FMCZ&r=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
 [BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
-
+[Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
+[Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
 
