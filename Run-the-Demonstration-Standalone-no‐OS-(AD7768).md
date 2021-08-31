@@ -74,6 +74,8 @@ Application will be automatically run on the system boot up. No configuration is
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_no-OS_output.png?raw=true" width="900"/><br>
 
+***
+
 __[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)__
 
 
