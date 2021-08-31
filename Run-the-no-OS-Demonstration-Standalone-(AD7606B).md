@@ -66,7 +66,13 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 Application will be automatically run on the system boot up. No configuration is required.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_adcdata_noos.png" width="900" hspace="40"/><br>
+**Serial Interface**
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_serial_output.png" width="800"/><br>
+
+**Parallel Interface**
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_parallel_output.png" width="800"/><br>
 
 __[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Quick-Start-Guide)__
 
