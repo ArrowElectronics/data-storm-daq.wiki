@@ -1,9 +1,9 @@
 
 # Table of Contents
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#trenz-cyclone-vs-development-kit)
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#datastorm-daq-trenz-cyclone-v-soc-development-kit-pn-tei0022)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD7606b-FMCZ  Development Board](#analog-devices-ad7606b-development-board)  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD7606B-FMCZ  Development Board](#analog-devices-ad7606b-development-board)  
  
 <br>
 
@@ -11,14 +11,12 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_bd_n.png" width="800"/>
 
-The AD7606b Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD7606b-FMCZ board connects via an FMC interface.
+The AD7606B Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD7606B-FMCZ board connects via an FMC interface.
 
 
 <br><br>
 
-
-
-## [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (P/N: TEI0022 ))](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) 
+## [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (P/N: TEI0022))](https://shop.trenz-electronic.de/en/Products/Trenz-Electronic/) 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_trenz.png" width="700" hspace="40"/>
 
@@ -29,7 +27,7 @@ For details, visit the Trenz Electronics [Technical Reference Manual](https://wi
 The major components of the DataStorm DAQ (Trenz Cyclone-V SoC Development Kit) are identified by numbers:
 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC](https://www.intel.com/content/www/us/en/products/details/fpga/cyclone/v.html)
   - SX Processor:
     -	Single or Dual ARM Cortex&reg; A9 MPU
     -	Up to 925 MHz max clock speed
@@ -82,7 +80,7 @@ The major components of the DataStorm DAQ (Trenz Cyclone-V SoC Development Kit) 
 
 <br><br>
 
-## [Analog Devices AD7606b Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad7606b-fmcz.html#eb-overview)
+## [Analog Devices AD7606B Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad7606b-fmcz.html#eb-overview)
 
 The EVAL-AD7606B-FMCZ evaluation kit features the AD7606B 16-bit, 800 kSPS, 8 channel analog-to-digital converter (ADC). A 7V to 12V external bench top supply is regulated to 5V and 3.3V to supply the AD7606B and support components. 
 
