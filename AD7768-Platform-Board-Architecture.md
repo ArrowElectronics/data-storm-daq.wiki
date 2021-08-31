@@ -29,7 +29,7 @@ For details, visit the Trenz Electronics [Technical Reference Manual](https://wi
 The major components of the DataStorm DAQ are identified by numbers:
 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC](https://www.intel.com/content/www/us/en/products/details/fpga/cyclone/v.html)
   - SX Processor:
     -	Single or Dual ARM Cortex&reg; A9 MPU
     -	Up to 925 MHz max clock speed
