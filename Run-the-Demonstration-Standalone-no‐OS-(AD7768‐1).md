@@ -75,6 +75,8 @@ Application will be automatically run on the system boot up. No configuration is
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_adcdata_noos.png" width="900" hspace="40"/><br>
 
+***
+
 __[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Quick-Start-Guide)__
 
 <br>
