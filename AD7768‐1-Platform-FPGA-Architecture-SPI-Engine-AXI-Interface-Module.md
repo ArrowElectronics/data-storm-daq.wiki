@@ -116,7 +116,7 @@ Typically a software application running on a CPU will be able to execute much f
 
 The _AXI SPI Engine_ peripheral has three FIFOs, one for each of the _command_, _SDO_ and _SDI_ streams. The size of the FIFOs can be configured by setting the `CMD_FIFO_ADDRESS_WIDTH`, `SDO_FIFO_ADDRESS_WIDTH` and `SDI_FIFO_ADDRESS_WIDTH` parameters.
 
-One end of the FIFOs are connected to a memory-mapped register and can be accessed via the AXI-Lite interface. The other end is directly connected to the matching stream of the [SPI Engine Control interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADD7768‐1-Platform-FPGA-Architecture-SPI-Engine-Control-Interface)
+One end of the FIFOs are connected to a memory-mapped register and can be accessed via the AXI-Lite interface. The other end is directly connected to the matching stream of the [SPI Engine Control interface](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-FPGA-Architecture-SPI-Engine-Control-Interface)
 
 Data can be inserted into the command FIFO by writing to the `CMD_FIFO` register and new data can be inserted into the `SDO_FIFO` register. If an application attempts to write to a FIFO while the FIFO is already full, the data is discarded and the state of the FIFO remains unmodified. The number of empty entries in the _command FIFO_ and _SDO FIFO_ can be queried by reading the `CMD_FIFO_ROOM` or `SDO_FIFO_ROOM` register.
 
