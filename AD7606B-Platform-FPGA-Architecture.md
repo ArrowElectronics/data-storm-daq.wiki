@@ -132,9 +132,9 @@ The toplevel ports for the fpga are as follows:
 
 [1]: https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_datasheet.pdf   
 [2]: https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7606B-FMCZ.html
-[4]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/library/axi_ad7616_06b/axi_ad7616_06b.v
-[5]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7606B_fmc/tei0022/system_constr.sdc  
-[7]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7606B_fmc/tei0022/system_qsys.tcl
+[4]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad7616_06b/axi_ad7616_06b.v
+[5]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/projects/ad7606B_fmc/tei0022/system_constr.sdc  
+[7]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/projects/ad7606B_fmc/tei0022/system_qsys.tcl
 
 
 [AD7606B]: <https://www.analog.com/media/en/technical-documentation/data-sheets/ad7606b.pdf>
