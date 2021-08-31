@@ -111,7 +111,7 @@ __[Return to AD7606B FPGA Architecture](https://github.com/ArrowElectronics/data
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
-[4]: https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_datasheet.pdf
+[4]: https://www.analog.com/media/en/technical-documentation/data-sheets/ad7606b.pdf
 [2]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/library/axi_ad7616_06b/axi_ad7616_06b.v
 [3]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/library/axi_ad7616_06b/axi_ad7616_06b_hw.tcl
 [SPI Engine]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-SPI-Engine
