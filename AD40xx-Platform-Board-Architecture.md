@@ -2,7 +2,7 @@
 ## Table of Contents
 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#trenz-cyclone-v-soc-development-kit)  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#datastorm-daq-trenz-cyclone-v-soc-development-kit-pn-tei0022) 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD400x-FMCZ Development Board](#analog-devices-ad400x-development-board)    
  
@@ -20,7 +20,7 @@ The AD40xx Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EV
 
 <br><br>
 
-## DataStorm DAQ (Trenz Cyclone V SoC Development Kit)   
+## DataStorm DAQ (Trenz Cyclone V SoC Development Kit (P/N: TEI0022))   
  
 
  
