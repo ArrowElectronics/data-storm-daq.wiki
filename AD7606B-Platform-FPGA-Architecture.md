@@ -8,7 +8,7 @@
   
 <br><br>    
 
-The Intel Cyclone V SoC FPGA serves as the digital host for the AD7606B ADCs.  It also implements various interfaces and modules for configuration, control, status, dma, as well as conversion data processing and host processing. Additionally, there are external data/control and video peripheral interfaces implemented in the FPGA for use on the [TEI0022 eval kit](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Board-Architecture#trenz-cyclone-vs-development-kit).  
+The Intel Cyclone V SoC FPGA serves as the digital host for the AD7606B ADCs.  It also implements various interfaces and modules for configuration, control, status, dma, as well as conversion data processing and host processing. Additionally, there are external data/control and video peripheral interfaces implemented in the FPGA for use on the [DataStorm DAQ](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Board-Architecture#trenz-cyclone-vs-development-kit).  
 
 The [AD7606B] can be use in either a serial interface or parallel interface for configuration or data acquisition. The FPGA receives the ADCs conversion data over the `db` parallel bus (if AD7606B parallel interface is used ) or SPI with 4 SDI channel (if AD7606B serial interface is used ) and provides configuration and control over RD and WR for parallel interface and SPI bus for serial interface.  The interfaces implemented are described below.  For details, consult the [AD7606B] datasheet and its operation on the [EVAL-AD7606B-FMCZ dev board][2].
   
@@ -137,4 +137,4 @@ The toplevel ports for the fpga are as follows:
 [7]: https://github.com/ArrowElectronics/hdl/blob/R18.1_TE_DSD_1.3/projects/ad7606B_fmc/tei0022/system_qsys.tcl
 
 
-[AD7606B]: <https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_datasheet.pdf>
+[AD7606B]: <https://www.analog.com/media/en/technical-documentation/data-sheets/ad7606b.pdf>
