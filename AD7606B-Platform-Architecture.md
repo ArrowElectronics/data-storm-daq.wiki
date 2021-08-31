@@ -9,7 +9,7 @@
   
 ***
   
-__[Return to AD7606b Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606b-Platform-User-Guide)__
+__[Return to AD7606B Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606b-Platform-User-Guide)__
 
 __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
 
