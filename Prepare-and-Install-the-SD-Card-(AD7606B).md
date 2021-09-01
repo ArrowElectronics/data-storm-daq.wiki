@@ -17,9 +17,9 @@ For using AD7606B parallel interface [ad7606b_tei0022_03_adi_hdmi_20210831_paral
 4. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
 1. Select the appropriate ___Image File___ as per desired interface used. \
-Navigate to _ad7606b_tei0022_03_adi_hdmi_20210831_serial.img_  if using serial interface. \
+Navigate to _ad7606b_tei0022_03_adi_hdmi_20210831_serial_  if using serial interface. \
 **_or_** \
-Navigate to _ad7606b_tei0022_03_adi_hdmi_20210831_parallel.img_  if using parallel interface. 
+Navigate to _ad7606b_tei0022_03_adi_hdmi_20210831_parallel_  if using parallel interface. 
 
 1. Press the ___Write___ button
 
