@@ -3,7 +3,7 @@ This can be done with a Windows host. Follow the instructions included in the ca
 
 ### Copy the bootable image to the SD card using a Windows host
 
-1. Download the SD card image [ad7768-1_tei0022_02_adi_hdmi_20210813.tar.gz](https://arrowelectronics-my.sharepoint.com/:u:/r/personal/shweta_potekar_einfochips_com/Documents/Machine_Backup/Projects/ADI%20DataStorm/ADI%20DataStormDAQ_Milestone/M2/Linux%20images/ad7768-1_tei0022_02_adi_hdmi_20210813.tar.gz?csf=1&web=1&e=BnvLYF)
+1. Download the SD card image [ad7768-1_tei0022_03_adi_hdmi_20210831.tar.gz](https://arrowelectronics-my.sharepoint.com/:u:/r/personal/shweta_potekar_einfochips_com/Documents/Machine_Backup/Projects/ADI%20DataStorm/ADI%20DataStormDAQ_Milestone/M2/Linux%20images/ad7768-1_tei0022_03_adi_hdmi_20210831.tar.gz?csf=1&web=1&e=DfVwsu)
 
 1. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
   
@@ -13,7 +13,7 @@ This can be done with a Windows host. Follow the instructions included in the ca
 
 4. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-1. Select the ___Image File___. Navigate to _ad7768-1_tei0022_02_adi_hdmi_20210813_
+1. Select the ___Image File___. Navigate to _ad7768-1_tei0022_03_adi_hdmi_20210831_
 
 1. Press the ___Write___ button
 
