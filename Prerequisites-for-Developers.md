@@ -31,7 +31,7 @@ Connect the Arrow USB Programmer to the Virtual Machine. The image below will be
 1. Download the Arrow [Ubuntu-64bit](https://s3.amazonaws.com/arrow_sjk/Ubuntu+64-bit+(ADI+50GB).7z) VM and unzip it.
 1. Open the VMware Workstation Player.
     1. Click on the \"*Open a Virtual Machine*\"
-    2. Navigate to the unzipped \"*Ubuntu 64-bit.vmx*\" file and double-click it.
+    2. Navigate to the unzipped \"*Ubuntu 64-bit (ADI 50GB).vmx*\" file and double-click it.
 
    **Note:** The default VM is configured for 32GB memory and 8 Processors. If your machine has less resources, make adjustments in the **_Edit virtual machine settings_**.
 
