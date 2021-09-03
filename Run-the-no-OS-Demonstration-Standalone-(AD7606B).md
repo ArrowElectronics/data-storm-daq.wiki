@@ -1,6 +1,6 @@
 In addition to the DataStorm DAQ development kit running either  in standalone mode or remotely via Ethernet cable, it can also run for no-OS software while connected to computer via an usb cable.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_no_OS.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_noOS_digilent.png" width="1000" hspace="40"/>
 
 ### Configuration for no-OS software access
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
@@ -100,7 +100,7 @@ __[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data
 [EVAL-AD7606B-FMCZ]: <https://www.arrow.com/en/products/eval-ad7606bfmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
-[BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
+[BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
