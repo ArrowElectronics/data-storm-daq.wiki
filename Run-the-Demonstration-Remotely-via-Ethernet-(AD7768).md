@@ -266,7 +266,7 @@ __[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-
 
 [EVAL-AD7768FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD7768FMCZ&r=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
-[BNC to SMB]: <https://www.arrow.com/en/products/245103-05-18.00/amphenol>
+[BNC Male to SMB Female]: <https://www.arrow.com/en/products/245103-05-18.00/amphenol>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
