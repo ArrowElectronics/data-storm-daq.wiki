@@ -12,7 +12,7 @@ The AD7606B&reg; Evaluation Platform in this configuration is comprised of the f
 * Ethernet Cable
 * Micro USB cable
 * Signal Generator with single ended output or bipolar output
-* one (1) [BNC male to SMB Female] Cables
+* one (1) [BNC male to SMB Female] Cable
 
 ### Configure BOOTSEL DIP Switches
 
