@@ -2,7 +2,7 @@ In addition to the DataStorm DAQ development kit running either in standalone mo
 
 ## Configuration for no-OS software access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int_digilent.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_noOS_digilent.png" width="1000"/>
 
 The AD7768 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768FMCZ] data converter board
