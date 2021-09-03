@@ -12,7 +12,7 @@ The AD7606B&reg; Evaluation Platform in this configuration is comprised of the f
 * Ethernet Cable
 * Micro USB cable
 * Signal Generator with single ended output or bipolar output
-* one (1) [BNC to SMA] Cables
+* one (1) [BNC male to SMB Female] Cables
 
 ### Configure BOOTSEL DIP Switches
 
@@ -250,4 +250,4 @@ __[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data
 
 [EVAL-AD7606B-FMCZ]: <https://www.arrow.com/en/products/eval-ad7606bfmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
-[BNC to SMA]: <https://www.arrow.com/en/products/245103-05-18.00/amphenol>
+[BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
