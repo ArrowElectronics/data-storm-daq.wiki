@@ -2,13 +2,14 @@ In addition to the DataStorm DAQ development kit running either in standalone mo
 
 ## Configuration for no-OS software access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int_digilent.png" width="1000"/>
 
 The AD7768 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
-* Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
-* Two (2) [BNC to SMA] Cables
+* Digilent [Analog Discovery 2] Signal Generator with dual outputs 
+* Digilent [Discovery BNC adapter board]
+* Two (2) [BNC male to SMB Female] Cables
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
@@ -49,9 +50,20 @@ Follow the steps in the order shown below.
 
 A signal generator with 2 outputs is used to generate the differential signals driving the AD7768 inputs. The AD7768 expects the input signals to swing between AVSS and AVDD1. This means that the user is expected to provide a true differential input centered at VCOM (AVDD1-AVSS)/2.
 
-* Set up the first channel to generate the desired signal
-* Set up the second channel for tracking the first channel
-* Offset both channels with VCOM.
+Install (if not already done) the [Digilent WaveForms] App.
+
+Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform widow
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_wavegen.png" width="700" hspace="30"/>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> Click on __Channels__ and select 2   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> Select __Type__ as Sine   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> Select __Frequency__ or __Period__  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> Set __Amplitude__ to 2V   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> Set __Offset__ (Common Mode Voltage) to 2.5V   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> For Channel 2, Match the Channel 1 settings   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> Select the __Phase__ to 180 degrees for Inverse signal   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click __Run All__
 
 ### Software for no-OS access 
 
@@ -82,4 +94,7 @@ __[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-
 [EVAL-AD7768FMCZ]: <https://www.arrow.com/en/products/eval-ad7768fmcz/analog-devices?q=EVAL-AD7768FMCZ>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
-[BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
+[BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
+[Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
+[Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
+[Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
