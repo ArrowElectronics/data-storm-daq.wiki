@@ -2,7 +2,13 @@ This _Quick Start Guide_ describes the hardware and software setup needed to run
 
 In addition, this Guide instructs the user how to view Analog signals converted by the AD7768-1 device using the _IIO Oscilloscope_.
 
-There are two example environments available. The first is for a Linux Operating System (OS) running on the DataStorm DAQ platform. The second is for when the DataStorm DAQ runs no Operating System (no-OS) but rather a single application that can be referred to as Baremetal code.
+There are two example software environments available
+1. DataStorm DAQ runs a Linux Operating System (OS)
+1. DataStorm DAQ runs no Operating System (no-OS). This is instead a single application that can be referred to as Baremetal code.
+
+There are also two example configurations available
+1. DataStorm DAQ runs standalone.
+1. DataStorm DAQ runs remotely via Ethernet.
 
 # Table of Contents
 
