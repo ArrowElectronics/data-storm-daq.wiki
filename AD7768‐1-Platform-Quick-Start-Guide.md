@@ -6,7 +6,7 @@ There are two example software environments available
 1. DataStorm DAQ runs a Linux Operating System (OS)
 1. DataStorm DAQ runs no Operating System (no-OS). This is instead a single application that can be referred to as Baremetal code.
 
-There are also two example configurations available
+There are also two example hardware configurations available
 1. DataStorm DAQ runs standalone.
 1. DataStorm DAQ runs remotely via Ethernet.
 
