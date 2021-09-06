@@ -7,7 +7,7 @@ The DataStorm DAQ development kit can be run as a standalone desktop computer. T
 
 The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768-1-FMCZ] data converter board
-* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh))(includes 12VDC power supply) 
+* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)). (Includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
 * Two (2) [BNC Male to SMB Female] Cables
