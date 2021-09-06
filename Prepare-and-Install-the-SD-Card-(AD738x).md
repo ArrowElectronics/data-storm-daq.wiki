@@ -4,7 +4,8 @@ This can be done with a Windows host. Follow the instructions included in the ca
 ### Copy the bootable image to the SD card using a Windows host
 
 1. Download the SD card image as per one of below desired interface: \
-For using AD738x serial interface [ad738x_tei0022_03_adi_hdmi_20210831_serial.tar.gz] [https://arrowelectronics-my.sharepoint.com/personal/shweta_potekar_einfochips_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fshweta%5Fpotekar%5Feinfochips%5Fcom%2FDocuments%2FMachine%5FBackup%2FProjects%2FADI%20DataStorm%2FADI%20DataStormDAQ%5FMilestone%2FM3%2FLinux%20Images) \
+For using AD738x serial interface [ad738x_tei0022_03_adi_hdmi_20210831_serial.tar.gz](https://arrowelectronics-my.sharepoint.com/personal/shweta_potekar_einfochips_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fshweta%5Fpotekar%5Feinfochips%5Fcom%2FDocuments%2FMachine%5FBackup%2FProjects%2FADI%20DataStorm%2FADI%20DataStormDAQ%5FMilestone%2FM3%2FLinux%20Images) 
+                                                          
                                                          
 
 1. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
@@ -15,8 +16,8 @@ For using AD738x serial interface [ad738x_tei0022_03_adi_hdmi_20210831_serial.ta
 
 4. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-1. Select the appropriate ___Image File___ as per desired interface used. \
-Navigate to ad738x_tei0022_03_adi_hdmi_20210831_serial.tar.gz using serial interface. \
+1. Select the appropriate ___Image File___ as per desired interface used. 
+Navigate to ad738x_tei0022_03_adi_hdmi_20210831_serial.tar.gz using serial interface. 
 
 
 1. Press the ___Write___ button
