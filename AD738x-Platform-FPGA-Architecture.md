@@ -21,7 +21,7 @@ _from right to left_
   * [SPI Engine Execution Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Execution-Module): &nbsp;Main module that processes a SPI engine command stream and implements the SPI bus interface logic
  * [SPI Engine Interconnect Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Interconnect-Module): &nbsp;Connects multiple _SPI Engine_ command streams to a _SPI Engine_ execution module  
   * [SPI Engine Offload Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Offload-Module): &nbsp;Stores a _SPI Engine_ command stream; execution is triggered by an external event
-  * [AXI SPI Engine Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD78x-Platform-FPGA-Architecture-SPI-Engine-AXI-Interface-Module): &nbsp;Memory-mapped software-accessible interface to a _SPI Engine_ command stream and/or offload cores  
+  * [AXI SPI Engine Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-AXI-Interface-Module): &nbsp;Memory-mapped software-accessible interface to a _SPI Engine_ command stream and/or offload cores  
  * Upscale Converter
  * DMA  
  <!--  * [Trigger Gen](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40XX-Platform-FPGA-Architecture-Trigger-Gen): 
