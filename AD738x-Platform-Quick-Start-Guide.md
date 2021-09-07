@@ -15,5 +15,5 @@ Follow steps 1,2 and 3 for the Linux OS-based example designs. Follow steps 1 an
 
 ***
 
-__[Return to AD738x Platform User Guide](https://www.analog.com/media/en/technical-documentation/user-guides/eval-ad7380fmcz-7381fmcz-ug-1304.pdf)__\
+__[Return to AD738x Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-User-Guide)__\
 __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
