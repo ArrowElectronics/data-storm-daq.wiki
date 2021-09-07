@@ -7,8 +7,9 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7606B-FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] ) (includes 12VDC power supply) 
-* Signal Generator with single ended output or bipolar output
-* one (1) [BNC male to SMB Female] Cables
+* Digilent&reg; [Analog Discovery 2] Signal Generator with dual outputs 
+* Digilent [Discovery BNC adapter board]
+* One (1) [BNC Male to SMB Female] Cable
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
@@ -48,7 +49,20 @@ Follow the steps in the order shown below.
 
 ## Signal Source
 
-A signal generator is used to generate the single ended or bipolar signal, driving the AD7606B inputs. The AD7606B expects the input signals to swing between AGND and +/-AVCC. This means that the user is expected to provide a single ended bipolar input signal with max amplitude within +AVCC to -AVCC respected to AGND.
+The Analog Discovery 2 is used as a signal generator to drive the AD7606B input.
+
+Install (if not already done) the [Digilent WaveForms] App.
+
+Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform widow
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_wavegen.png" width="800" hspace="30"/>
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> Click on __Channels__ and select 1   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> Select __Type__ as Sine   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> Select __Frequency__ or __Period__  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> Set __Amplitude__ to 1V   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> Set __Offset__ to 1V   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> Click __Run All__
 
 ## Run the demonstration standalone
 
@@ -156,4 +170,7 @@ __[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
+[Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
+[Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
+[Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
 
