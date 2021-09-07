@@ -96,7 +96,7 @@ Full descriptions of these products are available in their respective data sheet
 
 <br><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [ADA4940] - High Precision, Low Power, Low Noise Voltage Reference for AD7768-1   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [ADA4940] - High Precision, Low Power, Low Noise Voltage Reference for AD7380/81   
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADA4807-2] - Low Power Rail-to-Rail Input and Output, Voltage Feedback Amplifiers   
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [ADA4940] - Low Noise, Low Distortion Fully 
 Differential Amplifiers for AIN inputs   
@@ -106,9 +106,12 @@ Differential Amplifiers for AIN inputs
 
 ### Analog Devices AD738x Block Diagram
 
+
 The block diagram of the EVAL-AD738x-FMCZ&reg; Eval board (below) shows the major components.  Each analog input has the option of using the ADA4940 amplifier with a gain of 1 or bypassing it using jumpers. conversion results from the AD738x are communicated to the FPGA via the FMC-LPC connector using 8 source synchronous serial streams. There is also an SPI interface for Control functions.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/eval-ad7768_1_bd.png" hspace="40" width="500" />
+
+
 The AD7380/AD7381 are a 16-bit and 14-bit pin-compatible family of dual simultaneous sampling, high speed, low power,successive approximation register (SAR) analog-to-digital converters (ADCs). It incorporates the [ADA4940] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. 
 The AD738x expects the input signals to swing between AVSS and AVDD1. However, the EVAL-AD738x-FMCZ board is set up to use the ADA4807 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output from the AD738x __(VCM_OUT)__ at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) VCM, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
 
@@ -119,15 +122,15 @@ By default, VCM is set to position A.
 ***
   
 [**Return to AD738x Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Board-Architecture#table-of-contents)  \
-[**Return to AD738x Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Architecture)  \
+[**Return to AD738x Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Architecture)  \
 __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
 
 <br>  
 
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
-
-[AD7768-1]: <https://www.analog.com/en/products/ad7768-1.html>
+[AD7380]: <https://www.analog.com/en/products/ad7380.html>
+[AD7381]: <https://www.analog.com/en/products/ad7381.html>
 [ADA4940]: <https://www.analog.com/en/products/ada4940-1.html>
 [ADR4540]: <https://www.analog.com/en/products/adr4540.html>
 [ADA4807-2]: <https://www.analog.com/en/products/ADA4807-2.html>
