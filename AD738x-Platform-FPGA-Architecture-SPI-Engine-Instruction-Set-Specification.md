@@ -51,9 +51,9 @@ The *configuration-write instruction* updates a [configuration register](#config
 <table>
 <tr><th> Name </th><th> Value </th><th> Description </th></tr>
 <tr><td> r </td><td> Register </td><td> Configuration register address: <br>
-2'b00 = <i><a href="https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#prescaler-configuration-register">prescaler configuration register</a></i><br>
-2'b01 = <i><a href="https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#spi-configuration-register">SPI configuration register</a></i><br>
-2'b10 = <i><a href="https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#dynamic-transfer-length-register">Dynamic transfer length register</a></i></td>
+2'b00 = <i><a href="https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#prescaler-configuration-register">prescaler configuration register</a></i><br>
+2'b01 = <i><a href="https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#spi-configuration-register">SPI configuration register</a></i><br>
+2'b10 = <i><a href="https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#dynamic-transfer-length-register">Dynamic transfer length register</a></i></td>
 </tr>
 <tr><td> v </td><td> Value </td><td> New value for the configuration register </td></tr>
 </table>  
@@ -144,8 +144,8 @@ The dynamic transfer length register sets the length (in bits) of a transfer. By
 
 <br>
 
-**[Back to SPI Engine Execution Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-FPGA-Architecture-SPI-Engine-Execution-Module)**  
-**[Return to AD7768-1 Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-FPGA-Architecture)**  
+**[Back to SPI Engine Execution Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Execution-Module)**  
+**[Return to AD738x Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture)**  
 
 <br>
 
