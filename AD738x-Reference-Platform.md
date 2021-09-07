@@ -2,15 +2,12 @@
 
 This document describes the DataStorm DAQ platform connected to an [EVAL-AD738x-FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD738xFMCZ.html) card containing the AD7380/AD7381 device, and includes an example of how to initialize an AD738x device.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_dk.png" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/data_storm_daq_dk.png" width="900" />
 
 
-The [AD738x](https://www.analog.com/en/products/ad7380.html) are The AD7380/AD7381 are a 16-bit and 14-bit pin-compatible
-family of dual simultaneous sampling, high speed, low power,successive approximation register (SAR) analog-to-digital
-converters (ADCs). The [AD7380](https://www.analog.com/en/products/ad7380.html), [AD7381](https://www.analog.com/en/products/ad7380.html) offer 4 MSPS throughputs. They incorporate ease of use features that reduce signal chain power consumption, reduce signal chain complexity, and enable higher channel density. The high-Z mode, coupled with a long acquisition phase, eliminates the need for a dedicated high power, high speed ADC driver, thus broadening the range of low power precision amplifiers that can drive these ADCs directly while still achieving optimum performance. The input span compression feature enables the ADC driver amplifier and the ADC to operate off common supply rails without the need for a negative supply while preserving the full ADC code range. The _serial peripheral interface (SPI)_ low clock rate requirement reduces the digital input/output power consumption, broadens processor options, and simplifies the task of sending data across digital isolation. 
+The AD738x are a 16/14/12-bit pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs). The [AD7380](https://www.analog.com/en/products/ad7380.html), [AD7381](https://www.analog.com/en/products/ad7381.html) offer upto 4 MSPS throughputs with 16-bit and 14-bit resolution respectively. The conversion process and data acquisition use standard control
+inputs allowing simple interfacing to microprocessors or digital signal processors (DSPs). The device is compatible with 1.8 V,2.5 V, and 3.3 V interfaces using the separate logic supply. An integrated on-chip oversampling block improves dynamic range and reduces noise at lower bandwidths. A buffered internal 2.5 V reference is included. Alternatively, an external reference up to 3.3 V can be used. 
 
-The [AD738x](https://www.analog.com/en/products/ad7380.html)the AD7380/AD7381 are a 16-bit and 14-bit pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs) that operate from a 3.0 V to 3.6 V power
-supply and feature throughput rates up to 4 MSPS. [ADA4807](https://www.analog.com/en/products/ada4807-2.html), a precision low power Application  [ADA4805](https://www.analog.com/en/products/ada4805-2.html)), a precision resistor network on a separate die along with discrete capacitors and resistors. The device solves many design challenges for a wide range of applications similar to AD738x, yet it still provides flexibility. It offers over 75% area savings compared to a discrete design (i.e. Increased channel density and reduced signal chain BOM) and reduces TTM.
 
 ### Applications
   * Motor control position feedback
@@ -18,10 +15,19 @@ supply and feature throughput rates up to 4 MSPS. [ADA4807](https://www.analog.c
   * Sonar
   * Power quality
   * Erbium doped fiber amplifier (EDFA) applications
+  * Data acquisition systems
+  * I and Q demodulation 
+
 
 ### Supported Devices
   * [AD7380](https://www.analog.com/en/products/ad7380.html#product-overview)
-  * [AD7381](https://www.analog.com/en/products/ad7380.html#product-overview)
+  * [AD7381](https://www.analog.com/en/products/ad7381.html#product-overview)
+  * [AD7383](https://www.analog.com/en/products/ad7383.html#product-overview)
+  * [AD7384](https://www.analog.com/en/products/ad7384.html#product-overview)
+  * [AD7386](https://www.analog.com/en/products/ad7386.html#product-overview)
+  * [AD7387](https://www.analog.com/en/products/ad7387.html#product-overview)
+  * [AD7388](https://www.analog.com/en/products/ad7388.html#product-overview)
+
 
 
 ### Evaluation Boards
@@ -40,7 +46,7 @@ Example designs include:
 * [IIOstream C] , a C code example for Linux and remote windows user space application 
 * [Python script example] for Linux and other remote user space application 
 * [Matlab toolbox example] for other platform user application
-* [NO-OS] a bare metal driver with a example application 
+* [no-OS] a bare metal driver with a example application 
 
 Each platform is provided with a unique _Quick Start Guide_, ensuring a good out-of-box experience. Complete example design source code is provided in repositories. This includes source for Linux and FPGA HDL code. 
 
@@ -67,4 +73,4 @@ Each platform is provided with a unique _Quick Start Guide_, ensuring a good out
 [IIOstream C]: <https://github.com/ArrowElectronics/libiio/tree/2021_R1/examples>
 [Python script example]: <https://github.com/ArrowElectronics/pyadi-iio/tree/2021_R1>
 [Matlab toolbox example]: <https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1>
-[NO-OS]: <https://github.com/ArrowElectronics/no-OS/tree/2021_R1>
+[no-OS]: <https://github.com/ArrowElectronics/no-OS/tree/2021_R1>
