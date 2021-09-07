@@ -50,7 +50,7 @@ Example designs include:
 * [IIOstream C] , a C code example for Linux and remote windows user space application 
 * [Python script example] for Linux and other remote user space application 
 * [Matlab toolbox example] for other platform user application
-* [NO-OS] a bare metal driver with a example application 
+* [no-os] a bare metal driver with a example application 
 
 Each platform is provided with a unique _Quick Start Guide_, ensuring a good out-of-box experience. Complete example design source code is provided in repositories. This includes source for Linux and FPGA HDL code. 
 
@@ -74,4 +74,4 @@ __[Return to Data Storm DAQ Table of Contents](https://github.com/ArrowElectroni
 [IIOstream C]: <https://github.com/ArrowElectronics/libiio/tree/2021_R1/examples>
 [Python script example]: <https://github.com/ArrowElectronics/pyadi-iio/tree/2021_R1>
 [Matlab toolbox example]: <https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1>
-[NO-OS]: <https://github.com/ArrowElectronics/no-OS/tree/2021_R1>
+[no-os]: <https://github.com/ArrowElectronics/no-OS/tree/2021_R1>
