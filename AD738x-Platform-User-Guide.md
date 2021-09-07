@@ -1,8 +1,8 @@
 ## Introduction
 
-The AD7380/AD7381 are a 16-bit and 14-bit pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs).
+The AD738x User guide is based on AD7380/AD7381 which are a 16-bit/14-bit  respectively, pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs).
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_dk.jpg" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/data_storm_daq_dk.png" width="900" />
 
 
 ## Table of Contents
