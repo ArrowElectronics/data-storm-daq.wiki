@@ -65,7 +65,7 @@ The *configuration-write instruction* updates a [configuration register](#config
 |:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | n | n | n | n | n | n | n | n |
 
-The *synchronize instruction* generates a synchronization event on the *SYNC* output stream. This can be used to monitor the progress of the command stream. The *synchronize instruction* is also used by the [SPI Engine Interconnect](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-FPGA-Architecture-SPI-Engine-Interconnect-Module) module to identify the end of a transaction and re-start the arbitration process.
+The *synchronize instruction* generates a synchronization event on the *SYNC* output stream. This can be used to monitor the progress of the command stream. The *synchronize instruction* is also used by the [SPI Engine Interconnect](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Interconnect-Module) module to identify the end of a transaction and re-start the arbitration process.
 
 | Name | Value | Description |  
 |:----:|:----:|:---------:|
