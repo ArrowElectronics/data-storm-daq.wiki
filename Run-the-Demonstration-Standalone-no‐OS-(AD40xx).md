@@ -41,7 +41,7 @@ Follow the steps in the order shown below.
 
 ### Signal Source
 
- The AD4020 requires a Differential signal from a signal generator. AD4020 accepts input voltage from -Vref to Vref centered around VCM, and input full swing equal to Vref, above which  ADC conversion will saturate. The AD4020, in its default configuration, is setup with Vref equal to VDD i.e 5v and converts VCM = VDD/2 through onboards register dividers. So AD4020 requires the input signal to be centered around VCM=2.5V. Connect the Differential signal source to VIN+ and VIN- input of AD4020. A single ended signal generator with 2 outputs can be used to generate the differential signals driving the AD40xx inputs.
+ The AD4020 requires a Differential signal from a signal generator. AD4020 accepts input voltage from -Vref to Vref centered around VCM, and input full swing equal to Vref, above which  ADC conversion will saturate. The AD4020, in its default configuration, is setup with Vref equal to VDD i.e 5v and converts VCM = VDD/2 through onboards register dividers. So AD4020 requires the input signal to be centered around VCM=2.5V (as in yellow tag #5 below). Connect the Differential signal source to VIN+ and VIN- input of AD4020.
 
 Install (if not already done) the [Digilent WaveForms] App.
 
