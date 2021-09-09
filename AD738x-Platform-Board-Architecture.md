@@ -7,9 +7,9 @@
  
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_n.png" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_n.png" width="900" hspace="40"/>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_bd.png" width="800"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_bd.png" width="800"/>
 
 The AD738x Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD738x-FMCZ board connects via an FMC interface.
 
@@ -82,9 +82,9 @@ The major components of the DataStorm DAQ are identified by numbers:
 
 <br><br>
 
-## [Analog Devices AD738x Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad738x.html#eb-overview)
+## [Analog Devices AD738x Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad738xfmcz.html)
 
-The AD7380/AD7381 are a 16-bit and 14-bit pin-compatible family of dual simultaneous sampling, high speed, low power,successive approximation register (SAR) analog-to-digital converters (ADCs) that operate from a 3.0 V to 3.6 V power supply and feature throughput rates up to 4 MSPS. 
+The AD7380/AD7381 are respectively 16-bit/14-bit pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs) that operate from a 3.0 V to 3.6 V power supply and feature throughput rates up to 4 MSPS. 
 
 The EVAL-AD738x-FMCZ is an evaluation board that allows the user to evaluate the features of the ADC.
 
@@ -92,32 +92,34 @@ Full specifications on the AD738x are available in the product data sheet, which
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/eval-ad7768-1fmcz_n.png" width="1100" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/eval-ad738x-fmcz_n.png" width="1100" hspace="40"/>
 
 <br><br>
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [ADA4940] - High Precision, Low Power, Low Noise Voltage Reference for AD7380/81   
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADA4807-2] - Low Power Rail-to-Rail Input and Output, Voltage Feedback Amplifiers   
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [ADA4940] - Low Noise, Low Distortion Fully 
-Differential Amplifiers for AIN inputs   
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> [ADP7118] - CMOS, Low Dropout Linear LDO for +3.3V, +5V, +7V Voltage supply.   
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> EEPROM   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> AD738x - dual simultaneous sampling, high speed, low power,(SAR) analog-to-digital converters (ADCs).                                                                                                    
+  Note : This design is with reference with [AD7380&reg;]/[AD7381&reg;] , But design can be applicable to other [supported AD738x](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Reference-Platform#supported-devices) ADC.  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [ADA4896] - unity gain stable, low noise, rail-to-rail output, high speed voltage feedback amplifiers for AIN inputs.                                                                                          
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADM660A] - charge-pump voltage converter for +2.5V supply to AIN inputs amplifier.                                                                                                                       
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [ADP7182] - CMOS, Low Dropout Linear LDO for +2.5V Voltage supply.                                                                                                                                          
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> [ADP166A] - Very low quiescent current, low dropout, linear regulator for +3.3V VCC.                                                                                                                             
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> [ADP7104] - CMOS, Low Dropout Linear LDO for +5V Voltage supply.                                                                                                                                      
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> [ADA4807] - CMOS,  low power, low noise, rail-to-rail voltage feedback amplifier for generating VCM .   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> [ADR4533] - CMOS, high precision, low power, low noise voltage references for +3.3V supply.                                                                                                              
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> EEPROM   
 
 
 ### Analog Devices AD738x Block Diagram
 
 
-The block diagram of the EVAL-AD738x-FMCZ&reg; Eval board (below) shows the major components.  Each analog input has the option of using the ADA4940 amplifier with a gain of 1 or bypassing it using jumpers. conversion results from the AD738x are communicated to the FPGA via the FMC-LPC connector using 8 source synchronous serial streams. There is also an SPI interface for Control functions.
+The block diagram of the EVAL-AD738x-FMCZ&reg; Eval board (below) shows the major components.  Each analog input has the option of using the ADA4896 amplifier with a gain of 1 or bypassing it using jumpers. conversion results from the AD738x are communicated to the FPGA via the FMC-LPC connector using 2 source synchronous serial streams (SDI) of SPI . SPI interface  is also used for Control functions.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/eval-ad7768_1_bd.png" hspace="40" width="500" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/eval-ad738x_bd.png" hspace="40" width="500" />
 
 
-The AD7380/AD7381 are a 16-bit and 14-bit pin-compatible family of dual simultaneous sampling, high speed, low power,successive approximation register (SAR) analog-to-digital converters (ADCs). It incorporates the [ADA4940] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. 
-The AD738x expects the input signals to swing between AVSS and AVDD1. However, the EVAL-AD738x-FMCZ board is set up to use the ADA4807 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output from the AD738x __(VCM_OUT)__ at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) VCM, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
+The AD7380/AD7381 are a respectively 16-bit/14-bit pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs). It incorporates the [ADA4896] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. VCC is supplied though [ADP7182] regulator and external reference voltage of +3.3V can be given through [ADP166A]. The AD738x expects the input signals in range between GND and VCC ,differential input full swing equal to Vref. However, the EVAL-AD738x-FMCZ board is set up to use the [ADA4807] buffers which offset the inputs by VCM. A VCM of (Vref=+3.3V)/2 from [ADR4533] and goes through unity gain voltage follower [ADA4807] as seen below. This means that the user is expected to provide a true differential input centered at GND, and the VCM takes care of shifting it up.
 
-By default, VCM is set to position A.
+By default, Ext Vref  is set to position B.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_vcom.png" hspace="40" width="800" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_vcom.png" hspace="40" width="800" />
 
 ***
   
@@ -129,9 +131,13 @@ __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/Arrow
 
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
-[AD7380]: <https://www.analog.com/en/products/ad7380.html>
-[AD7381]: <https://www.analog.com/en/products/ad7381.html>
-[ADA4940]: <https://www.analog.com/en/products/ada4940-1.html>
-[ADR4540]: <https://www.analog.com/en/products/adr4540.html>
-[ADA4807-2]: <https://www.analog.com/en/products/ADA4807-2.html>
-[ADP7118]: <https://www.analog.com/en/products/ADP7118.html>
+
+[AD7380&reg;]: <https://www.analog.com/en/products/ad7380.html>
+[AD7381&reg;]: <https://www.analog.com/en/products/ad7381.html>
+[ADA4896]: <https://www.analog.com/en/products/ada4896-2.html>
+[ADM660A]: <https://www.analog.com/en/products/adm660.html>
+[ADP7182]: <https://www.analog.com/en/products/adp7182.html>
+[ADP166A]: <https://www.analog.com/en/products/adp166.html#product-overview>
+[ADP7104]: <https://www.analog.com/en/products/adp7104.html>
+[ADA4807]: <https://www.analog.com/en/products/ada4807-1.html>
+[ADR4533]: <https://www.analog.com/en/products/adr4533.html>
