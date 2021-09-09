@@ -1,4 +1,4 @@
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768_1_platform_int.png" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_int.png" width="900" />
 
 # Table of Contents
 1. [Board architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Board-Architecture)
