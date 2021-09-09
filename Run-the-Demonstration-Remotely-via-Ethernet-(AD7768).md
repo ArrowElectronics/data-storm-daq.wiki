@@ -40,7 +40,7 @@ Follow the steps in the order shown below.
    - Attach the Micro USB cable
    - Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors (channel 0)
    - Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
-   - Ensure that Jumpers SLP1 and SLP2 are in positions A (default)
+   - Ensure that Jumpers SLP1 and SLP2 are in positions A (default) on the EVAL-AD7768 board
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
 
