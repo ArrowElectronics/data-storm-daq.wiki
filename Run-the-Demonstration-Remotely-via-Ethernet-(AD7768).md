@@ -40,6 +40,7 @@ Follow the steps in the order shown below.
    - Attach the Micro USB cable
    - Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors (channel 0)
    - Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
+   - Ensure that Jumpers SLP1 and SLP2 are in positions A (default)
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/power_source_jumpers.png" hspace="20" width="300" />
 
@@ -48,7 +49,7 @@ Follow the steps in the order shown below.
 
 ### Signal Source
 
-A signal generator with 2 outputs is used to generate the differential signals driving the AD7768 inputs. The AD7768 expects the input signals to swing between AVSS and AVDD1. This means that the user is expected to provide a true differential input centered at VCOM (AVDD1-AVSS)/2.
+A signal generator with 2 outputs is used to generate the differential signals driving the AD7768 inputs. The AD7768 expects the input signals to swing between AVSS and AVDD1 (+5V on the EVAL-AD7768 board). This means that the user is expected to provide a true differential input centered at VCOM (AVDD1-AVSS)/2  (as in yellow tag #5 below).
 
 Install (if not already done) the [Digilent WaveForms] App.
 
