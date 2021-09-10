@@ -13,13 +13,13 @@
 <br><br>
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_int.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_int.png" width="1000" hspace="40"/>
 
 The AD738x Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD738x-FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
 * Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
-* one (1) [BNC to SMA] Cables
+* two (2) [BNC to SMA] Cables
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
@@ -40,7 +40,7 @@ Follow the steps in the order shown below.
 
 ## Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_Ext.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Ext.png" width="1000" hspace="40"/>
 
 The AD738x&reg; Evaluation Platform in this configuration is comprised of the following components:
 The AD738x Evaluation Platform in this configuration is comprised of the following components:
@@ -50,7 +50,7 @@ The AD738x Evaluation Platform in this configuration is comprised of the followi
 * Ethernet Cable
 * Micro USB cable
 * Signal Generator with dual outputs capable of channel tracking and inversion for differential outputs
-* one (1) [BNC to SMA] Cables
+* Two (2) [BNC to SMA] Cables
 
 
 ### Assemble the Hardware
@@ -76,7 +76,7 @@ __[Next- Install Required Software](https://github.com/ArrowElectronics/data-sto
 <br>  
 __[Return to AD738x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Quick-Start-Guide)__
 
-[EVAL-AD738x-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD738xFMCZ.html>
+[EVAL-AD738x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=AD738x&r=tru>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
 
 
