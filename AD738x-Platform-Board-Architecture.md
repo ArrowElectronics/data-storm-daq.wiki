@@ -119,7 +119,7 @@ The AD7380/AD7381 are a respectively 16-bit/14-bit pin-compatible family of dual
 
 By default, Ext Vref  is set to position B.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_vcom.png" hspace="40" width="800" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_vcom.PNG" hspace="40" width="800" />
 
 ***
   
