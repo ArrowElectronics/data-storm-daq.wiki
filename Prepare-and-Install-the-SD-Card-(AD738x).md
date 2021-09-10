@@ -3,9 +3,11 @@ This can be done with a Windows host. Follow the instructions included in the ca
 
 ### Copy the bootable image to the SD card using a Windows host
 
-1. Download the SD card image as per one of below desired interface: \
-For using AD738x serial interface [ad738x_tei0022_03_adi_hdmi_20210831_serial.tar.gz](https://arrowelectronics-my.sharepoint.com/personal/shweta_potekar_einfochips_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fshweta%5Fpotekar%5Feinfochips%5Fcom%2FDocuments%2FMachine%5FBackup%2FProjects%2FADI%20DataStorm%2FADI%20DataStormDAQ%5FMilestone%2FM3%2FLinux%20Images) 
-                                                          
+1. Download the SD card image as per one of below desired ADC from AD738x family: \
+For using AD7380 ADC [ad738x_tei0022_03_adi_hdmi_20210831_serial.tar.gz](https://arrowelectronics-my.sharepoint.com/personal/shweta_potekar_einfochips_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fshweta%5Fpotekar%5Feinfochips%5Fcom%2FDocuments%2FMachine%5FBackup%2FProjects%2FADI%20DataStorm%2FADI%20DataStormDAQ%5FMilestone%2FM3%2FLinux%20Images) <br>
+_**or**_
+<br>For using AD7381 ADC [ad738x_tei0022_03_adi_hdmi_20210831_serial.tar.gz]()
+                                                     
                                                          
 
 1. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
@@ -39,7 +41,8 @@ Open the SD card file system in Windows explorer.
        make a copy of the u-boot-no-os file and rename it u-boot
 
 
-
+   _Note: SD card image for AD7380 is compatible and can be used for AD7383 & AD7386 but IIOscope will show device name as AD7380._<br>
+   _Note: SD card image for AD7381 is compatible and can be used for AD7384 & AD7387 but IIOscope will show device name as AD7381._
 
 
 <br><br>
