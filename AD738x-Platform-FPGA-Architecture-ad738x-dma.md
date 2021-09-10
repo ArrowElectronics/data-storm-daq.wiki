@@ -25,8 +25,8 @@ The AXI DMAC is a high-speed, high-throughput, general purpose DMA controller in
 
 | File | Description |
 |:--|:--|
-|[axi_dmac.v](https://github.com/ArrowElectronics/hdl/tree/R18.0_IW_LC_2.0/library/axi_dmac)| Verilog file for axi_dma module|
-|[axi_dmac_hw.tcl](https://github.com/ArrowElectronics/hdl/blob/R18.0_IW_LC_2.0/library/axi_dmac/axi_dmac_hw.tcl)| H/W tcl script for Quartus prime|
+|[axi_dmac.v](https://github.com/ArrowElectronics/hdl/tree/R20.1_TE_DSD_1.0/library/axi_dmac)| Verilog file for axi_dma module|
+|[axi_dmac_hw.tcl](https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_dmac/axi_dmac_hw.tcl)| H/W tcl script for Quartus prime|
 
 
 
