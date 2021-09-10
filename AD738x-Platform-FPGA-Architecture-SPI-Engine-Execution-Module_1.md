@@ -81,8 +81,8 @@ The module has an optional programmable *pre-scaler* register that can be used t
 <br>
 _Note_ : The AD738x design uses The [*SPI Engine Execution Module_1*][1] which is the modified version of [*SPI Engine Execution*][8]. In the `SPI Engine Execution Module` the `sdi` data is captured at internal `trigger_rs` pulse high at `clk` rising edge. The data capture timing parameter is satisfied for `sclk < 50Mhz`. For sclk > 50Mhz, in case of AD738x `sclk=80Mhz` the sdi data is captured at rising edge of sclk and shifted internally in register, also  the last sdi bit is captures live in a combinational logic to meet timing parameter. This design modification is controlled by a localparam `ONE_BIT_SHIFT` defined in [*SPI Engine Execution Module_1*][1]. For details refer HDL file in link above.
 
-<a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine.PNG" >
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/spi_engine_1.PNG" width="700" hspace="150" align="bottom"  alt="SPI Engine"></a>  
+<a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/spi_engine_1.png" >
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/spi_engine_1.png" width="700" hspace="150" align="bottom"  alt="SPI Engine"></a>  
 <p align="center"><i><b>SPI Engine</i></b></p>
 
 _Note_ : Blue colour represents addition & red represents deletion for modification done in SPI Engine Execution Module for AD738x.
