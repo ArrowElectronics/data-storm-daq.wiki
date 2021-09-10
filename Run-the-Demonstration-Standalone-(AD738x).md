@@ -8,7 +8,7 @@ The AD738x Evaluation Platform in this configuration is comprised of the followi
 * Analog Devices [EVAL-AD738x-FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] ) (includes 12VDC power supply) 
 * Signal Generator with single ended output or bipolar output
-* one (2) [BNC male to SMB Female] Cables
+* Two (2) [BNC male to SMB Female] Cables
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
