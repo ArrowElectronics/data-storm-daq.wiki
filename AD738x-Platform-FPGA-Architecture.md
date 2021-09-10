@@ -25,7 +25,7 @@ _from right to left_
  * [Upscale Converter](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-ad738x-upscale-converter): &nbsp;To pack  16/18/14/12 bit data into DMA supported Datawidth.
  * [DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-ad738x-dma): &nbsp;Direct Memory Access interface 
  <!--  * [Trigger Gen](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40XX-Platform-FPGA-Architecture-Trigger-Gen): 
- * [Upscale Converter](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40XX-Platform-FPGA-Architecture-Upscale-Converter):  
+ * [Upscale Converter_2](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD40XX-Platform-FPGA-Architecture-Upscale-Converter):  
  * [DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/): &nbsp;Direct Memory Access interface  -->  
 <!-- 
 ### Interfaces  
