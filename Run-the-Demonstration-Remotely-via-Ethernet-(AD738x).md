@@ -114,7 +114,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad738x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
+Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on ad738x in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/iio_enable_voltage0_trigger_ad738x_remote.png" width="700" hspace="40"/><br>
 
@@ -170,15 +170,15 @@ There are a few software components that need to be installed in order to run th
 
 #### Download Python source code
 
-- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad738x-fmcz.py) from the github repository
+- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad738xfmcz.py) from the github repository
 
 - Run the Python source code. Open a CMD shell
 
-        $ python3 ad738x-fmcz.py
+        $ python3 ad738xfmcz.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_script_run_2.png" width="500" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz with harmonic components.
+This capture shows a signal source of 100 kHz with harmonic components.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_output_3.png" width="500" hspace="40"/><br>
 
@@ -229,21 +229,21 @@ There are a few software components that need to be installed in order to run th
 ### Run MATLAB
 - Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/ad738x) from the github repository
 
-- Open the Simulink model DAQ7606B.slx file
+- Open the Simulink model DAQ738x.slx file
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/simulink_model_with_spectrum_ad7606b.png" width="600" hspace="40"/><br>
 
-- Double click on the system object block of axi-ad738x-adc. Set your relevant target IP Address in the "IP Address".
+- Double click on the system object block of ad738x. Set your relevant target IP Address in the "IP Address".
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/system_object_configuration_ad7606b.png" width="600" hspace="40"/><br>
 
 - Set your preferred stop time and run the simulation to see waveforms. 
 
-**NOTE:** Channels are arranged top-down with channels 0 to 3 on the left and channels 4 to 7 on the right.
+**NOTE:** Channels are arranged top-down with channel 0 on top and channel 1 on the bottom.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_matlab_remote_demo_timescope_1.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz in Channel 0 with harmonic components.
+This capture shows a signal source of 100 kHz in Channel 0 with harmonic components.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_matlab_remote_demo_spectrum_2.png" width="600" hspace="40"/><br>
 
@@ -264,7 +264,7 @@ This capture shows a signal source of 10 kHz in Channel 0 with harmonic componen
 
 __[Return to AD738x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Quick-Start-Guide)__
 
-[EVAL-AD738x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=AD738x&r=tru>
+[EVAL-AD738x-FMCZ]: <https://www.arrow.com/en/products/search?cat=Data+Acquisition&q=EVAL-AD738x-FMCZ&r=true&cs=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
