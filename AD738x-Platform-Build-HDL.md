@@ -42,16 +42,23 @@ Create a directory where all the project repositories can be cloned from github.
 
 _**NOTE**: HDL for AD7380 is compatible and can be used for AD7383 & AD7386._
 
-* Enter option 1 to build for AD7381 devices
+* Enter option 1 to build for AD7381
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/hdl_build_ad7381.png" width="600" />
 <br><br>
 
 _**NOTE**: HDL for AD7381 is compatible and can be used for AD7384 & AD7387._
 
+* Enter option 2 to build for AD7388
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/hdl_build_ad7388.png" width="600" />
+
+<br>
 <br>
 
-**NOTE: These options are a 'hardware' switch, you will have to rebuild if you wish to build for other devices mentioned. Currently only the AD7380 and AD7381 boards are fully supported.**
+_Warning: Any input other than 0, 1 and 2 will throw an error._
+
+**NOTE: These options are a 'hardware' switch, you will have to rebuild if you wish to build for other boards mentioned.**
 
 The build can take a significant period of time to complete. Open and regularly refresh the ad738x_fmc_tei0022_quartus.log file in a text editor to monitor progress. This is located in the hdl/projects/ad738x_fmc/tei0022 subdirectory.
 
