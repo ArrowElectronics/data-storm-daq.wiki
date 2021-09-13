@@ -56,31 +56,31 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 _IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/boot_default_ad7606b.png.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/boot_default_ad38x.png" width="700" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 
 Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad738x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_enable_voltage0_trigger_ad7606b.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/iio_enable_voltage0_trigger_ad738x.png" width="700" hspace="40"/><br>
 
 ### Capture Time Domain Signals
 
 Select an appropriate number of Time Domain samples in the Plot Type window. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_10kHz_admx1002.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_100kHz_admx1002.png" width="900" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_10kHz_fft_admx1002.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_100kHz_fft_admx1002.png" width="900" hspace="40"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 10 khz with harmonic components.
+Note the information in the Marker window. This capture shows a signal source of 100 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_10kHz_markers_admx1002.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_100kHz_markers_admx1002.png" width="900" hspace="40"/><br>
 
 ### Run the Example Applications
 
