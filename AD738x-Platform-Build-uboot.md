@@ -20,7 +20,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
         Select "Open", then select "OK".
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/hps_isw_handoff_ad738x.png" width="400" hspace="50" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/hps_isw_handoff_ad738x.png" width="600" hspace="50" /> 
 
 1. Generate the Preloader 
 
