@@ -35,7 +35,7 @@ The major components of the DataStorm DAQ are identified by numbers:
 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [Intel Cyclone-V SoC]
-  - SX Processor:
+  - SE Processor:
     -	Single or Dual ARM Cortex&reg; A9 MPU
     -	Up to 925 MHz max clock speed
     -	32KB L1 Program Cache (per core)
