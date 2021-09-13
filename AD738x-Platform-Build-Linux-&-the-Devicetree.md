@@ -23,15 +23,49 @@
   
         $ make zImage  
   
-7. Build the device tree blob  
+7. Review the device tree source file
 
-* To build the device tree blob for AD7380
+* Open device tree source file for AD7380
+
+        $ gedit arch/arm/boot/dts/socfpga_cyclone5_tei0022_02_axi_hdmi_ad7380.dts
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad7380_dts_source.png" width="500" hspace="40"/>
+<br>
+
+* Open device tree source file for AD7381
+
+        $ gedit arch/arm/boot/dts/socfpga_cyclone5_tei0022_02_axi_hdmi_ad7381.dts
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad7381_dts_source.png" width="500" hspace="40"/>
+<br><br>
+
+8. Build the device tree blob  
+
+* To build the device tree blob for AD7380/AD7383/AD7386
 
         $ make socfpga_cyclone5_tei0022_02_axi_hdmi_ad7380.dtb 
 
-* To build the device tree blob for AD7381
+* To build the device tree blob for AD7381/AD7384/AD7387/AD7388
 
         $ make socfpga_cyclone5_tei0022_02_axi_hdmi_ad7381.dtb 
+
+<br>
+
+_**NOTE:** Device tree source for AD7380 is compatible with AD7383 and AD7386. To build for AD7383 and AD7386 devices, modify the compatible string as shown below._
+
+        For AD7383, modify the string highlighted below to "adi,ad7383" and save the file.
+        For AD7386, modify the string highlighted below to "adi,ad7386" and save the file.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad7380_dts_modification.png" width="500" />
+<br><br>
+
+_**NOTE:** Device tree source for AD7381 is compatible with AD7384, AD7387 and AD7388. To build for those devices, modify the compatible string as shown below._
+
+        For AD7384, modify the string highlighted below to "adi,ad7384" and save the file.
+        For AD7387, modify the string highlighted below to "adi,ad7387" and save the file.
+        For AD7388, modify the string highlighted below to "adi,ad7388" and save the file.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad7381_dts_modification.png" width="500"/>
 
 <br><br>
 
