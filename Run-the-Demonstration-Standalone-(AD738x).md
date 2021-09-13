@@ -60,7 +60,7 @@ _IIO Oscilloscope_ will be automatically launched on the system desktop. No conf
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad738x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
+Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on ad738x in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/iio_enable_voltage0_trigger_ad738x.png" width="700" hspace="40"/><br>
 
@@ -97,14 +97,14 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 - Review the Python source code
 
-        - Double click on the file ad738x-fmcz.py to review in the text editor
+        - Double click on the file ad738xfmcz.py to review in the text editor
         - Select your preferred channel to obtain readings from that specific channel
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
 
 - Run the Python source code
 
-        $ python3 ad738x-fmcz.py
+        $ python3 ad738xfmcz.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_script_run_3.png" width="600" hspace="40"/><br>
 
@@ -152,7 +152,7 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 __[Return to AD738x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Quick-Start-Guide)__
 
-[EVAL-AD738x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=AD738x&r=tru>
+[EVAL-AD738x-FMCZ]: <https://www.arrow.com/en/products/search?cat=Data+Acquisition&q=EVAL-AD738x-FMCZ&r=true&cs=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
