@@ -41,8 +41,8 @@ Follow the steps in the order shown below.
 * Connect the Signal Generator to the EVAL-AD738x-FMCZ SMA connectors
 * Ensure that Jumper LK4 is on position 3,4 for setting external reference to +3.3V, Jumper LK3 is in position 1,2 to to get +12V from FMC on the EVAL-AD738x-FMCZ board, Jumper LK5 is in position 3,4 to get onboard vlogic supply on AD738x. Ensure Jumper LK1 & LK2 is in position 1,2.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers.PNG" hspace="20" width="300" />
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers_1.PNG" hspace="20" width="350" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers.png" hspace="20" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers1.png" hspace="20" width="350" />
 
 * Connect the power supply to the DataStorm DAQ
 * Plug the AC-DC adapter into an AC outlet
