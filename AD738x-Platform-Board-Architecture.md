@@ -7,7 +7,7 @@
  
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_n.png" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_n.png" width="800" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_bd.png" width="800"/>
 
@@ -98,7 +98,7 @@ Full descriptions of these products are available in their respective data sheet
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> AD738x - dual simultaneous sampling, high speed, low power,(SAR) analog-to-digital converters (ADCs).                                                                                                    
   Note : This design is with reference with [AD7380&reg;]/[AD7381&reg;] , But design can be applicable to other [supported AD738x](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Reference-Platform#supported-devices) ADC.  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [ADA4896] - unity gain stable, low noise, rail-to-rail output, high speed voltage feedback amplifiers for AIN inputs.                                                                                          
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADM660A] - charge-pump voltage converter for +2.5V supply to AIN inputs amplifier.                                                                                                                       
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADM660A] - Charge-pump voltage converter for +2.5V supply to AIN inputs amplifier.                                                                                                                       
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [ADP7182] - CMOS, Low Dropout Linear LDO for +2.5V Voltage supply.                                                                                                                                          
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> [ADP166A] - Very low quiescent current, low dropout, linear regulator for +3.3V VCC.                                                                                                                             
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> [ADP7104] - CMOS, Low Dropout Linear LDO for +5V Voltage supply.                                                                                                                                      
@@ -114,8 +114,9 @@ The block diagram of the EVAL-AD738x-FMCZ&reg; Eval board (below) shows the majo
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/eval-ad738x_bd.png" hspace="40" width="500" />
 
+<br>
 
-The AD7380/AD7381 are a respectively 16-bit/14-bit pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs). It incorporates the [ADA4896] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. VCC is supplied though [ADP7182] regulator and external reference voltage of +3.3V can be given through [ADP166A]. The AD738x expects the input signals in range between GND and VCC ,differential input full swing equal to Vref. However, the EVAL-AD738x-FMCZ board is set up to use the [ADA4807] buffers which offset the inputs by VCM. A VCM of (Vref=+3.3V)/2 from [ADR4533] and goes through unity gain voltage follower [ADA4807] as seen below. This means that the user is expected to provide a true differential input centered at GND, and the VCM takes care of shifting it up.
+The AD7380/AD7381 are a respectively 16-bit/14-bit pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs). It incorporates the [ADA4896] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. VCC is supplied though [ADP7182] regulator and external reference voltage of +3.3V can be given through [ADP166A]. The AD738x expects the input signals in range between GND and VCC ,differential input full voltage swing equal to Vref. However, the EVAL-AD738x-FMCZ board is set up to use the [ADA4807] buffers which offset the inputs by VCM. A VCM of (Vref=+3.3V)/2 from [ADR4533] and goes through unity gain voltage follower [ADA4807] as seen below. This means that the user is expected to provide a true differential input centered at GND, and the VCM takes care of shifting it up.
 
 By default, Ext Vref  is set to position B.
 
