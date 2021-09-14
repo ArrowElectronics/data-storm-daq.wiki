@@ -105,7 +105,7 @@ The DataStorm DAQ is configured with
 * PyADI-IIO library
 * Python 3.7 (Command shell or IDE)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/python_local_configuration_ad738x.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/python_local_configuration-ad738x.png" width="700" />
 
 <br>
 <br>
