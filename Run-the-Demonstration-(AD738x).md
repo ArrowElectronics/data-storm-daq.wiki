@@ -126,6 +126,7 @@ Note the information in the Marker window. This capture shows a signal source of
 
 * Close out IIO Oscilloscope and all associated windows  
 
+***
 
 __[Prev- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD738x))__
 
