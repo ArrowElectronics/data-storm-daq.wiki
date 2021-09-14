@@ -1,6 +1,6 @@
-# AD73Bx DMA  
+# AD738x DMA  
 
-There are 1 instances of the DMA controller in this design. One operates at a data width of 64/32 bits for 16/14 bit resolution ADC driven by the [Upscale Converter Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-ad738x-upscale-converter).
+There is a 1 instances of the DMA controller in this design. Which operates at a data width of 64/32 bits for 16/14 bit resolution ADC driven by the [Upscale Converter Module_2](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-ad738x-upscale-converter).
 <br>
  
 ## High-Speed DMA Controller Peripheral    
