@@ -2,7 +2,7 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Ext.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Digilent_Ext.png" width="900"/>
 
 The AD738x&reg; Evaluation Platform in this configuration is comprised of the following components:
 
@@ -41,15 +41,15 @@ Follow the steps in the order shown below.
    - Connect the Signal Generator to the EVAL-AD738x-FMCZ SMA connectors (channel 0)
    - Ensure that Jumper LK4 is on position 3,4 for setting external reference to +3.3V, Jumper LK3 is in position 1,2 to to get +12V from FMC on the EVAL-AD738x-FMCZ board, Jumper LK5 is in position 3,4 to get onboard vlogic supply on AD738x.Ensure Jumper LK1 & LK2 is in position 1,2.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers.PNG" hspace="20" width="300" />
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers_1.PNG" hspace="20" width="350" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers.png" hspace="20" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers1.png" hspace="20" width="350" />
 
    - Connect the power supply to the DataStorm DAQ
    - Plug the AC-DC adapter into an AC outlet
 
 ### Signal Source
 
-The AD738x requires a Differential signal from a signal source. AD738x accepts input voltage from GND to VCC centered around VCM=(GND-Vref)/2, and differential input full swing equal to Vref, above which ADC conversion will saturate. The AD738x, in its default configuration, is setup with Vcc equal to +3.3V. Vref can be set to +2.5V / +3.3v from onboard supply(jumper LK4) or through internal Vref. Here Vref set to +3.3V external so AD738x requires the input signal to be centered around VCM equal to (Vref/2 i.e +3.3V/3)) which can be externally given through VCM input on EVAL-AD738x-FMCZ. Connect the Differential signal source to AinA+ and AinA- input of AD738x. Give external noise free variable VCM supply to VCM input & adjust it in range 1V to 2V for better output. A single ended signal generator with 2 outputs can be used to generate the differential signals driving the AD738x inputs by setting second output to track first output in inverted mode on a signal generator.
+The AD738x requires a Differential signal from a signal source. AD738x accepts input voltage from GND to VCC centered around VCM=(GND-Vref)/2, and differential input full voltage swing equal to Vref, above which ADC conversion will saturate. The AD738x, in its default configuration, is setup with Vcc equal to +3.3V. Vref can be set to +2.5V / +3.3v from onboard supply(jumper LK4) or through internal Vref. Here Vref set to +3.3V external so AD738x requires the input signal to be centered around VCM equal to (Vref/2 i.e +3.3V/2) which can be externally given through VCM input on EVAL-AD738x-FMCZ. Connect the Differential signal source to AinA+ and AinA- input of AD738x. Give external noise free variable VCM supply to VCM input & adjust it in range 1V to 2V for better output in FFT plot. A single ended signal generator with 2 outputs can be used to generate the differential signals driving the AD738x inputs by setting second output to track first output in inverted mode on a signal generator.
 
 Install (if not already done) the [Digilent WaveForms] App.
 
@@ -70,7 +70,7 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 
 There are a few software components that need to be installed in order to run this demo successfully:
 
-1. [IIO Oscilloscope&trade;](#iio-oscilloscope)
+1. [IIO Oscilloscope&trade;](#launch-iio-oscilloscope)
 2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/) 
 
 #### IIO Oscilloscope&trade;
@@ -109,6 +109,8 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 
 * Select the Discoverable/Scan option and click the ___Refresh___ button..
 * A successful connection results in discovery of the IIO devices. Press OK to continue. 
+
+_Note: The snapshot demo image are based on AD7380, But similarly it can be applicable for other AD738x platforms._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/settings_ad738x_remote.png" width="400" hspace="40"/><br>
 
@@ -264,7 +266,7 @@ This capture shows a signal source of 100 kHz in Channel 0 with harmonic compone
 
 __[Return to AD738x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Quick-Start-Guide)__
 
-[EVAL-AD738x-FMCZ]: <https://www.arrow.com/en/products/search?cat=Data+Acquisition&q=EVAL-AD738x-FMCZ&r=true&cs=true>
+[EVAL-AD738x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD738&r=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
