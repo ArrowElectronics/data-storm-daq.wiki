@@ -81,7 +81,7 @@ Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check 
 
 Press the Capture / Stop button to begin the capture process. After viewing the waveform press the button again to stop the capture.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/time_domain_100khz.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/time_domain_100khz.png" width="700" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
@@ -91,7 +91,7 @@ Right click in the _IIO Oscilloscope_ plot area. Select a marker option. Press t
 
 Note the information in the Marker window. This capture shows a signal source of 100 khz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/fre_domain_100khz.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/fre_domain_100khz_marker.png" width="700" hspace="40"/><br>
 
 ### Run the Example Applications
 
