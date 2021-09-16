@@ -118,14 +118,15 @@ Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check 
 ### Capture Time Domain Signals
 
 Press the Capture / Stop button to begin the capture process. After viewing the waveform press the button again to stop the capture.
+Below snapshot is for input sinewave with 100Khz frequency.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_time_capture_windows.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/iio_time_capture_windows.png" width="900" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process. An FFT is continuously plotted. Note that larger FFT sizes provide a higher resolution but the screen updates more slowly. The x-axis is labeled “MHz” in the top right corner and the maximum frequency depends on the sampling frequency which is independent of the selected FFT size. After viewing the FFT press the button again to stop the capture.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_windows.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/iio_freq_capture_windows.png" width="900" hspace="40"/><br>
 
 ### Enable Frequency Markers
 
@@ -133,7 +134,7 @@ Right click in the _IIO Oscilloscope_ plot area. Select a marker option. Press t
 
 Note the information in the Marker window.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers_windows.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/iio_freq_capture_w_markers_windows.png" width="900" hspace="40"/><br>
 
 ### Software for the Python demonstration
 
