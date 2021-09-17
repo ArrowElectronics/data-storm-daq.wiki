@@ -4,9 +4,9 @@ This can be done with a Windows host. Follow the instructions included in the ca
 ### Copy the bootable image to the SD card using a Windows host
 
 1. Download the SD card image as per one of below desired ADC from AD738x family: \
-For using AD7380 ADC [ad7380_tei0022_03_adi_hdmi_20210909.tar.gz](https://arrowelectronics-my.sharepoint.com/:u:/r/personal/shweta_potekar_einfochips_com/Documents/Machine_Backup/Projects/ADI%20DataStorm/ADI%20DataStormDAQ_Milestone/M3/Linux%20Images/ad7380_tei0022_03_adi_hdmi_20210909.tar.gz?csf=1&web=1&e=gYwdqG) <br>
+For using AD7380 ADC [ad7380_tei0022_03_adi_hdmi_20210909.tar.gz](https://datastorm-daq.s3.ap-south-1.amazonaws.com/ad7380_tei0022_03_adi_hdmi_20210909.tar.gz) <br>
 _**or**_
-<br>For using AD7381 ADC [ad7381_tei0022_03_adi_hdmi_20210909.tar.gz](https://arrowelectronics-my.sharepoint.com/:u:/r/personal/shweta_potekar_einfochips_com/Documents/Machine_Backup/Projects/ADI%20DataStorm/ADI%20DataStormDAQ_Milestone/M3/Linux%20Images/ad7381_tei0022_03_adi_hdmi_20210909.tar.gz?csf=1&web=1&e=huKeDt)
+<br>For using AD7381 ADC [ad7381_tei0022_03_adi_hdmi_20210909.tar.gz](https://datastorm-daq.s3.ap-south-1.amazonaws.com/ad7381_tei0022_03_adi_hdmi_20210909.tar.gz)
                                                      
                                                          
 
