@@ -5,7 +5,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_Int_digilent.png" width="1000"/>
 
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD7606B-FMCZ] data converter board
+* Analog Devices [EVAL-AD7606BFMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] ) (includes 12VDC power supply) 
 * Digilent&reg; [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -24,7 +24,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD7606B-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD7606BFMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -35,11 +35,11 @@ The FMC_VADJ power rails provide power to the EVAL-AD7606B-FMCZ via the FMC inte
 Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
-* Insert the EVAL-AD7606B-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+* Insert the EVAL-AD7606BFMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 * Attach the monitor to the DataStorm DAQ using an HDMI cable
 * Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
-* Connect the Signal Generator to the EVAL-AD7606B-FMCZ SMA connectors
-* Ensure that Jumper JP5 is removed, Jumper JP1 is in position A to remove standby, Jumper JP6 is in position B to get internal voltage reference on AD7606B, JP3 in position B, and Jumper JP2 is in position A to get +12V from FMC on the EVAL-AD7606B-FMCZ board, for it to be powered via the FMC connector.
+* Connect the Signal Generator to the EVAL-AD7606BFMCZ SMA connectors
+* Ensure that Jumper JP5 is removed, Jumper JP1 is in position A to remove standby, Jumper JP6 is in position B to get internal voltage reference on AD7606B, JP3 in position B, and Jumper JP2 is in position A to get +12V from FMC on the EVAL-AD7606BFMCZ board, for it to be powered via the FMC connector.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/source_jumpers.PNG" hspace="20" width="300" />
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/source_jumpers_1.PNG" hspace="20" width="350" />
@@ -166,7 +166,7 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 __[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Quick-Start-Guide)__
 
-[EVAL-AD7606B-FMCZ]: <https://www.arrow.com/en/products/eval-ad7606bfmcz/analog-devices>
+[EVAL-AD7606BFMCZ]: <https://www.arrow.com/en/products/eval-ad7606bfmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
