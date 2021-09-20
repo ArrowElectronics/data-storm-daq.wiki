@@ -6,7 +6,7 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 The AD7768-1&reg; Evaluation Platform in this configuration is comprised of the following components:
 The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD7768-1FMCZ] data converter board
+* Analog Devices [EVAL-AD7768-1] data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
@@ -35,10 +35,10 @@ The FMC_VADJ power rails provide power to the EVAL-AD7768-1 via the FMC interfac
 
 Follow the steps in the order shown below.
    - Insert the Micro SD card into the SD card slot
-   - Insert the EVAL-AD7768-1FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+   - Insert the EVAL-AD7768-1 FMC connector into the FMC mating connector on the DataStorm DAQ board
    - Attach PC via ethernet cable
    - Attach the Micro USB cable
-   - Connect the Signal Generator to the EVAL-AD7768-1FMCZ SMA connectors (channel 0)
+   - Connect the Signal Generator to the EVAL-AD7768-1 SMA connectors (channel 0)
    - Ensure that Jumper VINSEL is in position B on the EVAL-AD7768-1 board, for it to be powered via the FMC connector.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/power_source_jumpers.png" hspace="20" width="300" />
@@ -50,7 +50,7 @@ Follow the steps in the order shown below.
 
 The AD7768-1 requires a Differential signal from a signal source. AD7768-1 accepts input voltage from AVSS to AVDD1 centered around VCM=(AVDD1-AVSS)/2, and differential input full swing equal to Vref, above which  ADC conversion will saturate. The AD7768-1, in its default configuration, is setup with Vref equal to 4.096V, VDD equal to 5V & VSS equal to GND. VSS can be changes to -2.5V from onboard GAVSSA or through external supply. So by default AD7768-1 requires the input signal to be centered around VCM equal to 2.5V which can be externally given through VCM input on AD7768-1-FMCZ. Connect the Differential signal source to VIN+ and VIN- input of AD7768-1. Give external noise free variable VCM supply to VCM input & adjust it in range 2V to 3.5V for better output. A single ended signal generator with 2 outputs can be used to generate the differential signals driving the AD7768-1 inputs. 
 
- However, the EVAL-AD7768-1FMCZ board is set up to use the ADA4807 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output __(VCM_OUT)__ from the AD7768-1 at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) VCM, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
+ However, the EVAL-AD7768-1 board is set up to use the ADA4807 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output __(VCM_OUT)__ from the AD7768-1 at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) VCM, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
 
 By default, VCM is set to position A.
 
@@ -267,7 +267,7 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 __[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Quick-Start-Guide)__
 
-[EVAL-AD7768-1FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
+[EVAL-AD7768-1]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
