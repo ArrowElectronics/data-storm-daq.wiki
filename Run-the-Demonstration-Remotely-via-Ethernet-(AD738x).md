@@ -110,7 +110,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 * Select the Discoverable/Scan option and click the ___Refresh___ button..
 * A successful connection results in discovery of the IIO devices. Press OK to continue. 
 
-_Note: The snapshot demo image are based on AD7380, But similarly it can be applicable for other AD738x platforms._
+_Note: The snapshot demo images are based on AD7380, But similarly it can be applicable for other AD738x platforms._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/settings_ad738x_remote.png" width="400" hspace="40"/><br>
 
@@ -169,20 +169,21 @@ There are a few software components that need to be installed in order to run th
         > pip install pyadi-iio
         > python -m pip install -U matplotlib
 
+_Note: The snapshot demo images are based on AD7380, But similarly it can be applicable for other AD738x platforms._
 
 #### Download Python source code
 
-- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad738xfmcz.py) from the github repository
+- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad7380fmcz.py) from the github repository
 
 - Run the Python source code. Open a CMD shell
 
         $ python3 ad738xfmcz.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_script_run_2.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_remote_terminal.png" width="500" hspace="40"/><br>
 
 This capture shows a signal source of 100 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_output_3.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_remote_output.png" width="500" hspace="40"/><br>
 
 ### Software for the C demonstration
 
@@ -198,20 +199,22 @@ There are a few software components that need to be installed in order to run th
 - For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
 - For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
+_Note: The snapshot demo images are based on AD7380, But similarly it can be applicable for other AD738x platforms._
+
 #### Run the C programs
-- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad7606b-iiostream.c) from the github repository
+- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad7380-iiostream.c) from the github repository
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
         $ gcc ad738x-iiostream.c -o ad738x-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_compile_3.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_remote_compile.png" width="800" hspace="40"/><br>
 
 - Run the C executable (use your relevant target IP address here)
 
         $ ./ad738x-iiostream ip:192.168.0.2
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_output_4.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_remote_output.png" width="800" hspace="40"/><br>
 
 ### Software for the MATLAB demonstration
 
@@ -228,26 +231,28 @@ There are a few software components that need to be installed in order to run th
 
 - Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
+_Note: The snapshot demo images are based on AD7380, But similarly it can be applicable for other AD738x platforms._
+
 ### Run MATLAB
-- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/ad738x) from the github repository
+- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/ad7380) from the github repository
 
 - Open the Simulink model DAQ738x.slx file
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/simulink_model_with_spectrum_ad7606b.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_remote_matlab_simulink.png" width="600" hspace="40"/><br>
 
 - Double click on the system object block of ad738x. Set your relevant target IP Address in the "IP Address".
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/system_object_configuration_ad7606b.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_remote_matlab_sysobject.png" width="600" hspace="40"/><br>
 
 - Set your preferred stop time and run the simulation to see waveforms. 
 
 **NOTE:** Channels are arranged top-down with channel 0 on top and channel 1 on the bottom.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_matlab_remote_demo_timescope_1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_remote_matlab_timescope.png" width="600" hspace="40"/><br>
 
 This capture shows a signal source of 100 kHz in Channel 0 with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_matlab_remote_demo_spectrum_2.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_remote_matlab_fft.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
