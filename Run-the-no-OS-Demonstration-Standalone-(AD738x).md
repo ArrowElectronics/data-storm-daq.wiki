@@ -83,6 +83,8 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 Application will be automatically run on the system boot up. No configuration is required.
 
+_Note: The snapshot demo images are based on AD7380, But similarly it can be applicable for other AD738x platforms._
+
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad7380_no_OS_output.png" width="800"/><br>
 
 
