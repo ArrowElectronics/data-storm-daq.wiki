@@ -83,7 +83,7 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 Application will be automatically run on the system boot up. No configuration is required.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_serial_output.png" width="800"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad7380_no_OS_output.png" width="800"/><br>
 
 
 ***
