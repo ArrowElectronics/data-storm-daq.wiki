@@ -72,7 +72,7 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 _IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
 
-_Note: The snapshot demo image are based on AD7380, But similarly it can be applicable for other AD738x platforms._
+_Note: The snapshot demo images are based on AD7380, But similarly it can be applicable for other AD738x platforms._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/boot_default_ad38x.png" width="700" hspace="40"/><br>
 
@@ -104,6 +104,8 @@ Note the information in the Marker window. This capture shows a signal source of
 
 The LibIIO library API enables access to the converter data from C code, Python code, or MATLAB. A small sample of C and Python codes are provided for the reader and can be run natively on the DataStorm DAQ.
 
+_Note: The snapshot demo images are based on AD7380, But similarly it can be applicable for other AD738x platforms._
+
 #### Review the Python source code
 
 - Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
@@ -118,17 +120,17 @@ The LibIIO library API enables access to the converter data from C code, Python 
         - Double click on the file ad738xfmcz.py to review in the text editor
         - Select your preferred channel to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_file_explorer.png" width="900" hspace="40"/><br>
 
 - Run the Python source code
 
         $ python3 ad738xfmcz.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_script_run_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_terminal.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz with harmonic components.
+This capture shows a signal source of 100 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_output_4.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_output.png" width="600" hspace="40"/><br>
 
 #### Review the C source code
 
@@ -144,19 +146,19 @@ This capture shows a signal source of 10 kHz with harmonic components.
         - Double click on the file ad738x-iiostream.c to review in the text editor
         - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_file_explorer_2.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_file_explorer.png" width="900" hspace="40"/><br>
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
         $ gcc ad738x-iiostream.c -o ad738x-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_compile_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_compile.png" width="600" hspace="40"/><br>
 
 - Run the C executable
 
         $ ./ad738x-iiostream
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_output_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_output.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
