@@ -6,7 +6,7 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 The AD738x&reg; Evaluation Platform in this configuration is comprised of the following components:
 
-* Analog Devices [EVAL-AD738xFMCZ] data converter board
+* Analog Devices [EVAL-AD738x-FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
@@ -25,7 +25,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD738xFMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD738x-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -35,11 +35,11 @@ The FMC_VADJ power rails provide power to the EVAL-AD738xFMCZ via the FMC interf
 
 Follow the steps in the order shown below.
    - Insert the Micro SD card into the SD card slot
-   - Insert the EVAL-AD738xFMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+   - Insert the EVAL-AD738x-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
    - Attach PC via ethernet cable
    - Attach the Micro USB cable
-   - Connect the Signal Generator to the EVAL-AD738xFMCZ SMA connectors (channel 0)
-   - Ensure that Jumper LK4 is on position 3,4 for setting external reference to +3.3V, Jumper LK3 is in position 1,2 to to get +12V from FMC on the EVAL-AD738xFMCZ board, Jumper LK5 is in position 3,4 to get onboard vlogic supply on AD738x.Ensure Jumper LK1 & LK2 is in position 1,2.
+   - Connect the Signal Generator to the EVAL-AD738x-FMCZ SMA connectors (channel 0)
+   - Ensure that Jumper LK4 is on position 3,4 for setting external reference to +3.3V, Jumper LK3 is in position 1,2 to to get +12V from FMC on the EVAL-AD738x-FMCZ board, Jumper LK5 is in position 3,4 to get onboard vlogic supply on AD738x.Ensure Jumper LK1 & LK2 is in position 1,2.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers.png" hspace="20" width="300" />
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers1.png" hspace="20" width="350" />
@@ -49,7 +49,7 @@ Follow the steps in the order shown below.
 
 ### Signal Source
 
-The AD738x requires a Differential signal from a signal source. AD738x accepts input voltage from GND to VCC centered around VCM=(GND-Vref)/2, and differential input full voltage swing equal to Vref, above which ADC conversion will saturate. The AD738x, in its default configuration, is setup with Vcc equal to +3.3V. Vref can be set to +2.5V / +3.3v from onboard supply(jumper LK4) or through internal Vref. Here Vref set to +3.3V external so AD738x requires the input signal to be centered around VCM equal to (Vref/2 i.e +3.3V/2) which can be externally given through VCM input on EVAL-AD738xFMCZ. Connect the Differential signal source to AinA+ and AinA- input of AD738x. Give external noise free variable VCM supply to VCM input & adjust it in range 1V to 2V for better output in FFT plot. A single ended signal generator with 2 outputs can be used to generate the differential signals driving the AD738x inputs by setting second output to track first output in inverted mode on a signal generator.
+The AD738x requires a Differential signal from a signal source. AD738x accepts input voltage from GND to VCC centered around VCM=(GND-Vref)/2, and differential input full voltage swing equal to Vref, above which ADC conversion will saturate. The AD738x, in its default configuration, is setup with Vcc equal to +3.3V. Vref can be set to +2.5V / +3.3v from onboard supply(jumper LK4) or through internal Vref. Here Vref set to +3.3V external so AD738x requires the input signal to be centered around VCM equal to (Vref/2 i.e +3.3V/2) which can be externally given through VCM input on EVAL-AD738x-FMCZ. Connect the Differential signal source to AinA+ and AinA- input of AD738x. Give external noise free variable VCM supply to VCM input & adjust it in range 1V to 2V for better output in FFT plot. A single ended signal generator with 2 outputs can be used to generate the differential signals driving the AD738x inputs by setting second output to track first output in inverted mode on a signal generator.
 
 Install (if not already done) the [Digilent WaveForms] App.
 
@@ -116,7 +116,7 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on ad738x in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
+Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on ad7380 in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/iio_enable_voltage0_trigger_ad738x_remote.png" width="700" hspace="40"/><br>
 
@@ -177,7 +177,7 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 
 - Run the Python source code. Open a CMD shell
 
-        $ python3 ad738xfmcz.py
+        $ python3 ad7380fmcz.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_remote_terminal.png" width="500" hspace="40"/><br>
 
@@ -206,13 +206,13 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
-        $ gcc ad738x-iiostream.c -o ad738x-iiostream -liio
+        $ gcc ad7380-iiostream.c -o ad7380-iiostream -liio
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_remote_compile.png" width="800" hspace="40"/><br>
 
 - Run the C executable (use your relevant target IP address here)
 
-        $ ./ad738x-iiostream ip:192.168.0.2
+        $ ./ad7380-iiostream ip:192.168.0.2
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_remote_output.png" width="800" hspace="40"/><br>
 
@@ -271,7 +271,7 @@ This capture shows a signal source of 100 kHz in Channel 0 with harmonic compone
 
 __[Return to AD738x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Quick-Start-Guide)__
 
-[EVAL-AD738xFMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD738&r=true>
+[EVAL-AD738x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD738&r=true>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
