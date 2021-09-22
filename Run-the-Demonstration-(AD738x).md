@@ -22,7 +22,7 @@ _Note: The snapshot demo image are based on AD7380, But similarly it can be appl
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad738x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
+Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on ad7380 in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/iio_enable_voltage0_trigger_ad738x.png" width="700" hspace="40"/><br>
 
@@ -92,7 +92,7 @@ _Note: The snapshot demo image are based on AD7380, But similarly it can be appl
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad738x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
+Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on ad7380 in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/iio_enable_voltage0_trigger_ad738x_remote.png" width="700" hspace="40"/><br>
 
