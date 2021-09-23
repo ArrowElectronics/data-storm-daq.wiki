@@ -4,9 +4,9 @@ This can be done with a Windows host. Follow the instructions included in the ca
 ### Copy the bootable image to the SD card using a Windows host
 
 1. Download the SD card image as per one of below desired interface: \
-For using AD7606B serial interface [ad7606b_tei0022_03_adi_hdmi_20210831_serial.tar.gz](https://arrowelectronics-my.sharepoint.com/:u:/r/personal/shweta_potekar_einfochips_com/Documents/Machine_Backup/Projects/ADI%20DataStorm/ADI%20DataStormDAQ_Milestone/M2/Linux%20images/ad7606b_tei0022_03_adi_hdmi_20210831_serial.tar.gz?csf=1&web=1&e=1Dmb6h) \
+For using AD7606B serial interface [ad7606b_tei0022_03_adi_hdmi_20210831_serial.tar.gz](https://datastorm-daq.s3.ap-south-1.amazonaws.com/ad7606b_tei0022_03_adi_hdmi_20210831_serial.tar.gz) \
                                                           _**or**_ \
-For using AD7606B parallel interface [ad7606b_tei0022_03_adi_hdmi_20210831_parallel.tar.gz](https://arrowelectronics-my.sharepoint.com/:u:/r/personal/shweta_potekar_einfochips_com/Documents/Machine_Backup/Projects/ADI%20DataStorm/ADI%20DataStormDAQ_Milestone/M2/Linux%20images/ad7606b_tei0022_03_adi_hdmi_20210831_parallel.tar.gz?csf=1&web=1&e=dg9LkP)
+For using AD7606B parallel interface [ad7606b_tei0022_03_adi_hdmi_20210831_parallel.tar.gz](https://datastorm-daq.s3.ap-south-1.amazonaws.com/ad7606b_tei0022_03_adi_hdmi_20210831_parallel.tar.gz)
 
 1. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
   
