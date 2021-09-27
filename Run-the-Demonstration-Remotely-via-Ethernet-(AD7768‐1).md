@@ -1,11 +1,10 @@
-In addition to the DataStorm DAQ development kit running in standalone mode, it can also run while connected to computer remotely via an Ethernet cable.
+In addition to the DataStorm DAQ development kit running in standalone hardware configuration, it can also run while connected to computer remotely via an Ethernet cable.
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_Ext_digilent.png" width="900" hspace="40"/>
 
 The AD7768-1&reg; Evaluation Platform in this configuration is comprised of the following components:
-The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768-1] data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
 * Computer with IIO Oscilloscope installed
