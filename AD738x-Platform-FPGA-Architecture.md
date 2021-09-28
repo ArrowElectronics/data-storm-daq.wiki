@@ -5,6 +5,7 @@ The kit is configured to allow the user to receive data in the Cyclone&reg; V So
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/data_storm_daq_fpga_bd_ad738x.png" width="900" />
 
+_Note:_ HDl design for AD738x is based on 2wire mode(SDIx2) for max adc data throughput.
 ## SPI Engine
 
 *SPI Engine* is a highly flexible and powerful SPI controller framework.  It consists of multiple sub-modules which communicate over well-defined interfaces.  This allows a high degree of flexibility and re-usability, while at the same time staying highly customizable and easily extensible.  
