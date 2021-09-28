@@ -1,4 +1,4 @@
-# Trenz TEI0022 Connector Pin Assignments
+# DataStorm DAQ (TEI0022) Connector Pin Assignments
 
 This board has a single LPC FMC Connector.
 
