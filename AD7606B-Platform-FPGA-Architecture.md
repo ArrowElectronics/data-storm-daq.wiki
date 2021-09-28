@@ -121,6 +121,8 @@ The toplevel ports for the fpga are as follows:
 
 <br>  
 
+___Note:___ Hdl design for AD7606B is based on 4SDI line for all channels to receive at throughput 800Ksps in Serial interface.<br>
+
 ***
 
 **[Return to AD7606B Platform Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Architecture)**
