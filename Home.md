@@ -62,7 +62,7 @@ These starter guides guide developers through the process of creating their own 
 
 * [Board Block Diagrams](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-block-diagrams)
 * [Board Schematics](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-schematics)
-* [Connector Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/TEI0022-CC-fmc-pinout)
+* [Connector Pinout](https://github.com/ArrowElectronics/data-storm-daq/wiki/DataStorm-DAQ-(TEI0022)-CC-fmc-pinout)
 * [DataStorm DAQ (TEI0022) Resources](https://wiki.trenz-electronic.de/display/PD/TEI0022)
 * [IIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio)
 * [LibIIO](https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio)
