@@ -88,6 +88,11 @@ Application will be automatically run on the system boot up. No configuration is
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_parallel_output.png" width="800"/><br>
 
+<br>
+
+_Note:_ [Hdl design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606b-Platform-FPGA-Architecture) for AD7606B is based on 4SDI lane for all channels to receive at throughput 800Ksps in Serial interface .So noOS example supports only 
+for 4-SDI lane.<br>
+ 
 ***
 
 __[Return to AD7606B Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Quick-Start-Guide)__
