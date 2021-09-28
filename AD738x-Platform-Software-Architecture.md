@@ -136,7 +136,10 @@ A snapshot of local C application development on the DataStorm DAQ is shown belo
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/dsd_ad738x_c_local_demo.png" width="900" />  
 
 <br>
+<br>
 
+Note: [Hdl design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture) for AD738x is based on 2wire mode(SDIx2) for max adc data throughput so linux device driver supports only in 2wire mode.<br>
+<br>
 *** 
 
 <br>
