@@ -4,7 +4,7 @@ In addition to the DataStorm DAQ development kit running either  in standalone m
 
 ### Configuration for no-OS software access
 The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD7768-1] data converter board
+* Analog Devices [EVAL-AD7768-1] (also Known As EV-AD7768-1FMCZ) data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh))(includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
