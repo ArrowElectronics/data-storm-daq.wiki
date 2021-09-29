@@ -3,7 +3,7 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#datastorm-daq-trenz-cyclone-v-soc-development-kit-pn-tei0022)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD7768-1FMCZ  Development Board](#analog-devices-ad7768-1-development-board)  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD7768-1 Development Board](#analog-devices-ad7768-1-development-board)  
  
 <br>
 
@@ -82,7 +82,7 @@ The major components of the DataStorm DAQ are identified by numbers:
 
 <br><br>
 
-## [Analog Devices AD7768-1 Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad7768-1.html#eb-overview)
+## [Analog Devices AD7768-1 Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad7768-1.html#eb-overview) (AKA EV-AD7768-1FMCZ)
 
 The EVAL-AD7768-1FMCZ evaluation kit features the AD7768-1 24-bit, 256 kSPS, analog-to-digital converter (ADC). A 7V to 9V external bench top supply is regulated to 5V and 3.3V to supply the AD7768-1 and support components. 
 
