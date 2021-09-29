@@ -105,7 +105,7 @@ Differential Amplifiers for AIN inputs
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> EEPROM   
 
 
-### Analog Devices AD7768-1 Block Diagram
+### Analog Devices EVAL-AD7768-1 Block Diagram
 
 The block diagram of the EVAL-AD7768-1&reg; Eval board (below) shows the major components.  Each analog input has the option of using the ADA4940 amplifier with a gain of 1 or bypassing it using jumpers. conversion results from the AD7768-1 are communicated to the FPGA via the FMC-LPC connector using 8 source synchronous serial streams. There is also an SPI interface for Control functions.
 
