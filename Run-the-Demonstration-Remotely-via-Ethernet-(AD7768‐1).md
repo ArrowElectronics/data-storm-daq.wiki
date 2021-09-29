@@ -5,7 +5,7 @@ In addition to the DataStorm DAQ development kit running in standalone hardware 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_Ext_digilent.png" width="900" hspace="40"/>
 
 The AD7768-1&reg; Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD7768-1] data converter board
+* Analog Devices [EVAL-AD7768-1] (also Known As EV-AD7768-1FMCZ) data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
 * Computer with IIO Oscilloscope installed
 * Ethernet Cable
