@@ -11,7 +11,7 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_bd.png" width="800"/>
 
-The AD7768-1 Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD7768-1FMCZ board connects via an FMC interface.
+The AD7768-1 Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD7768-1 board connects via an FMC interface.
 
 
 <br><br>
@@ -82,11 +82,11 @@ The major components of the DataStorm DAQ are identified by numbers:
 
 <br><br>
 
-## [Analog Devices AD7768-1 Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad7768-1.html#eb-overview) (AKA EV-AD7768-1FMCZ)
+## [Analog Devices AD7768-1 Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad7768-1.html#eb-overview)
 
-The EVAL-AD7768-1FMCZ evaluation kit features the AD7768-1 24-bit, 256 kSPS, analog-to-digital converter (ADC). A 7V to 9V external bench top supply is regulated to 5V and 3.3V to supply the AD7768-1 and support components. 
+The EVAL-AD7768-1 evaluation kit (aka EV-AD7768-1FMCZ) features the AD7768-1 24-bit, 256 kSPS, analog-to-digital converter (ADC). A 7V to 9V external bench top supply is regulated to 5V and 3.3V to supply the AD7768-1 and support components. 
 
-The EVAL-AD7768-1FMCZ is an evaluation board that allows the user to evaluate the features of the ADC.
+The EVAL-AD7768-1 is an evaluation board that allows the user to evaluate the features of the ADC.
 
 Full specifications on the AD7768-1 are available in the product data sheet, which should be consulted in conjunction with this user guide when working with the evaluation board.
 
@@ -107,12 +107,12 @@ Differential Amplifiers for AIN inputs
 
 ### Analog Devices AD7768-1 Block Diagram
 
-The block diagram of the EVAL-AD7768-1FMCZ&reg; Eval board (below) shows the major components.  Each analog input has the option of using the ADA4940 amplifier with a gain of 1 or bypassing it using jumpers. conversion results from the AD7768-1 are communicated to the FPGA via the FMC-LPC connector using 8 source synchronous serial streams. There is also an SPI interface for Control functions.
+The block diagram of the EVAL-AD7768-1&reg; Eval board (below) shows the major components.  Each analog input has the option of using the ADA4940 amplifier with a gain of 1 or bypassing it using jumpers. conversion results from the AD7768-1 are communicated to the FPGA via the FMC-LPC connector using 8 source synchronous serial streams. There is also an SPI interface for Control functions.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/eval-ad7768_1_bd.png" hspace="40" width="500" />
 
-The EVAL-AD7768-1FMCZ evaluation kit features the AD7768-1 24-bit, 256 kSPS, analog-to-digital converter (ADC). It incorporates the [ADA4940] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. 
-The AD7768-1 expects the input signals to swing between AVSS and AVDD1. However, the EVAL-AD7768-1FMCZ board is set up to use the ADA4807 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output from the AD7768_1 __(VCM_OUT)__ at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) VCM, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
+The EVAL-AD7768-1 evaluation kit features the AD7768-1 24-bit, 256 kSPS, analog-to-digital converter (ADC). It incorporates the [ADA4940] rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. 
+The AD7768-1 expects the input signals to swing between AVSS and AVDD1. However, the EVAL-AD7768-1 board is set up to use the ADA4807 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output from the AD7768_1 __(VCM_OUT)__ at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) VCM, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
 
 By default, VCM is set to position A.
 
