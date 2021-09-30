@@ -88,7 +88,7 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad7380_no_OS_output.png" width="800"/><br>
 <br>
 
-_Note:_ [Hdl design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture) for AD738x is based on 2wire mode(SDIx2) for max adc data throughput so noOS driver supports 2wire mode upto 3Msps throughput and but can support 1wire mode upto 1Msps.<br>
+_Note:_ [Hdl design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture) for AD738x is based on 2wire mode(SDIx2) for max adc data throughput so noOS driver supports 2wire mode upto 2Msps throughput and but can support 1wire mode upto 1Msps.<br>
 <br>
 
 ***
