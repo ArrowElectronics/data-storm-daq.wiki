@@ -4,7 +4,7 @@ In addition to the DataStorm DAQ development kit running either  in standalone m
 
 ### Configuration for no-OS software access
 The AD7768-1 Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD7768-1] (also Known As EV-AD7768-1FMCZ) data converter board
+* Analog Devices [EV-AD7768-1FMCZ] (also Known As EVAL-AD7768-1) data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh))(includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -21,7 +21,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD7768-1 via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EV-AD7768-1FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -32,9 +32,9 @@ The FMC_VADJ power rails provide power to the EVAL-AD7768-1 via the FMC interfac
 Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
-* Insert the EVAL-AD7768-1 FMC connector into the FMC mating connector on the Trenz DataStorm DAQ board
-* Connect the Signal Generator to the EVAL-AD7768-1 SMA connectors
-* Ensure that Jumper VINSEL is in position B EVAL-AD7768-1 board, for it to be powered via the FMC connector
+* Insert the EV-AD7768-1FMCZ FMC connector into the FMC mating connector on the Trenz DataStorm DAQ board
+* Connect the Signal Generator to the EV-AD7768-1FMCZ SMA connectors
+* Ensure that Jumper VINSEL is in position B EV-AD7768-1FMCZ board, for it to be powered via the FMC connector
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/power_source_jumpers.png" hspace="20" width="300" />
 
@@ -60,7 +60,7 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> Select the __Phase__ to 180 degrees for Inverse signal   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click __Run All__
 
- However, the EVAL-AD7768-1 board is set up to use the ADA4807 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output __(VCM_OUT)__ from the AD7768-1 at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) VCM, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
+ However, the EV-AD7768-1FMCZ board is set up to use the ADA4807 buffers which offset the inputs by __VCOM__. __VCOM__ starts out as an output __(VCM_OUT)__ from the AD7768-1 at (AVDD1-AVSS)/2 and goes through select jumpers (0 ohm resistors) VCM, and unity gain voltage follower as seen below. This means that the user is expected to provide a true differential input centered at AVSS, and the VCOM takes care of shifting it up.
 
 By default, VCM is set to position A.
 
@@ -93,7 +93,7 @@ __[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/dat
 
 <br>
 
-[EVAL-AD7768-1]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
+[EV-AD7768-1FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
