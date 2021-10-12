@@ -5,7 +5,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int_digilent.png" width="1000"/>
 
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD400x-FMCZ] data converter board
+* Analog Devices [EVAL-AD4020FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)) (includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -24,7 +24,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD400x-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD4020FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -35,10 +35,10 @@ The FMC_VADJ power rails provide power to the EVAL-AD400x-FMCZ via the FMC inter
 Follow the steps in the order shown below.
 
 1. Insert the Micro SD card into the SD card slot
-1. Insert the EVAL-AD400x-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+1. Insert the EVAL-AD4020FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 1. Attach the monitor to the DataStorm DAQ using an HDMI cable
 1. Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
-1. Connect the Signal Generator to the EVAL-AD400x-FMCZ SMA connectors
+1. Connect the Signal Generator to the EVAL-AD4020FMCZ SMA connectors
 1. Connect the power supply to the DataStorm DAQ
 1. Plug the AC-DC adapter into an AC outlet
 
@@ -164,7 +164,7 @@ __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-
 
 <br>
 
-[EVAL-AD400x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=EVAL-AD400x-FMCZ&r=true>
+[EVAL-AD4020FMCZ]: <https://www.arrow.com/en/products/eval-ad4020fmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
 [BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
