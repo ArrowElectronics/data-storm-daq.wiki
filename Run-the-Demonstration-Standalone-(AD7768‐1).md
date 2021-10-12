@@ -175,7 +175,7 @@ __[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/dat
 
 <br>
 
-[EV-AD7768-1FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
+[EV-AD7768-1FMCZ]: <https://www.arrow.com/en/products/ev-ad7768-1fmcz/analog-devices?q=EV-AD7768-1FMCZ>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
