@@ -268,7 +268,7 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 __[Return to AD7768-1 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Quick-Start-Guide)__
 
-[EV-AD7768-1FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD7768-1.html#eb-overview>
+[EV-AD7768-1FMCZ]: <https://www.arrow.com/en/products/ev-ad7768-1fmcz/analog-devices?q=ev-AD7768-1FMCZ>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
