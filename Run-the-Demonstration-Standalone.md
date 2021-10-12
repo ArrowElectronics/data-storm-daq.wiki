@@ -45,7 +45,7 @@ Follow the steps in the order shown below.
 
 ### Signal Source
 
-The AD4020 requires a Differential signal from a signal source. It accepts input voltage  from -Vref to Vref centered around VCM, and differential input full swing equal to Vref, above which the ADC conversion will saturate. The AD4020, in its default configuration, is setup with Vref equal to VDD i.e 5v and converts VCM = VDD/2 through onboard register dividers. So, the AD4020 requires the input signal to be centered around VCM=2.5V (as in yellow tag #5 below). Connect the Differential signal source to VIN+ and VIN- input of AD4020. 
+The AD4020 requires a Differential signal from a signal source. The EVAL-AD4020FMCZ, in its default configuration, requires the input signal to be centered around VCM=2.5V (as in yellow tag #5 below). Connect the Differential signal source to VIN+ and VIN- input of EVAL-AD4020FMCZ. 
 
 Install (if not already done) the [Digilent WaveForms] App.
 
