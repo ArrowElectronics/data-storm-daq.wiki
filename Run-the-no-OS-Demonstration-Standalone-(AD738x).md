@@ -4,7 +4,7 @@ In addition to the DataStorm DAQ development kit running either  in standalone m
 
 ### Configuration for no-OS software access
 The AD738x Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD738x-FMCZ] data converter board
+* Analog Devices [EVAL-AD7380FMCZ] or [EVAL-AD7381FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh))(includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -97,7 +97,8 @@ __[Return to AD738x Quick Start Guide](https://github.com/ArrowElectronics/data-
 
 <br>
 
-[EVAL-AD738x-FMCZ]: <https://www.arrow.com/en/products/search?cat=&q=eval-ad738&r=true>
+[EVAL-AD7380FMCZ]: <https://www.arrow.com/en/products/eval-ad7380fmcz/analog-devices>
+[EVAL-AD7381FMCZ]: <https://www.arrow.com/en/products/eval-ad7381fmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
