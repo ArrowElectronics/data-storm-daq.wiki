@@ -71,7 +71,7 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 
 Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD7768‐1)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
 
-_IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
+_IIO Oscilloscope_ automatically launches during the Linux boot process. No further configuration is required, however the application also has a desktop icon in case the user needs to launch the application on demand.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/boot_default_ad7768-1.png" width="700" hspace="40"/><br>
 
