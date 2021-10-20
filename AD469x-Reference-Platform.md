@@ -4,26 +4,26 @@ This document describes the DataStorm DAQ Platform when connected to a [EVAL-AD4
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_dk.jpg"  width="900" />
 
-The [AD469x] is a is a 16-bit, simultaneous sampling, analog-to-digital data acquisition system (DAS) with 16 channels, each channel containing analog input clamp protection, a programable gain amplifier (PGA), a low-pass filter, and a 16-bit successive approximation register (SAR), analog-to-digital converter (ADC). The AD469x also contains a flexible digital filter, low drift, 2.5 V precision reference and reference buffer to drive the ADC and flexible parallel and serial interfaces.
+The [AD469x] is a 16-channel, 16-bit, 1 MSPS, multiplexed successive approximation register (SAR) analog-to-digital converter (ADC) that enables high performance data acquisition of multiple signals in a small form factor.
+The [AD469x] feature a true 16-bit SAR ADC core with no missing codes, a 16-channel, low crosstalk multiplexer, a flexible channel sequencer, overvoltage protection clamp circuits on each analog input, on-chip oversampling and decimation, threshold detection and alert indicators, and an
+autonomous conversion (autocycle) mode.
 
-The [AD469x] operates from a single 5 V supply and accommodates ±10 V, ±5 V, and ±2.5 V true bipolar input ranges when sampling at throughput rates of 800 kSPS for all channels. The input clamp protection tolerates voltages up to ±21 V. The [AD469x] has a 5 MΩ analog input impedance, resulting in less than 20 LSB bipolar zero code when the input signal is disconnected and pulled to ground through a 10 kΩ external resistor. The single supply operation, on-chip filtering, and high input impedance eliminates the need for external driver op amps, which require bipolar supplies. For applications with lower throughput rates, the AD7606B flexible digital filter can be used to improve noise performance.
+The [AD469x]include features that simplify the design requirements of peripheral circuitry and facilitate high performance data acquisition system designs with low power consumption and high channel density. These features include the following: :
 
-The [AD469x] works in two mode, Hardware mode and software mode. In software mode, the following advanced features are available:
-
-* Additional ±2.5 V analog input range.
-* Analog input range (±10 V, ±5 V, and ±2.5 V), selectable per channel.
-* Additional oversampling (OS) options, up to OS × 256.
-* System gain, system offset, and system phase calibration per channel.
-* Analog input open circuit detector.
-* Diagnostic multiplexer.
-* Monitoring functions (serial peripheral interface (SPI) invalid read/write, cyclic redundancy check (CRC), overvoltage and undervoltage events, busy stuck monitor, and reset detection).
+* 16-bit SAR ADC core with no missing codes.
+* 16 multiplexed analog inputs with low crosstalk multiplexer.
+* Flexible channel sequencing modes.
+* Autocycle mode for performing conversions autonomously.
+* First-order offset and gain correction for each analog input.
+* Programmable threshold detection for each analog input.
+* Oversampling and decimation options for each analog input.
 
 ## Applications
 
-   * Power line monitoring
-   * Protective relays
-   * Multiphase motor control
-   * Instrumentation and control systems
+   * Photodiode monitoring
+   * Medical instrumentation
+   * Vital signs monitoring
+   * Electronic test and measurement
    * Data acquisition systems
 
 ## Supported Devices
