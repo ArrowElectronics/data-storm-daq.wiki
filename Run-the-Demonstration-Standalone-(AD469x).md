@@ -2,7 +2,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 ## Configuration for local IIO Oscilloscope access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/AD469x/AD469x_platform_Int_digilent.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_Int_digilent.png" width="1000"/>
 
 The AD469x Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD469xFMCZ] data converter board
@@ -55,7 +55,7 @@ Install (if not already done) the [Digilent WaveForms] App.
 
 Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform widow
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/AD469x/AD469x_wavegen.png" width="800" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_wavegen.png" width="800" hspace="30"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> Click on __Channels__ and select 1   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> Select __Type__ as Sine   \
@@ -70,7 +70,7 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 _IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/AD469x/boot_default_AD469x.png.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/boot_default_ad7606b.png.png" width="700" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 
@@ -82,19 +82,19 @@ Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check 
 
 Select an appropriate number of Time Domain samples in the Plot Type window. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/AD469x/AD469x_10kHz_admx1002.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_10kHz_admx1002.png" width="900" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/AD469x/AD469x_10kHz_fft_admx1002.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_10kHz_fft_admx1002.png" width="900" hspace="40"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
 Note the information in the Marker window. This capture shows a signal source of 10 khz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/AD469x/AD469x_10kHz_markers_admx1002.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_10kHz_markers_admx1002.png" width="900" hspace="40"/><br>
 
 ### Run the Example Applications
 
@@ -114,17 +114,17 @@ The LibIIO library API enables access to the converter data from C code, Python 
         - Double click on the file AD469x-fmcz.py to review in the text editor
         - Select your preferred channel to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/AD469x/AD469x_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
 
 - Run the Python source code
 
         $ python3 AD469x-fmcz.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/AD469x/AD469x_python_local_script_run_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
 
 This capture shows a signal source of 10 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/AD469x/AD469x_python_local_output_4.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_script_run_3.png" width="600" hspace="40"/><br>
 
 #### Review the C source code
 
