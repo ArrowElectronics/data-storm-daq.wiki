@@ -53,7 +53,7 @@ Each platform is provided with a unique _Quick Start Guide_, ensuring a good out
 
 The following platforms are available
 
-* [AD469x Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-User-Guide)
+* [AD469x Platform User Guide](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html)
 
 <br>  
 
@@ -66,8 +66,8 @@ The following platforms are available
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
-[AD469x]: <https://www.analog.com/en/products/AD469x.html#product-overview>
-[EVAL-AD469x-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD469x-FMCZ.html>
+[AD469x]: <https://www.analog.com/en/products/ad4696.html>
+[EVAL-AD469x-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
 [IIO Oscilloscope]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope>
 [IIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio>
 [LibIIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio>
