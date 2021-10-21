@@ -3,7 +3,7 @@
 The AD4696 is a 16-channel, 16-bit, 1 MSPS, multiplexed successive approximation register (SAR) analog-to-digital converter (ADC) that enables
 high performance data acquisition of multiple signals in a small form factor
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/AD469x/AD469x_dk.jpg" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_dk.jpg" width="900" />
 
 
 ## Table of Contents
