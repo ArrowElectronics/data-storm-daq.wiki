@@ -13,6 +13,8 @@ The AD7768-1 Platform is a complete development platform for applications for si
 
 
 <br>  
+
+***
   
 __[Return to AD7768-1 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Reference-Platform)__\
 __[Return to Arrow Data Storm DAQ Platforms Home](https://github.com/ArrowElectronics/data-storm-daq/wiki#arrow-high-speed-converter-platforms-featuring-technology-from-analog-devices--intel-psg)__\
