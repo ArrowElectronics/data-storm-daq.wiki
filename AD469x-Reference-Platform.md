@@ -1,14 +1,14 @@
 ## Introduction
 
-This document describes the DataStorm DAQ Platform when connected to a [EVAL-AD469x-FMCZ] board containing the [AD469x] device, and includes an example of how to initialize it.
+This document describes the DataStorm DAQ Platform when connected to a [EVAL-AD4696-FMCZ] board containing the [AD469x] device, and includes an example of how to initialize it.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_dk.jpg"  width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_dk.jpg"  width="900" />
 
-The [AD469x] is a 16-channel, 16-bit, 1 MSPS, multiplexed successive approximation register (SAR) analog-to-digital converter (ADC) that enables high performance data acquisition of multiple signals in a small form factor.
+The [AD469x] are compact, high accuracy, low power, 16-channel, 16-bit, 500kSPS/1 MSPS, multiplexed input precision successive approximation register (SAR) analog-to-digital converters (ADC) with Easy Drive features and extensive digital functionality.
 The [AD469x] feature a true 16-bit SAR ADC core with no missing codes, a 16-channel, low crosstalk multiplexer, a flexible channel sequencer, overvoltage protection clamp circuits on each analog input, on-chip oversampling and decimation, threshold detection and alert indicators, and an
 autonomous conversion (autocycle) mode.
 
-The [AD469x]include features that simplify the design requirements of peripheral circuitry and facilitate high performance data acquisition system designs with low power consumption and high channel density. These features include the following: :
+The [AD469x] include features that simplify the design requirements of peripheral circuitry and facilitate high performance data acquisition system designs with low power consumption and high channel density. These features include the following: :
 
 * 16-bit SAR ADC core with no missing codes.
 * 16 multiplexed analog inputs with low crosstalk multiplexer.
@@ -24,14 +24,17 @@ The [AD469x]include features that simplify the design requirements of peripheral
    * Medical instrumentation
    * Vital signs monitoring
    * Electronic test and measurement
-   * Data acquisition systems
+   * Automated test equipment
+   * Instrumentation and process control
+   * Battery-powered equipment
 
 ## Supported Devices
-   * [AD469x]
+   * [AD4695](https://www.analog.com/en/products/ad4695.html#product-overview)
+   * [AD4696](https://www.analog.com/en/products/ad4696.html#product-overview)
 
 ## Evaluation Boards
 
-   * [EVAL-AD469x-FMCZ]
+   * [EVAL-AD4696-FMCZ]
 
 <br>
 
@@ -53,7 +56,7 @@ Each platform is provided with a unique _Quick Start Guide_, ensuring a good out
 
 The following platforms are available
 
-* [AD469x Platform User Guide](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html)
+* [AD469x Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-User-Guide)
 
 <br>  
 
@@ -68,6 +71,7 @@ The following platforms are available
 
 [AD469x]: <https://www.analog.com/en/products/ad4696.html>
 [EVAL-AD469x-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
+[EVAL-AD4696-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
 [IIO Oscilloscope]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope>
 [IIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio>
 [LibIIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio>
