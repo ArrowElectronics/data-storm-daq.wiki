@@ -67,3 +67,5 @@ Power up the unit using this hardware configuration.
 Application will be automatically run on the system boot up. No configuration is required.
 
 Note: The snapshot demo images are based on ADRV9002, But similarly it can be applicable for other ADRV9001/2 platforms.
+
+__[Return to ADRV9002 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Quick-Start-Guide)__
