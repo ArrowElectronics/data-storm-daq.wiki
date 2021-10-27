@@ -55,7 +55,7 @@ The host PC is configured with
 * PyADI-IIO library
 * Python 3.7 (Command shell or IDE)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/python_remote_configuration-ad7606b.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/python_remote_configuration-ad469x.png" width="700" />
 
 ### C Application Development
 
@@ -71,7 +71,7 @@ The host PC is configured with
 * Windows (or Linux) LibIIO library
 * GCC for C program compilation
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/c_remote_configuration-ad7606b.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/c_remote_configuration-ad469x.png" width="700" />
 
 ### MATLAB Application Development
 
@@ -89,7 +89,7 @@ The host PC is configured with
 * Licensed version of MATLAB and Simulink
 * Communication Toolbox Add-On Installed
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/matlab_remote_configuration-ad7606b.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/matlab_remote_configuration-ad469x.png" width="700" />
 
 ## Local Development Configuration
 
@@ -105,7 +105,7 @@ The DataStorm DAQ is configured with
 * PyADI-IIO library
 * Python 3.7 (Command shell or IDE)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/python_local_configuration-ad7606b.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/python_local_configuration-ad469x.png" width="700" />
 
 <br>
 <br>
@@ -126,7 +126,7 @@ The DataStorm DAQ is configured with
 * AD469x IIO driver
 * IIOD server for network communication
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/c_local_configuration-ad7606b.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/c_local_configuration-ad469x.png" width="700" />
 
 <br>
 <br>
