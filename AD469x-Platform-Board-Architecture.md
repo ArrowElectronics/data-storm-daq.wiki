@@ -3,13 +3,13 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#datastorm-daq-trenz-cyclone-v-soc-development-kit-pn-tei0022)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD469x-FMCZ  Development Board](#analog-devices-AD469x-development-board)  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD469x-FMCZ  Development Board](#analog-devices-ad469x--development-board )  
  
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7768-1_platform_n.png" width="800" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_n.png" width="800" hspace="40"/>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_bd_n.png" width="800"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_bd_n.png" width="800"/>
 
 The AD469x Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD469x-FMCZ board connects via an FMC interface.
 
@@ -91,30 +91,36 @@ Full specifications on the AD469x are available in the product data sheet, which
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/eval-ad7606b-fmcz_n.png" width="1100" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/eval-ad469x-fmcz_n.png" width="1100" hspace="40"/>
 
 <br><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD469x]&reg; - Precision eight channel 16-bit SAR ADC     
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [ADR3525] - micropower, precision and low noise.
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADP5070] - Low Dropout Regulators and Switchers
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> EEPROM   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD469x]&reg; - Precision sixteen channel 16-bit SAR ADC.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [LT6237] - Low noise amplifier driver.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADA4841] - Low Noise buffer amplifier.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [ADR4550] - Low Noise Low power 5V volatge reference.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> [ADM660] - Charge pump volatge inverter
+for -3.3V. <br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> [LT3032] - Low noise voltage regulator for +3.3v and -2.5V.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> [LT1761] - Low noise, low dropout regulators for +1.8V.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> [ADP7142] - CMOS, low dropout (LDO) linear regulator for +7.5V.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> EEPROM   
 
 
 ### Analog Devices AD469x Block Diagram
 The AD4695/AD4696 are low power, 16-channel, 16-bit, 500 kSPS/1 MSPS, multiplexed, precision SAR ADCs. The AD4695/AD4696 offer valid first conversion results even after being idle for long periods of time.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/eval-ad7606b_bd.png" hspace="40" width="500" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/eval-ad469x_bd.png" hspace="40" width="500" />
 
-The evaluation board includes an on-board 5 V reference, an ADC driver amplifier for all 16 AD4696 channels, the ability to configure driver amplifiers on Channel IN0 and Channel IN1 in many common configurations, and configurable dc voltage levels for the IN2 through the IN15 channels.
+The evaluation board includes an on-board 5 V reference, an ADC driver amplifier for all 16 AD469x channels, the ability to configure driver amplifiers on Channel IN0 and Channel IN1 in many common configurations, and configurable dc voltage levels for the IN2 through the IN15 channels.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_in.PNG" hspace="20" width="400" />
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_in_1.PNG" hspace="20" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_in.PNG" hspace="20" width="400" />
+
 
 ***
   
-[**Return to AD469x Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Board-Architecture#table-of-contents)  \
-[**Return to AD469x Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-Architecture)  \
+[**Return to AD469x Board Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-Board-Architecture#table-of-contents)  \
+[**Return to AD469x Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-Architecture)  \
 __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
 
 <br>  
@@ -122,6 +128,11 @@ __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/Arrow
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
-[AD469x]: <https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf>
-[ADR3525]: <https://www.analog.com/en/products/adr3525.html>
-[ADP5070]: <https://www.analog.com/en/products/adp5070.html>
+[AD469x]: <https://www.analog.com/en/products/ad4696.html>
+[LT6237]: <https://www.analog.com/en/products/lt6237.html>
+[ADA4841]: <https://www.analog.com/en/products/ada4841-1.html>
+[ADR4550]: <https://www.analog.com/en/products/adr4550.html>
+[ADM660]: <https://www.analog.com/en/products/adm660.html>
+[LT3032]: <https://www.analog.com/en/products/lt3032.html>
+[LT1761]: <https://www.analog.com/en/products/lt1761.html>
+[ADP7142]: <https://www.analog.com/en/products/adp7142.html>
