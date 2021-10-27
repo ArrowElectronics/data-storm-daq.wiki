@@ -82,7 +82,7 @@ The major components of the DataStorm DAQ (Trenz Cyclone-V SoC Development Kit) 
 
 ## [Analog Devices AD469x  Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html)
 
-The AD4696 is a 16-channel, 16-bit, 1 MSPS, multiplexed successive approximation register (SAR) analog-to-digital converter (ADC) that enables
+The AD4695/AD4696 are low power, 16-channel, 16-bit, 500 kSPS/1 MSPS, multiplexed, precision SAR analog-to-digital converter (ADC) that enables
 high performance data acquisition of multiple signals in a small form factor
 
 The EVAL-AD469x-FMCZ is an evaluation board that allows the user to evaluate the features of the ADC.
