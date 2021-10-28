@@ -6,8 +6,8 @@ In the previous sections methods are described to build the FPGA image, the Linu
 1. [Prepare and Install the SD Card](#prepare-and-install-the-sd-card)
 1. [Copy the Preloader and uboot images to the SD card](#copy-the-preloader-and-uboot-images-to-the-sd-card)
 1. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
-1. [Copy the Linux kernel image to the SD card](#copy-the-linux-kernel-image-to-the-sd-card)
-1. [Copy the devicetree file to the SD card](#copy-the-devicetree-file-to-the-sd-card)
+1. [Copy the custom uboot script to the SD card](#copy-the-custom-uboot-script-to-the-sd-card)
+1. [Copy the bootable binary file to the SD card](#copy-the-bootable-binary-file-to-the-sd-card)
 1. [Eject the SD card adapter](#eject-the-sd-card-adapter)
 
 ## Insert the SD card adapter
@@ -85,15 +85,13 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
         $ cp /home/soceds/adrv9002/hdl/projects/adrv9002_fmc/tei0022/soc_system.rbf /media/soceds/BOOT/output_files
 
-## Copy the Linux kernel image to the SD card
+## Copy the custom uboot script to the SD card
 
-        $ cp /home/soceds/adrv9002/linux/arch/arm/boot/zImage /media/soceds/BOOT
+        $ cp /home/soceds/adrv9002/no-OS/projects/adrv9001/u-boot.scr /media/soceds/BOOT
 
-## Copy the devicetree file to the SD card
+## Copy the bootable binary file to the SD card
 
-        $ mv /home/soceds/adrv9002/linux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_03_axi_hdmi_adrv9002_rx2tx2.dtb /home/soceds/adrv9002/linux/arch/arm/boot/dts/soc_system.dtb 
-
-        $ cp /home/soceds/adrv9002/linux/arch/arm/boot/dts/soc_system.dtb /media/soceds/BOOT
+        $ cp /home/soceds/adrv9002/no-OS/projects/adrv9001/src/hwlib.bin /media/soceds/BOOT
 
 ## Eject the SD card adapter
 
