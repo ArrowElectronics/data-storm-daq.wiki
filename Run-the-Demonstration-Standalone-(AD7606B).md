@@ -107,7 +107,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
         $ cd examples/python-examples
         $ thunar
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
 
 - Review the Python source code
 
