@@ -26,5 +26,7 @@ Follow the instructions included in the case in which your kit was shipped to de
 
 __[Return to ADRV9002 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Quick-Start-Guide)__   
 __[Next - Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-Standalone)__   or   
-__[Next - Run the Demonstration via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-via-Ethernet)__   
+__[Next - Run the Demonstration via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-via-Ethernet)__ or    
+__[Next - Run the no-OS Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-no-OS-Demonstration-Standalone-(ADRV9002))__
+  
 
