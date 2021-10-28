@@ -54,11 +54,11 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 1. Use _dd_ utility to write the Preloader image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=~/AD469x/hdl/projects/AD469x_fmc/tei0022/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
+        $ sudo dd if=~/ad469x/hdl/projects/ad469x_fmc/tei0022/software/spl_bsp/preloader-mkpimage.bin of=/dev/sdx3 bs=64k seek=0		
 
 1. Use _dd_ utility to write the uboot image to the SD card binary partition. Use _soceds1_ as the password when prompted.  
   
-        $ sudo dd if=~/AD469x/hdl/projects/AD469x_fmc/tei0022/software/spl_bsp/uboot-socfpga/u-boot.img of=/dev/sdx3 bs=64k seek=4 
+        $ sudo dd if=~/ad469x/hdl/projects/ad469x_fmc/tei0022/software/spl_bsp/uboot-socfpga/u-boot.img of=/dev/sdx3 bs=64k seek=4 
 
 1. Use _sync_ utility to flush the changes to the SD card.  
   
@@ -75,25 +75,25 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 1. Convert the FPGA image file to the RBF format
 
-        $ cd ~/AD469x/hdl/projects/AD469x_fmc/tei0022
+        $ cd ~/ad469x/hdl/projects/ad469x_fmc/tei0022
 
-        $ quartus_cpf -c -o bitstream_compression=on AD469x_fmc_tei0022.sof soc_system.rbf
+        $ quartus_cpf -c -o bitstream_compression=on ad469x_fmc_tei0022.sof soc_system.rbf
 
 ### Copy the RBF file to the SD card
 
         $ mkdir /media/soceds/BOOT/output_files
 
-        $ cp /home/soceds/AD469x/hdl/projects/AD469x_fmc/tei0022/soc_system.rbf /media/soceds/BOOT/output_files
+        $ cp /home/soceds/ad469x/hdl/projects/ad469x_fmc/tei0022/soc_system.rbf /media/soceds/BOOT/output_files
 
 ## Copy the Linux kernel image to the SD card
 
-        $ cp /home/soceds/AD469x/linux/arch/arm/boot/zImage /media/soceds/BOOT
+        $ cp /home/soceds/ad469x/linux/arch/arm/boot/zImage /media/soceds/BOOT
 
 ## Copy the devicetree file to the SD card
 
-        $ mv /home/soceds/AD469x/linux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_02_axi_hdmi_AD469x.dtb /home/soceds/AD469x/linux/arch/arm/boot/dts/soc_system.dtb 
+        $ mv /home/soceds/ad469x/linux/arch/arm/boot/dts/socfpga_cyclone5_tei0022_02_axi_hdmi_ad469x.dtb /home/soceds/ad469x/linux/arch/arm/boot/dts/soc_system.dtb 
 
-        $ cp /home/soceds/AD469x/linux/arch/arm/boot/dts/soc_system.dtb /media/soceds/BOOT
+        $ cp /home/soceds/ad469x/linux/arch/arm/boot/dts/soc_system.dtb /media/soceds/BOOT
 
 ## Eject the SD card adapter
 
