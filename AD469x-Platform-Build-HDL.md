@@ -35,6 +35,8 @@ Create a directory where all the project repositories can be cloned from github.
         $ cd projects/ad469x_fmc/tei0022/   
         $ make  
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_hdl_build.png" width="600" />
+
 The build can take a significant period of time to complete. Open and regularly refresh the ad469x_fmc_tei0022_quartus.log file in a text editor to monitor progress. This is located in the hdl/projects/ad469x_fmc/tei0022 subdirectory.
 
   
