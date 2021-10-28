@@ -7,7 +7,7 @@
     1. [Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Linux-&-the-Devicetree)
     1. [Update the SD Card (Linux)](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card)
 1. no-OS
-    1. [Build no-OS]
+    1. [Build no-OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-no-OS)
     1. [Update the SD Card (no-OS)]
   
 <br>  
