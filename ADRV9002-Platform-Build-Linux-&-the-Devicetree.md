@@ -32,7 +32,7 @@
 
 ***
 
-**[Next - Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-uboot)**
+**[Next - Update the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card)**
   
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-the-Example-Design)**  
 **[Return to ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide)**  
