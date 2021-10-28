@@ -20,7 +20,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
         Select "Open", then select "OK".
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/settings_bsp_editor_ad7606b.png" width="500" hspace="50" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_uboot_bsp-editor.png" width="500" hspace="50" /> 
 
 1. Generate the Preloader 
 
