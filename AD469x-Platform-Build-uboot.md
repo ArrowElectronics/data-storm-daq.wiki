@@ -16,7 +16,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 1. Reference the Preloader settings directory  
 
-        Navigate to the /home/soceds/AD469x/hdl/projects/AD469x_fmc/tei0022/hps_isw_handoff/system_bd_sys_hps directory. 
+        Navigate to the /home/soceds/ad469x/hdl/projects/ad469x_fmc/tei0022/hps_isw_handoff/system_bd_sys_hps directory. 
 
         Select "Open", then select "OK".
 
@@ -28,7 +28,7 @@ As a prerequisite the [hdl must be built](https://github.com/ArrowElectronics/da
 
 1. Build Preloader
 
-        $ cd /home/soceds/AD469x/hdl/projects/AD469x_fmc/tei0022/software/spl_bsp
+        $ cd /home/soceds/ad469x/hdl/projects/ad469x_fmc/tei0022/software/spl_bsp
         $ make  
   
 1. preloader-mkpimage.bin is located in the spl_bsp directory 
