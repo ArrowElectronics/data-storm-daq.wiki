@@ -22,9 +22,15 @@
 
 6. Build the project
 
-         $ ./build.sh
+   1.  To clean Project
 
-7. The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the adrv9001/src folder.
+                  $ make clean PLATFORM=altera PROJECT_NAME=hwlib
+
+   1.  To build project
+
+                  $ make PLATFORM=altera PROJECT_NAME=hwlib
+
+7. The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the adrv9001/build folder.
 <br>
   
 ***  
