@@ -107,24 +107,24 @@ The LibIIO library API enables access to the converter data from C code, Python 
         $ cd examples/python-examples
         $ thunar
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
 
 - Review the Python source code
 
         - Double click on the file AD469x-fmcz.py to review in the text editor
         - Select your preferred channel to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
 
 - Run the Python source code
 
         $ python3 AD469x-fmcz.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_script_run_3.png" width="600" hspace="40"/><br>
 
 This capture shows a signal source of 10 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_script_run_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_output_4.png" width="600" hspace="40"/><br>
 
 #### Review the C source code
 
@@ -140,19 +140,19 @@ This capture shows a signal source of 10 kHz with harmonic components.
         - Double click on the file AD469x-iiostream.c to review in the text editor
         - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/AD469x/AD469x_c_local_file_explorer_2.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_file_explorer_2.png" width="900" hspace="40"/><br>
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
         $ gcc AD469x-iiostream.c -o AD469x-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/AD469x/AD469x_c_local_compile_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_compile_3.png" width="600" hspace="40"/><br>
 
 - Run the C executable
 
         $ ./AD469x-iiostream
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/AD469x/AD469x_c_local_output_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_output_3.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
