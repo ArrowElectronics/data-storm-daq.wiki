@@ -5,7 +5,7 @@
   
 2. Clone the git repo  
 
-        $ cd ~/AD469x
+        $ cd ~/ad469x
         $ git clone https://github.com/ArrowElectronics/no-OS.git
   
 3. Change into the new repo  
@@ -16,37 +16,25 @@
   
         $ git checkout 2021_R1 
     
-5. Navigate to the AD469x-fmcz project folder
+5. Navigate to the ad469x_fmcz project folder
   
-        $ cd projects/AD469x-fmcz
+        $ cd projects/ad469x_fmcz
 
-6. Navigate to src/ to open hwlib.c file using the preferred editor of your choice.
-  
-        $ cd src/
-        $ gedit hwlib.c
+6. Build the project
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_fileexplore.png" width="900" />
-<br>
+   1.  To clean Project
 
-7. Choose to build either Parallel Interface or Serial Interface operation by defining the macro **PARALLEL_SERIAL** as _0_ or _1_ respectively.
+                  $ make clean PLATFORM=altera PROJECT_NAME=hwlib
 
-_NOTE: Choosing either of the interfaces requires its specific [HDL](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-Build-HDL) to be built as well._
+   1.  To build project
 
-**Parallel Interface**
+                  $ make PLATFORM=altera PROJECT_NAME=hwlib
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_parallel_build.png" width="600" />
-<br>
-
-**Serial Interface**
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_serial_build.png" width="600" />
-<br>
-
-8. Build the project
+7. Build the project
   
         $ ./build.sh
 
-9. The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the AD469x-fmcz/src folder.
+9. The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad469x_fmcz/src folder.
 
 <br>
   
