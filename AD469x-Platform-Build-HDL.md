@@ -13,7 +13,7 @@ Create a directory where all the project repositories can be cloned from github.
 - Open a shell in the VM player (Ctrl+Alt+T)
 
         $ cd ~
-        $ mkdir AD469x
+        $ mkdir ad469x
   
 ### 2 - Launch a Nios II Command Shell  
 
@@ -22,7 +22,7 @@ Create a directory where all the project repositories can be cloned from github.
 ### 2 - Clone the HDL repository  
 - navigate to the directory where the project will be stored  
   
-        $ cd AD469x
+        $ cd ad469x
         $ git clone https://github.com/ArrowElectronics/hdl.git 
   
 - then do the following to update the files in the working tree...  
@@ -32,25 +32,10 @@ Create a directory where all the project repositories can be cloned from github.
 
 ### 3 - Execute the build  
 
-        $ cd projects/AD469x_fmc/tei0022/   
-        $ make build  
+        $ cd projects/ad469x_fmc/tei0022/   
+        $ make  
 
-* Enter option 0 to build for Serial Mode operation.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/hdl_serialbuild_ad7606b.png" width="600" />
-<br>
-
-* Enter option 1 to build for Parallel Mode operation.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/hdl_parallelbuild_ad7606b.png" width="600" />
-<br>
-<br>
-
-* *Warning*: Any input other than 0 and 1 will throw an error.
-
-**NOTE: The serial and parallel options are a 'hardware' switch. Please rebuild the design if you wish to change the interface.**
-
-The build can take a significant period of time to complete. Open and regularly refresh the AD469x_fmc_tei0022_quartus.log file in a text editor to monitor progress. This is located in the hdl/projects/AD469x_fmc/tei0022 subdirectory.
+The build can take a significant period of time to complete. Open and regularly refresh the ad469x_fmc_tei0022_quartus.log file in a text editor to monitor progress. This is located in the hdl/projects/ad469x_fmc/tei0022 subdirectory.
 
   
 <br>  
