@@ -41,7 +41,7 @@ The build can take a significant period of time to complete. Open and regularly 
 
 ***
 
-**[Next - Build Linux / Devicetree](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Linux-&-the-Devicetree)**
+**[Next - Build uboot](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-uboot)**
 
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-the-Example-Design)**  
 **[Return to ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide)**  
