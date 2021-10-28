@@ -1,4 +1,4 @@
-In the previous sections methods are described to build the FPGA image, the Linux kernel, the Linux devicetree and finally the Preloader and uboot images. These files must be copied to the SD card in order for the system to boot. The following steps describe how to implement this. The instructions below assume that a partitioned SD card is being used. 
+In the previous section, methods are described to build the binary file of the no-OS project along with the custom u-boot script. In the following sections, methods are described to build the FPGA image and the Pre-loader and uboot images. These files must be copied to the SD card in order for the system to boot. The following steps describe how to implement this. The instructions below assume that a partitioned SD card is being used.
 
 # Table of Contents
 
