@@ -23,11 +23,28 @@
   
         $ make zImage  
   
-7. Build the device tree blob  
+7. Review the device tree source file
+
+_**NOTE:** Device tree source for AD469x is compatible with both AD4695 and AD4696. The current DTS configuration builds automatically for AD4696 and hence no change is required. To build for AD4695 instead, follow the steps below._ 
+   * Open device tree source file for AD469x
+
+           $ gedit arch/arm/boot/dts/socfpga_cyclone5_tei0022_02_axi_hdmi_ad469x.dts
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_build_dts_open_file.png" width="500" hspace="40"/>
+<br>
+
+   *  Modify the compatible string as shown below in file opened.
+
+           For AD4695, modify the string highlighted below to "adi,ad4695" and save the file.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_build_dts_open_file_marked.png" width="500" hspace="40" />
+<br><br>
+
+8. Build the device tree blob  
 
         $ make socfpga_cyclone5_tei0022_02_axi_hdmi_ad469x.dtb 
 
-<br><br>
+<br>
 
 ***
 
