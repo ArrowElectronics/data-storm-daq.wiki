@@ -33,8 +33,6 @@ Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
 * Insert the EVAL-AD738xFMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
-* Attach the monitor to the DataStorm DAQ using an HDMI cable
-* Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
 * Connect the Signal Generator to the EVAL-AD738xFMCZ SMA connectors
 * Ensure that Jumper LK4 is on position 3,4 for setting external reference to +3.3V, Jumper LK3 is in position 1,2 to to get +12V from FMC on the EVAL-AD738xFMCZ board, Jumper LK5 is in position 3,4 to get onboard vlogic supply on AD738x.Ensure Jumper LK1 & LK2 is in position 1,2.
 
@@ -88,7 +86,7 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad7380_no_OS_output.png" width="800"/><br>
 <br>
 
-_Note:_ [Hdl design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture) for AD738x is based on 2wire mode(SDIx2) for max adc data throughput so noOS driver supports 2wire mode upto 2Msps throughput and but can support 1wire mode upto 1Msps.<br>
+_NOTE:_ [HDL design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture) for AD738x is based on 2-wire mode (SDIx2) for max ADC data throughput. The no-OS driver supports 2-wire and 1-wire mode upto 2MSPS and 1MSPS throughputs respectively.<br>
 <br>
 
 ***
