@@ -1,6 +1,6 @@
 In addition to the DataStorm DAQ development kit running either  in standalone mode or remotely via Ethernet cable, it can also run for no-OS software while connected to computer via an usb cable.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_noOS_digilent.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_noOS_digilent.png" width="1000"/>
 
 ### Configuration for no-OS software access
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
@@ -90,8 +90,7 @@ Application will be automatically run on the system boot up. No configuration is
 
 <br>
 
-_Note:_ [Hdl design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606b-Platform-FPGA-Architecture) for AD7606B is based on 4SDI lane for all channels to receive at throughput 800Ksps in Serial interface .So noOS example supports only 
-for 4-SDI lane.<br>
+_NOTE:_ [HDL design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606b-Platform-FPGA-Architecture) for AD7606B is based on 4-SDI lane for all channels to receive at throughput 800Ksps in Serial interface. The noOS example supports only for 4-SDI lane.<br>
  
 ***
 
