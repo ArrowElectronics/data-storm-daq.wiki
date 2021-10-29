@@ -2,10 +2,10 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 ## Configuration for local IIO Oscilloscope access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_Int_digilent.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Int_digilent.png" width="1000"/>
 
 The AD469x Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD469xFMCZ] data converter board
+* Analog Devices [EVAL-AD469x-FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] ) (includes 12VDC power supply) 
 * Digilent&reg; [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -35,19 +35,19 @@ The FMC_VADJ power rails provide power to the EVAL-AD469xFMCZ via the FMC interf
 Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
-* Insert the EVAL-AD469xFMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+* Insert the EVAL-AD469x-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 * Attach the monitor to the DataStorm DAQ using an HDMI cable
 * Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
-* Connect the Signal Generator to the EVAL-AD469xFMCZ SMA connectors
-* Ensure that Jumper JP5 is removed, Jumper JP1 is in position A to remove standby, Jumper JP6 is in position B to get internal voltage reference on AD469x, JP3 in position B, and Jumper JP2 is in position A to get +12V from FMC on the EVAL-AD469xFMCZ board, for it to be powered via the FMC connector.
+* Connect the Signal Generator to the EVAL-AD469x-FMCZ SMA connectors
+* Ensure that Jumper JP11 is at position B to give onboard 5V reference, Jumper JP8 is in position A to give VADJ from FMC connector, Jumper JP7 is in position A to supply LDOin with AVDD.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/AD469x/source_jumpers.PNG" hspace="20" width="300" />
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/AD469x/source_jumpers_1.PNG" hspace="20" width="350" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/source_jumpers.PNG" hspace="20" width="300" />
 
 * Connect the power supply to the DataStorm DAQ
 * Plug the AC-DC adapter into an AC outlet
 
 ## Signal Source
+AD469x is sixteen channel multiplexed ADC, but on EVAL-AD469x-FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch2 to ch15 is given a onboard fixed dc supply.For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD469x-FMCZ. So EVAL-AD469x-FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
 
 The Analog Discovery 2 is used as a signal generator to drive the AD469x input.
 
@@ -66,7 +66,7 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 
 ## Run the demonstration standalone
 
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD469x)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
+For powering up the unit and setting configuration for additional feature of AD469x follow [this link](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD469x)#configuration-for-local-iio-oscilloscope-access) before following demonstration guide. Wait approximately 60 seconds for the unit to be fully functional.
 
 _IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
 
@@ -166,11 +166,11 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 __[Return to AD469x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-Quick-Start-Guide)__
 
-[EVAL-AD469xFMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
+[EVAL-AD469x-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
-
+[link]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
