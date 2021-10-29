@@ -34,13 +34,13 @@ The FMC_VADJ power rails provide power to the EVAL-AD469x-FMCZ via the FMC inter
 ### Assemble the Hardware
 
 Follow the steps in the order shown below.
-
 * Insert the Micro SD card into the SD card slot
 * Insert the EVAL-AD469x-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
-* Attach the monitor to the DataStorm DAQ using an HDMI cable
-* Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
-* Connect the Signal Generator to the EVAL-AD469x-FMCZ SMA connectors
+* Attach PC via ethernet cable
+* Attach the Micro USB cable
+* Connect the Signal Generator to the EVAL-AD469x-FMCZ SMA connectors (channel 0)
 * Ensure that Jumper JP11 is at position B to give onboard 5V reference, Jumper JP8 is in position A to give VADJ from FMC connector, Jumper JP7 is in position A to supply LDOin with AVDD.
+
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/source_jumpers.PNG" hspace="20" width="300" />
 
