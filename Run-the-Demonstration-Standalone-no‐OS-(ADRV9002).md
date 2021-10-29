@@ -2,8 +2,6 @@ In addition to the DataStorm DAQ development kit running either in standalone mo
 
 ## **Configuration for no-OS software access**
 
-The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
-
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_loopback.png" width="1000" hspace="40"/>
 
 The ADRV9002 Evaluation Platform in this configuration is comprised of the following components:
@@ -11,24 +9,19 @@ The ADRV9002 Evaluation Platform in this configuration is comprised of the follo
 * Analog Devices [EVAL-ADRV9002NP/W1/PCBZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-adrv9002.html#eb-overview) data converter board
 * Trenz Intel® Cyclone® V SoC [TEI0022 Development Board ](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh) (includes 12VDC power supply)
 * Two (2) [RG316 SMA RF Cables](https://www.arrow.com/en/products/135101-01-m0.25/amphenol-rf)
-* Monitor with HDMI input
-* HDMI cable
-* Keyboard and Mouse with USB connectors
 
 ## Assemble the Hardware
 
 Follow the steps in the order shown below.
 
 1. Insert the EVAL-ADRV9002NP/W1/PCBZ FMC connector into the FMC mating connector on the Trenz TEI0022 board
-2. Attach the monitor to the TEI0022 using an HDMI cable
-3. Attach the keyboard and mouse to the TEI0022 using any of the 4 USB ports
-4. Connect the RG316 RF Cables between RX2A_IN and TX2_OUT SMA connectors
-5. Connect the RG316 RF Cables between RX1A_IN and TX1_OUT SMA connectors
+2. Connect the RG316 RF Cables between RX2A_IN and TX2_OUT SMA connectors
+3. Connect the RG316 RF Cables between RX1A_IN and TX1_OUT SMA connectors
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/ADRV9002_loopback.png" width="300" hspace="40"/>
 
-6. Connect the power supply to the TEI0022
-7. Plug the AC-DC adapter into an AC outlet
+4. Connect the power supply to the TEI0022
+5. Plug the AC-DC adapter into an AC outlet
 
 ## Configure BOOTSEL DIP Switches
 
