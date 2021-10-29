@@ -9,7 +9,7 @@ Follow the steps in the order shown below.
 1. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(ADRV9002))
 1. [Run the Demonstration via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-via-Ethernet)
 1. [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-Standalone)
-1. [Run the Demonstration Standalone no-OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no-OS-(ADRV9002))
+1. [Run the Demonstration Standalone no-OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(ADRV9002))
 
 <br>  
 
