@@ -87,8 +87,6 @@ Application will be automatically run on the system boot up. No configuration is
 
 <br>
 
-_Note:_ [Hdl design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture) for AD469x is based on 4SDI lane for all channels to receive at throughput 800Ksps in Serial interface .So noOS example supports only 
-for 4-SDI lane.<br>
  
 ***
 
