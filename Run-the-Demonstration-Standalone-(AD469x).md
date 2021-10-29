@@ -47,6 +47,7 @@ Follow the steps in the order shown below.
 * Plug the AC-DC adapter into an AC outlet
 
 ## Signal Source
+
 AD469x is sixteen channel multiplexed ADC, but on EVAL-AD469x-FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch2 to ch15 is given a onboard fixed dc supply.For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD469x-FMCZ. So EVAL-AD469x-FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
 
 The Analog Discovery 2 is used as a signal generator to drive the AD469x input.
@@ -66,9 +67,9 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 
 ## Run the demonstration standalone
 
-For powering up the unit and setting configuration for additional feature of AD469x follow [this link](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD469x)#configuration-for-local-iio-oscilloscope-access) before following demonstration guide. Wait approximately 60 seconds for the unit to be fully functional.
+Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD469x)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
 
-_IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
+_IIO Oscilloscope_ will be automatically launched on the system desktop. For configuration using other feature of AD469x follow [this link].
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope.png" width="700" hspace="40"/><br>
 
@@ -173,4 +174,4 @@ __[Return to AD469x Quick Start Guide](https://github.com/ArrowElectronics/data-
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
-[link]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
+[this link]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-configuration-(AD469x)#configuration-for-local-iio-oscilloscope-access>
