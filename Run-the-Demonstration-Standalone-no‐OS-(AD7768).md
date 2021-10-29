@@ -36,8 +36,6 @@ Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
 * Insert the EVAL-AD7768FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
-* Attach the monitor to the DataStorm DAQ using an HDMI cable
-* Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
 * Connect the Signal Generator to the EVAL-AD7768FMCZ SMA connectors
 * Ensure that Jumper LK1 is in position B and LK2 is in position A on the EVAL-AD7768 board, for it to be powered via the FMC connector
 * Ensure that Jumpers SLP1 and SLP2 are in positions A (default) on the EVAL-AD7768 board
