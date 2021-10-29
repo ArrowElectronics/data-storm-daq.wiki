@@ -33,8 +33,6 @@ Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
 * Insert the EVAL-AD7606BFMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
-* Attach the monitor to the DataStorm DAQ using an HDMI cable
-* Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
 * Connect the Signal Generator to the EVAL-AD7606BFMCZ SMA connectors
 * Ensure that Jumper JP5 is removed, Jumper JP1 is in position A to remove standby, Jumper JP6 is in position B to get internal voltage reference on AD7606B, Jumper JP3 in position B, and Jumper JP2 is in position A to get +12V from FMC on the EVAL-AD7606BFMCZ board, for it to be powered via the FMC connector.
 
@@ -90,7 +88,7 @@ Application will be automatically run on the system boot up. No configuration is
 
 <br>
 
-_NOTE:_ [HDL design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606b-Platform-FPGA-Architecture) for AD7606B is based on 4-SDI lane for all channels to receive at throughput 800Ksps in Serial interface. The noOS example supports only for 4-SDI lane.<br>
+_NOTE:_ [HDL design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606b-Platform-FPGA-Architecture) for AD7606B is based on 4-SDI lane for all channels to receive at throughput 800Ksps in Serial interface. The no-OS example supports only for 4-SDI lane.<br>
  
 ***
 
