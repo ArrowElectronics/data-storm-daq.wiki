@@ -80,7 +80,7 @@ Follow the steps in the order shown below.
 
 __[Next- Install Required Software](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Software-(AD469x))__
 <br>  
-__[Return to AD738x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Quick-Start-Guide)__
+__[Return to AD469x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-Quick-Start-Guide)__
 
 [EVAL-AD469x-FMCZ]: <https://www.arrow.com/en/products/eval-ad4696fmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
