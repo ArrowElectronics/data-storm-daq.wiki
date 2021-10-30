@@ -1,13 +1,11 @@
-# AD469x DMA  
-The AD4696 is a 16-channel, 16-bit, 1 MSPS, multiplexed successive approximation register (SAR) analog-to-digital converter (ADC) that enables
-high performance data acquisition of multiple signals in a small form factor
+# AD738x DMA  
+
+There is a 1 instances of the DMA controller in this design, which operates at a data width of 256 bits for 16 bit resolution ADC driven by the [axi_adc_core](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-pack).
 <br>
  
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_fpga_bd.png" width="800" />  
-
 ## High-Speed DMA Controller Peripheral    
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_dma.png" width="350" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_dma.png" width="350" />  
 
   
 <br><br>  
@@ -27,7 +25,10 @@ The AXI DMAC is a high-speed, high-throughput, general purpose DMA controller in
 
 | File | Description |
 |:--|:--|
-|||
+|[axi_dmac.v](https://github.com/ArrowElectronics/hdl/tree/R20.1_TE_DSD_1.0/library/axi_dmac)| Verilog file for axi_dma module|
+|[axi_dmac_hw.tcl](https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_dmac/axi_dmac_hw.tcl)| H/W tcl script for Quartus prime|
+
+
 
 ### Block Diagram  
 
@@ -337,7 +338,7 @@ Software must program the `X_LENGTH` register to be multiple of the widest data 
 
 ***
 
-__[Return to AD469x FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture)__
+__[Return to AD738x FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture)__
 
 <br>  
 
