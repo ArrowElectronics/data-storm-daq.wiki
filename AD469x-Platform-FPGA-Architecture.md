@@ -3,23 +3,23 @@
  The AD469x digital host consists of DSP (digital signal processor), or an FPGA (Field Programmable Gate Array). In this case we use the Intel Cyclone V SoC FPGA with a dual core ARM Cortex A9 hard processor system (HPS) with the embedded Analog Devices .
 <br>
  
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_fpga_bd.png" width="900" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_fpga_bd.png" width="900" />  
   
 <br><br>    
 
 The Intel Cyclone V SoC FPGA serves as the digital host for the AD469x ADCs.  It also implements various interfaces and modules for configuration, control, status, dma, as well as conversion data processing and host processing. Additionally, there are external data/control and video peripheral interfaces implemented in the FPGA for use on the [DataStorm DAQ](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-Board-Architecture#trenz-cyclone-vs-development-kit).  
 
-The fast conversion time of the AD4695/AD4696 allows low serial clock rates to read back conversions even when running at full throughput. The AD4695/
-AD4696 support 4-wire SPI protocol and have optional dual-SDO mode that enable slower SCK rates by shifting out conversion results on multiple data outputs in parallel. 
+The AD4695/AD4696 support 4-wire SPI protocol and have optional dual-SDO mode, But this FPGA architecture is designed for single SDO mode which is used for shifting in conversion results from AD469x. Max data throughput in the design is 1MSPS for AD46956 and 500kSPS for ad4695. For details, consult the AD469x [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf) and its operation on the [EVAL-AD469x-FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html) dev board.
+
   
 <br>  
 
  ## Interfaces
 
-* [axi_AD469x](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-axi_AD469x)
-* [AD469x PACK](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-pack)  
-* [AD469x DMA](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-AD469x-dma)
-* [AD469x ADC](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-adc)  
+* [axi_ad469x_if](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-axi_AD469x)
+* [axi_adc_core](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-pack)  
+* [AD469x dma](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-AD469x-dma)
+
   
 <br>  
 
@@ -88,24 +88,11 @@ The toplevel ports for the fpga are as follows:
 | cec_clk         | output | Consumer Electronics Control Clk |
 | fmc_scl         | inout | FMC I2C clock |
 | fcm sda         | inout | FMC I2C data | 
-| ad469x_busy    | input | ADC busy in data conversion signal from AD469x ADC |
-| ad469x_cnvst   | output | ADC start of conversion signal for AD469x ADC |
+| ad469x_cnv     | output | ADC start of conversion signal for AD469x ADC |
 | ad469x_csn     | output | Active-low SPI chip select |
 | ad469x_sclk    | output | SPI Clock to AD469x ADC |
 | ad469x_sdo     | output | SPI data out to AD469x ADC |
-| ad469x_sdi[3:0]| input  | SPI data in from AD469x ADC |
-| ad469x_wrn     | output | Active low write signal for parallel mode in AD469x ADC|
-| ad469x_rdn     | output | Active low read signal for parallel mode in AD469x ADC|
-| ad469x_db[15:0]| input  | Parallel interface data line in AD469x ADC|
-| ad469x_os0     | output  | Oversampling selection pin0  in AD469x ADC| 
-| ad469x_os1     | output  | Oversampling selection pin1 in AD469x ADC| 
-| ad469x_os2     | output  | Oversampling selection pin2 in AD469x ADC | 
-| ad469x_reset   | output  | Active-low reset for AD469x ADC | 
-| ad469x_frstdata| input   | Indication for channel 1 data in transfer in AD469x ADC | 
-| ad469x_range   | output  | Voltage range selection in AD469x ADC | 
-| ad469x_refsel  | output  | Internal/external reference selection for AD469x  |
-| ad469x_serpar  | output  | Serial/parallel interface selection in AD469x ADC|
-| ad469x_stby    | output  | Power saving by standby in AD469x ADC |
+| ad469x_sdi     | input  | SPI data in from AD469x ADC |
 | fmc_pg_c2m | inout | |
 | fmc_prsnt_m2c | inout | |
 | cpu_gpio_0 | inout | |
@@ -131,11 +118,6 @@ The toplevel ports for the fpga are as follows:
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
-[1]: https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf
-[2]: https://www.analog.com/media/en/technical-documentation/user-guides/eval-ad4696fmcz-ug-1882.pdf
-[3]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad7616_06b/axi_ad7616_06b.v
-[4]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/projects/AD469x_fmc/tei0022/system_constr.sdc  
-[5]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/projects/AD469x_fmc/tei0022/system_qsys.tcl
 
 
 [AD469x]: <https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf>
