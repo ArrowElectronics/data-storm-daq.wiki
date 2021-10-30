@@ -7,7 +7,7 @@ There is a dedicated control register for each channel.
 
 ***
 
-__[Return to AD469x FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture)__
+__[Return to AD469x Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture)__
 
 <br>  
 
