@@ -91,7 +91,7 @@ _Note_: This design is supported for only single SDO mode of AD469x.
 
 ***
 
-__[Return to AD469x FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture)__
+__[Return to AD469x Platform  FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture)__
 
 <br>  
 
