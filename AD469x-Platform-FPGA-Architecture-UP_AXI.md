@@ -4,7 +4,7 @@ All the FPGA IP cores contains multiple AXI register map modules, which control 
 ## Files 
 | Name |  Description | 
 |:--|:--|  
-| [axi_AD469x.v][2] | Verilog source | 
+| [uo_axi.v][2] | Verilog source | 
 
 
 ## Interfaces
@@ -28,7 +28,7 @@ All the FPGA IP cores contains multiple AXI register map modules, which control 
 
 ***
 
-__[Return to AD469x FPGA axi_AD469x Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-axi_AD469x)__
+__[Return to AD469x FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-axi_AD469x)__
 
 <br>  
 
