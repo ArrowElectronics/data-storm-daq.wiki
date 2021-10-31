@@ -174,4 +174,4 @@ __[Return to AD469x Quick Start Guide](https://github.com/ArrowElectronics/data-
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
-[this link]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-configuration-(AD469x)#configuration-for-local-iio-oscilloscope-access>
+[this link]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-configuration-from-IIOscope>
