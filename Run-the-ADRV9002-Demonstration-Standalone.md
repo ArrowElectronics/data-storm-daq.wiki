@@ -2,10 +2,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 ### Configuration for local IIO Oscilloscope access
 
-The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
-<br>
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_loopback.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_loopback.png" width="1000"/>
 
 The ADRV9002 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-ADRV9002NP/W1/PCBZ] data converter board
@@ -144,6 +141,72 @@ Change the file selection to __LTE20__
 Change the file selection to __Tx_20MHz_245.76Msps_PeakScaling3.0dBFS_ETM1.1_PAR7.5db_Offset0MHz_4Carrier__
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/4carrier_fft_capture_adrv9001_local.png" width="800"  hspace="40"/>
+
+### Run the Example Applications
+
+The LibIIO library API enables access to the transceiver data from C code, Python code, or MATLAB. A small sample of C and Python codes are provided for the reader and can be run natively on the DataStorm DAQ.
+
+_**NOTE**: All examples shown below are demonstrated with an internal loopback configuration enabled in ADRV9002._
+
+#### Review the Python source code
+
+- Open a Terminal. Click on the Terminal icon on the top bar of Desktop
+
+        $ cd examples/python-examples
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+
+- Review the Python source code
+
+        - Open the file explorer from the top bar and navigate to examples/python-examples
+        - Double click on the file adrv9002_example.py to review in the text editor
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_file_manager_2.png" width="1000" hspace="40"/><br>
+
+**NOTE**: Python script, by default, runs on a DDS mode configuration. To use any other TX modes available in the FPGA, use the variable TX_DAC_MODE as shown below and set the value according the instructions provided in the code comment.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/adrv9002/adrv9002_python_tx_mode_default.png" width="1000" hspace="40"/><br>
+
+- Run the Python source code on the Terminal
+
+        $ python3 adrv9002_example.py
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_terminal_output_3.png" width="600" hspace="40"/><br>
+
+This capture shows a DDS single tone waveform with its I and Q components at a 5kHz frequency and a 0.4 scale value.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_local_output_4.png" width="600" hspace="40"/><br>
+
+#### Review the C source code
+
+- Open a Terminal. Click on the Terminal icon on the top bar of Desktop
+
+        $ cd examples/c-examples
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_terminal_emulator_1.png" width="600" hspace="40"/><br>
+
+- Review the C source code
+
+        - Open the file explorer from the top bar and navigate to examples/c-examples
+        - Double click on the file adrv9002-iiostream.c to review in the text editor
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_file_manager_2.png" width="1000" hspace="40"/><br>
+
+**NOTE**: C program, by default, runs on a DDS mode configuration. To use any other TX modes available in the FPGA, use the variable TX_DAC_MODE as shown below and set the value according the instructions provided in the code comment.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/adrv9002/adrv9002_c_tx_mode_default.png" width="1000" hspace="40"/><br>
+
+- Compile the C source code on the Terminal (Use -liio flag to dynamically link the LibIIO libraries)
+
+        $ gcc adrv9002-iiostream.c -o adrv9002-iiostream -liio
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_source_compile_3.png" width="600" hspace="40"/><br>
+
+- Run the C executable
+
+        $ ./adrv9002-iiostream
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_local_output_4.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
