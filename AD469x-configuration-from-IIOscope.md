@@ -18,7 +18,7 @@ A read write operation on any configuration register of AD469x can be done from 
 
 From IIOscope main window , under a device selection section select select axi_ad469x_adc option from device drop dowm menu. After selection required option for Register map setting will be enabled, under source tab select SPI option.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_device_selection.png" width="700" hspace="40"/><br>
 
 ### Read/Write AD469x register
 
@@ -26,7 +26,7 @@ Now in Register map setting, there are two user input section , Address which is
 
 **_Note:_** Kindly avoid using Register map setting during ADC data capture on capture widow of IIOscope. It will halt the reading operation.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_read_write_IIOscope.png" width="700" hspace="40"/><br>
 
 The address of data register can be referred from product [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf). There two sets of register in AD469x , single byte and multibyte registers. IIoscope supports both types of register access.
 
@@ -62,14 +62,14 @@ Advanced sequencing mode can be configured by clearing `STD_SEQ_EN` bit in `STD_
 
 `data_mode` bit (bit no 0 at address 0x400) in IIOscope will configure this design to sample data in step mode or continuous mode. This configuration is internal to FPGA HDL design. Setting  `data_mode` bit 1 make data sampling in continuous mode. Internal HDL design will collect and buffer ADC data till all enable channel data is received in one progression cycle, then it will send buffered data collectively to dma. Output on IIOscope will be a continuous waveform. User must select the Enabled channel from `STD_SEQ_CONFIG` only on IIOscope, selecting disabled channel will give output value as 0xDEAD from the corresponding channel on IIOscope.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_continous.png" width="700" hspace="40"/><br>
 
 **_Note :_**  Only Standard sequencing mode is supported when `data_mode` is set to 0. Bit value of `STD_SEQ_EN` will be overwrite to 1 in `STD_SEQ_CTRL` register (0x022) by the AD469x device driver.
 
 Clearing `data_mode` bit to 0 make data sampling in step and staggered  manner. Internal HDL design will collect and send data directly to dma and will not wait for progression cycle to complete. Next value of respective channel will be updated in its next sequence only. So Output on IIOscope will be a a step and staggered manner. The length of step will depend on the number on other channel sequence between a selected channel. User must select the enabled channel only on IIOscope, selecting disabled channel will give any last state value from the corresponding channel.
 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_staggerred.png" width="700" hspace="40"/><br>
 
 
 **_Note :_**  For `data_mode` is bit to 0, both standard and advanced sequencing mode is supported. User need to configure either of mode in AD469x for displaying data on IIOscope.
