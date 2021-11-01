@@ -13,7 +13,7 @@
 <br><br>
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Digilent_int.png" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Int_digilent.png" width="1000"/>
 
 
 The AD469x Evaluation Platform in this configuration is comprised of the following components:
@@ -43,7 +43,7 @@ Follow the steps in the order shown below.
 
 ## Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Digilent_Ext.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Ext_digilent.png" width="1000"/>
 
 The AD469x Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD469x-FMCZ] data converter board
