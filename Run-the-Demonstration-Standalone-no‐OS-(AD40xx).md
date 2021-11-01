@@ -1,6 +1,6 @@
 In addition to the DataStorm DAQ development kit running either  in standalone mode or remotely via Ethernet cable, it can also run for no-OS software while connected to computer via an usb cable.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad4020/data_storm_daq_platform_noOS_digilent.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad4020/data_storm_daq_platform_noOS_digilent_2.png" width="1000" hspace="40"/>
 
 ### Configuration for no-OS software access
 
