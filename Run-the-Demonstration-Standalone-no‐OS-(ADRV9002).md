@@ -43,10 +43,37 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 
 
 ## Run the demonstration standalone for no‐OS (CMOS Interface) (ADRV9002)
+* Locate argsConfig.json and configure it for different data sources i:e DDS , INPUT DMA , TX_RX TESTPATTERN & copy to sdcard boot partition 
+* Please refer comments in JSON for data source selection i:e
+  1. select device_mode i:e MIMO=0 & INDEPNEDENT=1 ToDo not supported
+  2. select src_select i:e DDS Tone=0, DAC Buffer=2, Normal Mode=3, TX Test Pattern=10, RX Test Pattern=20
+  3. Config adrv9001 internal loopback i:e intl_loopback = true
+  4. select CMOS lane i:e CMOS_lane_sel =1 for one lane & CMOS_lane_sel = 4 for four lane
 
-Power up the unit using this hardware configuration.
+Example:
+Run INPUT DMA mode for 
+* CMOS 1 LANE
+* Update argsConfig.json with following arguments
+"Args": {
+      "device_mode": 0,
+      "src_select": 2,
+      "intl_loopback": false,
+      "CMOS_lane_sel": 1
+   },
+* CMOS 4 LANE
+* Update argsConfig.json with following arguments
+"Args": {
+      "device_mode": 0,
+      "src_select": 2,
+      "intl_loopback": false,
+      "CMOS_lane_sel": 4
+   },
+* Refer OUTPUT logs [INPUT DMA logs](https://github.com/ArrowElectronics/data-storm-daq/blob/master/logs/dacbuf_ext_loopback_cmos_lane4.log) and its respective plot
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9001_noos_input_dma_cmos_4_lane.png" width="400" hspace="40"/>
 
-Application will be automatically run on the system boot up. No configuration is required.
+
+
+
 
 Note: The snapshot demo images are based on ADRV9002, But similarly it can be applicable for other ADRV9001/2 platforms.
 
