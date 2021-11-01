@@ -3,8 +3,7 @@ This can be done with a Windows host. Follow the instructions included in the ca
 
 ### Copy the bootable image to the SD card using a Windows host
 
-1. Download the SD card image as per one of below desired interface: \
-For AD469x interface [AD469x_tei0022_03_adi_hdmi_20210831_serial.tar.gz](https://datastorm-daq.s3.ap-south-1.amazonaws.com/AD469x_tei0022_03_adi_hdmi_20210831_serial.tar.gz)
+1. Download the SD card image [ad469x_tei0022_03_adi_hdmi_20210831.tar.gz](https://datastorm-daq.s3.ap-south-1.amazonaws.com/ad469x_tei0022_03_adi_hdmi_20210831.tar.gz)
 
 1. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
   
@@ -14,8 +13,7 @@ For AD469x interface [AD469x_tei0022_03_adi_hdmi_20210831_serial.tar.gz](https:/
 
 4. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-1. Select the appropriate ___Image File___ as per desired interface used. \
-Navigate to _AD469x_tei0022_03_adi_hdmi_20210831_serial_  if using serial interface. 
+1. Select the ___Image File___. Navigate to _ad469x_tei0022_03_adi_hdmi_20210831_ 
 
 1. Press the ___Write___ button
 
