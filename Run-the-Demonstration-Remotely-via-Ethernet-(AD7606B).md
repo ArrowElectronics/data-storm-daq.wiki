@@ -2,7 +2,7 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_Ext_digilent.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_Ext_digilent_2.png" width="1000"/>
 
 The AD7606B&reg; Evaluation Platform in this configuration is comprised of the following components:
 
