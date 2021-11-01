@@ -50,18 +50,18 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
   3. Config adrv9001 internal loopback i:e intl_loopback = true
   4. select CMOS lane i:e CMOS_lane_sel =1 for one lane & CMOS_lane_sel = 4 for four lane
 
-Example:
+* Example:
 Run INPUT DMA mode for 
-* CMOS 1 LANE
-* Update argsConfig.json with following arguments
+   1. CMOS 1 LANE:
+   Update argsConfig.json with following arguments
 "Args": {
       "device_mode": 0,
       "src_select": 2,
       "intl_loopback": false,
       "CMOS_lane_sel": 1
    },
-* CMOS 4 LANE
-* Update argsConfig.json with following arguments
+  2. CMOS 4 LANE:
+  Update argsConfig.json with following arguments
 "Args": {
       "device_mode": 0,
       "src_select": 2,
