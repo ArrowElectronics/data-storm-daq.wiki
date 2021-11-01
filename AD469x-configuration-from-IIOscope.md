@@ -64,7 +64,7 @@ Advanced sequencing mode can be configured by clearing `STD_SEQ_EN` bit in `STD_
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_continous.png" width="700" hspace="40"/><br>
 
-**_Note :_**  Only Standard sequencing mode is supported when `data_mode` is set to 0. Bit value of `STD_SEQ_EN` will be overwrite to 1 in `STD_SEQ_CTRL` register (0x022) by the AD469x device driver.
+**_Note :_**  Only Standard sequencing mode is supported when `data_mode` is set to 0. Bit value of `STD_SEQ_EN` will be overwrite to 1 in `STD_SEQ_CTRL` register (0x022) by the AD469x device driver. Also the effective frequency in continuous mode is increased due to skippage of time units
 
 Clearing `data_mode` bit to 0 make data sampling in step and staggered  manner. Internal HDL design will collect and send data directly to dma and will not wait for progression cycle to complete. Next value of respective channel will be updated in its next sequence only. So Output on IIOscope will be a a step and staggered manner. The length of step will depend on the number on other channel sequence between a selected channel. User must select the enabled channel only on IIOscope, selecting disabled channel will give any last state value from the corresponding channel.
 
