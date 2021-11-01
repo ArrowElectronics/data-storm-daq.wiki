@@ -1,6 +1,6 @@
 In addition to the DataStorm DAQ development kit running either  in standalone mode or remotely via Ethernet cable, it can also run for no-OS software while connected to computer via an usb cable.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_noOS_digilent.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_noOS_digilent_2.png" width="1000"/>
 
 ### Configuration for no-OS software access
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
