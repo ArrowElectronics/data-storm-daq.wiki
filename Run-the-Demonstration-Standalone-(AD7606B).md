@@ -2,7 +2,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 ## Configuration for local IIO Oscilloscope access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_Int_digilent.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_platform_Int_digilent_2.png" width="1000"/>
 
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7606BFMCZ] data converter board
