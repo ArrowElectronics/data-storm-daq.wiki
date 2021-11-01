@@ -11,7 +11,7 @@ Below, are examples of packing ADC data.
 
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad469x_pack_example.png" hspace="40" width="800" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_pack_example.png" hspace="40" width="800" />  
 
 
 <br>
