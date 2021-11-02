@@ -91,7 +91,7 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 ## Copy the bootable binary file to the SD card
 
-        $ cp /home/soceds/adrv9002/no-OS/projects/adrv9001/src/hwlib.bin /media/soceds/BOOT
+        $ cp /home/soceds/adrv9002/no-OS/projects/adrv9001/build/hwlib.bin /media/soceds/BOOT
 
 ## Eject the SD card adapter
 
