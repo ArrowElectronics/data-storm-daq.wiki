@@ -75,9 +75,7 @@ There are a few software components that need to be installed in order to run th
 
 
 ## Run the demonstration standalone for no‐OS (AD7768‐1)
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD7768%E2%80%901)#configuration-for-no-OS-software-access) hardware configuration.
-
-Application will be automatically run on the system boot up. No configuration is required.
+Simple power up the unit. No additional configuration is required. The bare metal application runs automatically and continuously streams analog measurement results across the serial port to be received and displayed in the terminal program running on the host PC.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_adcdata_noos.png" width="900" hspace="40"/><br>
 
