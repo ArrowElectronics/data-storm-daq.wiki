@@ -17,14 +17,8 @@ First [prepare and install the SD Card](https://github.com/ArrowElectronics/data
 
 | | Standalone HW Config | Ethernet HW Config |
 | :--------- | :----- | :----- |
-| Linux SW Env | [Standalone with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | [Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD7768‐1)) |
+| Linux SW Env | [Standalone with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | [Remote Ethernet with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD7768‐1)) |
 | Baremetal SW Env | [Standalone Baremetal](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(AD7768%E2%80%901)) | not supported |
-
-
-
-1. [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1))
-1. [Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD7768‐1))
-1. [Run the no-OS Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(AD7768%E2%80%901))
 
 ***
 
