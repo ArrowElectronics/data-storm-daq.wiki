@@ -43,9 +43,9 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 
 ## Run the demonstration standalone for no‐OS (CMOS Interface) (ADRV9002)
 * [Build NO_OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-no%E2%80%90OS)
-* [Copy binary sdcard](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card-no%E2%80%90OS#copy-the-bootable-binary-file-to-the-sd-card)
+* [Copy binary to sdcard](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card-no%E2%80%90OS#copy-the-bootable-binary-file-to-the-sd-card)
 * [Copy u-boot script to sdcard](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card-no%E2%80%90OS#copy-the-custom-uboot-script-to-the-sd-card)
-* [Copy JSON to sdcard](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card-no%E2%80%90OS#copy-the-arguments-JSON-file-to-the-sd-card) and configure it for different data sources i:e DDS , INPUT DMA , TX_RX TESTPATTERN 
+* [Copy JSON to sdcard](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card-no%E2%80%90OS#copy-the-arguments-json-file-to-the-sd-card) and configure it for different data sources i:e DDS , INPUT DMA , TX_RX TESTPATTERN 
 
 * Please refer comments in JSON for data source selection i:e
   1. select device_mode i:e MIMO=0 & INDEPNEDENT=1 ToDo not supported
