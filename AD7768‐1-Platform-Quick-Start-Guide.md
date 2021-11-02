@@ -1,16 +1,14 @@
-This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Designs_.
+This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Designs_. It also instructs the user how to view Analog signals converted by the AD7768-1 device using the _IIO Oscilloscope_.
 
-In addition, this Guide instructs the user how to view Analog signals converted by the AD7768-1 device using the _IIO Oscilloscope_.
-
-There are two example software environments available
+In the demo configurations there two possible software environments:
 1. DataStorm DAQ runs a Linux Operating System (OS)
 1. DataStorm DAQ runs no Operating System (no-OS). This is instead a single application that can be referred to as Baremetal code.
 
-There are also two example hardware configurations available
+There are also two possible hardware configurations:
 1. DataStorm DAQ runs standalone.
 1. DataStorm DAQ runs remotely via Ethernet.
 
-First [prepare and install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD7768‐1)) then select one of the following supported demo configurations.
+Two run a demo, first [prepare and install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD7768‐1)) then select one of the following supported demo configurations.
 
 
 ## Supported Demo Configurations
