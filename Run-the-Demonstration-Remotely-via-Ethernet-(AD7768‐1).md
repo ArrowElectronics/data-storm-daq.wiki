@@ -151,11 +151,6 @@ There are a few software components that need to be installed in order to run th
 
 - Edit the Windows System PATH environment variable to add the path to the Python\Scripts directory
 
-#### Install PIP
-
-- For Linux platforms, use the relevant package managers to install python3 pip packages. For Debian-based distributions, follow [this](https://www.geeksforgeeks.org/how-to-install-pip-in-linux/) tutorial to install the same.
-- For Windows platforms, use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
-
 #### Install LibIIO - API library for IIO
 
 - For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
@@ -163,10 +158,10 @@ There are a few software components that need to be installed in order to run th
  
 #### Install PyADI-IIO and matplotlib 
 
-- Open a CMD shell. 
+- Open a Windows CMD shell. 
 
-        > pip install pyadi-iio
-        > python -m pip install -U matplotlib
+        C:\Users\myuser> pip install pyadi-iio
+        C:\Users\myuser> python -m pip install -U matplotlib
 
 
 #### Download Python source code
