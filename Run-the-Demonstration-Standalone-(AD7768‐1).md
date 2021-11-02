@@ -14,6 +14,7 @@ The AD7768-1&reg; Evaluation Platform in this configuration is comprised of the 
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
+* Separate Windows PC running Digilent WaveForms App
 
 ### Configure BOOTSEL DIP Switches
 
