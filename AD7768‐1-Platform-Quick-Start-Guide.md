@@ -10,16 +10,15 @@ There are also two example hardware configurations available
 1. DataStorm DAQ runs standalone.
 1. DataStorm DAQ runs remotely via Ethernet.
 
-# Table of Contents
+Before running the demo you must [prepare and install the SD Card.](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD7768‐1))
 
-Follow the steps in the order shown below.
 
-1. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD7768‐1))
+## Supported configurations
 
 | | Standalone HW Config | Ethernet HW Config |
 | :--------- | :----- | :----- |
-| Linux SW Env | [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | [Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD7768‐1)) |
-| Baremetal SW Env | [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | not supported |
+| Linux SW Env | [Standalone with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | [Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD7768‐1)) |
+| Baremetal SW Env | [Standalone Baremetal](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(AD7768%E2%80%901)) | not supported |
 
 
 
