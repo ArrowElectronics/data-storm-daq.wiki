@@ -8,6 +8,7 @@ In the previous section, methods are described to build the binary file of the n
 1. [Copy the FPGA image to the SD card](#copy-the-fpga-image-to-the-sd-card)
 1. [Copy the custom uboot script to the SD card](#copy-the-custom-uboot-script-to-the-sd-card)
 1. [Copy the bootable binary file to the SD card](#copy-the-bootable-binary-file-to-the-sd-card)
+1. [Copy the arguments JSON file to the SD card](#copy-the-arguments-JSON-file-to-the-sd-card)
 1. [Eject the SD card adapter](#eject-the-sd-card-adapter)
 
 ## Insert the SD card adapter
@@ -87,11 +88,15 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 ## Copy the custom uboot script to the SD card
 
-        $ cp /home/soceds/adrv9002/no-OS/projects/adrv9001/u-boot.scr /media/soceds/BOOT
+        $ cp /home/soceds/adrv9002/no-OS/projects/adrv9001/build/u-boot.scr /media/soceds/BOOT
 
 ## Copy the bootable binary file to the SD card
 
         $ cp /home/soceds/adrv9002/no-OS/projects/adrv9001/build/hwlib.bin /media/soceds/BOOT
+
+## Copy the arguments JSON file to the SD card
+
+        $ cp /home/soceds/adrv9002/no-OS/projects/adrv9001/argsConfig.json /media/soceds/BOOT
 
 ## Eject the SD card adapter
 
