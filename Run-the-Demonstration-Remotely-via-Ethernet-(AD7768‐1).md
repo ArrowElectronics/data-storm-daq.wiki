@@ -151,11 +151,6 @@ There are a few software components that need to be installed in order to run th
 
 - Edit the Windows System PATH environment variable to add the path to the Python\Scripts directory
 
-#### Install LibIIO - API library for IIO
-
-- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
-- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
- 
 #### Install PyADI-IIO and matplotlib 
 
 - Open a Windows CMD shell. 
@@ -186,11 +181,6 @@ There are a few software components that need to be installed in order to run th
 
 - For Windows machines, follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your windows machine
 - For Linux machines, run the relevant commands depending on distribution to install GCC and its related dependencies
-
-#### Install LibIIO - API library for IIO
-
-- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
-- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 #### Run the C programs
 - Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad7768-1-iiostream.c) from the github repository
