@@ -106,7 +106,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 #### Review the Python source code
 
-- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+- Open a Terminal Emulator. To do this, either double click on the 'Terminal Emulator' icon on the Desktop or type CTRL + T.
 
         $ cd examples/python-examples
         $ thunar
@@ -158,7 +158,7 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 ### Shutting down the demo
 
-* Power down the target. Launch a Root Terminal. Type the following  
+* Power down the target. Launch a Root Terminal by double clicking on the root terminal icon. Type the following  
   
         $ poweroff  
 
