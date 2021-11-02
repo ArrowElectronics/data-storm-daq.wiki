@@ -34,6 +34,12 @@
 
                   $ make PLATFORM=altera PROJECT_NAME=hwlib ra
 
+   1.  To list all project files
+
+                  $ make PLATFORM=altera PROJECT_NAME=hwlib list
+
+
+
 
 7. The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the adrv9001/build folder.
 <br>
