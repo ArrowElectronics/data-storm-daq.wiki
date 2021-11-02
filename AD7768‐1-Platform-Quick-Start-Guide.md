@@ -1,7 +1,7 @@
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Designs_.
 
-{|class="wikitable"
-!style="font-weight: normal"|heading1
+{|
+!heading1
 !heading2
 |-style="background-color:red"
 |cell1
