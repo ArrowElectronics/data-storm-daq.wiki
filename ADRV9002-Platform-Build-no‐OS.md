@@ -1,6 +1,6 @@
 1. Setup up the environment for the project build. Ignore the DS-5 installation warning. It will not be utilized here.
 
-         $ sudo su
+        
          $ /home/soceds/intelFPGA_lite/18.1/embedded/embedded_command_shell.sh  
 
 2. Clone the git repo
