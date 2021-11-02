@@ -47,7 +47,11 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 * [Copy u-boot script to sdcard](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card-no%E2%80%90OS#copy-the-custom-uboot-script-to-the-sd-card)
 * [Copy JSON to sdcard](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card-no%E2%80%90OS#copy-the-arguments-json-file-to-the-sd-card) and configure it for different data sources i:e DDS , INPUT DMA , TX_RX TESTPATTERN 
 
-* Please refer comments in JSON for data source selection i:e
+Power up the unit using this hardware configuration.
+
+Application will be automatically run on the system boot up. No configuration is required.
+
+Note: Please refer comments in JSON for data source selection i:e
   1. select device_mode i:e MIMO=0 & INDEPNEDENT=1 ToDo not supported
   2. select src_select i:e DDS Tone=0, DAC Buffer=2, Normal Mode=3, TX Test Pattern=10, RX Test Pattern=20
   3. Config adrv9001 internal loopback i:e intl_loopback = true
