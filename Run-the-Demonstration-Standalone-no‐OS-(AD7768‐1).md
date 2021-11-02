@@ -10,6 +10,7 @@ The AD7768-1 Evaluation Platform in this configuration is comprised of the follo
 * Digilent [Discovery BNC adapter board]
 * Two (2) [BNC male to SMB Female] Cables
 * USB connectors
+* Separate Windows PC running Digilent WaveForms App and Terminal Program
 
 ### Configure BOOTSEL DIP Switches
 
@@ -68,14 +69,14 @@ There are a few software components that need to be installed in order to run th
 
 ### Connect to the target terminal
 
-* A wired Micro USB serial port connection between the host PC and the embedded target is required
+* A wired Micro USB serial port connection between the separate Windows PC and the embedded target is required
 * Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
 
 ## Run the demonstration standalone for no‐OS (AD7768‐1)
-Simple power up the unit. No additional configuration is required. The bare metal application runs automatically and continuously streams analog measurement results across the serial port to be received and displayed in the terminal program running on the host PC.
+Simply power up the unit. No additional configuration is required. The bare metal application runs automatically and continuously streams analog measurement results across the serial port to be received and displayed in the terminal program running on the separate Windows PC.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_adcdata_noos.png" width="900" hspace="40"/><br>
 
