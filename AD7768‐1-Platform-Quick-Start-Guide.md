@@ -10,10 +10,10 @@ There are also two example hardware configurations available
 1. DataStorm DAQ runs standalone.
 1. DataStorm DAQ runs remotely via Ethernet.
 
-Before running the demo you must [prepare and install the SD Card.](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD7768‐1))
+First [prepare and install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD7768‐1)) then select one of the following supported demo configurations.
 
 
-## Supported configurations
+## Supported Demo Configurations
 
 | | Standalone HW Config | Ethernet HW Config |
 | :--------- | :----- | :----- |
