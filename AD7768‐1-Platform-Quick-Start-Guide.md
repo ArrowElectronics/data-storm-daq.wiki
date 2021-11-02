@@ -1,15 +1,9 @@
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Designs_.
 
-{|
-!heading1
-!heading2
-|-style="background-color:red"
-|cell1
-|cell2
-|-
-|cell3
-|cell4
-|}
+| | Standalone HW Config | Baremetal  HW Config |
+| :--------- | :----- | :----- |
+| Linux SW Env | [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) |
+| Baremetal SW Env | [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | |
 
 In addition, this Guide instructs the user how to view Analog signals converted by the AD7768-1 device using the _IIO Oscilloscope_.
 
