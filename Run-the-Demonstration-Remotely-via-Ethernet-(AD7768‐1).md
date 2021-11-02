@@ -69,13 +69,13 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 
 There are a few software components that need to be installed in order to run this demo successfully:
 
-1. [IIO Oscilloscope&trade;](#iio-oscilloscope)
+1. IIO Oscilloscope&trade;
 2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/) 
 
 #### IIO Oscilloscope&trade;
 
 IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded for Windows or Linux from this web site: 
-https://github.com/analogdevicesinc/iio-oscilloscope/releases (Download and install v0.13)
+https://github.com/analogdevicesinc/iio-oscilloscope/releases/download/v0.13-master/adi-osc-setup.exe (Download and install v0.13)
 
 ### Define the host PC IP address
 
