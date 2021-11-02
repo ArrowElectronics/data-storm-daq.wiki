@@ -1,10 +1,5 @@
 This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Designs_.
 
-| | Standalone HW Config | Baremetal  HW Config |
-| :--------- | :----- | :----- |
-| Linux SW Env | [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) |
-| Baremetal SW Env | [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | |
-
 In addition, this Guide instructs the user how to view Analog signals converted by the AD7768-1 device using the _IIO Oscilloscope_.
 
 There are two example software environments available
@@ -20,6 +15,14 @@ There are also two example hardware configurations available
 Follow the steps in the order shown below.
 
 1. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD7768‐1))
+
+| | Standalone HW Config | Ethernet HW Config |
+| :--------- | :----- | :----- |
+| Linux SW Env | [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | [Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD7768‐1)) |
+| Baremetal SW Env | [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1)) | not supported |
+
+
+
 1. [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD7768‐1))
 1. [Run the Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD7768‐1))
 1. [Run the no-OS Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(AD7768%E2%80%901))
