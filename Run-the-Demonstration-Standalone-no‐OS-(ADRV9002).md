@@ -87,7 +87,7 @@ Note: The snapshot demo images are based on ADRV9002, But similarly it can be ap
 
 
 
-## Run the demonstration standalone for no‐OS (LVDS Interface) (ADRV9002)
+## Run the demonstration standalone for no‐OS (LVDS Interface) (TODO)
 
 Power up the unit using this hardware configuration.
 
