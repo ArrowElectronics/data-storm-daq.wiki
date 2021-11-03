@@ -208,6 +208,10 @@ There are a few software components that need to be installed in order to run th
 
 - Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/adrv9002_example.py) from the github repository
 
+**NOTE**: Python script, by default, runs on a DDS mode configuration. To use any other TX modes available in the FPGA, use the variable TX_DAC_MODE as shown below and set the value according the instructions provided in the code comment.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_python_mode_sel.png" width="600" hspace="40"/><br>
+
 - Run the Python source code. Open a CMD shell
 
         $ python3 adrv9002_example.py
@@ -231,6 +235,10 @@ There are a few software components that need to be installed in order to run th
 
 #### Run the C programs
 - Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/adrv9002-iiostream.c) from the github repository
+
+**NOTE**: C program, by default, runs on a DDS mode configuration. To use any other TX modes available in the FPGA, use the variable TX_DAC_MODE as shown below and set the value according the instructions provided in the code comment.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_c_mode_sel.png" width="600" hspace="40"/><br>
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
