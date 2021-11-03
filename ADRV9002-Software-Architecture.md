@@ -1010,7 +1010,7 @@ root@analog:/sys/kernel/debug/iio/iio:device6# echo 0x80000000 > direct_reg_acce
 root@analog:/sys/kernel/debug/iio/iio:device6# cat direct_reg_access 
 0x80062
 ```
-
+**[Return to ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Platform)**
 <br>
 
 ***
