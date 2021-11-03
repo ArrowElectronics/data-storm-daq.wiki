@@ -202,9 +202,9 @@ This capture shows a DDS single tone waveform with its I and Q components at a -
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_local_c_terminal_compile.png" width="600" hspace="40"/><br>
 
-- Run the C executable
+- Run the C executable using sudo permissions. Password is **analog**.
 
-        $ ./adrv9002-iiostream
+        $ sudo ./adrv9002-iiostream
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_local_c_terminal_output_1.png" width="600" hspace="40"/><br>
 
