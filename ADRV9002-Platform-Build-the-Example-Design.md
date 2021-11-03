@@ -16,4 +16,4 @@ The DataStorm DAQ can support both BareMetal (no-OS) or Linux software applicati
 
 ***
 
-**[Return to ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Platform)**
+**[Return to ADRV9002 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide)**
