@@ -2,7 +2,7 @@ In addition to the DataStorm DAQ development kit running either in standalone mo
 
 ## **Configuration for no-OS software access**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_loopback.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform.png" width="900" />
 
 The ADRV9002 Evaluation Platform in this configuration is comprised of the following components:
 
