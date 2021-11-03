@@ -51,6 +51,8 @@ Power up the unit using this hardware configuration.
 
 Application will be automatically run on the system boot up. No configuration is required.
 
+Note: Error: Channel Must be in Standby State. If this error is encountered after power cycle, target board should be recovered from error.
+
 Note: Please refer comments in JSON for data source selection i:e
   1. select device_mode i:e MIMO=0 & INDEPNEDENT=1 ToDo not supported
   2. select src_select i:e DDS Tone=0, DAC Buffer=2, Normal Mode=3, TX Test Pattern=10, RX Test Pattern=20
