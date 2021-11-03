@@ -212,11 +212,11 @@ There are a few software components that need to be installed in order to run th
 
         $ python3 adrv9002_example.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_terminal_2.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_python_terminal_output.png" width="500" hspace="40"/><br>
 
-This capture shows a DDS single tone waveform with its I and Q components at a 10kHz frequency and a 0.9 scale value.
+This capture shows a DDS single tone waveform with its I and Q components at a -10kHz frequency and a 0.9 scale value.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_output_1.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_python_waveform_output.png" width="500" hspace="40"/><br>
 
 ### Software for the C demonstration
 
@@ -236,11 +236,13 @@ There are a few software components that need to be installed in order to run th
 
         $ gcc adrv9002-iiostream.c -o adrv9002-iiostream -liio
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_c_terminal_compile.png" width="600" hspace="40"/><br>
+
 - Run the C executable (use your relevant target IP address here)
 
         $ ./adrv9002-iiostream ip:192.168.0.2
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_remote_compile_output_1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_c_terminal_output.png" width="600" hspace="40"/><br>
 
 ### Software for the MATLAB demonstration
 
@@ -264,23 +266,25 @@ There are a few software components that need to be installed in order to run th
 
 - Open the Simulink model DAQ9002.slx file
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/simulink_model_ad7768-1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_matlab_simulink_block.png" width="600" hspace="40"/><br>
 
 - Double click on the system object block of adrv9002-phy. Set your relevant target IP Address in the "IP Address".
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/system_object_configuration_ad7768-1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_matlab_system_object_1.png" width="600" hspace="40"/><br>
 
 - Double click on the system object block of axi-adrv9002-tx-lpc. Set your relevant target IP Address in the "IP Address".
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/system_object_configuration_ad7768-1.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_matlab_system_object_2.png" width="600" hspace="40"/><br>
 
 - Set your preferred stop time or keep it at default (inf) and run the simulation to see waveforms
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_matlab_remote_timescope-2.png" width="600" hspace="40"/><br>
+The following capture shows a DDS single tone waveform on both channels. Channel 1 has I and Q components at a 5kHz frequency at a 0.9 scale value while Channel 2 has 10kHz frequency at a 0.5 scale value.
 
-This capture shows a DDS single tone waveform on both channels. Channel 1 has I and Q components at a 50kHz frequency at a 0.9 scale value while Channel 2 has 100kHz frequency at a 0.5 scale value.
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_matlab_timescope.png" width="600" hspace="40"/><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_matlab_remote_spectrum-1.png" width="600" hspace="40"/><br>
+The following capture shows the FFT output of the I channel of Channel 1 at 5kHz frequency from the Spectrum Analyser.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_matlab_fft_channel1.png" width="600" hspace="40"/><br>
 
 **NOTE**: Output shown here is of only the DDS generated single tone waveforms. Examples for DMA/DAC Buffer and DDS Dual Tone signals have also been provided that can be utilised based on the desired application.
 
