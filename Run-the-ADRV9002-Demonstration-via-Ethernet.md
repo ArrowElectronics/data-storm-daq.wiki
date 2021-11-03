@@ -2,7 +2,7 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_loopback_ext.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_platform_loopback_ext.png" width="1000"/>
 
 The ADRV9002 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-ADRV9002NP/W1/PCBZ] data converter board
@@ -179,6 +179,110 @@ Change the file selection to __LTE20__
 Change the file selection to __Tx_20MHz_245.76Msps_PeakScaling3.0dBFS_ETM1.1_PAR7.5db_Offset0MHz_4Carrier__
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/4carrier_fft_capture_adrv9001.png" width="800"  hspace="40"/>
+
+### Software for the Python demonstration
+
+_**NOTE**: This example is demonstrated with an internal loopback configuration enabled on both TX channels in ADRV9002._
+
+There are a few software components that need to be installed in order to run this demonstration successfully:
+
+#### Install Python 3.7 (on Windows platform only)
+
+- Download [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) and run the installer
+
+- A typical installation location will be C:\Users\username\AppData\Local\Programs\Python
+
+- [Edit the Windows System PATH environment variable](https://datatofish.com/add-python-to-windows-path/) to add the path to the Python directory
+
+- Edit the Windows System PATH environment variable to add the path to the Python\Scripts directory
+
+#### Install PyADI-IIO and matplotlib 
+
+- Open a Windows CMD shell. 
+
+        C:\Users\myuser> pip install pyadi-iio
+        C:\Users\myuser> python -m pip install -U matplotlib
+
+
+#### Download Python source code
+
+- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/adrv9002_example.py) from the github repository
+
+- Run the Python source code. Open a CMD shell
+
+        $ python3 adrv9002_example.py
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_terminal_2.png" width="500" hspace="40"/><br>
+
+This capture shows a DDS single tone waveform with its I and Q components at a 10kHz frequency and a 0.9 scale value.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_output_1.png" width="500" hspace="40"/><br>
+
+### Software for the C demonstration
+
+_**NOTE**: This example is demonstrated with an internal loopback configuration enabled on both TX channels in ADRV9002._
+
+There are a few software components that need to be installed in order to run this demonstration successfully:
+
+#### Install GCC
+
+- For Windows machines, follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your windows machine
+- For Linux machines, run the relevant commands depending on distribution to install GCC and its related dependencies
+
+#### Run the C programs
+- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/adrv9002-iiostream.c) from the github repository
+
+- Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
+
+        $ gcc adrv9002-iiostream.c -o adrv9002-iiostream -liio
+
+- Run the C executable (use your relevant target IP address here)
+
+        $ ./adrv9002-iiostream ip:192.168.0.2
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_remote_compile_output_1.png" width="600" hspace="40"/><br>
+
+### Software for the MATLAB demonstration
+
+_**NOTE**: This example is demonstrated with an internal loopback configuration enabled on both TX channels in ADRV9002._
+
+**This demonstration requires a licensed version of MATLAB and Simulink along with the Communication Toolbox installed.**
+
+There are a few software components that need to be installed in order to run this demonstration successfully:
+
+#### Install MATLAB
+
+- Follow [these](https://in.mathworks.com/help/install/ug/install-products-with-internet-connection.html) instructions to install MATLAB and Simulink
+- Use Add-On Manager to install [Communication Toolbox](https://www.mathworks.com/products/communications.html) in MATLAB
+
+#### Install LibIIO - API library for IIO
+
+- Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+
+### Run MATLAB
+- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/adrv9002_dds_singletone) from the github repository
+
+- Open the Simulink model DAQ9002.slx file
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/simulink_model_ad7768-1.png" width="600" hspace="40"/><br>
+
+- Double click on the system object block of adrv9002-phy. Set your relevant target IP Address in the "IP Address".
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/system_object_configuration_ad7768-1.png" width="600" hspace="40"/><br>
+
+- Double click on the system object block of axi-adrv9002-tx-lpc. Set your relevant target IP Address in the "IP Address".
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/system_object_configuration_ad7768-1.png" width="600" hspace="40"/><br>
+
+- Set your preferred stop time or keep it at default (inf) and run the simulation to see waveforms
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_matlab_remote_timescope-2.png" width="600" hspace="40"/><br>
+
+This capture shows a DDS single tone waveform on both channels. Channel 1 has I and Q components at a 50kHz frequency at a 0.9 scale value while Channel 2 has 100kHz frequency at a 0.5 scale value.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_matlab_remote_spectrum-1.png" width="600" hspace="40"/><br>
+
+**NOTE**: Output shown here is of only the DDS generated single tone waveforms. Examples for DMA/DAC Buffer and DDS Dual Tone signals have also been provided that can be utilised based on the desired application.
 
 ### Shutting down the demo
 
