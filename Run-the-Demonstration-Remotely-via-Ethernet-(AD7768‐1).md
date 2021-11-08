@@ -74,7 +74,7 @@ There are a few software components that need to be installed in order to run th
 
 #### IIO Oscilloscope&trade;
 
-IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded for Windows or Linux from this web site: 
+IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded from this web site: 
 https://github.com/analogdevicesinc/iio-oscilloscope/releases/download/v0.13-master/adi-osc-setup.exe (Download and install v0.13)
 
 ### Define the host PC IP address
@@ -141,7 +141,7 @@ Note the information in the Marker window. This capture shows a signal source of
 
 There are a few software components that need to be installed in order to run this demonstration successfully:
 
-#### Install Python 3.7 (on Windows platform only)
+#### Install Python 3.7
 
 - Download [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) and run the installer
 
@@ -150,6 +150,14 @@ There are a few software components that need to be installed in order to run th
 - [Edit the Windows System PATH environment variable](https://datatofish.com/add-python-to-windows-path/) to add the path to the Python directory
 
 - Edit the Windows System PATH environment variable to add the path to the Python\Scripts directory
+
+#### Install PIP
+
+- Use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
+
+#### Install LibIIO - API library for IIO
+
+- Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 #### Install PyADI-IIO and matplotlib 
 
@@ -179,8 +187,7 @@ There are a few software components that need to be installed in order to run th
 
 #### Install GCC
 
-- For Windows machines, follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your windows machine
-- For Linux machines, run the relevant commands depending on distribution to install GCC and its related dependencies
+- Follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your host Windows PC
 
 #### Run the C programs
 - Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad7768-1-iiostream.c) from the github repository
