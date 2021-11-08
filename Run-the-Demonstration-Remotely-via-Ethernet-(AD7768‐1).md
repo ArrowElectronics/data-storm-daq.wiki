@@ -90,7 +90,7 @@ A wired ethernet point-to-point connection between the host PC and the embedded 
 ### Connect to the target terminal
 
 * A wired Micro USB serial port connection between the host PC and the embedded target is required
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Launch a terminal program (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
