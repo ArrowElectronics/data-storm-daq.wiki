@@ -3,7 +3,7 @@ The DataStorm DAQ development kit can be run as a standalone desktop computer. T
 ## Configuration for standalone IIO Oscilloscope access
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_Int_digilent_2.png" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_platform_Int_digilent_2.png" width="800" hspace="40"/>
 
 The AD7768-1&reg; Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EV-AD7768-1FMCZ] (also Known As EVAL-AD7768-1) data converter board
