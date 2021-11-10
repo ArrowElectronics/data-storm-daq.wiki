@@ -13,10 +13,10 @@
 <br><br>
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Digilent_int.png" width="900" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Int_digilent_2.png" width="1100"/>
 
-The AD738x Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD738x-FMCZ] data converter board
+The AD738x demonstration uses AD7380® or AD7381® Evaluation Platform in this configuration which is comprised of the following components:
+* Analog Devices [EVAL-AD7380-FMCZ] or [EVAL-AD7381-FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] ) (includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -24,6 +24,7 @@ The AD738x Evaluation Platform in this configuration is comprised of the followi
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
+* Separate Windows PC running Digilent WaveForms App
 
 
 ### Assemble the Hardware
@@ -42,13 +43,13 @@ Follow the steps in the order shown below.
 
 ## Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Digilent_Ext.png" width="1000" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Ext_digilent_2.png" width="900"/>
 
-The AD738x&reg; Evaluation Platform in this configuration is comprised of the following components:
-The AD738x Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD738x-FMCZ] data converter board
+The AD738x demonstration uses AD7380&reg; or AD7381&reg; Evaluation Platform in this configuration which is comprised of the following components:
+
+* Analog Devices [EVAL-AD7380-FMCZ] or [EVAL-AD7381-FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
-* Computer with IIO Oscilloscope installed
+* Host Windows PC with IIO Oscilloscope and Digilent WaveForms App installed
 * Ethernet Cable
 * Micro USB cable
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
@@ -88,4 +89,5 @@ __[Return to AD738x Quick Start Guide](https://github.com/ArrowElectronics/data-
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
-
+[EVAL-AD7380-FMCZ]: <https://www.arrow.com/en/products/eval-ad7380fmcz/analog-devices>
+[EVAL-AD7381-FMCZ]: <https://www.arrow.com/en/products/eval-ad7381fmcz/analog-devices>
