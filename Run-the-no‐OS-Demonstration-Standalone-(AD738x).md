@@ -1,15 +1,16 @@
 In addition to the DataStorm DAQ development kit running either  in standalone mode or remotely via Ethernet cable, it can also run for no-OS software while connected to computer via an usb cable.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Digilent_noOS.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_noOS_digilent_2.png" width="1000"/>
 
 ### Configuration for no-OS software access
-The AD738x Evaluation Platform in this configuration is comprised of the following components:
+The AD738x demonstration uses AD7380® or AD7381® Evaluation Platform in this configuration which is comprised of the following components:
 * Analog Devices [EVAL-AD7380FMCZ] or [EVAL-AD7381FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh))(includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
 * Two (2) [BNC Male to SMB Female] Cable
 * USB connectors
+* Separate Windows PC running Digilent WaveForms App and Terminal Program
 
 ### Configure BOOTSEL DIP Switches
 
