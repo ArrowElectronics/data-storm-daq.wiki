@@ -12,12 +12,10 @@
 ## Configuration for local IIO Oscilloscope access
 <br><br>
 The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Int_digilent_2.png" width="1000"/>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Int_digilent.png" width="1000"/>
-
-
-The AD469x Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD469x-FMCZ] data converter board
+The AD469x demonstration uses AD4696&reg; Evaluation Platform in this configuration which is comprised of the following components:
+* Analog Devices [EV-AD4696-FMCZ] (also known as EVAL-AD4696-FMCZ) data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] ) (includes 12VDC power supply) 
 * Digilent&reg; [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -25,6 +23,7 @@ The AD469x Evaluation Platform in this configuration is comprised of the followi
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
+* Separate Windows PC running Digilent WaveForms App
 
 ### Assemble the Hardware
 
@@ -43,17 +42,18 @@ Follow the steps in the order shown below.
 
 ## Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Ext_digilent.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Ext_digilent_2.png" width="1000"/>
 
-The AD469x Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD469x-FMCZ] data converter board
-* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] ) (includes 12VDC power supply) 
-* Computer with IIO Oscilloscope installed
+The AD469x demonstration uses AD4696&reg; Evaluation Platform in this configuration which is comprised of the following components:
+
+* Analog Devices [EV-AD4696-FMCZ] (also known as EVAL-AD4696-FMCZ) data converter board
+* DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
+* Host Windows PC with IIO Oscilloscope and Digilent WaveForms App installed
 * Ethernet Cable
 * Micro USB cable
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
-* One (1) [BNC Male to SMB Female] Cables
+* one (1) [BNC male to SMB Female] Cable
 
 
 ### Assemble the Hardware
@@ -90,4 +90,5 @@ __[Return to AD469x Quick Start Guide](https://github.com/ArrowElectronics/data-
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
-
+[EVAL-AD469x-FMCZ]: https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html
+[EV-AD4696-FMCZ]: https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html
