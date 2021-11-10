@@ -2,7 +2,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 ## Configuration for local IIO Oscilloscope access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Digilent_int.png" width="1100"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Int_digilent_2.png" width="1100"/>
 
 The AD738x Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7380FMCZ] or [EVAL-AD7381FMCZ] data converter board
@@ -13,6 +13,7 @@ The AD738x Evaluation Platform in this configuration is comprised of the followi
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
+* Separate Windows PC running Digilent WaveForms App
 
 ### Configure BOOTSEL DIP Switches
 
