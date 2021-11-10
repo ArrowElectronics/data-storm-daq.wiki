@@ -2,13 +2,13 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Digilent_Ext.png" width="900"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Ext_digilent_2.png" width="900"/>
 
-The AD738x&reg; Evaluation Platform in this configuration is comprised of the following components:
+The AD738x demonstration uses AD7380&reg; or AD7381&reg; Evaluation Platform in this configuration which is comprised of the following components:
 
 * Analog Devices [EVAL-AD7380-FMCZ] or [EVAL-AD7381-FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
-* Computer with IIO Oscilloscope installed
+* Host Windows PC with IIO Oscilloscope and Digilent WaveForms App installed
 * Ethernet Cable
 * Micro USB cable
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
@@ -271,8 +271,8 @@ This capture shows a signal source of 100 kHz in Channel 0 with harmonic compone
 
 __[Return to AD738x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Quick-Start-Guide)__
 
-[EVAL-AD7380FMCZ]: <https://www.arrow.com/en/products/eval-ad7380fmcz/analog-devices>
-[EVAL-AD7381FMCZ]: <https://www.arrow.com/en/products/eval-ad7381fmcz/analog-devices>
+[EVAL-AD7380-FMCZ]: <https://www.arrow.com/en/products/eval-ad7380fmcz/analog-devices>
+[EVAL-AD7381-FMCZ]: <https://www.arrow.com/en/products/eval-ad7381fmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
