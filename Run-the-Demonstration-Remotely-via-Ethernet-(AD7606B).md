@@ -8,7 +8,7 @@ The AD7606B&reg; Evaluation Platform in this configuration is comprised of the f
 
 * Analog Devices [EVAL-AD7606BFMCZ] data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
-* Computer with IIO Oscilloscope installed
+* Host Windows PC with IIO Oscilloscope and Digilent WaveForms App installed
 * Ethernet Cable
 * Micro USB cable
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
