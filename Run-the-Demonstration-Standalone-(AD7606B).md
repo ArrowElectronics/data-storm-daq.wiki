@@ -7,12 +7,13 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7606BFMCZ] data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] ) (includes 12VDC power supply) 
-* Digilent&reg; [Analog Discovery 2] Signal Generator with dual outputs 
+* Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
-* One (1) [BNC Male to SMB Female] Cable
+* One (1) [BNC male to SMB Female] Cables
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
+* Separate Windows PC running Digilent WaveForms App
 
 ### Configure BOOTSEL DIP Switches
 
