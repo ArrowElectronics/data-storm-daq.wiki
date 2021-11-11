@@ -8,7 +8,7 @@ The AD7768&reg; Evaluation Platform in this configuration is comprised of the fo
 The AD7768 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
-* Computer with IIO Oscilloscope installed
+* Host Windows PC with IIO Oscilloscope and Digilent WaveForms App installed
 * Ethernet Cable
 * Micro USB cable
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
