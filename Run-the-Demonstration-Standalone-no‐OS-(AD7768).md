@@ -10,9 +10,7 @@ The AD7768 Evaluation Platform in this configuration is comprised of the followi
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
 * Two (2) [BNC male to SMB Female] Cables
-* Monitor with HDMI input
-* HDMI cable
-* Keyboard and Mouse with USB connectors
+* USB connectors
 
 ### Configure BOOTSEL DIP Switches
 
