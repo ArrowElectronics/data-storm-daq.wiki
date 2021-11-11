@@ -9,8 +9,9 @@ The AD40xx Evaluation Platform in this configuration is comprised of the followi
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)) (includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
-* Two (2) [BNC to SMA] Cables
+* Two (2) [BNC Male to SMB Female] Cable
 * USB connectors
+* Separate Windows PC running Digilent WaveForms App and Terminal Program
 
 ### Configure BOOTSEL DIP Switches
 
