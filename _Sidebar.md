@@ -14,3 +14,5 @@
 [Purchase DataStorm DAQ](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)  
 [Contact Us](mailto:gc.na.fpga_platform_support@arrow.com)
 
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Arrow_Trenz_ADI_logos.jpg)
+
