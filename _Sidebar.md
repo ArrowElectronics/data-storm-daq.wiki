@@ -1,3 +1,5 @@
+![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Arrow_Trenz_ADI_logos.jpg)
+
 [Arrow Data Storm DAQ Development Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki)  
 &nbsp;&nbsp;[Introduction](#introduction)  
 &nbsp;&nbsp;[Developer Starter Guides](https://github.com/ArrowElectronics/data-storm-daq/wiki#developer-starter-guides)  
@@ -14,5 +16,5 @@
 [Purchase DataStorm DAQ](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)  
 [Contact Us](mailto:gc.na.fpga_platform_support@arrow.com)
 
-![](https://github.com/ArrowElectronics/AnalogMAX/blob/master/images/Arrow_Trenz_ADI_logos.jpg)
+
 
