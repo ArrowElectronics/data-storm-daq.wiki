@@ -112,7 +112,7 @@ The DataStorm DAQ is configured with
 
 A snapshot of local Python development on the DataStorm DAQ is shown below.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/dsd_ad7606b_python_local_demo.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_dsd_local_python_demo.png" width="700" />  
 
 <br>
 
@@ -133,7 +133,7 @@ The DataStorm DAQ is configured with
 
 A snapshot of local C application development on the DataStorm DAQ is shown below.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/dsd_ad7606b_c_local_demo.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_dsd_local_c_demo.png" width="700" />  
 
 <br>
 
