@@ -252,7 +252,7 @@ This capture shows a signal source of 5 kHz in Channel 0 with harmonic component
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_matlab_fft.png" width="700" hspace="40"/><br>
 <br>
-**NOTE:** In case ADC capture mode needs to be changed, toggle the value of mode_val then stop and run the simulation **twice** to get the relevant waveform as the output. This is required to dump older data values from the IIO buffer filled during the previous run of the simulation.
+**NOTE:** In case ADC data mode needs to be changed, toggle the value of _mode_val_ constant then stop and run the simulation **twice** to get the relevant waveform as the output. This is required to dump older data values from the IIO buffer filled during the previous run of the simulation.
 
 ### Shutting down the demo
 
