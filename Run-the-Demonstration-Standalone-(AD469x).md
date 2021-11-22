@@ -104,7 +104,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 #### Review the Python source code
 
-- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+- Open the Terminal. Double click on the 'Terminal Emulator' icon on the Desktop
 
         $ cd examples/python-examples
         $ thunar
@@ -113,24 +113,25 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 - Review the Python source code
 
-        - Double click on the file AD469x-fmcz.py to review in the text editor
+        - Double click on the file ad469x-fmcz.py to review in the text editor
         - Select your preferred channel to obtain readings from that specific channel
+        - Select your preferred data read mode using ADC_MODE constant. It is set to "Continuous Mode" by default.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_file_explorer.png" width="900" hspace="40"/><br>
 
 - Run the Python source code
 
-        $ python3 AD469x-fmcz.py
+        $ python3 ad469x-fmcz.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_script_run_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_terminal_output.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz with harmonic components.
+This capture shows a signal source of 5 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_output_4.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_waveform_output.png" width="600" hspace="40"/><br>
 
 #### Review the C source code
 
-- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+- Open the Terminal. Double click on the 'Terminal Emulator' icon on the Desktop
 
         $ cd examples/c-examples
         $ thunar
@@ -139,22 +140,23 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 - Review the C source code
 
-        - Double click on the file AD469x-iiostream.c to review in the text editor
+        - Double click on the file ad4696-iiostream.c to review in the text editor
+        - Select your preferred data read mode using MODE_REG_VAL constant. It is set to "Continuous Mode" by default. 
         - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_file_explorer_2.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_c_file_explorer.png" width="900" hspace="40"/><br>
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
-        $ gcc AD469x-iiostream.c -o AD469x-iiostream -liio
+        $ gcc ad4696-iiostream.c -o ad4696-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_compile_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_c_compile.png" width="600" hspace="40"/><br>
 
-- Run the C executable
+- Run the C executable using sudo permissions. The password is **analog**.
 
-        $ ./AD469x-iiostream
+        $ sudo ./ad4696-iiostream
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_output_3.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_c_output.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
