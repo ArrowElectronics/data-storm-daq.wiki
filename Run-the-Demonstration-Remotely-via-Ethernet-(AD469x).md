@@ -171,17 +171,17 @@ There are a few software components that need to be installed in order to run th
 
 #### Download Python source code
 
-- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad7606b-fmcz.py) from the github repository
+- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad469x-fmcz.py) from the github repository
 
 - Run the Python source code. Open a CMD shell
 
-        $ python3 AD469x-fmcz.py
+        $ python3 ad469x-fmcz.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_script_run_2.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_python_terminal_output.png" width="700" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz with harmonic components.
+This capture shows a signal source of 5 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_output_3.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_python_waveform_output.png" width="700" hspace="40"/><br>
 
 ### Software for the C demonstration
 
@@ -198,19 +198,19 @@ There are a few software components that need to be installed in order to run th
 - For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 #### Run the C programs
-- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad7606b-iiostream.c) from the github repository
+- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad4696-iiostream.c) from the github repository
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
-        $ gcc AD469x-iiostream.c -o ad7606b-iiostream -liio
+        $ gcc ad4696-iiostream.c -o ad4696-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_compile_3.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_c_compile.png" width="700" hspace="40"/><br>
 
 - Run the C executable (use your relevant target IP address here)
 
-        $ ./AD469x-iiostream ip:192.168.0.2
+        $ ./ad4696-iiostream ip:192.168.0.2
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_output_4.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_c_output.png" width="700" hspace="40"/><br>
 
 ### Software for the MATLAB demonstration
 
@@ -228,25 +228,31 @@ There are a few software components that need to be installed in order to run th
 - Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 ### Run MATLAB
-- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/ad7606b) from the github repository
+- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/ad4696) from the github repository
 
-- Open the Simulink model DAQ7606B.slx file
+- Open the Simulink model DAQ4696.slx file
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/simulink_model_with_spectrum_ad7606b.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_matlab_simulink_model.png" width="700" hspace="40"/><br>
 
-- Double click on the system object block of axi-AD469x-adc. Set your relevant target IP Address in the "IP Address".
+- Double click on the system object block of axi-ad469x-adc. Set your relevant target IP Address in the "IP Address".
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/system_object_configuration_ad7606b.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_mtlab_system_object_block.png" width="700" hspace="40"/><br>
 
-- Set your preferred stop time and run the simulation to see waveforms. 
+- Set your preferred data capture mode by changing the _mode_val_ constant in the file libiio_if.m. It is set to **Continuous Mode** by default.
 
-**NOTE:** Channels are arranged top-down with channels 0 to 3 on the left and channels 4 to 7 on the right.
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_matlab_mode_select.png" width="700" hspace="40"/><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_matlab_remote_demo_timescope_1.png" width="600" hspace="40"/><br>
+- Optionally set your preferred stop time or keep it as is. Run the simulation to see waveforms. 
 
-This capture shows a signal source of 10 kHz in Channel 0 with harmonic components.
+**NOTE:** Channels are arranged top-down with channels 0 to 3 on the first column, channels 4 to 7 in the second column, and channels 8 to 11 on the third column and channels 12 to 15 on the last column.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_matlab_remote_demo_spectrum_2.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_matlab_time_scope.png" width="700" hspace="40"/><br>
+
+This capture shows a signal source of 5 kHz in Channel 0 with harmonic components.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_matlab_fft.png" width="700" hspace="40"/><br>
+<br>
+**NOTE:** In case ADC capture mode needs to be changed, toggle the value of mode_val then stop and run the simulation **twice** to get the relevant waveform as the output. This is required to dump older data values from the IIO buffer filled during the previous run of the simulation.
 
 ### Shutting down the demo
 
