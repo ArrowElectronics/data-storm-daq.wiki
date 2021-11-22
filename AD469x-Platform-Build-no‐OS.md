@@ -21,20 +21,10 @@
         $ cd projects/ad469x_fmcz
 
 6. Build the project
-
-   1.  To clean Project
-
-                  $ make clean PLATFORM=altera PROJECT_NAME=hwlib
-
-   1.  To build project
-
-                  $ make PLATFORM=altera PROJECT_NAME=hwlib
-
-7. Build the project
   
         $ ./build.sh
 
-9. The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad469x_fmcz/src folder.
+7. The newly created u-boot.scr file will be available in the current working directory and the hwlib.bin file will be available inside the ad469x_fmcz/src folder.
 
 <br>
   
