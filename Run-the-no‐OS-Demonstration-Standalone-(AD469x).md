@@ -34,8 +34,7 @@ Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
 * Insert the EVAL-AD469x-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
-* Attach the monitor to the DataStorm DAQ using an HDMI cable
-* Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
+* Connect the Micro USB cable between the serial port of the DataStorm DAQ board and the host PC.
 * Connect the Signal Generator to the EVAL-AD469x-FMCZ SMA connectors
 * Ensure that Jumper JP11 is at position B to give onboard 5V reference, Jumper JP8 is in position A to give VADJ from FMC connector, Jumper JP7 is in position A to supply LDOin with AVDD.
 
@@ -82,12 +81,24 @@ Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-da
 
 Application will be automatically run on the system boot up. No configuration is required.
 
-**AD469x Interface**
+### ADC Data Mode in HDL
+The `data_mode` variable shown below will configure no-OS program to sample data in either staggered mode or continuous mode. This configuration is internal to the FPGA HDL design. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_no-OS_serial_output.png" width="800"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_no-OS_mode_select.png" width="600"/><br>
+
+**Staggered Mode Output**
+
+Setting the `data_mode` variable to 0 makes the data sample in a staggered manner. Internal HDL design will collect and send the data directly to the DMA and will not wait for progression cycle to complete. The next value of the respective channel will be updated in its next sequence only. Thus, the output on the terminal will be in a staggered manner. The length of step will depend on the number on other channels enabled (set to all 16 by default in the no-OS program) between the required channel. Selecting any disabled channel will give the last state value from that corresponding channel in the terminal.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_no-OS_staggered_output.png" width="800"/><br>
+
+**Continuous Mode Output**
+
+Setting `data_mode` variable to 1 sets data sampling in the continuous mode. Internal HDL design will collect and buffer the ADC data till all enabled channel data is received in one progression cycle. It will then send the buffered data collectively to the DMA. Output on the terminal will be in a continuous data read. This mode only supports the `STD_SEQ_CONFIG` (Standard Sequencer) enabled and selecting any disabled channel will give output value as _0xdead_ from that corresponding channel in the terminal.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_no-OS_continuous_output.png" width="800"/><br>
 
 <br>
-
  
 ***
 
