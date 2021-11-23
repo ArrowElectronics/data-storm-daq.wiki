@@ -1,4 +1,4 @@
-In addition to the DataStorm DAQ development kit running in standalone mode, it can also run while connected to computer remotely via an Ethernet cable.
+In addition to the DataStorm DAQ development kit running in standalone hardware configuration, it can also run while connected to computer remotely via an Ethernet cable.
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
@@ -25,7 +25,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD469x-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD4696-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -35,10 +35,10 @@ The FMC_VADJ power rails provide power to the EVAL-AD469x-FMCZ via the FMC inter
 
 Follow the steps in the order shown below.
 * Insert the Micro SD card into the SD card slot
-* Insert the EVAL-AD469x-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+* Insert the EVAL-AD4696-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 * Attach PC via ethernet cable
 * Attach the Micro USB cable
-* Connect the Signal Generator to the EVAL-AD469x-FMCZ SMA connectors (channel 0)
+* Connect the Signal Generator to the EVAL-AD4696-FMCZ SMA connectors (channel 0)
 * Ensure that Jumper JP11 is at position B to give onboard 5V reference, Jumper JP8 is in position A to give VADJ from FMC connector, Jumper JP7 is in position A to supply LDOin with AVDD.
 
 
@@ -49,7 +49,7 @@ Follow the steps in the order shown below.
 
 ## Signal Source
 
-AD469x is sixteen channel multiplexed ADC, but on EVAL-AD469x-FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch2 to ch15 is given a onboard fixed dc supply.For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD469x-FMCZ. So EVAL-AD469x-FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
+AD469x is sixteen channel multiplexed ADC, but on EVAL-AD4696-FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch2 to ch15 is given a onboard fixed dc supply. For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD4696-FMCZ. So EVAL-AD4696-FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
 
 The Analog Discovery 2 is used as a signal generator to drive the AD469x input.
 
@@ -71,13 +71,13 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 
 There are a few software components that need to be installed in order to run this demo successfully:
 
-1. [IIO Oscilloscope&trade;](#iio-oscilloscope)
-2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/) 
+1. IIO Oscilloscope&trade;
+2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/) or [Putty](https://www.putty.org/) 
 
 #### IIO Oscilloscope&trade;
 
-IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded for Windows or Linux from this web site: 
-https://github.com/analogdevicesinc/iio-oscilloscope/releases (Download and install v0.13)
+IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded from this web site: 
+https://github.com/analogdevicesinc/iio-oscilloscope/releases/download/v0.13-master/adi-osc-setup.exe (Download and install v0.13)
 
 ### Define the host PC IP address
 
@@ -92,7 +92,7 @@ A wired ethernet point-to-point connection between the host PC and the embedded 
 ### Connect to the target terminal
 
 * A wired Micro USB serial port connection between the host PC and the embedded target is required
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Launch a terminal program (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
@@ -103,6 +103,8 @@ Type the following at the terminal prompt to set the target IP address
 * $ ifconfig eth0 192.168.0.2 up 
 
 ### Launch IIO Oscilloscope
+
+Double click the IIO Oscilloscope application icon on the host Windows PC.
 
 ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserName/Appdata/Local directory. The next time IIO Oscilloscope is opened, the existence of this file delays connection to the target. It is recommended to delete the .osc_profile.ini (if it exists) prior to launching IIO Oscilloscope.
 
@@ -115,7 +117,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-AD469x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
+Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad469x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_remote_iioscope_trigger.png" width="700" hspace="40"/><br>
 
@@ -133,7 +135,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 13 kHz with harmonic components.
+Note the information in the Marker window. This capture shows a signal source of 5 kHz with harmonic components in Continuous Mode and only Channel 0 enabled.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_remote_iioscope_fft_with_markers.png" width="900" hspace="40"/><br>
 
@@ -141,7 +143,7 @@ Note the information in the Marker window. This capture shows a signal source of
 
 There are a few software components that need to be installed in order to run this demonstration successfully:
 
-#### Install Python 3.7 (on Windows platform only)
+#### Install Python 3.7
 
 - Download [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) and run the installer
 
@@ -153,20 +155,18 @@ There are a few software components that need to be installed in order to run th
 
 #### Install PIP
 
-- For Linux platforms, use the relevant package managers to install python3 pip packages. For Debian-based distributions, follow [this](https://www.geeksforgeeks.org/how-to-install-pip-in-linux/) tutorial to install the same.
-- For Windows platforms, use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
+- Use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
 
 #### Install LibIIO - API library for IIO
 
-- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
-- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+- Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
  
 #### Install PyADI-IIO and matplotlib 
 
-- Open a CMD shell. 
+- Open a Windows CMD shell. 
 
-        > pip install pyadi-iio
-        > python -m pip install -U matplotlib
+        C:\Users\myuser> pip install pyadi-iio
+        C:\Users\myuser> python -m pip install -U matplotlib
 
 
 #### Download Python source code
@@ -179,7 +179,7 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_python_terminal_output.png" width="700" hspace="40"/><br>
 
-This capture shows a signal source of 5 kHz with harmonic components.
+This capture shows a signal source of 5 kHz with harmonic components in Continuous Mode and only Channel 0 enabled.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_python_waveform_output.png" width="700" hspace="40"/><br>
 
@@ -189,13 +189,11 @@ There are a few software components that need to be installed in order to run th
 
 #### Install GCC
 
-- For Windows machines, follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your windows machine
-- For Linux machines, run the relevant commands depending on distribution to install GCC and its related dependencies
+- Follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your host Windows PC.
 
 #### Install LibIIO - API library for IIO
 
-- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
-- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+- Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 #### Run the C programs
 - Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad4696-iiostream.c) from the github repository
