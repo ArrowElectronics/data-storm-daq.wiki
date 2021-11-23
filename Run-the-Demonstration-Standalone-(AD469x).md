@@ -1,4 +1,4 @@
-The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
+The DataStorm DAQ development kit can be run as a standalone desktop computer. This hardware configuration requires a keyboard, mouse, and HDMI monitor
 
 ## Configuration for local IIO Oscilloscope access
 
@@ -68,9 +68,9 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 
 ## Run the demonstration standalone
 
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD469x)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
+Power up the unit and wait approximately 60 seconds for the unit to be fully functional.
 
-_IIO Oscilloscope_ will be automatically launched on the system desktop. For configuration using other feature of AD469x follow [this link].
+_IIO Oscilloscope_ automatically launches during the Linux boot process. No further configuration is required, however the application also has a desktop icon in case the user needs to launch the application on demand. For configuring other features of AD469x follow [this link].
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope.png" width="700" hspace="40"/><br>
 
@@ -160,7 +160,7 @@ This capture shows a signal source of 5 kHz with harmonic components.
 
 ### Shutting down the demo
 
-* Power down the target. Launch a Root Terminal. Type the following  
+* Power down the target. Launch a Root Terminal by double clicking on the root terminal icon. Type the following  
   
         $ poweroff  
 
