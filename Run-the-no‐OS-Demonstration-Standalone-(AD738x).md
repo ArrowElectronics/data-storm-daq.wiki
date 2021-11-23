@@ -78,9 +78,7 @@ There are a few software components that need to be installed in order to run th
 
 
 ## Run the demonstration standalone for no‐OS (AD738x)
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-no-OS-Demonstration-Standalone-(AD738x)) hardware configuration.
-
-Application will be automatically run on the system boot up. No configuration is required.
+Simply power up the unit. No additional configuration is required. The bare metal application runs automatically and continuously streams analog measurement results across the serial port to be received and displayed in the terminal program running on the separate Windows PC.
 
 _Note: The snapshot demo images are based on AD7380, But similarly it can be applicable for other AD738x platforms._
 
