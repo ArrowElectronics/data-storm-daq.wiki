@@ -185,15 +185,13 @@ This capture shows a signal source of 5 kHz with harmonic components in Continuo
 
 ### Software for the C demonstration
 
+**NOTE:** The C examples provided are only tested on a Linux environment as mentioned [here]. The following example is demonstrated using the Arrow Ubuntu-64bit VM provided in the build prerequisites [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/prerequisites-for-developers#install-the-vm-and-software).
+
 There are a few software components that need to be installed in order to run this demonstration successfully:
-
-#### Install GCC
-
-- Follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your host Windows PC.
 
 #### Install LibIIO - API library for IIO
 
-- Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+- Follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
 
 #### Run the C programs
 - Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad4696-iiostream.c) from the github repository
@@ -277,3 +275,4 @@ __[Return to AD469x Quick Start Guide](https://github.com/ArrowElectronics/data-
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
 [link]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
+[here]: <https://github.com/ArrowElectronics/libiio/tree/master/examples#libiio-examples>
