@@ -6,7 +6,7 @@ The DataStorm DAQ development kit can be run as a standalone desktop computer. T
 
 The AD469x demonstration uses AD4696&reg; Evaluation Platform in this configuration which is comprised of the following components:
 * Analog Devices [EV-AD4696-FMCZ] (also known as EVAL-AD4696-FMCZ) data converter board
-* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] ) (includes 12VDC power supply) 
+* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
 * Digilent&reg; [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
 * One (1) [BNC Male to SMB Female] Cable
@@ -25,7 +25,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD469xFMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD4696-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -36,10 +36,10 @@ The FMC_VADJ power rails provide power to the EVAL-AD469xFMCZ via the FMC interf
 Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
-* Insert the EVAL-AD469x-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+* Insert the EVAL-AD4696-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 * Attach the monitor to the DataStorm DAQ using an HDMI cable
 * Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
-* Connect the Signal Generator to the EVAL-AD469x-FMCZ SMA connectors
+* Connect the Signal Generator to the EVAL-AD4696-FMCZ SMA connectors
 * Ensure that Jumper JP11 is at position B to give onboard 5V reference, Jumper JP8 is in position A to give VADJ from FMC connector, Jumper JP7 is in position A to supply LDOin with AVDD.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/source_jumpers.png" hspace="20" width="300" />
@@ -49,7 +49,7 @@ Follow the steps in the order shown below.
 
 ## Signal Source
 
-AD469x is sixteen channel multiplexed ADC, but on EVAL-AD469x-FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch2 to ch15 is given a onboard fixed dc supply.For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD469x-FMCZ. So EVAL-AD469x-FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
+AD469x is sixteen channel multiplexed ADC, but on EVAL-AD4696-FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch2 to ch15 is given a onboard fixed dc supply. For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD4696-FMCZ. So EVAL-AD4696-FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
 
 The Analog Discovery 2 is used as a signal generator to drive the AD469x input.
 
@@ -76,7 +76,7 @@ _IIO Oscilloscope_ automatically launches during the Linux boot process. No furt
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-AD469x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
+Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad469x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope_chan_select.png" width="700" hspace="40"/><br>
 
@@ -94,7 +94,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 70 kHz with harmonic components.
+Note the information in the Marker window. This capture shows a signal source of 5 kHz with harmonic components in Continuous Mode and only Channel 0 enabled.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope_fft_with_markers.png" width="900" hspace="40"/><br>
 
@@ -125,7 +125,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_terminal_output.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 5 kHz with harmonic components.
+This capture shows a signal source of 5 kHz with harmonic components in Continuous Mode and only Channel 0 enabled.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_waveform_output.png" width="600" hspace="40"/><br>
 
@@ -179,3 +179,4 @@ __[Return to AD469x Quick Start Guide](https://github.com/ArrowElectronics/data-
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
 [this link]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-configuration-from-IIOscope>
+[link]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
