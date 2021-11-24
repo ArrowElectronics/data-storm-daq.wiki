@@ -1,13 +1,13 @@
-The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
+The DataStorm DAQ development kit can be run as a standalone desktop computer. This hardware configuration requires a keyboard, mouse, and HDMI monitor.
 
-## Configuration for local IIO Oscilloscope access
+## Configuration for standalone IIO Oscilloscope access
 
-The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
+<br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Int_digilent_2.png" width="1000"/>
 
 The AD7768 Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD7768FMCZ] data converter board
+* Analog Devices [EVAL-AD7768FMCZ] (also Known As EVAL-AD7768) data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -70,10 +70,9 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click __Run All__
 
 ## Run the demonstration standalone
+Power up the unit and wait approximately 60 seconds for the unit to be fully functional.
 
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD7768)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
-
-_IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
+_IIO Oscilloscope_ automatically launches during the Linux boot process. No further configuration is required, however the application also has a desktop icon in case the user needs to launch the application on demand.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default_ad7768.png" width="700" hspace="40"/><br>
 
@@ -107,7 +106,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 #### Review the Python source code
 
-- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+- Open a Terminal Emulator. To do this, either double click on the 'Terminal Emulator' icon on the Desktop or type CTRL + T.
 
         $ cd examples/python-examples
         $ thunar
@@ -116,8 +115,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 - Review the Python source code
 
-        - Double click on the file ad7768evb.py to review in the text editor
-        - Select your preferred channel (line 58/59 in image) to obtain readings from that specific channel
+        Double click on the file ad7768evb.py to review in the text editor
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_file_explorer_2.png" width="1000" hspace="40"/><br>
 
@@ -142,8 +140,7 @@ This capture shows a signal source of 5 kHz with harmonic components.
 
 - Review the C source code
 
-        - Double click on the file ad7768-iiostream.c to review in the text editor
-        - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
+        Double click on the file ad7768-iiostream.c to review in the text editor
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_file_explorer_2.png" width="1000" hspace="40"/><br>
 
@@ -161,7 +158,7 @@ This capture shows a signal source of 5 kHz with harmonic components.
 
 ### Shutting down the demo
 
-* Power down the target. Launch a Root Terminal. Type the following  
+* Power down the target. Launch a Root Terminal by double clicking on the root terminal icon. Type the following  
   
         $ poweroff  
 
