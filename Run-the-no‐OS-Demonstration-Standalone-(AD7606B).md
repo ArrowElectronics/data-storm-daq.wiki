@@ -4,12 +4,13 @@ In addition to the DataStorm DAQ development kit running either  in standalone m
 
 ### Configuration for no-OS software access
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD7606BFMCZ] data converter board
+* Analog Devices [EVAL-AD7606BFMCZ] (also Known As EVAL-AD7606B) data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh))(includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
-* One (1) [BNC Male to SMB Female] Cable
+* Two (2) [BNC Male to SMB Female] Cables
 * USB connectors
+* Separate Windows PC running Digilent WaveForms App and Terminal Program
 
 ### Configure BOOTSEL DIP Switches
 
@@ -74,9 +75,8 @@ There are a few software components that need to be installed in order to run th
 
 
 ## Run the demonstration standalone for no‐OS (AD7606B)
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-no-OS-Demonstration-Standalone-(AD7606B)#configuration-for-no-OS-software-access) hardware configuration.
+Simply power up the unit. No additional configuration is required. The bare metal application runs automatically and continuously streams analog measurement results across the serial port to be received and displayed in the terminal program running on the separate Windows PC.
 
-Application will be automatically run on the system boot up. No configuration is required.
 
 **Serial Interface**
 
