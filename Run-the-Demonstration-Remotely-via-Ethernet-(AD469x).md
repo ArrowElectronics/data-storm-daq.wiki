@@ -159,7 +159,7 @@ There are a few software components that need to be installed in order to run th
 
 #### Install LibIIO - API library for IIO
 
-- Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+- Download and run the latest LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases)
  
 #### Install PyADI-IIO and matplotlib 
 
@@ -173,9 +173,9 @@ There are a few software components that need to be installed in order to run th
 
 - Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad469x-fmcz.py) from the github repository
 
-- Run the Python source code. Open a CMD shell
+- Run the Python source code. Open a Windows CMD shell
 
-        $ python3 ad469x-fmcz.py
+        C:\Users\myuser\pyadi-iio\examples> python ad469x-fmcz.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_python_terminal_output.png" width="700" hspace="40"/><br>
 
