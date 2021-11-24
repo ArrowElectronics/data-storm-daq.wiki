@@ -1,12 +1,12 @@
-In addition to the DataStorm DAQ development kit running in standalone mode, it can also run while connected to computer remotely via an Ethernet cable.
+In addition to the DataStorm DAQ development kit running in standalone hardware configuration, it can also run while connected to computer remotely via an Ethernet cable.
 
 ### Configuration for remote IIO Oscilloscope access via ethernet
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_Ext_digilent_2.png" width="1000"/>
 
 The AD7768&reg; Evaluation Platform in this configuration is comprised of the following components:
-The AD7768 Evaluation Platform in this configuration is comprised of the following components:
-* Analog Devices [EVAL-AD7768FMCZ] data converter board
+
+* Analog Devices [EVAL-AD7768FMCZ] (also Known As EVAL-AD7768) data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
 * Host Windows PC with IIO Oscilloscope and Digilent WaveForms App installed
 * Ethernet Cable
@@ -71,13 +71,13 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 
 There are a few software components that need to be installed in order to run this demo successfully:
 
-1. [IIO Oscilloscope&trade;](#iio-oscilloscope)
+1. IIO Oscilloscope&trade;
 2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/) 
 
 #### IIO Oscilloscope&trade;
 
-IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded for Windows or Linux from this web site: 
-https://github.com/analogdevicesinc/iio-oscilloscope/releases (Download and install v0.13)
+IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded from this web site: 
+https://github.com/analogdevicesinc/iio-oscilloscope/releases/download/v0.13-master/adi-osc-setup.exe  (Download and install v0.13)
 
 ### Define the host PC IP address
 
@@ -92,7 +92,7 @@ A wired ethernet point-to-point connection between the host PC and the embedded 
 ### Connect to the target terminal
 
 * A wired Micro USB serial port connection between the host PC and the embedded target is required
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Launch a terminal program (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
@@ -103,6 +103,8 @@ Type the following at the terminal prompt to set the target IP address
 * $ ifconfig eth0 192.168.0.2 up 
 
 ### Launch IIO Oscilloscope
+
+Double click the IIO Oscilloscope application icon on the host Windows PC.
 
 ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserName/Appdata/Local directory. The next time IIO Oscilloscope is opened, the existence of this file delays connection to the target. It is recommended to delete the .osc_profile.ini (if it exists) prior to launching IIO Oscilloscope.
 
@@ -141,7 +143,7 @@ Note the information in the Marker window. This capture shows a signal source of
 
 There are a few software components that need to be installed in order to run this demonstration successfully:
 
-#### Install Python 3.7 (on Windows platform only)
+#### Install Python 3.7 
 
 - Download [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) and run the installer
 
@@ -153,20 +155,18 @@ There are a few software components that need to be installed in order to run th
 
 #### Install PIP
 
-- For Linux platforms, use the relevant package managers to install python3 pip packages. For Debian-based distributions, follow [this](https://www.geeksforgeeks.org/how-to-install-pip-in-linux/) tutorial to install the same.
-- For Windows platforms, use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
+- Use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
 
 #### Install LibIIO - API library for IIO
 
-- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
-- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+- Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
  
 #### Install PyADI-IIO and matplotlib 
 
-- Open a CMD shell. 
+- Open a Windows CMD shell. 
 
-        > pip install pyadi-iio
-        > python -m pip install -U matplotlib
+        C:\Users\myuser> pip install pyadi-iio
+        C:\Users\myuser> python -m pip install -U matplotlib
 
 
 #### Download Python source code
@@ -189,13 +189,8 @@ There are a few software components that need to be installed in order to run th
 
 #### Install GCC
 
-- For Windows machines, follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your windows machine
-- For Linux machines, run the relevant commands depending on distribution to install GCC and its related dependencies
+- Follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your host Windows PC
 
-#### Install LibIIO - API library for IIO
-
-- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
-- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 #### Run the C programs
 - Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad7768-iiostream.c) from the github repository
