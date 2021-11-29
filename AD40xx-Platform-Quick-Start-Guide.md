@@ -8,14 +8,14 @@ There are also two possible hardware configurations:
 1. DataStorm DAQ runs standalone.
 1. DataStorm DAQ runs remotely via Ethernet.
 
-To run a demo, first [Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD40xx)) then select one of the following supported demo configurations.
+To run a demo, first [prepare and install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD40xx)) then select one of the following supported demo configurations.
 
 
 ## Supported Demo Configurations
 
 | | Standalone HW Config | Ethernet HW Config |
 | :--------- | :----- | :----- |
-| Linux SW Env | [Run the Linux Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone) | [Run the Linux Demonstration Remotely via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet) |
+| Linux SW Env | [Standalone with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone) | [Remote Ethernet with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet) |
 | Baremetal SW Env | [Standalone Baremetal](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD40xx)) | not supported |
 
 <br>  
