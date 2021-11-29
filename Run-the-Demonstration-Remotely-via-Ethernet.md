@@ -184,18 +184,13 @@ This capture shows a signal source of 25 kHz with harmonic components.
 
 ### Software for the C demonstration
 
+**NOTE:** The C examples provided are only tested on a Linux environment as mentioned [here](https://github.com/ArrowElectronics/libiio/tree/master/examples#libiio-examples). The following example is demonstrated using the Arrow Ubuntu-64bit VM provided in the build prerequisites [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/prerequisites-for-developers#install-the-vm-and-software).
+
 There are a few software components that need to be installed in order to run this demonstration successfully:
-
-#### Install GCC
-
-- For Windows machines, follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your windows machine
-- For Linux machines, run the relevant commands depending on distribution to install GCC and its related dependencies
 
 #### Install LibIIO - API library for IIO
 
-- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
-- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
-
+- Follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
 #### Run the C programs
 - Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad4020-iiostream.c) from the github repository
 
