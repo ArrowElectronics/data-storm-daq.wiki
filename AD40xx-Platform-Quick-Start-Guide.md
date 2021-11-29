@@ -15,7 +15,7 @@ To run a demo, first [prepare and install the SD Card](https://github.com/ArrowE
 
 | | Standalone HW Config | Ethernet HW Config |
 | :--------- | :----- | :----- |
-| Linux SW Env | [Standalone with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone) | [Remote Ethernet with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet) |
+| Linux SW Env | [Standalone with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD40xx)) | [Remote Ethernet with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD40xx)) |
 | Baremetal SW Env | [Standalone Baremetal](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-NO%E2%80%90OS-(AD40xx)) | not supported |
 
 <br>  
