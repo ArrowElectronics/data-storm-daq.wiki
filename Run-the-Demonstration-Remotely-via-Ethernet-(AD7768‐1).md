@@ -183,7 +183,7 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 ### Software for the C demonstration
 
-**NOTE:** The C examples provided are only tested on a Linux environment as mentioned [here]. The following example is demonstrated using the Arrow Ubuntu-64bit VM provided in the build prerequisites [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/prerequisites-for-developers#install-the-vm-and-software).
+**NOTE:** The C examples provided are only tested on a Linux environment as mentioned [here](https://github.com/ArrowElectronics/libiio/tree/master/examples#libiio-examples). The following example is demonstrated using the Arrow Ubuntu-64bit VM provided in the build prerequisites [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/prerequisites-for-developers#install-the-vm-and-software).
 
 There are a few software components that need to be installed in order to run this demonstration successfully:
 
