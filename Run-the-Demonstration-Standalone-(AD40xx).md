@@ -1,4 +1,4 @@
-The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
+The DataStorm DAQ development kit can be run as a standalone desktop computer. This hardware configuration requires a keyboard, mouse, and HDMI monitor.
 
 ### Configuration for local IIO Oscilloscope access
 
@@ -9,7 +9,7 @@ The AD40xx Evaluation Platform in this configuration is comprised of the followi
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)) (includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
-* Two (2) [BNC to SMA] Cables
+* Two (2) [BNC Male to SMA Female] Cables
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
@@ -35,13 +35,13 @@ The FMC_VADJ power rails provide power to the EVAL-AD4020FMCZ via the FMC interf
 
 Follow the steps in the order shown below.
 
-1. Insert the Micro SD card into the SD card slot
-1. Insert the EVAL-AD4020FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
-1. Attach the monitor to the DataStorm DAQ using an HDMI cable
-1. Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
-1. Connect the Signal Generator to the EVAL-AD4020FMCZ SMA connectors
-1. Connect the power supply to the DataStorm DAQ
-1. Plug the AC-DC adapter into an AC outlet
+   - Insert the Micro SD card into the SD card slot
+   - Insert the EVAL-AD4020FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+   - Attach the monitor to the DataStorm DAQ using an HDMI cable
+   - Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
+   - Connect the Signal Generator to the EVAL-AD4020FMCZ SMA connectors
+   - Connect the power supply to the DataStorm DAQ
+   - Plug the AC-DC adapter into an AC outlet
 
 
 ### Signal Source
@@ -66,9 +66,9 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 
 ## Run the demonstration standalone
 
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(AD40xx)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
+Power up the unit and wait approximately 60 seconds for the unit to be fully functional.
 
-_IIO Oscilloscope_ will be automatically launched on the system desktop. No configuration is required.
+_IIO Oscilloscope_ automatically launches during the Linux boot process. No further configuration is required, however the application also has a desktop icon in case the user needs to launch the application on demand.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default.png" width="700" hspace="40"/><br>
 
@@ -80,7 +80,7 @@ Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check 
 
 ### Capture Time Domain Signals
 
-Press the Capture / Stop button to begin the capture process. After viewing the waveform press the button again to stop the capture.
+Select an appropriate number of Time Domain samples in the Plot Type window. Press the Capture / Stop button to begin the capture process. After viewing the waveform press the button again to stop the capture.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/time_domain_100khz.png" width="800" hspace="40"/><br>
 
@@ -100,7 +100,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 #### Review the Python source code
 
-- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+- Open a Terminal Emulator. To do this, either double click on the 'Terminal Emulator' icon on the Desktop or type CTRL + T.
 
         $ cd examples/python-examples
         $ thunar
@@ -167,7 +167,7 @@ __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-
 
 [EVAL-AD4020FMCZ]: <https://www.arrow.com/en/products/eval-ad4020fmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
-[BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
+[BNC Male to SMA Female]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
