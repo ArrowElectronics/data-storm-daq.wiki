@@ -183,12 +183,13 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 ### Software for the C demonstration
 
+**NOTE:** The C examples provided are only tested on a Linux environment as mentioned [here](https://github.com/ArrowElectronics/libiio/tree/master/examples#libiio-examples). The following example is demonstrated using the Arrow Ubuntu-64bit VM provided in the build prerequisites [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/prerequisites-for-developers#install-the-vm-and-software).
+
 There are a few software components that need to be installed in order to run this demonstration successfully:
 
-#### Install GCC
+#### Install LibIIO - API library for IIO
 
-- Follow [these](https://preshing.com/20141108/how-to-install-the-latest-gcc-on-windows/) instructions to install GCC on your host Windows PC
-
+- Follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
 
 
 #### Run the C programs
