@@ -33,11 +33,11 @@ The FMC_VADJ power rails provide power to the EVAL-AD4020FMCZ via the FMC interf
 
 Follow the steps in the order shown below.
 
-1. Insert the Micro SD card into the SD card slot
-1. Insert the EVAL-AD4020FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
-1. Connect the Signal Generator to the EVAL-AD4020FMCZ SMA connectors
-1. Connect the power supply to the DataStorm DAQ
-1. Plug the AC-DC adapter into an AC outlet
+   - Insert the Micro SD card into the SD card slot
+   - Insert the EVAL-AD4020FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+   - Connect the Signal Generator to the EVAL-AD4020FMCZ SMA connectors
+   - Connect the power supply to the DataStorm DAQ
+   - Plug the AC-DC adapter into an AC outlet
 
 
 ### Signal Source
@@ -70,15 +70,13 @@ There are a few software components that need to be installed in order to run th
 ### Connect to the target terminal
 
 * A wired Micro USB serial port connection between the host PC and the embedded target is required
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Launch a terminal program like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/) or [Putty](https://www.putty.org/) and connect via a __serial port__ to interact with the demo
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
 
 ## Run the demonstration standalone for no‐OS (AD4020)
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(AD40xx)#configuration-for-no-os-software-access) hardware configuration.
-
-Application will be automatically run on the system boot up. No configuration is required.
+Simply power up the unit. No additional configuration is required. The bare metal application runs automatically and streams analog measurement results across the serial port to be received and displayed in the terminal program running on the separate Windows PC.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad4020/ad4020_offload_adc_data_noos.png" width="900" hspace="40"/><br>
 
@@ -90,7 +88,7 @@ __[Return to AD40XX Quick Start Guide](https://github.com/ArrowElectronics/data-
 
 [EVAL-AD4020FMCZ]: <https://www.arrow.com/en/products/eval-ad4020fmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>  
-[BNC to SMA]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
+[BNC Male to SMB Female]: <https://www.arrow.com/en/products/245101-04-m0.50/amphenol-rf>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
