@@ -20,11 +20,11 @@ _**or**_
 
 1. Select the appropriate ___Image File___ as per the ADC. 
 
-   Navigate to ad7380_tei0022_03_adi_hdmi_20211201 for AD7380.
+   Navigate to _ad7380_tei0022_03_adi_hdmi_20211201_ for AD7380.
 
    _**or**_
 
-   Navigate to ad7381_tei0022_03_adi_hdmi_20211201 for AD7381.
+   Navigate to _ad7381_tei0022_03_adi_hdmi_20211201_ for AD7381.
 
 
 1. Press the ___Write___ button
