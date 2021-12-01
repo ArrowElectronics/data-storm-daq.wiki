@@ -4,9 +4,9 @@ This can be done with a Windows host. Follow the instructions included in the ca
 ### Copy the bootable image to the SD card using a Windows host
 
 1. Download the SD card image as per one of below desired ADC from AD738x family: \
-For using AD7380 ADC [ad7380_tei0022_03_adi_hdmi_20210930.tar.gz](https://datastorm-daq.s3.ap-south-1.amazonaws.com/ad7380_tei0022_03_adi_hdmi_20210930.tar.gz) <br>
+For using AD7380 ADC [ad7380_tei0022_03_adi_hdmi_20211201.tar.gz](https://datastormdaq.s3.us-east-2.amazonaws.com/ad7380_tei0022_03_adi_hdmi_20211201.tar.gz) <br>
 _**or**_
-<br>For using AD7381 ADC [ad7381_tei0022_03_adi_hdmi_20210930.tar.gz](https://datastorm-daq.s3.ap-south-1.amazonaws.com/ad7381_tei0022_03_adi_hdmi_20210930.tar.gz)
+<br>For using AD7381 ADC [ad7381_tei0022_03_adi_hdmi_20211201.tar.gz](https://datastormdaq.s3.us-east-2.amazonaws.com/ad7381_tei0022_03_adi_hdmi_20211201.tar.gz)
                                                      
                                                          
 
@@ -20,11 +20,11 @@ _**or**_
 
 1. Select the appropriate ___Image File___ as per the ADC. 
 
-   Navigate to ad7380_tei0022_03_adi_hdmi_20210930 for AD7380.
+   Navigate to ad7380_tei0022_03_adi_hdmi_20211201 for AD7380.
 
    _**or**_
 
-   Navigate to ad7381_tei0022_03_adi_hdmi_20210930 for AD7381.
+   Navigate to ad7381_tei0022_03_adi_hdmi_20211201 for AD7381.
 
 
 1. Press the ___Write___ button
