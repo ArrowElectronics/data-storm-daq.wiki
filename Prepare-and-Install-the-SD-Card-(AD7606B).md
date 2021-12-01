@@ -4,9 +4,9 @@ This can be done with a Windows host. Follow the instructions included in the ca
 ### Copy the bootable image to the SD card using a Windows host
 
 1. Download the SD card image as per one of below desired interface: \
-For using AD7606B serial interface [ad7606b_tei0022_03_adi_hdmi_20210831_serial.tar.gz](https://datastorm-daq.s3.ap-south-1.amazonaws.com/ad7606b_tei0022_03_adi_hdmi_20210831_serial.tar.gz) \
+For using AD7606B serial interface [ad7606b_tei0022_03_adi_hdmi_20211201_serial.tar.gz](https://datastormdaq.s3.us-east-2.amazonaws.com/ad7606b_tei0022_03_adi_hdmi_20211201_serial.tar.gz) \
                                                           _**or**_ \
-For using AD7606B parallel interface [ad7606b_tei0022_03_adi_hdmi_20210831_parallel.tar.gz](https://datastorm-daq.s3.ap-south-1.amazonaws.com/ad7606b_tei0022_03_adi_hdmi_20210831_parallel.tar.gz)
+For using AD7606B parallel interface [ad7606b_tei0022_03_adi_hdmi_20211201_parallel.tar.gz](https://datastormdaq.s3.us-east-2.amazonaws.com/ad7606b_tei0022_03_adi_hdmi_20211201_parallel.tar.gz)
 
 1. Extract the SD card image from the binaries archive using [7-Zip  ](https://www.7-zip.org/download.html)
   
@@ -17,9 +17,9 @@ For using AD7606B parallel interface [ad7606b_tei0022_03_adi_hdmi_20210831_paral
 4. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
 1. Select the appropriate ___Image File___ as per desired interface used. \
-Navigate to _ad7606b_tei0022_03_adi_hdmi_20210831_serial_  if using serial interface. \
+Navigate to _ad7606b_tei0022_03_adi_hdmi_20211201_serial_  if using serial interface. \
 **_or_** \
-Navigate to _ad7606b_tei0022_03_adi_hdmi_20210831_parallel_  if using parallel interface. 
+Navigate to _ad7606b_tei0022_03_adi_hdmi_20211201_parallel_  if using parallel interface. 
 
 1. Press the ___Write___ button
 
