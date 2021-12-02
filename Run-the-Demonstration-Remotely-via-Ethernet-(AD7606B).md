@@ -175,7 +175,7 @@ There are a few software components that need to be installed in order to run th
 
         C:\Users\myuser\pyadi-iio\examples> python ad7606b-fmcz.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_script_run_2.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_script_run_2.png" width="700" hspace="40"/><br>
 
 This capture shows a signal source of 10 kHz with harmonic components.
 
@@ -199,13 +199,13 @@ There are a few software components that need to be installed in order to run th
 
         $ gcc ad7606b-iiostream.c -o ad7606b-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_compile_3.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_compile_3.png" width="600" hspace="40"/><br>
 
 - Run the C executable (use your relevant target IP address here)
 
         $ ./ad7606b-iiostream ip:192.168.0.2
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_output_4.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_output_4.png" width="600" hspace="40"/><br>
 
 ### Software for the MATLAB demonstration
 
