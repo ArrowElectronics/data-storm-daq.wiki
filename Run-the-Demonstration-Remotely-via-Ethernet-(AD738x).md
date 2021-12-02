@@ -179,7 +179,7 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 
         C:\Users\myuser\pyadi-iio\examples> python ad7380fmcz.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_remote_terminal.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_remote_terminal.png" width="700" hspace="40"/><br>
 
 This capture shows a signal source of 100 kHz with harmonic components.
 
@@ -202,13 +202,13 @@ There are a few software components that need to be installed in order to run th
 
         $ gcc ad7380-iiostream.c -o ad7380-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_remote_compile.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_remote_compile.png" width="600" hspace="40"/><br>
 
 - Run the C executable (use your relevant target IP address here)
 
         $ ./ad7380-iiostream ip:192.168.0.2
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_remote_output.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_remote_output.png" width="600" hspace="40"/><br>
 
 ### Software for the MATLAB demonstration
 
