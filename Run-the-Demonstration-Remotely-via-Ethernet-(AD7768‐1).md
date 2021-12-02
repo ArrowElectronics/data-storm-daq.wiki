@@ -171,9 +171,9 @@ There are a few software components that need to be installed in order to run th
 
 - Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad7768evb-1.py) from the github repository
 
-- Run the Python source code. Open a CMD shell
+- Run the Python source code. Open a Windows CMD shell
 
-        $ python3 ad7768evb-1.py
+        C:\Users\myuser\pyadi-iio\examples> python ad7768evb-1.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_terminal_2.png" width="500" hspace="40"/><br>
 
@@ -197,6 +197,8 @@ There are a few software components that need to be installed in order to run th
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
         $ gcc ad7768-1-iiostream.c -o ad7768-1-iiostream -liio
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_c_remote_terminal_compile.png" width="600" hspace="40"/><br>
 
 - Run the C executable (use your relevant target IP address here)
 
