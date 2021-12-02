@@ -171,9 +171,9 @@ There are a few software components that need to be installed in order to run th
 
 - Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad7606b-fmcz.py) from the github repository
 
-- Run the Python source code. Open a CMD shell
+- Run the Python source code. Open a Windows CMD shell
 
-        $ python3 ad7606b-fmcz.py
+        C:\Users\myuser\pyadi-iio\examples> python ad7606b-fmcz.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_script_run_2.png" width="500" hspace="40"/><br>
 
