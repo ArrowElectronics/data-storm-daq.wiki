@@ -156,12 +156,11 @@ There are a few software components that need to be installed in order to run th
 
 #### Install PIP
 
--Use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
+- Use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
 
 #### Install LibIIO - API library for IIO
 
-- For Linux platforms, follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
-- For Windows platforms, download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
+- Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
  
 #### Install PyADI-IIO and matplotlib 
 
@@ -176,9 +175,9 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 
 - Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad7380fmcz.py) from the github repository
 
-- Run the Python source code. Open a CMD shell
+- Run the Python source code. Open a Windows CMD shell
 
-        $ python3 ad7380fmcz.py
+        C:\Users\myuser\pyadi-iio\examples> python ad7380fmcz.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_remote_terminal.png" width="500" hspace="40"/><br>
 
