@@ -172,13 +172,13 @@ There are a few software components that need to be installed in order to run th
 
 - Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad4020evb.py) from the github repository
 
-- Run the Python source code. Open a CMD shell
+- Run the Python source code. Open a Windows CMD shell
 
-        C:\Users\myuser\pyadi-iio\examples> python3 ad4020evb.py
+        C:\Users\myuser\pyadi-iio\examples> python ad4020evb.py
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_remote_terminal_script_run_2.png" width="700" hspace="40"/><br>
 
 This capture shows a signal source of 25 kHz with harmonic components.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_remote_terminal_script_run_2.png" width="500" hspace="40"/><br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_remote_output_3.png" width="500" hspace="40"/><br>
 
