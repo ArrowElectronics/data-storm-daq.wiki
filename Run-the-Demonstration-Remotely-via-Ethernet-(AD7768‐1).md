@@ -175,7 +175,7 @@ There are a few software components that need to be installed in order to run th
 
         C:\Users\myuser\pyadi-iio\examples> python ad7768evb-1.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_terminal_2.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_python_remote_terminal_2.png" width="700" hspace="40"/><br>
 
 This capture shows a signal source of 10 kHz with harmonic components.
 
