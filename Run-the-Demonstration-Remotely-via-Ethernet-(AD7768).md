@@ -171,13 +171,13 @@ There are a few software components that need to be installed in order to run th
 
 #### Download Python source code
 
-- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad7768evb.py) from the github repository
+- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad7768evb.py) from the GitHub repository
 
-- Run the Python source code. Open a CMD shell
+- Run the Python source code. Open a Windows CMD shell
 
-        $ python3 ad7768evb.py
+        C:\Users\myuser\pyadi-iio\examples> python ad7768evb.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_remote_script_run_2.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_remote_script_run_2.png" width="700" hspace="40"/><br>
 
 This capture shows a signal source of 5 kHz with harmonic components.
 
