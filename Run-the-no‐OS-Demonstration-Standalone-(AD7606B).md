@@ -68,8 +68,8 @@ There are a few software components that need to be installed in order to run th
 
 ### Connect to the target terminal
 
-* A wired Micro USB serial port connection between the host PC and the embedded target is required
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* A wired Micro USB serial port connection between the separate Windows PC and the embedded target is required
+* Launch a terminal program like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/) or [Putty](https://www.putty.org/) and connect via a __serial port__ to interact with the demo
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
