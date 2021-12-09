@@ -35,7 +35,7 @@ Follow the steps in the order shown below.
 * Insert the Micro SD card into the SD card slot
 * Insert the EVAL-AD738xFMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 * Connect the Signal Generator to the EVAL-AD738xFMCZ SMA connectors
-* Ensure that Jumper LK4 is on position 3,4 for setting external reference to +3.3V, Jumper LK3 is in position 1,2 to to get +12V from FMC on the EVAL-AD738xFMCZ board, Jumper LK5 is in position 3,4 to get onboard vlogic supply on AD738x.Ensure Jumper LK1 & LK2 is in position 1,2.
+* Ensure that Jumper LK4 is on position 3, 4 for setting external reference to +3.3V, Jumper LK3 is in position 1,2 to to get +12V from FMC on the EVAL-AD738xFMCZ board, Jumper LK5 is in position 3, 4 to get onboard vlogic supply on AD738x. Ensure Jumper LK1 & LK2 is in position 1, 2.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers.png" hspace="20" width="300" />
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers1.png" hspace="20" width="350" />
@@ -71,8 +71,8 @@ There are a few software components that need to be installed in order to run th
 
 ### Connect to the target terminal
 
-* A wired Micro USB serial port connection between the host PC and the embedded target is required
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* A wired Micro USB serial port connection between the separate Windows PC and the embedded target is required
+* Launch a terminal program like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/) or [Putty](https://www.putty.org/) and connect via a __serial port__ to interact with the demo
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
@@ -86,7 +86,6 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 <br>
 
 _NOTE:_ [HDL design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture) for AD738x is based on 2-wire mode (SDIx2) for max ADC data throughput. The no-OS driver supports 2-wire and 1-wire mode upto 2MSPS and 1MSPS throughputs respectively.<br>
-<br>
 
 ***
 
