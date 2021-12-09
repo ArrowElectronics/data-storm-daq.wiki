@@ -51,7 +51,7 @@ Follow the steps in the order shown below.
 
 ## Signal Source
 
-The AD738x requires a Differential signal from a signal source. The EVAL-AD738xFMCZ, in its default configuration, requires the input signal to be centered around VCM=3.3V/2 (as in yellow tag #5 below). Connect the Differential signal source to VIN+ and VIN- input of EVAL-AD738xFMCZ.
+The AD738x requires a Differential signal from a signal source. The EVAL-AD738x-FMCZ, in its default configuration, requires the input signal to be centered around VCM=3.3V/2 (as in yellow tag #5 below). Connect the Differential signal source to VIN+ and VIN- input of the EVAL-AD738x-FMCZ.
 
 Install (if not already done) the [Digilent WaveForms] App.
 
@@ -110,7 +110,7 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 
 #### Review the Python source code
 
-- Open a Terminal Emulator. To do this, either double click on the 'Terminal Emulator' icon on the Desktop or type CTRL +T.
+- Open a Terminal. To do this, either double click on the 'Terminal Emulator' icon on the Desktop or type CTRL +T.
 
         $ cd examples/python-examples
         $ thunar
@@ -136,7 +136,7 @@ This capture shows a signal source of 100 kHz with harmonic components.
 
 #### Review the C source code
 
-- Open a Terminal Emulator. Double click on the 'Terminal Emulator' icon on the Desktop
+- Open a Terminal. To do this, either double click on the 'Terminal Emulator' icon on the Desktop or type CTRL +T.
 
         $ cd examples/c-examples
         $ thunar
