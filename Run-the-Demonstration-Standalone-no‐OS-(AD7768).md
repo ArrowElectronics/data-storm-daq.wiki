@@ -1,8 +1,8 @@
 In addition to the DataStorm DAQ development kit running either in standalone mode or remotely via Ethernet cable, it can also run for no-OS software while connected to computer via an usb cable.
 
-## Configuration for no-OS software access
-
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_platform_noOS_digilent_2.png" width="1000"/>
+
+## Configuration for no-OS software access
 
 The AD7768 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7768FMCZ] data converter board
@@ -70,16 +70,14 @@ There are a few software components that need to be installed in order to run th
 
 ### Connect to the target terminal
 
-* A wired Micro USB serial port connection between the host PC and the embedded target is required
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* A wired Micro USB serial port connection between the separate Windows PC and the embedded target is required
+* Launch a terminal program like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/) or [Putty](https://www.putty.org/) and connect via a __serial port__ to interact with the demo
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
 
 ## Run the demonstration standalone for no‐OS
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(AD7768)#configuration-for-no-os-software-access) hardware configuration.
-
-Application will be automatically run on the system boot up. No configuration is required.
+Simply power up the unit. No additional configuration is required. The bare metal application runs automatically and continuously streams analog measurement results across the serial port to be received and displayed in the terminal program running on the separate Windows PC.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768/ad7768_no-OS_output.png?raw=true" width="900"/><br>
 
@@ -87,6 +85,7 @@ Application will be automatically run on the system boot up. No configuration is
 
 __[Return to AD7768 Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-Platform-Quick-Start-Guide)__
 
+<br>
 
 [EVAL-AD7768FMCZ]: <https://www.arrow.com/en/products/eval-ad7768fmcz/analog-devices?q=EVAL-AD7768FMCZ>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
