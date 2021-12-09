@@ -5,7 +5,7 @@ The DataStorm DAQ development kit can be run as a standalone desktop computer. T
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Int_digilent_2.png" width="1000"/>
 
 The AD469x demonstration uses AD4696&reg; Evaluation Platform in this configuration which is comprised of the following components:
-* Analog Devices [EV-AD4696-FMCZ] (also known as EVAL-AD4696-FMCZ) data converter board
+* Analog Devices [EVAL-AD4696] (also known as EVAL-AD4696FMCZ) data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
 * Digilent&reg; [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -25,7 +25,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD4696-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD4696FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -36,10 +36,10 @@ The FMC_VADJ power rails provide power to the EVAL-AD4696-FMCZ via the FMC inter
 Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
-* Insert the EVAL-AD4696-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+* Insert the EVAL-AD4696FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 * Attach the monitor to the DataStorm DAQ using an HDMI cable
 * Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
-* Connect the Signal Generator to the EVAL-AD4696-FMCZ SMA connectors
+* Connect the Signal Generator to the EVAL-AD4696FMCZ SMA connectors
 * Ensure that Jumper JP11 is at position B to give onboard 5V reference, Jumper JP8 is in position A to give VADJ from FMC connector, Jumper JP7 is in position A to supply LDOin with AVDD.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/source_jumpers.png" hspace="20" width="300" />
@@ -49,7 +49,7 @@ Follow the steps in the order shown below.
 
 ## Signal Source
 
-AD469x is sixteen channel multiplexed ADC, but on EVAL-AD4696-FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch2 to ch15 is given a onboard fixed dc supply. For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD4696-FMCZ. So EVAL-AD4696-FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
+AD469x is sixteen channel multiplexed ADC, but on EVAL-AD4696FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch2 to ch15 is given a onboard fixed dc supply. For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD4696FMCZ. So EVAL-AD4696FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
 
 The Analog Discovery 2 is used as a signal generator to drive the AD469x input.
 
@@ -169,9 +169,9 @@ This capture shows a signal source of 5 kHz with harmonic components in Continuo
 ***
 
 __[Return to AD469x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-Quick-Start-Guide)__
+<br>
 
-[EVAL-AD469x-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
-[EV-AD4696-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
+[EVAL-AD4696]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
