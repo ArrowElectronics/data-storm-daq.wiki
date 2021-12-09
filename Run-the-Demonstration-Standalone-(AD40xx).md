@@ -1,8 +1,9 @@
 The DataStorm DAQ development kit can be run as a standalone desktop computer. This hardware configuration requires a keyboard, mouse, and HDMI monitor.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int_digilent_2.png" width="1000"/>
+## Configuration for local IIO Oscilloscope access
+<br>
 
-### Configuration for local IIO Oscilloscope access
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_platform_Int_digilent_2.png" width="1000"/>
 
 The AD40xx Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD4020FMCZ] data converter board
