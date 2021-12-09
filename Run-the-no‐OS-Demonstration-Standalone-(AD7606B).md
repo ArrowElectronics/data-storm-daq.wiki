@@ -5,7 +5,7 @@ In addition to the DataStorm DAQ development kit running either  in standalone m
 ### Configuration for no-OS software access
 The AD7606B Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-AD7606BFMCZ] (also Known As EVAL-AD7606B) data converter board
-* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh))(includes 12VDC power supply) 
+* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)) (includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
 * Two (2) [BNC Male to SMB Female] Cables
