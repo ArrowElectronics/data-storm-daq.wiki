@@ -6,7 +6,7 @@ In addition to the DataStorm DAQ development kit running in standalone hardware 
 
 The AD738x demonstration uses AD7380&reg; or AD7381&reg; Evaluation Platform in this configuration which is comprised of the following components:
 
-* Analog Devices [EVAL-AD7380-FMCZ] or [EVAL-AD7381-FMCZ] data converter board
+* Analog Devices [EVAL-AD7380FMCZ] or [EVAL-AD7381FMCZ] data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
 * Host Windows PC with IIO Oscilloscope and Digilent WaveForms App installed
 * Ethernet Cable
@@ -25,7 +25,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD738x-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD738xFMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -35,11 +35,11 @@ The FMC_VADJ power rails provide power to the EVAL-AD738x-FMCZ via the FMC inter
 
 Follow the steps in the order shown below.
    - Insert the Micro SD card into the SD card slot
-   - Insert the EVAL-AD738x-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+   - Insert the EVAL-AD738xFMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
    - Attach PC via ethernet cable
    - Attach the Micro USB cable
-   - Connect the Signal Generator to the EVAL-AD738x-FMCZ SMA connectors (channel 0)
-   - Ensure that Jumper LK4 is on position 3,4 for setting external reference to +3.3V, Jumper LK3 is in position 1,2 to to get +12V from FMC on the EVAL-AD738x-FMCZ board, Jumper LK5 is in position 3,4 to get onboard vlogic supply on AD738x.Ensure Jumper LK1 & LK2 is in position 1,2.
+   - Connect the Signal Generator to the EVAL-AD738xFMCZ SMA connectors (channel 0)
+   - Ensure that Jumper LK4 is on position 3,4 for setting external reference to +3.3V, Jumper LK3 is in position 1,2 to to get +12V from FMC on the EVAL-AD738xFMCZ board, Jumper LK5 is in position 3,4 to get onboard vlogic supply on AD738x. Ensure Jumper LK1 & LK2 is in position 1,2.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers.png" hspace="20" width="300" />
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/source_jumpers1.png" hspace="20" width="350" />
@@ -49,7 +49,7 @@ Follow the steps in the order shown below.
 
 ### Signal Source
 
-The AD738x requires a Differential signal from a signal source. The EVAL-AD738x-FMCZ, in its default configuration, requires the input signal to be centered around VCM=3.3V/2 (as in yellow tag #5 below). Connect the Differential signal source to VIN+ and VIN- input of the EVAL-AD738x-FMCZ.
+The AD738x requires a Differential signal from a signal source. The EVAL-AD738xFMCZ, in its default configuration, requires the input signal to be centered around VCM=3.3V/2 (as in yellow tag #5 below). Connect the Differential signal source to VIN+ and VIN- input of the EVAL-AD738xFMCZ.
 
 Install (if not already done) the [Digilent WaveForms] App.
 
@@ -264,9 +264,10 @@ This capture shows a signal source of 100 kHz in Channel 0 with harmonic compone
 ***
 
 __[Return to AD738x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Quick-Start-Guide)__
+<br>
 
-[EVAL-AD7380-FMCZ]: <https://www.arrow.com/en/products/eval-ad7380fmcz/analog-devices>
-[EVAL-AD7381-FMCZ]: <https://www.arrow.com/en/products/eval-ad7381fmcz/analog-devices>
+[EVAL-AD7380FMCZ]: <https://www.arrow.com/en/products/eval-ad7380fmcz/analog-devices>
+[EVAL-AD7381FMCZ]: <https://www.arrow.com/en/products/eval-ad7381fmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 [BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
