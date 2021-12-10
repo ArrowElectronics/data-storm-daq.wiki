@@ -128,12 +128,12 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 
         $ python3 ad7380fmcz.py
 
-_**NOTE**: The following images show the output data from Channel 0 of the 2 available channels in AD738x. The output from other channel can be obtained in a similar method by defining the relevant channel number in the given source code._
-<br>
-
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_terminal.png" width="600" hspace="40"/><br>
 
 This capture shows a signal source of 100 kHz with harmonic components.
+
+_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD738x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+<br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_output.png" width="600" hspace="40"/><br>
 
@@ -163,7 +163,7 @@ This capture shows a signal source of 100 kHz with harmonic components.
 
         $ ./ad7380-iiostream
 
-_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD738x. The output from other channel can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD738x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_output.png" width="600" hspace="40"/><br>
