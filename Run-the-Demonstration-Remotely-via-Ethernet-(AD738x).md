@@ -183,6 +183,9 @@ _Note: The snapshot demo images are based on AD7380, But similarly it can be app
 
 This capture shows a signal source of 100 kHz with harmonic components.
 
+_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD738x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+<br>
+
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_python_example_remote_output.png" width="500" hspace="40"/><br>
 
 ### Software for the C demonstration
@@ -207,6 +210,9 @@ There are a few software components that need to be installed in order to run th
 - Run the C executable (use your relevant target IP address here)
 
         $ ./ad7380-iiostream ip:192.168.0.2
+
+_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD738x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+<br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad738x/ad738x_c_example_remote_output.png" width="600" hspace="40"/><br>
 
