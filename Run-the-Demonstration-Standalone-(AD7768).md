@@ -128,7 +128,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 This capture shows a signal source of 5 kHz with harmonic components.
 
-_**NOTE**: The following image shows the output data from Channel 4 of the 8 available channels in AD7768. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 3 of the 8 available channels in AD7768. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_output_4.png" width="600" hspace="40"/><br>
