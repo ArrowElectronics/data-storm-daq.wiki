@@ -179,6 +179,9 @@ There are a few software components that need to be installed in order to run th
 
 This capture shows a signal source of 10 kHz with harmonic components.
 
+_**NOTE**: The following image shows the output data from Channel 0 of the 8 available channels in AD7606B. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+<br>
+
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_remote_output_3.png" width="500" hspace="40"/><br>
 
 ### Software for the C demonstration
@@ -204,6 +207,9 @@ There are a few software components that need to be installed in order to run th
 - Run the C executable (use your relevant target IP address here)
 
         $ ./ad7606b-iiostream ip:192.168.0.2
+
+_**NOTE**: The following image shows the output data from Channel 0 of the 8 available channels in AD7606B. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+<br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_remote_output_4.png" width="600" hspace="40"/><br>
 
