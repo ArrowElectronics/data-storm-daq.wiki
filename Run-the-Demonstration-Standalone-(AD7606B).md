@@ -113,13 +113,17 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 - Review the Python source code
 
-         Double click on the file ad7606b-fmcz.py to review in the text editor
+        - Double click on the file ad7606b-fmcz.py to review in the text editor
+        - Select your preferred channel to obtain readings from that specific channel
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_file_explorer_2.png" width="900" hspace="40"/><br>
 
 - Run the Python source code
 
         $ python3 ad7606b-fmcz.py
+
+_**NOTE**: The following images show the output data from Channel 0 of the 8 available channels in AD7606B. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+<br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_python_local_script_run_3.png" width="600" hspace="40"/><br>
 
@@ -138,7 +142,8 @@ This capture shows a signal source of 10 kHz with harmonic components.
 
 - Review the C source code
 
-         Double click on the file ad7606b-iiostream.c to review in the text editor
+        - Double click on the file ad7606b-iiostream.c to review in the text editor
+        - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_file_explorer_2.png" width="900" hspace="40"/><br>
 
@@ -151,6 +156,9 @@ This capture shows a signal source of 10 kHz with harmonic components.
 - Run the C executable
 
         $ ./ad7606b-iiostream
+
+_**NOTE**: The following image shows the output data from Channel 0 of the 8 available channels in AD7606B. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+<br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/ad7606b_c_local_output_3.png" width="600" hspace="40"/><br>
 
