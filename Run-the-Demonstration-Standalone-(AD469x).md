@@ -123,6 +123,9 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
         $ python3 ad469x-fmcz.py
 
+_**NOTE**: The following images show the output data from Channel 0 of the 16 available channels in AD469x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+<br>
+
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_terminal_output.png" width="600" hspace="40"/><br>
 
 This capture shows a signal source of 5 kHz with harmonic components in Continuous Mode and only Channel 0 enabled.
@@ -155,6 +158,9 @@ This capture shows a signal source of 5 kHz with harmonic components in Continuo
 - Run the C executable using sudo permissions. The password is **analog**.
 
         $ sudo ./ad4696-iiostream
+
+_**NOTE**: The following image shows the output data from Channel 0 of the 16 available channels in AD469x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+<br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_c_output.png" width="600" hspace="40"/><br>
 
