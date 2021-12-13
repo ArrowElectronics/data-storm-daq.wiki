@@ -1,15 +1,22 @@
-This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Design_.
+This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Designs_. It also instructs the user how to view Analog signals converted by the ADRV9002 device using the _IIO Oscilloscope_.
 
-In addition, this Guide instructs the user how to view Analog signals converted by the ADRV9002 device using the _IIO Oscilloscope_.  
+In the demo configurations there two possible software environments:
+1. DataStorm DAQ runs a Linux Operating System (OS)
+1. DataStorm DAQ runs no Operating System (no-OS). This is instead a single application that can be referred to as Baremetal code.
 
-# Table of Contents
+There are also two possible hardware configurations:
+1. DataStorm DAQ runs standalone.
+1. DataStorm DAQ runs remotely via Ethernet.
 
-Follow the steps in the order shown below.
+To run a demo, first [prepare and install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(ADRV9002)) then select one of the following supported demo configurations.
 
-1. [Prepare and Install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(ADRV9002))
-1. [Run the Demonstration via Ethernet](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-via-Ethernet)
-1. [Run the Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-Standalone)
-1. [Run the no-OS Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(ADRV9002))
+
+## Supported Demo Configurations
+
+| | Standalone HW Config | Ethernet HW Config |
+| :--------- | :----- | :----- |
+| Linux SW Env | [Standalone with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-Standalone) | [Remote Ethernet with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-ADRV9002-Demonstration-via-Ethernet) |
+| Baremetal SW Env | [Standalone Baremetal](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-no%E2%80%90OS-(ADRV9002)) | not supported |
 
 <br>  
 
