@@ -48,11 +48,55 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 
 ## Run the demonstration standalone
 
-Power up the unit using [this](https://github.com/ArrowElectronics/data-storm-daq/wiki/Install-Required-Hardware-(ADRV9002)#configuration-for-local-iio-oscilloscope-access) hardware configuration. Wait approximately 60 seconds for the unit to be fully functional.
+Power up the unit and wait approximately 60 seconds for the unit to be fully functional.
 
 Double click on the desktop icon to launch _IIO Oscilloscope_. A password will be required. It is _**analog**_
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/boot_default_local.png" width="700" hspace="40"/><br>
+
+### Profile and Stream Configuration Settings
+
+The IIO Oscilloscope includes stream and profile configurations to select the desired mode of operation. Users can specify, through the GUI, the stream and profile configuration files to run on that device configuration.
+
+ADRV9002 currently supports the following device configurations:
+- [CMOS-CSSI 1-Lane](#CMOS-CSSI-1-Lane-mode)
+- [CMOS-CSSI 4-Lane](#CMOS-CSSI-4-Lane-mode)
+
+#### CMOS-CSSI 1-Lane mode
+
+- Click on the box under the "Load Stream"
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_stream.png" width="600" hspace="40"/><br>
+
+- Navigate to _/home/analog/configs/cmos-cssi/one_lane_ and select the _Custom_1Lane_CMOS.bin_ stream configuration file. Click on **Open**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_stream_file.png" width="600" hspace="40"/><br>
+
+- Click on the box under the "Load Profile"
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_profile_.png" width="600" hspace="40"/><br>
+
+- Navigate to _/home/analog/configs/cmos-cssi/one_lane_ and select the _Custom_1Lane_CMOS.json_ profile configuration file. Click on **Open**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_profile_file.png" width="600" hspace="40"/><br>
+
+#### CMOS-CSSI 4-Lane mode
+
+- Click on the box under the "Load Stream"
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_stream.png" width="600" hspace="40"/><br>
+
+- Navigate to _/home/analog/configs/cmos-cssi/four_lane_ and select the _Custom_4Lane_CMOS.bin_ stream configuration file. Click on **Open**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_stream_file.png" width="600" hspace="40"/><br>
+
+- Click on the box under the "Load Profile"
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_profile_.png" width="600" hspace="40"/><br>
+
+- Navigate to _/home/analog/configs/cmos-cssi/four_lane_ and select the _Custom_4Lane_CMOS.json_ profile configuration file. Click on **Open**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_profile_file.png" width="600" hspace="40"/><br>
 
 ### Receiver / Transmitter settings
 
