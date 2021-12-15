@@ -106,21 +106,29 @@ Download the 1-Lane stream and profile configuration files from the following li
 1. [Stream Configuration File (1-Lane)](https://datastormdaq.s3.us-east-2.amazonaws.com/Custom_1Lane_CMOS.bin)
 2. [Profile Configuration File (1-Lane)](https://datastormdaq.s3.us-east-2.amazonaws.com/Custom_1Lane_CMOS.json)
 
-- Click on the box under the "Load Stream"
+- Click on the box under **Load Stream**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_stream.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_load_stream.png" width="600" hspace="40"/><br>
 
-- Navigate to the folder where downloaded files are saved. Select the _Custom_1Lane_CMOS.bin_ stream configuration file and click **Open**.
+- Navigate to the folder where given configuration files above have been downloaded in the PC. Select the _Custom_1Lane_CMOS.bin_ stream configuration file and click **Open**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_stream_file.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_1lane_select_stream.png" width="600" hspace="40"/><br>
 
-- Click on the box under the "Load Profile"
+- Clear the error message. Press **Close**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_profile_.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_stream_error.png" width="300" hspace="40"/><br>
 
-- Navigate to the folder where downloaded files are saved. Select the _Custom_1Lane_CMOS.json_ profile configuration file and click **Open**.
+- Click on the box under **Load Profile**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_profile_file.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_load_profile.png" width="600" hspace="40"/><br>
+
+- Navigate to the folder where given configuration files above have been downloaded in the PC. Select the _Custom_1Lane_CMOS.json_ profile configuration file and click **Open**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_1lane_select_profile.png" width="600" hspace="40"/><br>
+
+- Clear the error message. Press **Close**
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_profile_error.png" width="300" hspace="40"/><br>
 
 ### CMOS-CSSI 4-Lane mode
 
@@ -128,21 +136,29 @@ Download the 4-Lane stream and profile configuration files from the following li
 1. [Stream Configuration File (4-Lane)](https://datastormdaq.s3.us-east-2.amazonaws.com/Custom_4Lane_CMOS.bin) 
 2. [Profile Configuration File (4-Lane)](https://datastormdaq.s3.us-east-2.amazonaws.com/Custom_4Lane_CMOS.json)
 
-- Click on the box under the "Load Stream"
+- Click on the box under **Load Stream**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_stream.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_load_stream.png" width="600" hspace="40"/><br>
 
-- Navigate to the folder where the downloaded files are saved. Select the _Custom_4Lane_CMOS.bin_ stream configuration file and click on **Open**.
+- Navigate to the folder where given configuration files above have been downloaded in the PC. Select the _Custom_4Lane_CMOS.bin_ stream configuration file and click on **Open**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_select_stream_file.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_4lane_select_stream.png" width="600" hspace="40"/><br>
 
-- Click on the box under the "Load Profile"
+- Clear the error message. Press **Close**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_load_profile.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_stream_error.png" width="300" hspace="40"/><br>
 
-- Navigate to the folder where the downloaded files are saved. Select the _Custom_4Lane_CMOS.json_ profile configuration file and click on **Open**.
+- Click on the box under **Load Profile**
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_select_profile_file.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_load_profile.png" width="600" hspace="40"/><br>
+
+- Navigate to the folder where given configuration files above have been downloaded in the PC. Select the _Custom_4Lane_CMOS.json_ profile configuration file and click on **Open**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_4lane_select_profile.png" width="600" hspace="40"/><br>
+
+- Clear the error message. Press **Close**
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_profile_error.png" width="300" hspace="40"/><br>
 
 ### Receiver / Transmitter settings
 
