@@ -88,15 +88,15 @@ ADRV9002 currently supports the following device configurations:
 
 - Navigate to _/home/analog/configs/cmos-cssi/four_lane_ and select the _Custom_4Lane_CMOS.bin_ stream configuration file. Click on **Open**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_stream_file.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_select_stream_file.png" width="600" hspace="40"/><br>
 
 - Click on the box under the "Load Profile"
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_profile_.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_load_profile.png" width="600" hspace="40"/><br>
 
 - Navigate to _/home/analog/configs/cmos-cssi/four_lane_ and select the _Custom_4Lane_CMOS.json_ profile configuration file. Click on **Open**.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_profile_file.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_select_profile_file.png" width="600" hspace="40"/><br>
 
 ### Receiver / Transmitter settings
 
