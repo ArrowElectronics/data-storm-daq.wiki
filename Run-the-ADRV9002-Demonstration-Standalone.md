@@ -56,13 +56,13 @@ Double click on the desktop icon to launch _IIO Oscilloscope_. A password will b
 
 ### Profile and Stream Configuration Settings
 
-The IIO Oscilloscope includes stream and profile configurations to select the desired mode of operation. Users can specify, through the GUI, the stream and profile configuration files to run on that device configuration.
+The IIO Oscilloscope includes option to configure stream and profile configurations to select the desired mode of operation for ADRV9002. Users can specify, through the GUI, the stream and profile configuration files to run on that device configuration.
 
 ADRV9002 currently supports the following device configurations:
 - [CMOS-CSSI 1-Lane](#CMOS-CSSI-1-Lane-mode)
 - [CMOS-CSSI 4-Lane](#CMOS-CSSI-4-Lane-mode)
 
-#### CMOS-CSSI 1-Lane mode
+### CMOS-CSSI 1-Lane mode
 
 - Click on the box under the "Load Stream"
 
@@ -80,7 +80,7 @@ ADRV9002 currently supports the following device configurations:
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_profile_file.png" width="600" hspace="40"/><br>
 
-#### CMOS-CSSI 4-Lane mode
+### CMOS-CSSI 4-Lane mode
 
 - Click on the box under the "Load Stream"
 
