@@ -64,7 +64,7 @@ ADRV9002 currently supports the following device configurations:
 
 ### CMOS-CSSI 1-Lane mode
 
-- Click on the box under the "Load Stream"
+- Click on the box under **Load Stream**
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_stream.png" width="600" hspace="40"/><br>
 
@@ -72,7 +72,7 @@ ADRV9002 currently supports the following device configurations:
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_stream_file.png" width="600" hspace="40"/><br>
 
-- Click on the box under the "Load Profile"
+- Click on the box under **Load Profile**
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_profile_.png" width="600" hspace="40"/><br>
 
@@ -82,7 +82,7 @@ ADRV9002 currently supports the following device configurations:
 
 ### CMOS-CSSI 4-Lane mode
 
-- Click on the box under the "Load Stream"
+- Click on the box under **Load Stream**
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_stream.png" width="600" hspace="40"/><br>
 
@@ -90,7 +90,7 @@ ADRV9002 currently supports the following device configurations:
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_select_stream_file.png" width="600" hspace="40"/><br>
 
-- Click on the box under the "Load Profile"
+- Click on the box under **Load Profile**
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_load_profile.png" width="600" hspace="40"/><br>
 
