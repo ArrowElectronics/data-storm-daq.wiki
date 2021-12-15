@@ -92,6 +92,58 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows_adrv9001.png" width="600" hspace="40"/><br>
 
+### Profile and Stream Configuration Settings
+
+The IIO Oscilloscope includes option to configure stream and profile configurations to select the desired mode of operation for ADRV9002. Users can specify, through the GUI, the stream and profile configuration files to run on that device configuration.
+
+ADRV9002 currently supports the following device configurations:
+- [CMOS-CSSI 1-Lane](#CMOS-CSSI-1-Lane-mode)
+- [CMOS-CSSI 4-Lane](#CMOS-CSSI-4-Lane-mode)
+
+### CMOS-CSSI 1-Lane mode
+
+Download the 1-Lane stream and profile configuration files from the following links respectively:
+1. [Stream Configuration File (1-Lane)](https://datastormdaq.s3.us-east-2.amazonaws.com/Custom_1Lane_CMOS.bin)
+2. [Profile Configuration File (1-Lane)](https://datastormdaq.s3.us-east-2.amazonaws.com/Custom_1Lane_CMOS.json)
+
+- Click on the box under the "Load Stream"
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_stream.png" width="600" hspace="40"/><br>
+
+- Navigate to the folder where downloaded files are saved. Select the _Custom_1Lane_CMOS.bin_ stream configuration file and click **Open**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_stream_file.png" width="600" hspace="40"/><br>
+
+- Click on the box under the "Load Profile"
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_profile_.png" width="600" hspace="40"/><br>
+
+- Navigate to the folder where downloaded files are saved. Select the _Custom_1Lane_CMOS.json_ profile configuration file and click **Open**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_select_profile_file.png" width="600" hspace="40"/><br>
+
+### CMOS-CSSI 4-Lane mode
+
+Download the 4-Lane stream and profile configuration files from the following links respectively:
+1. [Stream Configuration File (4-Lane)](https://datastormdaq.s3.us-east-2.amazonaws.com/Custom_4Lane_CMOS.bin) 
+2. [Profile Configuration File (4-Lane)](https://datastormdaq.s3.us-east-2.amazonaws.com/Custom_4Lane_CMOS.json)
+
+- Click on the box under the "Load Stream"
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_1lane_load_stream.png" width="600" hspace="40"/><br>
+
+- Navigate to the folder where the downloaded files are saved. Select the _Custom_4Lane_CMOS.bin_ stream configuration file and click on **Open**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_select_stream_file.png" width="600" hspace="40"/><br>
+
+- Click on the box under the "Load Profile"
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_load_profile.png" width="600" hspace="40"/><br>
+
+- Navigate to the folder where the downloaded files are saved. Select the _Custom_4Lane_CMOS.json_ profile configuration file and click on **Open**.
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_4lane_select_profile_file.png" width="600" hspace="40"/><br>
+
 ### Receiver / Transmitter settings
 
 Set the Local Oscillator for the receiver and transmitter to be 2400 MHz. Set the transmitter attenuation to -24 dB.
