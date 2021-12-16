@@ -282,7 +282,7 @@ There are a few software components that need to be installed in order to run th
 
 - Run the Python source code. Open a CMD shell
 
-        $ python3 adrv9002_example.py
+        C:\Users\myuser\pyadi-iio\examples> python adrv9002_example.py
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_python_terminal_output.png" width="500" hspace="40"/><br>
 
@@ -294,7 +294,7 @@ This capture shows a DDS single tone waveform with its I and Q components at a -
 
 _**NOTE**: This example is demonstrated with an internal loopback configuration enabled on both TX channels in ADRV9002._
 
-**NOTE**: The C examples provided are only tested on a Linux environment as mentioned [here](https://github.com/ArrowElectronics/libiio/tree/master/examples#libiio-examples). The following example is demonstrated using the Arrow Ubuntu-64bit VM provided in the build prerequisites [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/prerequisites-for-developers#install-the-vm-and-software).
+**The C examples provided are only tested on a Linux environment as mentioned [here](https://github.com/ArrowElectronics/libiio/tree/master/examples#libiio-examples). The following example is demonstrated using the Arrow Ubuntu-64bit VM provided in the build prerequisites [here](https://github.com/ArrowElectronics/data-storm-daq/wiki/prerequisites-for-developers#install-the-vm-and-software).**
 
 There are a few software components that need to be installed in order to run this demonstration successfully:
 
