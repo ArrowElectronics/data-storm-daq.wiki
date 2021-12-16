@@ -270,7 +270,7 @@ There are a few software components that need to be installed in order to run th
 
         C:\Users\myuser> pip install pyadi-iio
         C:\Users\myuser> python -m pip install -U matplotlib
-
+        C:\Users\myuser> python -m pip install -U scipy
 
 #### Download Python source code
 
