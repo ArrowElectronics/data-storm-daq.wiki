@@ -1,4 +1,4 @@
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Digilent_int.png" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_platform_Int_digilent_2.png" width="900" />
 
 # Table of Contents
 1. [Board architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-Board-Architecture)
