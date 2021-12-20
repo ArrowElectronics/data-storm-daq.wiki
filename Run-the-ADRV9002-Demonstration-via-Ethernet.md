@@ -6,9 +6,9 @@ In addition to the DataStorm DAQ development kit running in standalone mode, it 
 
 The ADRV9002 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-ADRV9002NP/W1/PCBZ] data converter board
-* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
+* DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
 * Two (2) [RG316 SMA RF Cables]
-* Computer with IIO Oscilloscope installed
+* Host Windows PC with IIO Oscilloscope installed
 * Ethernet Cable
 * Micro USB cable
 
@@ -48,19 +48,19 @@ Follow the steps in the order shown below.
 
 ### Software for remote IIO Oscilloscope access via ethernet
 
-There are a few software components which need to be installed in order to run this demo successfully:
+There are a few software components that need to be installed in order to run this demo successfully:
 
-1. [IIO Oscilloscope&trade;](#iio-oscilloscope)
+1. IIO Oscilloscope&trade;
 2. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/) 
 
 #### IIO Oscilloscope&trade;
 
-IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded for Windows or Linux from this web site: 
+IIO Oscilloscope&trade; is a tool developed by Analog Devices. It can be downloaded from this web site: 
 https://github.com/analogdevicesinc/iio-oscilloscope/releases (Download and install v0.14)
 
 ### Define the host PC IP address
 
-A wired ethernet point to point connection between the host PC and the embedded target is required. __[Use this link for instructions on how to assign a static IP address](https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/)__ to the host Ethernet adapter. Set the following values
+A wired ethernet point-to-point connection between the host PC and the embedded target is required. __[Use this link for instructions on how to assign a static IP address](https://stevessmarthomeguide.com/setting-up-static-ip-address-windows-10/)__ to the host Ethernet adapter. Set the following values
 
 * IP address : 192.168.0.1
 
@@ -71,7 +71,7 @@ A wired ethernet point to point connection between the host PC and the embedded 
 ### Connect to the target terminal
 
 * A wired Micro USB serial port connection between the host PC and the embedded target is required
-* Launch a linux terminal (like _Tera Term VT_ or _Putty_) and connect using __serial port__
+* Launch a terminal program (like _Tera Term VT_ or _Putty_) and connect using __serial port__
 * Select __115200__ baud
 * __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
@@ -83,11 +83,14 @@ Type the following at the terminal prompt to set the target IP address
 
 ### Launch IIO Oscilloscope
 
+Double click the IIO Oscilloscope application icon on the host Windows PC.
+
 ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserName/Appdata/Local directory. The next time IIO Oscilloscope is opened, the existence of this file delays connection to the target. It is recommended to delete the .osc_profile.ini (if it exists) prior to launching IIO Oscilloscope.
 
 ### Connect to the target
 
-* Select the Remote Devices option and enter the IP address 192.168.0.2 and click the ___Refresh___ button..
+* Select the Discoverable/Scan option and click the ___Refresh___ button..
+
 * A successful connection results in discovery of the IIO devices. Press OK to continue. 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/settings_windows_adrv9001.png" width="600" hspace="40"/><br>
@@ -254,7 +257,7 @@ _**NOTE**: This example is demonstrated with an internal loopback configuration 
 
 There are a few software components that need to be installed in order to run this demonstration successfully:
 
-#### Install Python 3.7 (on Windows platform only)
+#### Install Python 3.7
 
 - Download [Python 3.7  ](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe) and run the installer
 
@@ -263,6 +266,14 @@ There are a few software components that need to be installed in order to run th
 - [Edit the Windows System PATH environment variable](https://datatofish.com/add-python-to-windows-path/) to add the path to the Python directory
 
 - Edit the Windows System PATH environment variable to add the path to the Python\Scripts directory
+
+#### Install PIP
+
+- Use the [following instructions](https://phoenixnap.com/kb/install-pip-windows) to install PIP
+
+#### Install LibIIO - API library for IIO
+
+- Download and run the latest LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases)
 
 #### Install PyADI-IIO and matplotlib 
 
@@ -280,7 +291,7 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_python_mode_sel.png" width="600" hspace="40"/><br>
 
-- Run the Python source code. Open a CMD shell
+- Run the Python source code. Open a Windows CMD shell
 
         C:\Users\myuser\pyadi-iio\examples> python adrv9002_example.py
 
