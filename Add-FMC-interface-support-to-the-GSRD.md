@@ -1,5 +1,8 @@
 An [FMC](https://en.wikipedia.org/wiki/FPGA_Mezzanine_Card) Card Reference Design takes the GSRD and adds specific hardware and software necessary for the appropriate functions of the FMC Card. This could generically apply to several different FMC cards.  This page, as an example, will provide the specific steps required on how to add an AD40xx FMC card to an existing GSRD design. __This section assumes that the reader has previously built a GSRD__ using the [steps described.](https://github.com/ArrowElectronics/data-storm-daq/wiki/Golden-System-Reference-Design-(GSRD))
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_FMC_GSRD.png" width="900" />
+
+
 The GSRD for the _Datastorm DAQ_ Board will start with the default GSRD and make the following modifications.
 
 # Table of Contents
