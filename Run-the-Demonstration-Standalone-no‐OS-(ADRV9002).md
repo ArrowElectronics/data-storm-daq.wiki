@@ -1,4 +1,4 @@
-In addition to the DataStorm DAQ development kit running either in standalone mode or remotely via Ethernet cable, it can also run for no-OS software while connected to computer via an usb cable.
+In addition to the DataStorm DAQ development kit running either in standalone hardware configuration or remote configuration via an Ethernet cable, it can also run no-OS baremetal software while being connected to a PC via a USB cable.
 
 ## **Configuration for no-OS software access**
 
@@ -7,7 +7,7 @@ In addition to the DataStorm DAQ development kit running either in standalone mo
 The ADRV9002 Evaluation Platform in this configuration is comprised of the following components:
 
 * Analog Devices [EVAL-ADRV9002NP/W1/PCBZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-adrv9002.html#eb-overview) data converter board
-* Trenz Intel® Cyclone® V SoC [TEI0022 Development Board ](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh) (includes 12VDC power supply)
+* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)) (includes 12VDC power supply)
 * Two (2) [RG316 SMA RF Cables](https://www.arrow.com/en/products/135101-01-m0.25/amphenol-rf)
 
 ## Assemble the Hardware
@@ -40,6 +40,20 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw.png" width="700" hspace="40"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_vid_1p8.png" width="400" hspace="40"/>
+
+
+### Software for no-OS access 
+
+There are a few software components that need to be installed in order to run this demo successfully:
+
+1. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/) 
+
+### Connect to the target terminal
+
+* A wired Micro USB serial port connection between the host PC and the embedded target is required
+* Launch a terminal program like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/) or [Putty](https://www.putty.org/) and connect via __serial port__ to interact with the demo
+* Select __115200__ baud
+* __[Select the appropriate target COM port](https://superuser.com/questions/1059447/how-to-check-com-ports-in-windows-10)__
 
 ## Run the demonstration standalone for no‐OS (CMOS Interface) (ADRV9002)
 **NOTE**: If _"Channel Must be in Standby State"_ error is encountered after power cycle, target board should be recovered from error.
