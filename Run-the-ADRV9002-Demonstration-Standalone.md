@@ -1,4 +1,4 @@
-The DataStorm DAQ development kit is designed to run as a standalone desktop computer. Connect a keyboard, mouse and HDMI display to operate in this mode.
+The DataStorm DAQ development kit can be run as a standalone desktop computer. This hardware configuration requires a keyboard, mouse, and HDMI monitor
 
 ### Configuration for local IIO Oscilloscope access
 
@@ -6,7 +6,7 @@ The DataStorm DAQ development kit is designed to run as a standalone desktop com
 
 The ADRV9002 Evaluation Platform in this configuration is comprised of the following components:
 * Analog Devices [EVAL-ADRV9002NP/W1/PCBZ] data converter board
-* Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] (includes 12VDC power supply) 
+* DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
 * Two (2) [RG316 SMA RF Cables]
 * Monitor with HDMI input
 * HDMI cable
