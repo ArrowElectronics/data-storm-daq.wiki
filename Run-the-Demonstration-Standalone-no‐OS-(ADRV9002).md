@@ -42,54 +42,36 @@ The FMC_VADJ power rails provide power to the EVAL-ADRV9002NP/W1/PCBZ via the FM
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/datastorm_daq_vid_1p8.png" width="400" hspace="40"/>
 
 ## Run the demonstration standalone for no‐OS (CMOS Interface) (ADRV9002)
-* [Build NO_OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-no%E2%80%90OS)
-* [Copy binary to sdcard](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card-no%E2%80%90OS#copy-the-bootable-binary-file-to-the-sd-card)
-* [Copy u-boot script to sdcard](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card-no%E2%80%90OS#copy-the-custom-uboot-script-to-the-sd-card)
-* [Copy JSON to sdcard](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-Build-Update-the-SD-Card-no%E2%80%90OS#copy-the-arguments-json-file-to-the-sd-card) and configure it for different data sources i:e DDS , INPUT DMA , TX_RX TESTPATTERN 
+**NOTE**: If _"Channel Must be in Standby State"_ error is encountered after power cycle, target board should be recovered from error.
 
-Power up the unit using this hardware configuration.
+The JSON file argsConfig.json can be used to configure the ADRV9002 device on every power-up of the no-OS image. Currently initial values have been set which will let the device run in an out-of-the-box configuration of CMOS 1-Lane with an external loopback connected. The user can modify the argsConfig.json file as per their requirement of the application.
 
-Application will be automatically run on the system boot up. No configuration is required.
+**NOTE**: Please refer comments in the JSON file for all the available device configuration options. The ADRV9002 device in the CMOS Interface can be run on 1-Lane and 4-Lane modes.
 
-Note: Error: Channel Must be in Standby State. If this error is encountered after power cycle, target board should be recovered from error.
+To run in CMOS 1-Lane mode, the _Args_ the JSON file argsConfig.json can be modified as follows.
 
-Note: Please refer comments in JSON for data source selection i:e
-  1. select device_mode i:e MIMO=0 & INDEPNEDENT=1 ToDo not supported
-  2. select src_select i:e DDS Tone=0, DAC Buffer=2, Normal Mode=3, TX Test Pattern=10, RX Test Pattern=20
-  3. Config adrv9001 internal loopback i:e intl_loopback = true
-  4. select CMOS lane i:e CMOS_lane_sel =1 for one lane & CMOS_lane_sel = 4 for four lane
+     "Args": {
+         "device_mode": 0,
+         "src_select": 2,
+         "intl_loopback": false,
+         "CMOS_lane_sel": 1
+      },
 
-* Example:
-Run INPUT DMA mode for 
-   1. CMOS 1 LANE:
-   Update argsConfig.json with following arguments
-"Args": {
-      "device_mode": 0,
-      "src_select": 2,
-      "intl_loopback": false,
-      "CMOS_lane_sel": 1
-   },
-  2. CMOS 4 LANE:
-  Update argsConfig.json with following arguments
-"Args": {
-      "device_mode": 0,
-      "src_select": 2,
-      "intl_loopback": false,
-      "CMOS_lane_sel": 4
-   },
+To run in CMOS 4-Lane mode, the _Args_ in JSON file argsConfig.json can be modified as follows.
+
+      "Args": {
+         "device_mode": 0,
+         "src_select": 2,
+         "intl_loopback": false,
+         "CMOS_lane_sel": 4
+      },
+
 * Refer OUTPUT logs [INPUT DMA logs](https://github.com/ArrowElectronics/data-storm-daq/blob/master/logs/dacbuf_ext_loopback_cmos_lane4.log) and its respective plot
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9001_noos_input_dma_cmos_4_lane.png" width="400" hspace="40"/>
 
-
-
-
-
 Note: The snapshot demo images are based on ADRV9002, But similarly it can be applicable for other ADRV9001/2 platforms.
 
-
-
-
-## Run the demonstration standalone for no‐OS (LVDS Interface) (TODO)
+## Run the demonstration standalone for no‐OS (LVDS Interface) (To-Do)
 
 Power up the unit using this hardware configuration.
 
