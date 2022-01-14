@@ -1,6 +1,6 @@
 ### Where to buy  
 
-Please see [Arrow](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh) website to purchase
+Please click [Here](https://github.com/ArrowElectronics/data-storm-daq/wiki/DataStormDAQ-Where-to-Buy) to purchase platform boards
 <!-- 
 
 | Board Name | Part # |
