@@ -1,4 +1,4 @@
-## Where to Buy
+## Purchase a Platform Board
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/data_storm_daq_top.png" width="120"/> [DataStorm DAQ](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)
 ---
@@ -13,4 +13,6 @@
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/eval-ad738x-fmcz_top.png" width="80"/> [EVAL-AD738x-FMCZ](https://www.arrow.com/en/products/search?cat=&q=eval-ad738&r=true)
 ---
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/eval-ad469x-fmcz_top.png" width="80"/> [EVAL-AD469x-FMCZ](https://www.arrow.com/en/products/search?cat=&q=eval-ad469&r=true)
+---
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/eval-adrv9002_top.png" width="80"/> [ADRV9002NP/Wx/PCBZ](https://www.arrow.com/en/products/search?cat=&q=adrv9002npw1pcbz&r=true)
 ---
