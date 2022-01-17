@@ -14,5 +14,5 @@
 ---
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/eval-ad469x-fmcz_top.png" width="80"/> [EVAL-AD469x-FMCZ](https://www.arrow.com/en/products/search?cat=&q=eval-ad469&r=true)
 ---
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/eval-adrv9002_top.png" width="80"/> [ADRV9002NP/Wx/PCBZ](https://www.arrow.com/en/products/search?cat=&q=adrv9002npw1pcbz&r=true)
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/eval-adrv9002_top.png" width="80"/> [ADRV9002NP/W1/PCBZ](https://www.arrow.com/en/products/search?cat=&q=adrv9002npw1pcbz&r=true)
 ---
