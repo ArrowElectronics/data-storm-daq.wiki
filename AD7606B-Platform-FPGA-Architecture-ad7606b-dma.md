@@ -1,6 +1,6 @@
 # AD7606B DMA  
 
-There are 2 instances of the DMA controller in this design. One operates with a data width of 128 bits driven by the __PACK__ module. the other one is driven with 16-bits when the axi_ad7606b_interface is in parallel mode, or 128 bits when in serial mode.
+There are 2 instances of the DMA controller in this design. One operates with a data width of 128 bits driven by the __PACK__ module. The other is driven with 16-bits when the axi_ad7606b_interface is in parallel mode, or 128 bits when in serial mode.
 <br>
  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_fpga_bd.png" width="800" />  
