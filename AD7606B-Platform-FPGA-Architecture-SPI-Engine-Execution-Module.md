@@ -9,8 +9,7 @@
 </td></tr>
 </table>
 -->  
-The SPI Engine Execution peripheral forms the heart of the SPI Engine framework.  It is responsible for handling a SPI Engine control stream and translates it into low-level SPI bus transactions. NOTE : here [`SPI Engine Execution_1`][1] is modified version of [SPI Engine Execution][8] HDL module specifically for AD7606B. At SCLK > 40MHz , for proper timing closure of SDI data line `ONE_BIT_SHIFT` parameter is added. By setting `ONE_BIT_SHIFT=0`
-makes SPI Engine Execution to work as per original HDL code flow, while `ONE_BIT_SHIFT=1` makes SDI capturing logic on `sclk` instead of `trigger_rs` signal and made `SD1[0]` bit to be capture live instead of internal shift register use for remaining bits. This logic was added for timing closure of SDI line for AD7606B at sclk=50Mhz to get full ADC data throughput for AD7606B at ~800ksps. Detail HDL code can be found at link below.
+The SPI Engine Execution peripheral forms the heart of the SPI Engine framework.  It is responsible for handling an SPI Engine control stream and translates it into low-level SPI bus transactions. NOTE: here [`SPI Engine Execution_1`][1] is a modified version of the [SPI Engine Execution][8] HDL module specifically for the AD7606B. At SCLK > 40MHz, for proper timing closure of SDI data line `ONE_BIT_SHIFT` parameter is added. Setting `ONE_BIT_SHIFT=0` causes the SPI Engine Execution to work in its original HDL flow, while `ONE_BIT_SHIFT=1` ensures that the SDI logic captures data using`sclk` instead of the `trigger_rs` signal. This also captures `SD1` bit 0 live. This logic was added to ensure successful timing closure in the FPGA when sclk=50Mhz and the AD7606B at full throughput of approximately 800ksps. HDL code details can be found at the link below.
 
 
 <a href="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/spi_engine_execution.png" >
