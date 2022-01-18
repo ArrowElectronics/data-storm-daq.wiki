@@ -1,7 +1,6 @@
 # axi_ad7606b
 
-The Analog Device's AD7606B is an 8-channel SAR analog-to-digital converter (ADC), enabling synchronized sampling of AC and DC signals.  
-(For detailed operation and specifications refer to the [datasheet][4].)  
+The Analog Device's AD7606B is an 8-channel SAR analog-to-digital converter (ADC), enabling synchronized sampling of AC and DC signals. (For detailed operation and specifications refer to the [datasheet][4].)  
 
 The interface for the AD7606B digital host is the axi_ad7606b module in the Cyclone V FPGA.  The block diagram is shown here: 
 
