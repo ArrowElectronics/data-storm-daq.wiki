@@ -87,7 +87,7 @@ The module has an optional programmable *pre-scaler* register that can be used t
 ***
 <br>
 
-**[Return to AD7768-1 Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-FPGA-Architecture)**
+**[Return to AD7768-1 Platform FPGA Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Platform-Architecture)**
 
 <br>
 
