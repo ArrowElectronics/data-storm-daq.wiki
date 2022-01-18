@@ -1,6 +1,6 @@
 # AD7606B DMA  
 
-There are 2 instances of the DMA controller in this design. One operates at a data width of 128 bits driven by the __PACK__ module, and the other one is driven by a 16-bit for parallel interface and 128 bit for serial interface of axi_ad7606b_interface.
+There are 2 instances of the DMA controller in this design. One operates with a data width of 128 bits driven by the __PACK__ module. the other one is driven with 16-bits when the axi_ad7606b_interface is in parallel mode, or 128 bits when in serial mode.
 <br>
  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7606b/ad7606b_fpga_bd.png" width="800" />  
@@ -142,19 +142,19 @@ The _s_axis_ready_ will go low also when the `TLAST` is used that asserts unexpe
 
 #### Configuration Interface  
 
-The peripheral features a register map configuration interface that can be accessed through the `S_AXI` port. The register map can be used to configure the peripherals operational parameters, query the current status of the device and query the features supported by the device.
+The peripheral features a register map configuration interface that can be accessed through the `S_AXI` port. The register map can be used to configure the peripheral's operational parameters, query the current status of the device and query the features supported by the device.
 
 ##### Peripheral Identification  
 
-The peripheral contains multiple registers that allow the identification of the peripheral as well as discovery of features that were configured at HDL synthesis time. Apart from the `SCRATCH` register all registers in this section are read only and writes to them will be ignored.
+The peripheral contains multiple registers that allow the identification of the peripheral as well as the discovery of features that were configured at HDL synthesis time. Apart from the `SCRATCH` register all registers in this section are read-only and writes to them will be ignored.
 
-The `VERSION` (`0x000`) register contains the version of the peripheral. The version determines the register map layout and general features supported by the peripheral. The version number follows [semantic versioning](http://semver.org/). Increments in the major number indicate backwards incompatible changes, increments in the minor number indicate backwards compatible changes, patch letter increments indicate fixed incorrect behavior.
+The `VERSION` (`0x000`) register contains the version of the peripheral. The version determines the register map layout and general features supported by the peripheral. The version number follows [semantic versioning](http://semver.org/). Increments in the major number indicate backward-incompatible changes, increments in the minor number indicate backward-compatible changes, patch letter increments indicate fixed incorrect behavior.
 
 The `PERIPHERAL_ID` (`0x004`) register contains the value of the `ID` HDL configuration parameter that was set during synthesis. Its primary function is to allow to distinguish between multiple instances of the peripheral in the same design. 
 
-The `SCRATCH` (`0x008`) register is a general purpose 32-bit register that can be set to an arbitrary values. Reading the register will yield the value previously written (The value will be cleared when the peripheral is reset). It's content does not affect the operation of the peripheral. It can be used by software to test whether the register map is accessible or store custom peripheral associated data.
+The `SCRATCH` (`0x008`) register is a general-purpose 32-bit register that can be set to an arbitrary value. Reading the register will yield the value previously written (The value will be cleared when the peripheral is reset). Its content does not affect the operation of the peripheral. It can be used by software to test whether the register map is accessible or store custom peripheral associated data.
 
-The `IDENTIFICATION` (`0x00c`) register contains the value of _DMAC_. This value is unique to this type of peripheral and can be used to ensure that the peripheral exists at the expected location in the memory mapped IO register space.
+The `IDENTIFICATION` (`0x00c`) register contains the value of _DMAC_. This value is unique to this type of peripheral and can be used to ensure that the peripheral exists at the expected location in the memory-mapped IO register space.
 
 ### Interrupt Handling
 
