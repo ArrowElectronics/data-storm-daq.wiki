@@ -13,7 +13,7 @@
 &nbsp;&nbsp;[ADRV9001/2 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide)  
 
 
-[Purchase Platform Boards](https://github.com/ArrowElectronics/data-storm-daq/wiki/DataStormDAQ-Where-to-Buy)  
+[Purchase Platform Boards](https://github.com/ArrowElectronics/data-storm-daq/wiki/Platform-Boards-for-purchase)  
 [Contact Us](mailto:gc.na.fpga_platform_support@arrow.com)
 
 
