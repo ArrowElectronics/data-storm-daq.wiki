@@ -65,7 +65,7 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 
 ### Software for no-OS access 
 
-There are a few software components that need to be installed in order to run this demo successfully:
+There may be a few software components that need to be installed in order to run this demo successfully:
 
 1. A SW terminal like [Tera Term VT](https://osdn.net/projects/ttssh2/releases/)  or [Putty](https://www.putty.org/) 
 
