@@ -1,6 +1,6 @@
 # AD738x DMA  
 
-There is a 1 instances of the DMA controller in this design. Which operates at a data width of 64/32 bits for 16/14 bit resolution ADC driven by the [Upscale Converter Module_2](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-ad738x-upscale-converter).
+The SPI Engine has a DMA controller. It operates at a data width of 64/32 bits for 16/14 bit resolution ADC driven by the [Upscale Converter Module_2](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-ad738x-upscale-converter).
 <br>
  
 ## High-Speed DMA Controller Peripheral    
@@ -10,7 +10,7 @@ There is a 1 instances of the DMA controller in this design. Which operates at a
   
 <br><br>  
     
-The AXI DMAC is a high-speed, high-throughput, general purpose DMA controller intended to be used to transfer data between system memory and other peripherals like high-speed converters.  
+This module uses the `axi_dmac` IP block. It is a high-speed, high-throughput, general purpose DMA controller intended to be used to transfer data between system memory and other peripherals, and vice-versa, like high-speed converters.  
 
 ### Features  
 
