@@ -1,6 +1,6 @@
 
 
-#### Please click [Here](https://github.com/ArrowElectronics/data-storm-daq/wiki/DataStormDAQ-Where-to-Buy) to purchase platform boards
+#### Please click [Here](https://github.com/ArrowElectronics/data-storm-daq/wiki/Platform-Boards-for-purchase) to purchase platform boards
 
 
 <!-- 
