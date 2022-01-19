@@ -57,4 +57,4 @@ Signals with **phy** prefix are assumed to be connected to the physical input/ou
 
 [**Back to AD7768-1 Platform FPGA Architecture**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-FPGA-Architecture)  
 
-[**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-Architecture)  
+[**Return to Platform Architecture Table of Contents**](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768%E2%80%901-Platform-Architecture)  
