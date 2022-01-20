@@ -32,7 +32,7 @@ The toplevel ports for the fpga are as follows:
 | sys_clk         | input  | main clock                                |
 | ddr3_a[15:0]    | output | HPS DDR3 Address bus                      |
 | ddr3_ba[2:0]    | output | HPS DDR3 Bank Address                     | 
-| ddr3_reset_n    | output | HPS DDR3 acvite low Reset                 |
+| ddr3_reset_n    | output | HPS DDR3 active low Reset                 |
 | ddr3_ck_p       | output | HPS DDR3 Differential clock positive rail |
 | ddr3_ck_n       | output | HPS DDR3 Differential clock negative rail |
 | ddr3_cke        | output | HPS DDR3 clock enable                     |
