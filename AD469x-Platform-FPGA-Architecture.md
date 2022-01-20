@@ -9,7 +9,7 @@
 
 The Intel Cyclone V SoC FPGA serves as the digital host for the AD469x ADCs.  It also implements various interfaces and modules for configuration, control, status, dma, as well as conversion data processing and host processing. Additionally, there are external data/control and video peripheral interfaces implemented in the FPGA for use on the [DataStorm DAQ](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-Board-Architecture#trenz-cyclone-vs-development-kit).  
 
-The AD4695/AD4696 support 4-wire SPI protocol and have optional dual-SDO mode, But this FPGA architecture is designed for single SDO mode which is used for shifting in conversion results from AD469x. Max data throughput in the design is 1MSPS for AD46956 and 500kSPS for ad4695. For details, consult the AD469x [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf) and its operation on the [EVAL-AD469x-FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html) dev board.
+The AD4695/AD4696 support 4-wire SPI protocol and have optional dual-SDO mode, But this FPGA architecture is designed for single SDO mode which is used for shifting in conversion results from AD469x. Max data throughput in the design is 1MSPS for AD4696 and 500kSPS for ad4695. For details, consult the AD469x [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf) and its operation on the [EVAL-AD469x-FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html) dev board.
 
   
 <br>  
