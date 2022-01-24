@@ -129,13 +129,13 @@ Press the Capture / Stop button to begin the capture process.
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_freq_capture_ad7606b_remote.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_freq_capture_ad7606b_remote.png" width="700" hspace="40"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 10 khz with harmonic components.
+Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_freq_capture_w_markers_ad7606b_remote.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7606b/iio_freq_capture_w_markers_ad7606b_remote.png" width="700" hspace="40"/><br>
 
 ### Software for the Python demonstration
 
