@@ -119,8 +119,7 @@ Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check bo
 
 ### Capture Time Domain Signals
 
-Press the Capture / Stop button to begin the capture process. After viewing the waveform press the button again to stop the capture.
-Below snapshot is for input sinewave with 100Khz frequency.
+Press the Capture / Stop button to begin the capture process. After viewing the waveform press the button again to stop the capture. Below snapshot is for input sinewave with 100 kHz frequency.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/iio_time_capture_windows.png" width="900" hspace="40"/><br>
 
@@ -134,7 +133,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 Right click in the _IIO Oscilloscope_ plot area. Select a marker option. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window.
+Note the information in the Marker window. This capture shows the FFT of the signal source of 100 kHz with its harmonic components.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/iio_freq_capture_w_markers_windows.png" width="900" hspace="40"/><br>
 
@@ -178,9 +177,9 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_remote_terminal_script_run_2.png" width="700" hspace="40"/><br>
 
-This capture shows a signal source of 25 kHz with harmonic components.
+This capture shows a signal source of 100 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_remote_output_3.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_remote_output_3.png" width="600" hspace="40"/><br>
 
 ### Software for the C demonstration
 
@@ -237,7 +236,7 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_matlab_remote_output_timescope_1.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 25 kHz with harmonic components.
+This capture shows a signal source of 100 kHz with harmonic components.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_matlab_remote_output_spectrum_2.png" width="600" hspace="40"/><br>
 
