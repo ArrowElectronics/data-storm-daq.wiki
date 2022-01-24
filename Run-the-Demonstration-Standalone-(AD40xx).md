@@ -89,7 +89,7 @@ Select an appropriate number of Time Domain samples in the Plot Type window. Pre
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process. An FFT is continuously plotted. Note that larger FFT sizes provide a higher resolution but the screen updates more slowly. The x-axis is labeled “MHz” in the top right corner and the maximum frequency depends on the sampling frequency which is independent of the selected FFT size. After viewing the FFT press the button again to stop the capture.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/fre_domain_100khz_no_marker.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/fre_domain_100khz_no_marker.png" width="800" hspace="40"/><br>
 
 ### Enable Frequency Markers
 
