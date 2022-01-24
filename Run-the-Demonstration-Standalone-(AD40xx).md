@@ -83,17 +83,21 @@ Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check 
 
 Select an appropriate number of Time Domain samples in the Plot Type window. Press the Capture / Stop button to begin the capture process. After viewing the waveform press the button again to stop the capture.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/time_domain_100khz.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/time_domain_10khz.png" width="800" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process. An FFT is continuously plotted. Note that larger FFT sizes provide a higher resolution but the screen updates more slowly. The x-axis is labeled “MHz” in the top right corner and the maximum frequency depends on the sampling frequency which is independent of the selected FFT size. After viewing the FFT press the button again to stop the capture.
 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/fre_domain_10khz_no_marker.png" width="900" hspace="40"/><br>
+
+### Enable Frequency Markers
+
 Right click in the _IIO Oscilloscope_ plot area. Select a marker option. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 100 khz with harmonic components.
+Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/fre_domain_100khz_marker.png" width="800" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/fre_domain_10khz_marker.png" width="800" hspace="40"/><br>
 
 ### Run the Example Applications
 
@@ -120,7 +124,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_local_terminal_script_run_3.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 25 kHz with harmonic components.
+This capture shows a signal source of 10 kHz with harmonic components.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad4020/ad4020_python_local_output_4.png" width="600" hspace="40"/><br>
 
