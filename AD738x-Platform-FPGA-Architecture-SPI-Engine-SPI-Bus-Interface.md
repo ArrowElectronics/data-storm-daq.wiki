@@ -53,8 +53,8 @@ Signals with **phy** prefix are assumed to be connected to the physical input/ou
     assign phy_mosi = spi_sdo_t ? 1'bz : spi_sdo;  
     assign spi_sdi = spi_three_wire ? phy_mosi : phy_miso;    
 
-_**NOTE**:  For design of Ad738x we have used 2xSDI from ADC to FPGA ._
-<br>
+_**NOTE**:  In the [HDL design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture) for AD738x we have configured SPI Engine SPI Bus for 2xSDI input lines from ADC to FPGA ._
+
 ***
 <br>
 
