@@ -53,6 +53,8 @@ Signals with **phy** prefix are assumed to be connected to the physical input/ou
     assign phy_mosi = spi_sdo_t ? 1'bz : spi_sdo;  
     assign spi_sdi = spi_three_wire ? phy_mosi : phy_miso;    
 
+_**NOTE**:  For design of Ad738x we have used 2xSDI from ADC to FPGA ._
+<br>
 
 <br><br>
 
