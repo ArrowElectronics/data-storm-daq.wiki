@@ -55,8 +55,8 @@ Signals with **phy** prefix are assumed to be connected to the physical input/ou
 
 _**NOTE**:  For design of Ad738x we have used 2xSDI from ADC to FPGA ._
 <br>
-
-<br><br>
+***
+<br>
 
 **[Back to SPI Engine Framework Architecture]( https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture)**
 
