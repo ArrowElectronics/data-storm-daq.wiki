@@ -37,8 +37,6 @@ The SPI bus interface only carries a logical representation of the low-level SPI
 The *sclk* and *cs* signals can typically be directly connected to a output buffer. *sdi* should be connected to a mux, that depending on the setting of the *three_wire* signal connects to a input buffer connected to the *miso* signal or to a input buffer connected to the *mosi* signal. The *sdo* signal should be connected to a output tri-state buffer with the *sdo_t* signal controlling the tri-state setting.
 
 In some configurations three-wire support may not be required and *sdi* can directly be connected to the input buffer for the *miso* signal. Similarly when *mosi* tri-stating is not required the *sdo* signal can be directly connected to the *mosi* signal leaving the *sdo_t* signal unconnected.
-
-_**NOTE**: This design for Ad738x is having 2xSDI from FPGA to ADC ._
 <br>
 
 ### Example Verilog IO configuration  
