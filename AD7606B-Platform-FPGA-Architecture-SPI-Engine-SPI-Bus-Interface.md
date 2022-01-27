@@ -50,8 +50,10 @@ Signals with **phy** prefix are assumed to be connected to the physical input/ou
     assign phy_mosi = spi_sdo_t ? 1'bz : spi_sdo;  
     assign spi_sdi = spi_three_wire ? phy_mosi : phy_miso;    
 
-
-<br><br>
+_**NOTE**:  For design of AD7606B we have used 1xSDI as default._
+<br>
+***
+<br>
 
 **[Back to SPI Engine Framework Architecture](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture-SPI-Engine)**
 
