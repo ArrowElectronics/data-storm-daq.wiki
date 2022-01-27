@@ -23,7 +23,7 @@ The SPI bus interface carries logical low-level SPI bus signals.
 | sdi | Input | SPI SDI (MISO) signal. Execution module supports max 8 individual *sdi* lines. |
 | cs | Output | SPI chip-select signal. |
 | three_wire | Output | If set to 1 the bus should operate in three-wire mode. In three-wire mode *sdi* is connected to MOSI instead of MISO. |
-<br><br>
+
 ### IO configuration  
 <br><br>  
 
