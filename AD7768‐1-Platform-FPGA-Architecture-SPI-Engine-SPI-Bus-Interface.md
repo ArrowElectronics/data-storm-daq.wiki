@@ -50,8 +50,11 @@ Signals with **phy** prefix are assumed to be connected to the physical input/ou
     assign phy_mosi = spi_sdo_t ? 1'bz : spi_sdo;  
     assign spi_sdi = spi_three_wire ? phy_mosi : phy_miso;    
 
+_Note_: This design is supported for single SDI mode of AD7768‐1.
 
-<br><br>
+
+***
+<br>
 
 **[Back to SPI Engine Framework Architecture]( https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768-1-Platform-FPGA-Architecture)**
 
