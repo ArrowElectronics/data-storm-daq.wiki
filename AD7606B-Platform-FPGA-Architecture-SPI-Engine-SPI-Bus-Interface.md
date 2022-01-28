@@ -23,9 +23,8 @@ The SPI bus interface carries logical low-level SPI bus signals.
 | sdi | Input | SPI SDI (MISO) signal. Execution module supports max 8 individual *sdi* lines. |
 | cs | Output | SPI chip-select signal. |
 | three_wire | Output | If set to 1 the bus should operate in three-wire mode. In three-wire mode *sdi* is connected to MOSI instead of MISO. |
-<br><br>
 ### IO configuration  
-<br><br>  
+<br>
 
 
 
@@ -50,8 +49,8 @@ Signals with **phy** prefix are assumed to be connected to the physical input/ou
     assign phy_mosi = spi_sdo_t ? 1'bz : spi_sdo;  
     assign spi_sdi = spi_three_wire ? phy_mosi : phy_miso;    
 
-_**NOTE**:  For design of AD7606B we have used 1xSDI as default._
-<br>
+_**NOTE**:  In the [HDL design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-FPGA-Architecture) for AD7606B we have configured SPI Engine SPI Bus for 1xSDI input lines from ADC to FPGA ._
+
 ***
 <br>
 
