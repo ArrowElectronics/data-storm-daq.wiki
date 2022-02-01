@@ -240,7 +240,7 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_mtlab_system_object_block.png" width="700" hspace="40"/><br>
 
-- Set your preferred data capture mode by changing the _mode_val_ constant in the file libiio_if.m. It is set to **Continuous Mode** by default.
+- Set your preferred data capture mode by changing the _mode_val_ constant in the file libiio_if.m. It is set to **Staggered Mode** by default.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_matlab_mode_select.png" width="700" hspace="40"/><br>
 
