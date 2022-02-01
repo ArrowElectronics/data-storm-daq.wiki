@@ -94,7 +94,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 5 kHz with harmonic components in Continuous Mode and only Channel 0 enabled.
+Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and only Channel 0 enabled.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope_fft_with_markers.png" width="900" hspace="40"/><br>
 
@@ -115,7 +115,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
         - Double click on the file ad469x-fmcz.py to review in the text editor
         - Select your preferred channel to obtain readings from that specific channel
-        - Select your preferred data read mode using ADC_MODE constant. It is set to "Continuous Mode" by default.
+        - Select your preferred data read mode using ADC_MODE constant. It is set to "Staggered Mode" by default.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_file_explorer.png" width="900" hspace="40"/><br>
 
@@ -125,7 +125,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_terminal_output.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 5 kHz with harmonic components in Continuous Mode and only Channel 0 enabled.
+This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and only Channel 0 enabled.
 
 _**NOTE**: The following image shows the output data from Channel 0 of the 16 available channels in AD469x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
@@ -144,7 +144,7 @@ _**NOTE**: The following image shows the output data from Channel 0 of the 16 av
 - Review the C source code
 
         - Double click on the file ad4696-iiostream.c to review in the text editor
-        - Select your preferred data read mode using MODE_REG_VAL constant. It is set to "Continuous Mode" by default. 
+        - Select your preferred data read mode using MODE_REG_VAL constant. It is set to "Staggered Mode" by default. 
         - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_c_file_explorer.png" width="900" hspace="40"/><br>
