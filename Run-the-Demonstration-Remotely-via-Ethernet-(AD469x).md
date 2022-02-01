@@ -135,7 +135,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 1 kHz with harmonic components in Continuous Mode and only Channel 0 enabled.
+Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and only Channel 0 enabled.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_remote_iioscope_fft_with_markers.png" width="900" hspace="40"/><br>
 
@@ -179,7 +179,7 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_python_terminal_output.png" width="700" hspace="40"/><br>
 
-This capture shows a signal source of 5 kHz with harmonic components in Continuous Mode and only Channel 0 enabled.
+This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and only Channel 0 enabled.
 
 _**NOTE**: The following image shows the output data from Channel 0 of the 16 available channels in AD469x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
@@ -250,7 +250,7 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_matlab_time_scope.png" width="700" hspace="40"/><br>
 
-This capture shows a signal source of 5 kHz in Channel 0 with harmonic components.
+This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and only Channel 0 enabled.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_matlab_fft.png" width="700" hspace="40"/><br>
 <br>
