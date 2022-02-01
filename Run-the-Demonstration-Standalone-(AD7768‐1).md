@@ -96,7 +96,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 10 khz with harmonic components.
+Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768-1/ad7768-1_10kHz_markers_admx1002.png" width="900" hspace="50"/><br>
 
