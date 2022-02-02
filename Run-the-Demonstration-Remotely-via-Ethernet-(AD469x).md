@@ -184,7 +184,7 @@ This capture shows a signal source of 10 kHz with harmonic components in Stagger
 _**NOTE**: The following image shows the output data from Channel 0 of the 16 available channels in AD469x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_python_waveform_output.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_python_waveform_output.png" width="500" hspace="40"/><br>
 
 ### Software for the C demonstration
 
