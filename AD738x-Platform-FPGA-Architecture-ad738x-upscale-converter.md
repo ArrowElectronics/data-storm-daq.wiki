@@ -1,7 +1,7 @@
 # upscale_converter_2
 
 The ad738x_dma accepts the source interface data width in power of 2 i.e 8/16/32/64/128/256 bit. The `offload_sdi_data` from [SPI Engine Offload Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Offload-Module) for each channel is either of 18/16/14/12 bit data width. **Upscale Converter_2** prepends this `offload_sdi_data` with zero padding to match the `dma` source interface data width.
-Here in ad738x, any ADC max resolution  >16bit is upscaled to 32bit whereas resolution  =<16bit is upscaled to 16bit for each channel. There are a total two channels for AD738x family. 
+Here in ad738x, any ADC max resolution  >16bit is upscaled to 32bit whereas resolution  =<16bit is upscaled to 16bit for each channel. There are a total of two channels for AD738x family. 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_upscale_converter_2.png" hspace="40" width="350" />  
 
