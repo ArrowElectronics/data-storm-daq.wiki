@@ -5,7 +5,7 @@ Here in ad738x, any ADC max resolution  >16bit is upscaled to 32bit whereas reso
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/ad738x_upscale_converter_2.png" hspace="40" width="350" />  
 
-This module receives 2 channels of conversion data from the AD738x on the `offload_sdi_data` bus from [SPI Engine Offload Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Offload-Module) on `s_axis` bus with its ready and valid signal. This data is then upscaled to the respective dma source data width and forwarded to `dma` on `m_axis`. The AD738x family ADC has a resolution boost feature which increases ADC bit resolution by 2. This increase in 2 bit is handled by upscale_converter_2 with the help of `bit_2_shift` signal. This signal is controlled through a GPIO pin.
+This module receives 2 channels of conversion data from the AD738x on the `offload_sdi_data` bus from [SPI Engine Offload Module](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-FPGA-Architecture-SPI-Engine-Offload-Module) on the `s_axis` bus with its ready and valid signal. This data is then upscaled to the respective dma source data width and forwarded to `dma` on `m_axis`. The AD738x family ADC has a resolution boost feature which increases ADC bit resolution by 2. This increase in 2 bit is handled by upscale_converter_2 with the help of `bit_2_shift` signal. This signal is controlled through a GPIO pin.
 
 ## Files 
 | Name |  Description | 
