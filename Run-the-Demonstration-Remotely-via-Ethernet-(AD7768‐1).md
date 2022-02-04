@@ -51,7 +51,7 @@ A signal generator with 2 outputs is used to generate the differential signals d
 
 Install (if not already done) the [Digilent WaveForms] App.
 
-Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform widow
+Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform window
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad7768-1/ad7768-1_wavegen.png" width="700" hspace="30"/>
 
