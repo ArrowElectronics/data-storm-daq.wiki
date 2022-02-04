@@ -8,7 +8,7 @@ The ADRV9002 is a highly integrated, RF transceiver offering dual channel transm
    * ADRV9002
 
 ## Evaluation Boards
-   * eval-adrv9002
+   * Analog Devices [EVAL-ADRV9002NP/W1/PCBZ] data converter board
 
 ## Description
 This is a Linux industrial I/O (IIO) subsystem driver, targeting RF Transceivers. The industrial I/O subsystem provides a unified framework for drivers for many different types of converters and sensors using a number of different physical interfaces (i2c, spi, etc). See IIO for more information.
@@ -1019,3 +1019,5 @@ root@analog:/sys/kernel/debug/iio/iio:device6# cat direct_reg_access
 
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
+
+[EVAL-ADRV9002NP/W1/PCBZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-adrv9002.html#eb-overview>
