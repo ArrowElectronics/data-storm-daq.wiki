@@ -53,7 +53,7 @@ The AD738x requires a Differential signal from a signal source. The EVAL-AD738xF
 
 Install (if not already done) the [Digilent WaveForms] App.
 
-Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform widow
+Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform window
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/eval-ad738xFMCZ_wavegen.png" width="700" hspace="30"/>
 
