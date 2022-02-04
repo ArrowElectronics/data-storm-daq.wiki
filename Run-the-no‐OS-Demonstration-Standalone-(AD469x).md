@@ -51,7 +51,7 @@ The Analog Discovery 2 is used as a signal generator to drive the AD469x input.
 
 Install (if not already done) the [Digilent WaveForms] App.
 
-Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform widow
+Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform window
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_wavegen.png" width="800" hspace="30"/>
 
