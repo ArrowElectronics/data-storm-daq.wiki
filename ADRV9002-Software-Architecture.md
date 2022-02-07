@@ -64,7 +64,7 @@ The stream binary `NavassaStream.bin` must be stored in the /lib/firmware folder
 |---|---|
 |Stream	| firmware/Navassa_Stream.bin |
 
-For early versions of TES (before v0.14) streams were only made available in text form. However, the driver requires binary streams. To create the necessary binary stream, (1) generated the C Sample Code from TES and (2) pass the initialize.c file produced to this python helper script. This python script will extract the stream array and convert it to a binary file for the driver to consume.
+For early versions of TES (before v0.14) streams were only made available in text form. However, the driver requires binary streams. To create the necessary binary stream, (1) generated the C Sample Code from TES and (2) pass the initialize.c file produced to this [python helper script](https://gist.github.com/tfcollins/c60f9d360454dfec3f87e3024a760d3f). This python script will extract the stream array and convert it to a binary file for the driver to consume.
 
 ## Arm Binary Configuration
 The device incorporates an ARM processor that needs to be loaded with firmware during boot/setup phase. The processor is responsible, for example, to run the initial and the on the fly calibrations. The ARM binary is also loaded using the kernel firmware framework. Hence, the firmware image needs to be placed in the /lib/firmware folder or compiled into the kernel using the CONFIG_FIRMWARE_IN_KERNEL, CONFIG_EXTRA_FIRMWARE config options. The driver expects the file to have the following name:
