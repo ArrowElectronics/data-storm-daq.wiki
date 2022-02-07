@@ -126,19 +126,19 @@ Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check bo
 
 Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_time_capture_ad7768_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/iio_time_capture_ad7768_remote.png" width="700" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_ad7768_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/iio_freq_capture_ad7768_remote.png" width="700" hspace="40"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
 Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/iio_freq_capture_w_markers_ad7768_remote.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/iio_freq_capture_w_markers_ad7768_remote.png" width="700" hspace="40"/><br>
 
 ### Software for the Python demonstration
 
@@ -180,9 +180,9 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_remote_script_run_2.png" width="700" hspace="40"/><br>
 
-This capture shows a signal source of 5 kHz with harmonic components.
+This capture shows a signal source of 10 kHz with harmonic components.
 
-_**NOTE**: The following image shows the output data from Channel 3 of the 8 available channels in AD7768. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 0 of the 8 available channels in AD7768. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_remote_output_3.png" width="500" hspace="40"/><br>
@@ -210,7 +210,7 @@ There are a few software components that need to be installed in order to run th
 
         $ ./ad7768-iiostream ip:192.168.0.2
 
-_**NOTE**: The following image shows the output data from Channel 4 of the 8 available channels in AD7768. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 0 of the 8 available channels in AD7768. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_remote_output_4.png" width="600" hspace="40"/><br>
@@ -247,7 +247,7 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_matlab_remote_demo_timescope_1.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 5 kHz in Channel 3 with harmonic components.
+This capture shows a signal source of 10 kHz in Channel 0 with harmonic components.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_matlab_remote_demo_spectrum_2.png" width="600" hspace="40"/><br>
 
