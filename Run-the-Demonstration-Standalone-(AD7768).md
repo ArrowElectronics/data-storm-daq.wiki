@@ -87,19 +87,19 @@ Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check 
 
 Select an appropriate number of Time Domain samples in the Plot Type window. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_1kHz_admx1002.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_10kHz_admx1002.png" width="700" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_10kHz_fft_admx1002.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_10kHz_fft_admx1002.png" width="700" hspace="40"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
 Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/images/ad7768_10kHz_markers_admx1002.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_10kHz_markers_admx1002.png" width="700" hspace="40"/><br>
 
 ### Run the Example Applications
 
@@ -127,9 +127,9 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_script_run_3.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 5 kHz with harmonic components.
+This capture shows a signal source of 10 kHz with harmonic components.
 
-_**NOTE**: The following image shows the output data from Channel 3 of the 8 available channels in AD7768. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 0 of the 8 available channels in AD7768. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_python_local_output_4.png" width="600" hspace="40"/><br>
@@ -160,7 +160,7 @@ _**NOTE**: The following image shows the output data from Channel 3 of the 8 ava
 
         $ ./ad7768-iiostream
 
-_**NOTE**: The following image shows the output data from Channel 4 of the 8 available channels in AD7768. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 0 of the 8 available channels in AD7768. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad7768/ad7768_c_local_output_3.png" width="600" hspace="40"/><br>
