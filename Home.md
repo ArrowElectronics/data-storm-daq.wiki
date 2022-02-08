@@ -79,7 +79,8 @@ The following platforms are ready to be used in their existing state and do not 
 * [AD7768&hyphen;1 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7768‐1-Reference-Platform)
 * [AD7606B Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Reference-Platform) 
 * [AD738x Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Reference-Platform) 
-* [AD469x Reference Platform- (under construction)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Reference-Platform) 
+* [AD469x Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Reference-Platform) 
+* [AD463x Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Reference-Platform) 
 * [ADRV9001/2 Reference Platform](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Reference-Platform) 
 
 ## Terms of Use
