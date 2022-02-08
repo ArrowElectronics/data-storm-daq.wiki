@@ -74,6 +74,14 @@ Clearing `data_mode` bit to 0 make data sampling in step and staggered  manner. 
 
 **_Note :_**  For `data_mode` is bit to 0, both standard and advanced sequencing mode is supported. User need to configure either of mode in AD469x for displaying data on IIOscope.
 
+For advance sequence, the data from a selected channel at particular sampling instance is updated in DMA whereas other channels data is kept at last value till the next muxing of particular channel. So this adds some fixed steps in output on IIOscope , which adds noise in FFT plot for that channel.
+To get proper FFT and waveform it is advisable to enable only one required channel in a slot in `AS_SLOTn`.
+<br>
+Whereas in standard sequence with `data_mode`  bit to 1 , the selected channel data is buffered till all the selected data channel is sampled , then it is moved to DMA so as to have continuous waveform on IIOscope. But this make FFT frequency for input signal time the factor depending on number of channel enabled in `STD_SEQ_CTRL` register. So it is advisable to use Standard sequence with only one required channel enables for proper FFT plot and waveform on IIOscope.
+<br>
+<br>
+_**Note :**_ By default design has `data_mode`  bit to 0 (staggered mode) with only channel 0 enabled in standard sequencer mode.
+
 
   
 ***
