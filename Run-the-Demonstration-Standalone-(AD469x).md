@@ -94,7 +94,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and only Channel 0 enabled.
+Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and [only Channel 0 enabled](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-configuration-from-IIOscope#adc-data_mode-in-hdl).
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope_fft_with_markers.png" width="900" hspace="40"/><br>
 
@@ -125,7 +125,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_terminal_output.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and only Channel 0 enabled.
+This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and [only Channel 0 enabled](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-configuration-from-IIOscope#adc-data_mode-in-hdl).
 
 _**NOTE**: The following image shows the output data from Channel 0 of the 16 available channels in AD469x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
