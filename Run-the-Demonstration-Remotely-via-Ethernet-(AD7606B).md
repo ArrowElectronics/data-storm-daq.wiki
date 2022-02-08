@@ -13,7 +13,7 @@ The AD7606B&reg; Evaluation Platform in this configuration is comprised of the f
 * Micro USB cable
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
-* Two (2) [BNC male to SMB Female] Cables
+* One (1) [BNC male to SMB Female] Cables
 
 ### Configure BOOTSEL DIP Switches
 
