@@ -10,7 +10,7 @@ The AD7606B Evaluation Platform in this configuration is comprised of the follow
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board] ) (includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
-* Two (2) [BNC Male to SMB Female] Cables
+* One (1) [BNC Male to SMB Female] Cables
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
