@@ -5,7 +5,7 @@ ___UNDER CONSTRUCTION___
 The ADRV9002 is a highly integrated, RF transceiver offering dual channel transmitters and dual channel receivers, integrated synthesizers, and digital signal processing functions. The IC delivers a versatile combination of high performance and low power consumption required by battery powered radio equipment and can operate in both FDD and TDD modes. The ADRV9002 operates from 30 MHz to 6000 MHz covering the VHF, licensed and unlicensed cellular bands, and ISM bands. The IC is capable of supporting both narrowband and wideband standards up to 40 MHz bandwidth on both receive and transmit. The transceiver consists of direct conversion signal paths with state-of-the-art noise figure and linearity. Each complete receiver and transmitter sub-system includes DC offset correction, quadrature error correction, and programmable digital filters, eliminating the need for these functions in the digital baseband. In addition, several auxiliary functions such as an auxiliary ADC, auxiliary DACs, and GPIOs are integrated to provide additional monitoring and control capability.
 
 ## Supported Devices
-   * ADRV9002
+   * [ADRV9002](https://www.analog.com/en/products/adrv9002.html)
 
 ## Evaluation Boards
    * Analog Devices [EVAL-ADRV9002NP/W1/PCBZ] data converter board
@@ -17,27 +17,26 @@ This is a Linux industrial I/O (IIO) subsystem driver, targeting RF Transceivers
 
 |__Function__ | __File__ |
 |---|---|
-|driver	| drivers/iio/adc/navassa/adrv9002.c   
-|driver	| drivers/iio/adc/navassa/adrv9002_conv.c   
-|driver	| drivers/iio/adc/navassa/adrv9002_init_data.c   
-|include |	drivers/iio/adc/navassa/adrv9002.h   
-|Navassa API driver |	drivers/iio/adc/navassa   
+|driver	| [drivers/iio/adc/navassa/adrv9002.c](https://github.com/ArrowElectronics/linux/blob/altera_5.4/drivers/iio/adc/navassa/adrv9002.c)   
+|driver	| [drivers/iio/adc/navassa/adrv9002_conv.c](https://github.com/ArrowElectronics/linux/blob/altera_5.4/drivers/iio/adc/navassa/adrv9002_conv.c)   
+|include |	[drivers/iio/adc/navassa/adrv9002.h](https://github.com/ArrowElectronics/linux/blob/altera_5.4/drivers/iio/adc/navassa/adrv9002.h)   
+|Navassa API driver |	[drivers/iio/adc/navassa](https://github.com/ArrowElectronics/linux/tree/altera_5.4/drivers/iio/adc/navassa)   
 
 ### Interrelated Device Drivers
 
 #### Receive AXI-ADC driver
 |__Function__ | __File__ |
 |---|---|
-|driver	| drivers/iio/adc/cf_axi_adc_core.c
-|include | drivers/iio/adc/cf_axi_adc.h
-|driver | drivers/iio/adc/ad_adc.c
+|driver	| [drivers/iio/adc/cf_axi_adc_core.c](https://github.com/ArrowElectronics/linux/blob/altera_5.4/drivers/iio/adc/cf_axi_adc_core.c)
+|include | [drivers/iio/adc/cf_axi_adc.h](https://github.com/ArrowElectronics/linux/blob/altera_5.4/drivers/iio/adc/cf_axi_adc.h)
+|driver | [drivers/iio/adc/ad_adc.c](https://github.com/ArrowElectronics/linux/blob/altera_5.4/drivers/iio/adc/ad_adc.c)
 
 #### Transmit AXI-DAC / DDS driver
 
 |__Function__ | __File__ |
 |---|---|
-|driver | drivers/iio/frequency/cf_axi_dds.c
-|include | drivers/iio/frequency/cf_axi_dds.h
+|driver | [drivers/iio/frequency/cf_axi_dds.c](https://github.com/ArrowElectronics/linux/blob/altera_5.4/drivers/iio/frequency/cf_axi_dds.c)
+|include | [drivers/iio/frequency/cf_axi_dds.h](https://github.com/ArrowElectronics/linux/blob/altera_5.4/drivers/iio/frequency/cf_axi_dds.h)
 
 ## Device Driver Customization
 
@@ -62,7 +61,7 @@ The stream binary `NavassaStream.bin` must be stored in the /lib/firmware folder
 
 |__Function__ | __File__ |
 |---|---|
-|Stream	| firmware/Navassa_Stream.bin |
+|Stream	| [firmware/Navassa_Stream.bin](https://github.com/ArrowElectronics/linux/blob/altera_5.4/firmware/Navassa_Stream.bin) |
 
 For early versions of TES (before v0.14) streams were only made available in text form. However, the driver requires binary streams. To create the necessary binary stream, (1) generated the C Sample Code from TES and (2) pass the initialize.c file produced to this [python helper script](https://gist.github.com/tfcollins/c60f9d360454dfec3f87e3024a760d3f). This python script will extract the stream array and convert it to a binary file for the driver to consume.
 
@@ -71,16 +70,16 @@ The device incorporates an ARM processor that needs to be loaded with firmware d
 
 |__Function__ | __File__|
 |---|---|
-|ARM firmware|firmware/Navassa_EvaluationFw.bin|
+|ARM firmware|[firmware/Navassa_EvaluationFw.bin](https://github.com/ArrowElectronics/linux/blob/altera_5.4/firmware/Navassa_EvaluationFw.bin)|
 
 ## Gain Tables
 The Gain tables for the RX, ORX and TX paths must also be loaded durint boot/setup phase. They are also loaded using the firmware framework.
 
 |__Function__|__File__|
 |---|---|
-|RX Gain table|firmware/RxGainTable.csv
-|ORX Gain table|firmware/ORxGainTable.csv
-|TX Gain table|firmware/TxAttenTable.csv
+|RX Gain table|[firmware/RxGainTable.csv](https://github.com/ArrowElectronics/linux/blob/altera_5.4/firmware/RxGainTable.csv)
+|ORX Gain table|[firmware/ORxGainTable.csv](https://github.com/ArrowElectronics/linux/blob/altera_5.4/firmware/ORxGainTable.csv)
+|TX Gain table|[firmware/TxAttenTable.csv](https://github.com/ArrowElectronics/linux/blob/altera_5.4/firmware/TxAttenTable.csv)
 
 
 ## Example Linux Device-Tree Initialization
@@ -94,9 +93,8 @@ Required devicetree properties:
 
 |__Function__|__File__|
 |---|---|
-|ADRV9002 Device Tree|adi-adrv9002.dtsi
-|ADRV9002 Device Tree|socfpga_cyclone5_adrv9002.dts
-|ADRV9002 Device Tree MIMO|socfpga_cyclone5_adrv9002-rx2tx2.dts
+|ADRV9002 Device Tree|socfpga_cyclone5_tei0022_03_axi_hdmi_adrv9002.dts
+|ADRV9002 Device Tree MIMO|[socfpga_cyclone5_tei0022_03_axi_hdmi_adrv9002_rx2tx2.dts](https://github.com/ArrowElectronics/linux/blob/altera_5.4/arch/arm/boot/dts/socfpga_cyclone5_tei0022_03_axi_hdmi_adrv9002_rx2tx2.dts)
 |ADRV9002 Bindings|adi,adrv9002.yaml (TBD)
 
 ## Enabling Linux driver support
@@ -140,8 +138,8 @@ Depending on the devicetree compatible string used, the driver will behave diffe
 
 |__compatible__|__Mode__|__Devicetree__|
 |---|---|---|
-|adi,adrv9002-rx2tx2|MIMO|zynqmp-zcu102-rev10-adrv9002-rx2tx2.dts
-|adi,adrv9002|Independent|zynqmp-zcu102-rev10-adrv9002.dts
+|adi,adrv9002-rx2tx2|MIMO|[socfpga_cyclone5_tei0022_03_axi_hdmi_adrv9002-rx2tx2.dts](https://github.com/ArrowElectronics/linux/blob/altera_5.4/arch/arm/boot/dts/socfpga_cyclone5_tei0022_03_axi_hdmi_adrv9002_rx2tx2.dts)
+|adi,adrv9002|Independent|socfpga_cyclone5_tei0022_03_axi_hdmi_adrv9002.dts
 
 In “MIMO” mode, only one DMA buffer is used and both RX1/RX2 physical ports are mapped into the RX1 channel in the hdl axi core. The same happens for TX. For the hdl core is as TX2/RX2 don't exist. As the name implies, this is useful for use cases as MIMO/Diversity. Naturally, in this case, both RX1/RX2 must have the same baseband sample rate.
 
@@ -381,7 +379,7 @@ ADRV9002 uses profiles to designate different device configuration settings for 
 There are some constraints with the loaded profiles due to the architecture of the reference design:
 
 
-__Caution:__ TX cannot be enabled if the corresponding RX is also not enabled (eg: TX2 enabled and RX2 disabled). The driver will reject such a profile. The reason is that the TX SSI clock is derived from RX. This applies for all device modes!
+__Caution:__ TX cannot be enabled if the corresponding RX is also not enabled (eg: TX2 enabled and RX2 disabled). The driver will reject such a profile. The reason is that the TX SSI clock is derived from RX. This applies for all [device modes](#device-modes)!
 
 
 __Caution:__ In MIMO mode, RX1 cannot be disabled. In this mode, RX2 cannot be enabled without RX1!
