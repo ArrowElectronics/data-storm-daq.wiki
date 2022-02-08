@@ -13,7 +13,7 @@ The AD469x demonstration uses AD4696&reg; Evaluation Platform in this configurat
 * Micro USB cable
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
-* one (1) [BNC male to SMB Female] Cable
+* One (1) [BNC male to SMB Female] Cable
 
 ### Configure BOOTSEL DIP Switches
 
@@ -116,7 +116,8 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_remote_iioscope.png" width="400" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
-
+For configuring other features of AD469x on IIOscope follow [this link].
+<br>
 Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad469x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_remote_iioscope_trigger.png" width="700" hspace="40"/><br>
@@ -281,3 +282,4 @@ __[Return to AD469x Quick Start Guide](https://github.com/ArrowElectronics/data-
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
 [link]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
 [here]: <https://github.com/ArrowElectronics/libiio/tree/master/examples#libiio-examples>
+[this link]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-configuration-from-IIOscope>
