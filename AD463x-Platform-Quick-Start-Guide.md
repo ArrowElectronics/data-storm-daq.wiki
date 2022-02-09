@@ -1,0 +1,28 @@
+This _Quick Start Guide_ describes the hardware and software setup needed to run the _Example Designs_. It also instructs the user how to view Analog signals converted by the AD463x device using the _IIO Oscilloscope_.
+
+In the demo configurations there two possible software environments:
+1. DataStorm DAQ runs a Linux Operating System (OS)
+1. DataStorm DAQ runs no Operating System (no-OS). This is instead a single application that can be referred to as Baremetal code.
+
+There are also two possible hardware configurations:
+1. DataStorm DAQ runs standalone.
+1. DataStorm DAQ runs remotely via Ethernet.
+
+To run a demo, first [prepare and install the SD Card](https://github.com/ArrowElectronics/data-storm-daq/wiki/Prepare-and-Install-the-SD-Card-(AD463x)) then select one of the following supported demo configurations.
+
+
+## Supported Demo Configurations
+
+| | Standalone HW Config | Ethernet HW Config |
+| :--------- | :----- | :----- |
+| Linux SW Env | [Standalone with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Standalone-(AD463x)) | [Remote Ethernet with Linux](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-Demonstration-Remotely-via-Ethernet-(AD463x)) |
+| Baremetal SW Env | [Standalone Baremetal](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-no%E2%80%90OS-Demonstration-Standalone-(AD463x)) | not supported |
+
+***
+
+__[Return to AD463x Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-User-Guide)__\
+__[Return to Data Storm DAQ Platform Table of Contents](https://github.com/ArrowElectronics/data-storm-daq/wiki#table-of-contents)__
+
+
+
+
