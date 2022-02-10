@@ -13,7 +13,7 @@ This can be done with a Windows host. Follow the instructions included in the ca
 
 4. Insert the SD Adaptor. Use Windows Explorer to determine the drive letter
 
-1. Select the ___Image File___. Navigate to _ad7768_tei0022_03_adi_hdmi_20211201_
+1. Select the ___Image File___. Navigate to _ad7768_tei0022_03_adi_hdmi_20220207_
 
 1. Press the ___Write___ button
 
