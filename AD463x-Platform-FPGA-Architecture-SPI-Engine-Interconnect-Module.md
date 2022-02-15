@@ -5,8 +5,8 @@
 
 The SPI Engine Interconnect module allows connecting multiple [SPI Engine Control Interface][1] masters to a single [SPI Engine Control Interface][1] slave. This enables multiple command stream generators to connect to a single [SPI Engine Execution module][2] and consequential give them access to the same SPI bus. The interconnect modules take care of properly arbitrating between the different command streams.
 
-[1]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-SPI-Engine-Control-Interface>  
-[3]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-SPI-Engine-Execution-Module>  
+[1]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine-Control-Interface>  
+[3]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine-Execution-Module>  
 
 Combining multiple command stream generators in a design and connecting them to a single execution module allows for the creation of flexible and efficient designs using standard components.
 <br>  
