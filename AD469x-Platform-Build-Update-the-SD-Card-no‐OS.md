@@ -106,7 +106,7 @@ To Eject the media :
 <br><br>
   
 ***  
-**[Next - Run the no-OS Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-no-OS-Demonstration-Standalone-(AD469x))**  
+**[Next - Run the no-OS Demonstration Standalone](https://github.com/ArrowElectronics/data-storm-daq/wiki/Run-the-no%E2%80%90OS-Demonstration-Standalone-(AD469x))**  
 
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-Build-the-Example-Design)**  
 **[Return to AD469x Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-User-Guide)**  
