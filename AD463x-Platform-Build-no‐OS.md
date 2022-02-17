@@ -29,7 +29,7 @@
   
 ***  
 
-**[Next - Update the SD Card (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-Build-Update-the-SD-Card-no%E2%80%90OS)**
+**[Next - Update the SD Card (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-Build-Update-the-SD-Card-(no%E2%80%90OS))**
 
 **[Return to Build the Example Design](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-Build-the-Example-Design)**  
 **[Return to AD463x Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-User-Guide)**  
