@@ -8,7 +8,7 @@ The DataStorm DAQ can support both BareMetal (no-OS) or Linux software applicati
     1. [Update the SD Card (Linux)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-Build-Update-the-SD-Card)
 1. no-OS 
     1. [Build no-OS](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-Build-no%E2%80%90OS)
-    1. [Update the SD Card (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-Build-Update-the-SD-Card-no%E2%80%90OS)
+    1. [Update the SD Card (no-OS)](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-Build-Update-the-SD-Card-(no%E2%80%90OS))
 <br>  
 
 ***
