@@ -87,11 +87,11 @@ Two file manager windows will open in the VM. The first called BOOT represents t
 
 ## Copy the custom uboot script to the SD card
 
-        $ cp /home/soceds/ad463x/no-OS/ad463x_fmcz/u-boot.scr /media/soceds/BOOT
+        $ cp /home/soceds/ad463x/no-OS/projects/ad463x_fmcz/u-boot.scr /media/soceds/BOOT
 
 ## Copy the bootable binary file to the SD card
 
-        $ cp /home/soceds/ad463x/no-OS/ad463x_fmcz/src/hwlib.bin /media/soceds/BOOT
+        $ cp /home/soceds/ad463x/no-OS/projects/ad463x_fmcz/src/hwlib.bin /media/soceds/BOOT
 
 ## Eject the SD card adapter
 
