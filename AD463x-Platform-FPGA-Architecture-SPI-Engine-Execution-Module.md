@@ -45,8 +45,8 @@ The SPI Engine Execution peripheral forms the heart of the SPI Engine framework.
 | NUM_OF_SDI | Number of multiple SDI lines, (min: 1, max: 8) | 1 |
 
 <!-- Reference links to help with table formatting -->
-[4]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#spi-configuration-register>
-[5]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#prescaler-configuration-register>  
+[4]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#spi-configuration-register>
+[5]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine-Instruction-Set-Specification#prescaler-configuration-register>  
   
 <br>  
 
@@ -62,8 +62,8 @@ The SPI Engine Execution peripheral forms the heart of the SPI Engine framework.
 | spi | [SPI bus interface][7] master | Low-level SPI bus interface that is controlled by peripheral. |
 
 <!-- Reference links to help with table formatting-->
-[6]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-SPI-Engine-Control-Interface>  
-[7]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-FPGA-Architecture-SPI-Engine-SPI-Bus-Interface>  
+[6]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine-Control-Interface>  
+[7]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine-SPI-Bus-Interface>  
   
 <br>  
 
