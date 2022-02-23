@@ -1,6 +1,6 @@
 # axi_ad463x_if
 
-The AD4630-24 is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS successive approximation register (SAR) analog-todigital converter (ADC). With a guaranteed maximum ±0.9 ppm INL and no missing codes at 24 bits
+The AD4630-24 is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS successive approximation register (SAR) analog-to-digital converter (ADC). With a guaranteed maximum ±0.9 ppm INL and no missing codes at 24 bits
 
 The interface for the AD463x  digital host is the axi_ad463x_if _module in the Cyclone V FPGA.  The block diagram is shown here: 
 
@@ -67,6 +67,7 @@ This module receives two channels of conversion data from the AD463x at a time o
  ## Interfaces
 
 * [SPI Engine]
+* [UP_AXI] 
 
   
 ### Theory of Operation   
@@ -99,5 +100,6 @@ __[Return to AD463x Platform  FPGA Architecture](https://github.com/ArrowElectro
 [2]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad469x_if/axi_ad469x_if.v
 [3]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad469x_if/axi_ad469x_if_hw.tcl
 [SPI Engine]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine
+[UP_AXI]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-UP_AXI
 [axi_ad463x_if]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-axi_AD463x_pif
 [AXI SPI Engine]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine-AXI-Interface-Module
