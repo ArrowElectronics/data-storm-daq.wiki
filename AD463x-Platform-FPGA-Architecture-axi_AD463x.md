@@ -68,6 +68,7 @@ This module receives two channels of conversion data from the AD463x at a time o
 
 * [SPI Engine]
 * [UP_AXI] 
+* [Data_Capture]
 
   
 ### Theory of Operation   
@@ -101,5 +102,6 @@ __[Return to AD463x Platform  FPGA Architecture](https://github.com/ArrowElectro
 [3]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad469x_if/axi_ad469x_if_hw.tcl
 [SPI Engine]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine
 [UP_AXI]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-UP_AXI
+[Data_Capture]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-Data_Capture
 [axi_ad463x_if]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-axi_AD463x_pif
 [AXI SPI Engine]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine-AXI-Interface-Module
