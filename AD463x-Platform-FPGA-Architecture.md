@@ -3,7 +3,7 @@
  The AD463x digital host consists of DSP (digital signal processor), or an FPGA (Field Programmable Gate Array). In this case we use the Intel Cyclone V SoC FPGA with a dual core ARM Cortex A9 hard processor system (HPS) with the embedded Analog Devices .
 <br>
  
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_fpga_bd.png" width="900" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_fpga_architecture.png" width="900" />  
   
 <br><br>    
 
