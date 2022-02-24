@@ -55,7 +55,7 @@ The host PC is configured with
 * PyADI-IIO library
 * Python 3.7 (Command shell or IDE)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/python_remote_configuration-ad469x.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/python_remote_configuration-ad463x.png" width="700" />
 
 ### C Application Development
 
@@ -71,7 +71,7 @@ The host PC is configured with
 * Windows (or Linux) LibIIO library
 * GCC for C program compilation
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/c_remote_configuration-ad469x.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/c_remote_configuration-ad463x.png" width="700" />
 
 ### MATLAB Application Development
 
@@ -89,7 +89,7 @@ The host PC is configured with
 * Licensed version of MATLAB and Simulink
 * Communication Toolbox Add-On Installed
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/matlab_remote_configuration-ad469x.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/matlab_remote_configuration-ad463x.png" width="700" />
 
 ## Local Development Configuration
 
@@ -105,14 +105,14 @@ The DataStorm DAQ is configured with
 * PyADI-IIO library
 * Python 3.7 (Command shell or IDE)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/python_local_configuration-ad469x.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/python_local_configuration-ad463x.png" width="700" />
 
 <br>
 <br>
 
 A snapshot of local Python development on the DataStorm DAQ is shown below.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_dsd_local_python_demo.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_dsd_python.png" width="700" />  
 
 <br>
 
@@ -126,14 +126,14 @@ The DataStorm DAQ is configured with
 * AD463x IIO driver
 * IIOD server for network communication
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/c_local_configuration-ad469x.png" width="700" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/c_local_configuration-ad463x.png" width="700" />
 
 <br>
 <br>
 
 A snapshot of local C application development on the DataStorm DAQ is shown below.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_dsd_local_c_demo.png" width="700" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_dsd_c.png" width="700" />  
 
 <br>
 
