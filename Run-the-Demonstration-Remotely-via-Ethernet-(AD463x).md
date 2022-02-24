@@ -118,8 +118,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/remote_iioscope.png" width="400" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
-For configuring other features of AD463x on IIOscope follow [this link].
-<br>
+
 Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad463x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/remote_iioscope_trigger.png" width="700" hspace="40"/><br>
@@ -301,4 +300,3 @@ __[Return to AD463x Quick Start Guide](https://github.com/ArrowElectronics/data-
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
 [link]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD4630-24.html>
 [here]: <https://github.com/ArrowElectronics/libiio/tree/master/examples#libiio-examples>
-[this link]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-configuration-from-IIOscope>
