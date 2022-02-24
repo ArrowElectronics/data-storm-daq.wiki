@@ -3,13 +3,13 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#datastorm-daq-trenz-cyclone-v-soc-development-kit-pn-tei0022)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD463x-FMCZ  Development Board](#analog-devices-ad463x--development-board )  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD463x-FMCZ  Development Board](#analog-devices-ad463x--development-board)  
  
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_n.png" width="800" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_platform_user_guide.png" width="800" hspace="40"/>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_bd_n.png" width="800"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_board_arch_3.png" width="800"/>
 
 The AD463x Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD463x-FMCZ board connects via an FMC interface.
 
@@ -91,11 +91,11 @@ Full specifications on the AD469x are available in the product data sheet, which
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/eval-ad469x-fmcz_n.png" width="1100" hspace="40"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_board_arch_4.png" width="1100" hspace="40"/>
 
 <br><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD469x]&reg; - Precision sixteen channel 16-bit SAR ADC.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD4630-24]&reg; - Precision sixteen channel 16-bit SAR ADC.<br>
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [LT6237] - Low noise amplifier driver.<br>
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADA4841] - Low Noise buffer amplifier.<br>
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [ADR4550] - Low Noise Low power 5V volatge reference.<br>
@@ -111,11 +111,11 @@ for -3.3V. <br>
 The AD4630-24 is a low noise, low power, high speed, dual 24-bit SAR ADC. The AD4630-24 is capable of converting 2,000,000
 samples per second (2 MSPS).
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/eval-ad469x_bd.png" hspace="40" width="500" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_board_arch_1.png" hspace="40" width="500" />
 
 The AD4630-24 is a low power, 24-bit, 2-channel, 24-bit precision SAR ADC that supports up to 2 MSPS per channel.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_in.PNG" hspace="20" width="400" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_board_arch_2.png" hspace="20" width="900" />
 
 
 ***
@@ -129,7 +129,7 @@ __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/Arrow
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
-[AD463x]: <https://www.analog.com/en/products/AD4630-24.html#product-overview>
+[AD4630-24]: <https://www.analog.com/en/products/AD4630-24.html#product-overview>
 [LT6237]: <https://www.analog.com/en/products/lt6237.html>
 [ADA4841]: <https://www.analog.com/en/products/ada4841-1.html>
 [ADR4550]: <https://www.analog.com/en/products/adr4550.html>
