@@ -2,7 +2,7 @@ The DataStorm DAQ development kit can be run as a standalone desktop computer. T
 
 ## Configuration for local IIO Oscilloscope access
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_Int_digilent_2.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_platform_architecture.png" width="1000"/>
 
 The AD463x demonstration uses AD4630&reg; Evaluation Platform in this configuration which is comprised of the following components:
 * Analog Devices [EVAL-AD4630] (also known as EVAL-AD4630-24FMCZ) data converter board
@@ -57,20 +57,23 @@ Install (if not already done) the [Digilent WaveForms] App.
 
 Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform window
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_wavegen.png" width="800" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_signal_source.png" width="800" hspace="30"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> Click on __Channels__ and select 1   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> Select __Type__ as Sine   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> Select __Frequency__ or __Period__  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> Set __Amplitude__ to 1V   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> Set __Offset__ to 1V   \
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> Click __Run All__
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> For Channel 2, Match the Channel 1 settings   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> Select the __Phase__ to 180 degrees for Inverse signal   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click on __No synchronization__ and select __Synchronized__ \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> Click __Run All__
 
 ## Run the demonstration standalone
 
 Power up the unit and wait approximately 60 seconds for the unit to be fully functional.
 
-_IIO Oscilloscope_ automatically launches during the Linux boot process. No further configuration is required, however the application also has a desktop icon in case the user needs to launch the application on demand. For configuring other features of AD463x follow [this link].
+_IIO Oscilloscope_ automatically launches during the Linux boot process. No further configuration is required, however the application also has a desktop icon in case the user needs to launch the application on demand.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad4630_local_iioscope_start.png" width="700" hspace="40"/><br>
 
@@ -130,7 +133,7 @@ _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differen
 
 This capture shows a signal source of 100 kHz with its harmonic components.
 
-_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD463x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD4630. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_python_output.png" width="600" hspace="40"/><br>
 
@@ -162,10 +165,20 @@ _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differen
 
         $ sudo ./ad4630-iiostream
 
-_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD463x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD4630. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_c_output.png" width="600" hspace="40"/><br>
+
+## Supported Design Configurations
+
+The HDL design supports the following interface and clock mode configurations:
+
+| | 1 Lane per channel | 2 Lane per channel | 4 Lane per channel |
+| :--------- | :----- | :----- | :------ |
+| SPI Mode | SDR | SDR | SDR |
+| Echo Clock Mode | SDR & DDR | SDR & DDR | SDR & DDR |
+| Master Clock Mode | SDR | SDR | SDR |
 
 ### Shutting down the demo
 
@@ -187,5 +200,4 @@ __[Return to AD463x Quick Start Guide](https://github.com/ArrowElectronics/data-
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
-[this link]: <https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-configuration-from-IIOscope>
 [link]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/eval-ad4696.html>
