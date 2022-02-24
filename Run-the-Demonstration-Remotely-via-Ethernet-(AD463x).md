@@ -266,7 +266,7 @@ _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differen
 
 ## Supported Design Configurations
 
-The design supports the following interface and clock mode configurations:
+The HDL design supports the following interface and clock mode configurations:
 
 | | 1 Lane per channel | 2 Lane per channel | 4 Lane per channel |
 | :--------- | :----- | :----- | :------ |
