@@ -113,32 +113,34 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 * Select the Discoverable/Scan option and click the ___Refresh___ button..
 * A successful connection results in discovery of the IIO devices. Press OK to continue. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_remote_iioscope.png" width="400" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/remote_iioscope.png" width="400" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 For configuring other features of AD463x on IIOscope follow [this link].
 <br>
 Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad463x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_remote_iioscope_trigger.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/remote_iioscope_trigger.png" width="700" hspace="40"/><br>
 
 ### Capture Time Domain Signals
 
 Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_remote_iioscope_time_domain.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/remote_iioscope_timescope.png" width="900" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_remote_iioscope_fft_no_markers.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/remote_iioscope_fft.png" width="900" hspace="40"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and [only Channel 0 enabled](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-configuration-from-IIOscope#adc-data_mode-in-hdl).
+Note the information in the Marker window. This capture shows a signal source of 100 kHz with harmonic components.
+ 
+_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_remote_iioscope_fft_with_markers.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/remote_iioscope_fft_markers.png" width="900" hspace="40"/><br>
 
 ### Software for the Python demonstration
 
@@ -172,20 +174,22 @@ There are a few software components that need to be installed in order to run th
 
 #### Download Python source code
 
-- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad469x-fmcz.py) from the github repository
+- Download the [python source code](https://github.com/ArrowElectronics/pyadi-iio/blob/2021_R1/examples/ad4630.py) from the github repository
 
 - Run the Python source code. Open a Windows CMD shell
 
-        C:\Users\myuser\pyadi-iio\examples> python ad463x-fmcz.py
+        C:\Users\myuser\pyadi-iio\examples> python ad4630.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_python_terminal_output.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_remote_python_terminal.png" width="700" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and [only Channel 0 enabled](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-configuration-from-IIOscope#adc-data_mode-in-hdl).
+This capture shows a signal source of 100 kHz with harmonic components.
 
-_**NOTE**: The following image shows the output data from Channel 0 of the 16 available channels in AD469x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+
+_The following image shows the output data from Channel 0 of the 2 available channels in AD4630. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_python_waveform_output.png" width="500" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_remote_python_output.png" width="500" hspace="40"/><br>
 
 ### Software for the C demonstration
 
@@ -198,22 +202,24 @@ There are a few software components that need to be installed in order to run th
 - Follow [this](https://wiki.analog.com/resources/tools-software/linux-software/libiio) tutorial to directly install LibIIO dependencies on the host machine.
 
 #### Run the C programs
-- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad4696-iiostream.c) from the github repository
+- Download the [C source code](https://github.com/ArrowElectronics/libiio/blob/2021_R1/examples/ad4630-iiostream.c) from the github repository
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
         $ gcc ad4696-iiostream.c -o ad4696-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_c_compile.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_remote_c_compile.png" width="700" hspace="40"/><br>
 
 - Run the C executable (use your relevant target IP address here)
 
         $ ./ad4696-iiostream ip:192.168.0.2
 
-_**NOTE**: The following image shows the output data from Channel 0 of the 16 available channels in AD469x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+
+_The following image shows the output data from Channel 0 of the 2 available channels in AD4630. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_c_output.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_remote_c_output.png" width="700" hspace="40"/><br>
 
 ### Software for the MATLAB demonstration
 
@@ -235,27 +241,38 @@ There are a few software components that need to be installed in order to run th
 
 - Open the Simulink model DAQ4696.slx file
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_matlab_simulink_model.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_simulink_model.png" width="700" hspace="40"/><br>
 
-- Double click on the system object block of axi-ad463x-adc. Set your relevant target IP Address in the "IP Address".
+- Double click on the system object block of ad4630. Set your relevant target IP Address in the "IP Address".
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_mtlab_system_object_block.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_matlab_system_object.png" width="700" hspace="40"/><br>
 
-- Set your preferred data capture mode by changing the _mode_val_ constant in the file libiio_if.m. It is set to **Staggered Mode** by default.
+- Set your preferred data capture mode by changing the register mode constants (OUT_DATA_MD, CLK_MD, DDR_MD and LANE_MD) in the file libiio_if.m. All constant values are currently set to driver default.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad4696_remote_matlab_mode_select.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_matlab_mode_reg.png" width="700" hspace="40"/><br>
 
 - Optionally set your preferred stop time or keep it as is. Run the simulation to see waveforms. 
 
-**NOTE:** Channels are arranged top-down with channels 0 to 3 on the first column, channels 4 to 7 in the second column, and channels 8 to 11 on the third column and channels 12 to 15 on the last column.
+**NOTE:** Channels are arranged top-down with channels 0 on top and channel 1 on the bottom.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_matlab_time_scope.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_matlab_timescope.png" width="700" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and [only Channel 0 enabled](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-configuration-from-IIOscope#adc-data_mode-in-hdl).
+This capture shows a signal source of 100 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_remote_matlab_fft.png" width="700" hspace="40"/><br>
+_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_matlab_fft.png" width="700" hspace="40"/><br>
 <br>
-**NOTE:** In case ADC data mode needs to be changed, toggle the value of _mode_val_ constant then stop and run the simulation **twice** to get the relevant waveform as the output. This is required to dump older data values from the IIO buffer filled during the previous run of the simulation.
+
+## Supported Design Configurations
+
+The design supports the following interface and clock mode configurations:
+
+| | 1 Lane per channel | 2 Lane per channel | 4 Lane per channel |
+| :--------- | :----- | :----- | :------ |
+| SPI Mode | SDR | SDR | SDR |
+| Echo Clock Mode | SDR & DDR | SDR & DDR | SDR & DDR |
+| Master Clock Mode | SDR | SDR | SDR |
 
 ### Shutting down the demo
 
