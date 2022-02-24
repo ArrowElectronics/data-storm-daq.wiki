@@ -9,7 +9,7 @@
 
 The Intel Cyclone V SoC FPGA serves as the digital host for the AD463x ADCs.  It also implements various interfaces and modules for configuration, control, status, dma, as well as conversion data processing and host processing. Additionally, there are external data/control and video peripheral interfaces implemented in the FPGA for use on the [DataStorm DAQ](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-Board-Architecture#trenz-cyclone-vs-development-kit).  
 
-The AD4630-24 is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS successive approximation register (SAR) analog-todigital converter (ADC). For details, consult the AD463x [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4630-24.pdf) and its operation on the [EVAL-AD463x-FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD4630-24.html#eb-overview) dev board.
+The AD4630-24 is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS successive approximation register (SAR) analog-to digital converter (ADC). For details, consult the AD463x [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4630-24.pdf) and its operation on the [EVAL-AD4630-24FMCZ](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD4630-24.html#eb-overview) dev board.
 
   
 <br>  
