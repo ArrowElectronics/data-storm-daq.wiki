@@ -1,5 +1,5 @@
 
-The axi_ad469x_adc__ module contains control registers to enable which of the 2 channels get used by the axi_ad463x_if module.
+The axi_ad463x_adc module contains control registers to enable which of the 2 channels get used by the axi_ad463x_if module.
 
 There is a dedicated control register for each channel.
 
