@@ -5,7 +5,7 @@ There is a 1 instances of the DMA controller in this design, which operates at a
  
 ## High-Speed DMA Controller Peripheral    
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_dma.png" width="350" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_fpga_architecture_dma.png" width="350" />  
 
   
 <br><br>  
