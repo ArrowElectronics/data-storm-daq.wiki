@@ -72,31 +72,33 @@ Power up the unit and wait approximately 60 seconds for the unit to be fully fun
 
 _IIO Oscilloscope_ automatically launches during the Linux boot process. No further configuration is required, however the application also has a desktop icon in case the user needs to launch the application on demand. For configuring other features of AD463x follow [this link].
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad4630_local_iioscope_start.png" width="700" hspace="40"/><br>
 
 ### Enable voltage0 ADC channel
 
 Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad463x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope_chan_select.png" width="700" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad4630_local_iioscope_chan_trigger.png" width="700" hspace="40"/><br>
 
 ### Capture Time Domain Signals
 
 Select an appropriate number of Time Domain samples in the Plot Type window. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope_time_scope.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad4630_local_iioscope_timescope.png" width="900" hspace="40"/><br>
 
 ### Capture Frequency Domain Signals with Frequency Markers enabled
 
 Change the capture mode to Frequency Domain. Select an FFT Size and Average. Press the Capture / Stop button to begin the capture process.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope_fft_no_markers.png" width="900" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad4630_local_iioscope_chan_fft.png" width="900" hspace="40"/><br>
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and [only Channel 0 enabled](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-configuration-from-IIOscope#adc-data_mode-in-hdl).
+Note the information in the Marker window. This capture shows a signal source of 100 kHz with harmonic components.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_local_iioscope_fft_with_markers.png" width="900" hspace="40"/><br>
+_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad4630_local_iioscope_chan_fft_markers.png" width="900" hspace="40"/><br>
 
 ### Run the Example Applications
 
@@ -113,24 +115,24 @@ The LibIIO library API enables access to the converter data from C code, Python 
 
 - Review the Python source code
 
-        - Double click on the file ad463x-fmcz.py to review in the text editor
+        - Double click on the file ad4630.py to review in the text editor
         - Select your preferred channel to obtain readings from that specific channel
-        - Select your preferred data read mode using ADC_MODE constant. It is set to "Staggered Mode" by default.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_file_explorer.png" width="900" hspace="40"/><br>
+_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_python_file_explorer.png" width="900" hspace="40"/><br>
 
 - Run the Python source code
 
-        $ python3 ad463x-fmcz.py
+        $ python3 ad4630.py
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_terminal_output.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_python_terminal.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 10 kHz with harmonic components in Staggered Mode and [only Channel 0 enabled](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-configuration-from-IIOscope#adc-data_mode-in-hdl).
+This capture shows a signal source of 100 kHz with its harmonic components.
 
+_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD463x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 
-<br>
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_python_waveform_output.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_python_output.png" width="600" hspace="40"/><br>
 
 #### Review the C source code
 
@@ -144,25 +146,26 @@ This capture shows a signal source of 10 kHz with harmonic components in Stagger
 - Review the C source code
 
         - Double click on the file ad4630-iiostream.c to review in the text editor
-        - Select your preferred data read mode using MODE_REG_VAL constant. It is set to "Staggered Mode" by default. 
         - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_c_file_explorer.png" width="900" hspace="40"/><br>
+_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_c_file_explorer.png" width="900" hspace="40"/><br>
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
         $ gcc ad4630-iiostream.c -o ad4630-iiostream -liio
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_c_compile.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_c_compile.png" width="600" hspace="40"/><br>
 
 - Run the C executable using sudo permissions. The password is **analog**.
 
         $ sudo ./ad4630-iiostream
 
-_**NOTE**: The following image shows the output data from Channel 0 of the 16 available channels in AD463x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD463x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/raw/master/ad469x/ad469x_local_c_output.png" width="600" hspace="40"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_c_output.png" width="600" hspace="40"/><br>
 
 ### Shutting down the demo
 
