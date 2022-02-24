@@ -2,7 +2,7 @@
 
 The AD4630-24 is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS successive approximation register (SAR) analog-todigital converter (ADC).
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_dk.jpg" width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_platform_user_guide.png" width="900" />
 
 
 
