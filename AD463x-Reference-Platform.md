@@ -1,14 +1,14 @@
 ## Introduction
 
-This document describes the DataStorm DAQ Platform when connected to a [EVAL-AD4630-24-FMCZ] board containing the [AD463x] device, and includes an example of how to initialize it.
+This document describes the DataStorm DAQ Platform when connected to a [EVAL-AD4630-24-FMCZ] board containing the [AD4630-24] device, and includes an example of how to initialize it.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_dk.jpg"  width="900" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_platform_user_guide.png"  width="900" />
 
-The [AD463x] are compact, high accuracy, low power, 16-channel, 16-bit, 500kSPS/1 MSPS, multiplexed input precision successive approximation register (SAR) analog-to-digital converters (ADC) with Easy Drive features and extensive digital functionality.
-The [AD469x] feature a true 16-bit SAR ADC core with no missing codes, a 16-channel, low crosstalk multiplexer, a flexible channel sequencer, overvoltage protection clamp circuits on each analog input, on-chip oversampling and decimation, threshold detection and alert indicators, and an
+The [AD4630-24] are compact, high accuracy, low power, 16-channel, 16-bit, 500kSPS/1 MSPS, multiplexed input precision successive approximation register (SAR) analog-to-digital converters (ADC) with Easy Drive features and extensive digital functionality.
+The [AD4630-24] feature a true 16-bit SAR ADC core with no missing codes, a 16-channel, low crosstalk multiplexer, a flexible channel sequencer, overvoltage protection clamp circuits on each analog input, on-chip oversampling and decimation, threshold detection and alert indicators, and an
 autonomous conversion (autocycle) mode.
 
-The [AD463x] include features that simplify the design requirements of peripheral circuitry and facilitate high performance data acquisition system designs with low power consumption and high channel density. These features include the following: :
+The [AD4630-24] include features that simplify the design requirements of peripheral circuitry and facilitate high performance data acquisition system designs with low power consumption and high channel density. These features include the following: :
 
 * 16-bit SAR ADC core with no missing codes.
 * 16 multiplexed analog inputs with low crosstalk multiplexer.
@@ -31,7 +31,7 @@ The [AD463x] include features that simplify the design requirements of periphera
 
 ## Evaluation Boards
 
-   * [EVAL-AD463x-FMCZ]
+   * [EVAL-AD4630-24-FMCZ]
 
 <br>
 
@@ -67,7 +67,7 @@ The following platforms are available
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
 [AD4630-24]: <https://www.analog.com/en/products/AD4630-24.html>
-[EVAL-AD463x-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD4630-24.html#eb-overview>
+[EVAL-AD4630-24-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD4630-24.html#eb-overview>
 [IIO Oscilloscope]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope>
 [IIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio>
 [LibIIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio>
