@@ -1,6 +1,6 @@
 In addition to the DataStorm DAQ development kit running either in standalone hardware configuration or remote configuration via an Ethernet cable, it can also run no-OS baremetal software while being connected to a PC via a USB cable.
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_platform_noOS_digilent_2.png" width="1000"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_qsg_no-os.png" width="1000"/>
 
 ### Configuration for no-OS software access
 The AD463x demonstration uses AD4630-24® Evaluation Platform in this configuration which is comprised of the following components:
@@ -53,14 +53,17 @@ Install (if not already done) the [Digilent WaveForms] App.
 
 Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which opens a waveform window
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_wavegen.png" width="800" hspace="30"/>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_signal_source.png" width="800" hspace="30"/>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> Click on __Channels__ and select 1   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> Select __Type__ as Sine   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> Select __Frequency__ or __Period__  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> Set __Amplitude__ to 1V   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> Set __Offset__ to 1V   \
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> Click __Run All__
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> For Channel 2, Match the Channel 1 settings   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> Select the __Phase__ to 180 degrees for Inverse signal   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click on __No synchronization__ and select __Synchronized__ \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> Click __Run All__
 
 ### Software for no-OS access 
 
@@ -80,23 +83,26 @@ There are a few software components that need to be installed in order to run th
 
 Simply power up the unit. No additional configuration is required. The bare metal application runs automatically and continuously streams analog measurement results across the serial port to be received and displayed in the terminal program running on the separate Windows PC.
 
-### ADC Data Mode in HDL
-The `data_mode` variable shown below will configure no-OS program to sample data in  continuous mode. This configuration is internal to the FPGA HDL design. 
+#### ADC Mode Register Configuration
+The initial mode parameter variables shown below will allow the no-OS application to configure the ADC to sample data in the respective mode.
 
+_**NOTE**: This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_no-OS_mode_select.png" width="600"/><br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_baremetal_mode_sel.png" width="600"/><br>
 
-**Staggered Mode Output**
+Data Output:
 
-Setting the `data_mode` variable to 0 makes the data sample in a staggered manner. Internal HDL design will collect and send the data directly to the DMA and will not wait for progression cycle to complete. The next value of the respective channel will be updated in its next sequence only. Thus, the output on the terminal will be in a staggered manner. The length of step will depend on the number on other channels enabled (set to all 16 by default in the no-OS program) between the required channel. This mode supports both Standard Sequencer (`STD_SEQ_CONFIG`) and Advanced Sequencer data capture. Selecting any disabled channel will give the last state value from that corresponding channel in the terminal.
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_baremetal_output.png" width="800"/><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_no-OS_staggered_output.png" width="800"/><br>
+## Supported Design Configurations
 
-**Continuous Mode Output**
+The HDL design supports the following interface and clock mode configurations:
 
-Setting `data_mode` variable to 1 sets data sampling in the continuous mode. Internal HDL design will collect and buffer the ADC data till all enabled channel data is received in one progression cycle. It will then send the buffered data collectively to the DMA. Output on the terminal will be in a continuous data read. This mode only supports the `STD_SEQ_CONFIG` (Standard Sequencer) enabled and selecting any disabled channel will give output value as _0xdead_ from that corresponding channel in the terminal.
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad4696_no-OS_continuous_output.png" width="800"/><br>
+| | 1 Lane per channel | 2 Lane per channel | 4 Lane per channel |
+| :--------- | :----- | :----- | :------ |
+| SPI Mode | SDR | SDR | SDR |
+| Echo Clock Mode | SDR & DDR | SDR & DDR | SDR & DDR |
+| Master Clock Mode | SDR | SDR | SDR |
 
 <br>
  
