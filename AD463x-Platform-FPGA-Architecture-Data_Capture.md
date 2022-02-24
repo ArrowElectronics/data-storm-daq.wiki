@@ -4,17 +4,15 @@ For Data_Capture input are No. of Lanes, Clk and Data . Then according to number
 Then that data is given to data Rearrange. When valid signal is active we get output of Data Rearrange .
 <br>
  
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_pack.png" hspace="40" width="400" />  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_fpga_architecture_datacapture_2.png" hspace="40" width="800" />  
 
-<br> 
- The enables are driven from memory-mapped registers in the axi_ad463x_adc and axi_adc_core module.
-
-
-Below, block diagram shows the working of SDR and DDR. According to Enable signal applied to select SDR and DDR. 
+The enables are driven from memory-mapped registers in the axi_ad463x_adc and axi_adc_core module.
 
 <br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/ad469x_pack_example.png" hspace="40" width="800" />  
+Below, block diagram shows the working of SDR and DDR. According to Enable signal applied to select SDR and DDR. 
+
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_fpga_architecture_datacapture.png" hspace="40" width="800" />  
 
 
 <br>
