@@ -40,9 +40,9 @@ Follow the steps in the order shown below.
 * Attach the monitor to the DataStorm DAQ using an HDMI cable
 * Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
 * Connect the Signal Generator to the EVAL-AD4630-24FMCZ SMA connectors
-* Ensure that Jumper JP1 is at EN position as shown below.
+* Ensure that Jumper JP1 is at EN position as shown below
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/source_jumpers.png" hspace="20" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad469x_hw_jumpers.png" hspace="20" width="300" />
 
 * Connect the power supply to the DataStorm DAQ
 * Plug the AC-DC adapter into an AC outlet
