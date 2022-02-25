@@ -69,6 +69,17 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click on __No synchronization__ and select __Synchronized__ \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> Click __Run All__
 
+
+## Supported Design Configurations
+
+The HDL design supports the following interface and clock mode configurations:
+
+| | 1 Lane per channel | 2 Lane per channel | 4 Lane per channel |
+| :--------- | :----- | :----- | :------ |
+| SPI Mode | SDR | SDR | SDR |
+| Echo Clock Mode | SDR & DDR | SDR & DDR | SDR & DDR |
+| Master Clock Mode | SDR | SDR | SDR |
+
 ## Run the demonstration standalone
 
 Power up the unit and wait approximately 60 seconds for the unit to be fully functional.
@@ -169,16 +180,6 @@ _**NOTE**: The following image shows the output data from Channel 0 of the 2 ava
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_c_output.png" width="600" hspace="40"/><br>
-
-## Supported Design Configurations
-
-The HDL design supports the following interface and clock mode configurations:
-
-| | 1 Lane per channel | 2 Lane per channel | 4 Lane per channel |
-| :--------- | :----- | :----- | :------ |
-| SPI Mode | SDR | SDR | SDR |
-| Echo Clock Mode | SDR & DDR | SDR & DDR | SDR & DDR |
-| Master Clock Mode | SDR | SDR | SDR |
 
 ### Shutting down the demo
 
