@@ -95,16 +95,9 @@ Full descriptions of these products are available in their respective data sheet
 
 <br><br>
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD4630-24]&reg; - Precision sixteen channel 16-bit SAR ADC.<br>
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [LT6237] - Low noise amplifier driver.<br>
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADA4841] - Low Noise buffer amplifier.<br>
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [ADR4550] - Low Noise Low power 5V volatge reference.<br>
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> [ADM660] - Charge pump volatge inverter
-for -3.3V. <br>
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> [LT3032] - Low noise voltage regulator for +3.3v and -2.5V.<br>
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> [LT1761] - Low noise, low dropout regulators for +1.8V.<br>
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> [ADP7142] - CMOS, low dropout (LDO) linear regulator for +7.5V.<br>
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> EEPROM   
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD4630-24]&reg; - Precision two channel 24-bit SAR ADC.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [LTC6655] - Low noise amplifier driver.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADA4945-1] - High Speed Fully Differential ADC Driver.<br>  
 
 
 ### Analog Devices AD463x Block Diagram
@@ -130,10 +123,6 @@ __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/Arrow
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
 [AD4630-24]: <https://www.analog.com/en/products/AD4630-24.html#product-overview>
-[LT6237]: <https://www.analog.com/en/products/lt6237.html>
-[ADA4841]: <https://www.analog.com/en/products/ada4841-1.html>
-[ADR4550]: <https://www.analog.com/en/products/adr4550.html>
-[ADM660]: <https://www.analog.com/en/products/adm660.html>
-[LT3032]: <https://www.analog.com/en/products/lt3032.html>
-[LT1761]: <https://www.analog.com/en/products/lt1761.html>
-[ADP7142]: <https://www.analog.com/en/products/adp7142.html>
+[LTC6655]: <https://www.analog.com/en/products/ltc6655.html>
+[ADA4945-1]: <https://www.analog.com/en/products/ADA4945-1.html>
+
