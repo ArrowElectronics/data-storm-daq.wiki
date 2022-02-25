@@ -47,7 +47,7 @@ Follow the steps in the order shown below.
    - Connect the power supply to the DataStorm DAQ
    - Plug the AC-DC adapter into an AC outlet
 
-### Signal Source
+## Signal Source
 
 A signal generator with 2 outputs is used to generate the differential signals driving the AD7768 inputs. The AD7768 expects the input signals to swing between AVSS and AVDD1 (+5V on the EVAL-AD7768 board). This means that the user is expected to provide a true differential input centered at VCOM (AVDD1-AVSS)/2  (as in yellow tag #5 below).
 
@@ -67,6 +67,7 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click on __No synchronization__ and select __Synchronized__ \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> Click __Run All__
 
+## Run the Demonstration Remotely
 
 ### Software for remote IIO Oscilloscope access via ethernet
 
