@@ -1,6 +1,6 @@
 # AD463x DMA  
 
-There is a 1 instances of the DMA controller in this design, which operates at a data width of 64 bits for 24 bit resolution ADC driven by the [axi_adc_core](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-pack).
+There is a 1 instances of the DMA controller in this design, which operates at a data width of 64 bits for 24 bit resolution ADC .
 <br>
  
 ## High-Speed DMA Controller Peripheral    
