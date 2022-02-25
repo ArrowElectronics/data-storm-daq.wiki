@@ -1,10 +1,10 @@
 ## Introduction
 
-This document describes the DataStorm DAQ Platform when connected to a [EVAL-AD4630-24-FMCZ] board containing the [AD4630-24] device, and includes an example of how to initialize it.
+This document describes the DataStorm DAQ Platform when connected to a [EVAL-AD4630-24FMCZ] board containing the [AD4630-24] device, and includes an example of how to initialize it.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_platform_user_guide.png"  width="900" />
 
-The [AD4630-24] is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS successive approximation register (SAR) analog-todigital converter (ADC).
+The [AD4630-24] is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS successive approximation register (SAR) analog-to-digital converter (ADC).
 The [AD4630-24] low power, 24-bit, 2-channel, 24-bit precision SAR ADC that supports up to 2 MSPS per channel. The evaluation board demonstrates the performance of the AD4630-24 and provides a configurable analog front end (AFE) for a variety of system applications.
 
 The [AD4630-24] include features that simplify the design requirements of peripheral circuitry and facilitate high performance data acquisition system designs with low power consumption and high channel density. These features include the following:
@@ -26,7 +26,7 @@ The [AD4630-24] include features that simplify the design requirements of periph
 
 ## Evaluation Boards
 
-   * [EVAL-AD4630-24-FMCZ]
+   * [EVAL-AD4630-24FMCZ]
 
 <br>
 
@@ -62,7 +62,7 @@ The following platforms are available
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
 [AD4630-24]: <https://www.analog.com/en/products/AD4630-24.html>
-[EVAL-AD4630-24-FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD4630-24.html#eb-overview>
+[EVAL-AD4630-24FMCZ]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD4630-24.html#eb-overview>
 [IIO Oscilloscope]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio-oscilloscope>
 [IIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/iio>
 [LibIIO]: <https://github.com/ArrowElectronics/arrow-adi-intel-psg/wiki/libiio>
