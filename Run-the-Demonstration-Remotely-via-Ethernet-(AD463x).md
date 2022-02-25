@@ -6,7 +6,7 @@ In addition to the DataStorm DAQ development kit running in standalone hardware 
 
 The AD463x demonstration uses AD4630-24&reg; Evaluation Platform in this configuration which is comprised of the following components:
 
-* Analog Devices [EVAL-AD4630] (also known as EVAL-AD4630-24-FMCZ) data converter board
+* Analog Devices [EVAL-AD4630-24] (also known as EVAL-AD4630-24FMCZ) data converter board
 * DataStorm DAQ (Trenz Intel Cyclone V SoC [TEI0022 Development Board]) (includes 12VDC power supply)
 * Host Windows PC with IIO Oscilloscope and Digilent WaveForms App installed
 * Ethernet Cable
@@ -25,7 +25,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD4630-24-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD4630-24FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -35,7 +35,7 @@ The FMC_VADJ power rails provide power to the EVAL-AD4630-24-FMCZ via the FMC in
 
 Follow the steps in the order shown below.
 * Insert the Micro SD card into the SD card slot
-* Insert the EVAL-AD4630FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+* Insert the EVAL-AD4630-24FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 * Attach PC via ethernet cable
 * Attach the Micro USB cable
 * Connect the Signal Generator to the EVAL-AD4630-24FMCZ SMA connectors (channel 0)
@@ -119,7 +119,7 @@ ___Note:___ IIO Oscilloscope creates a .osc_profile.ini file in the Users/UserNa
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad463x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
+Select a Plot Channel to be displayed in IIO Oscilloscope. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on ad4630 in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/remote_iioscope_trigger.png" width="700" hspace="40"/><br>
 
@@ -207,13 +207,13 @@ There are a few software components that need to be installed in order to run th
 
 - Compile the C source code (Use -liio flag to dynamically link the LibIIO libraries)
 
-        $ gcc ad4696-iiostream.c -o ad4696-iiostream -liio
+        $ gcc ad4630-iiostream.c -o ad4630-iiostream -liio
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_remote_c_compile.png" width="700" hspace="40"/><br>
 
 - Run the C executable (use your relevant target IP address here)
 
-        $ ./ad4696-iiostream ip:192.168.0.2
+        $ ./ad4630-iiostream ip:192.168.0.2
 
 _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
@@ -238,9 +238,9 @@ There are a few software components that need to be installed in order to run th
 - Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 ### Run MATLAB
-- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/ad4696) from the github repository
+- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/ad4630) from the github repository
 
-- Open the Simulink model DAQ4696.slx file
+- Open the Simulink model DAQ4630.slx file
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_simulink_model.png" width="700" hspace="40"/><br>
 
