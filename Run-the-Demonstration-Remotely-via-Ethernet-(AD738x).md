@@ -67,6 +67,8 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click on __No synchronization__ and select __Synchronized__ \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> Click __Run All__
 
+## Run the Demonstration Remotely
+
 ### Software for remote IIO Oscilloscope access via ethernet
 
 There are a few software components that need to be installed in order to run this demo successfully:
