@@ -4,7 +4,7 @@ In addition to the DataStorm DAQ development kit running either in standalone ha
 
 ### Configuration for no-OS software access
 The AD463x demonstration uses AD4630-24® Evaluation Platform in this configuration which is comprised of the following components:
-* Analog Devices [EVAL-AD4630-24] (also known as EVAL-AD4630-24-FMCZ) data converter board
+* Analog Devices [EVAL-AD4630-24] (also known as EVAL-AD4630-24FMCZ) data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board](https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh)) (includes 12VDC power supply) 
 * Digilent [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -22,7 +22,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD4630-24-FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD4630-24FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -33,9 +33,9 @@ The FMC_VADJ power rails provide power to the EVAL-AD4630-24-FMCZ via the FMC in
 Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
-* Insert the EVAL-AD4630-24-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+* Insert the EVAL-AD4630-24FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 * Connect the Micro USB cable between the serial port of the DataStorm DAQ board and the host PC.
-* Connect the Signal Generator to the EVAL-AD4630-24-FMCZ SMA connectors
+* Connect the Signal Generator to the EVAL-AD4630-24FMCZ SMA connectors
 * Ensure that Jumper JP11 is at position B to give onboard 5V reference, Jumper JP8 is in position A to give VADJ from FMC connector, Jumper JP7 is in position A to supply LDOin with AVDD.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/source_jumpers.png" hspace="20" width="300" />
@@ -45,7 +45,7 @@ Follow the steps in the order shown below.
 
 ## Signal Source
 
-AD463x is two channel multiplexed ADC, but on EVAL-AD4630-24-FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch0 to ch1 is given a onboard fixed dc supply. For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD4630-24-FMCZ. So EVAL-AD4630-24-FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
+AD463x is two channel multiplexed ADC, but on EVAL-AD4630-24FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch0 to ch1 is given a onboard fixed dc supply. For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD4630-24FMCZ. So EVAL-AD4630-24FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
 
 The Analog Discovery 2 is used as a signal generator to drive the AD463x input.
 
