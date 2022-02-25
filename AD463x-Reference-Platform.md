@@ -4,30 +4,25 @@ This document describes the DataStorm DAQ Platform when connected to a [EVAL-AD4
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_platform_user_guide.png"  width="900" />
 
-The [AD4630-24] are compact, high accuracy, low power, 16-channel, 16-bit, 500kSPS/1 MSPS, multiplexed input precision successive approximation register (SAR) analog-to-digital converters (ADC) with Easy Drive features and extensive digital functionality.
-The [AD4630-24] feature a true 16-bit SAR ADC core with no missing codes, a 16-channel, low crosstalk multiplexer, a flexible channel sequencer, overvoltage protection clamp circuits on each analog input, on-chip oversampling and decimation, threshold detection and alert indicators, and an
-autonomous conversion (autocycle) mode.
+The [AD4630-24] is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS successive approximation register (SAR) analog-todigital converter (ADC).
+The [AD4630-24] low power, 24-bit, 2-channel, 24-bit precision SAR ADC that supports up to 2 MSPS per channel. The evaluation board demonstrates the performance of the AD4630-24 and provides a configurable analog front end (AFE) for a variety of system applications.
 
 The [AD4630-24] include features that simplify the design requirements of peripheral circuitry and facilitate high performance data acquisition system designs with low power consumption and high channel density. These features include the following: :
 
-* 16-bit SAR ADC core with no missing codes.
-* 16 multiplexed analog inputs with low crosstalk multiplexer.
-* Flexible channel sequencing modes.
-* Autocycle mode for performing conversions autonomously.
-* First-order offset and gain correction for each analog input.
-* Programmable threshold detection for each analog input.
-* Oversampling and decimation options for each analog input.
+* 24-bit SAR ADC core with no missing codes.
+* On-board voltage reference, clock source, and ADC drivers.
+* Versatile analog signal conditioning circuitry.
+* Compatible with other off-the-shelf controller boards.
 
 ## Applications
 
-   * Photodiode monitoring
+   * Automatic test equipment
    * Medical instrumentation
-   * Vital signs monitoring
+   * Digital control loops
    * Electronic test and measurement
-   * Automated test equipment
-   * Instrumentation and process control
-   * Battery-powered equipment
-
+   * Seismology
+   * Semiconductor manufacturing
+   * Scientific instrumentation
 
 ## Evaluation Boards
 
