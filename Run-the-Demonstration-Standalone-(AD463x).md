@@ -40,7 +40,7 @@ Follow the steps in the order shown below.
 * Attach the monitor to the DataStorm DAQ using an HDMI cable
 * Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
 * Connect the Signal Generator to the EVAL-AD4630-24FMCZ SMA connectors
-* Ensure that Jumper JP11 is at position B to give onboard 5V reference, Jumper JP8 is in position A to give VADJ from FMC connector, Jumper JP7 is in position A to supply LDO in with AVDD.
+* Ensure that Jumper JP1 is at EN position as shown below.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/source_jumpers.png" hspace="20" width="300" />
 
@@ -49,7 +49,7 @@ Follow the steps in the order shown below.
 
 ## Signal Source
 
-The EVAL-AD4630-24FMCZ evaluation board enables quick and easy evaluation of the AD4630 family of 24-bit precision successive approximation register (SAR) analog-to-digital converters (ADCs).The AD4630-24 is a low power, 24-bit, 2-channel, 24-bit precision SAR ADC that supports up to 2 MSPS per channel.
+The AD463x requires a differential signal from a signal source. The EVAL-AD4630-24FMCZ, in its default configuration, requires the input signal to be centered around VCM=2.5V (as in yellow tag #5 below). Connect the Differential signal source to IN0+/IN1+ and IN0-/IN1- inputs of EVAL-AD4630-24FMCZ.
 
 The Analog Discovery 2 is used as a signal generator to drive the AD463x input.
 
@@ -63,7 +63,7 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> Select __Type__ as Sine   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> Select __Frequency__ or __Period__  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> Set __Amplitude__ to 1V   \
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> Set __Offset__ to 1V   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> Set __Offset__ to 2.5V   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> For Channel 2, Match the Channel 1 settings   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> Select the __Phase__ to 180 degrees for Inverse signal   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click on __No synchronization__ and select __Synchronized__ \
@@ -97,7 +97,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 100 kHz with harmonic components.
+Note the information in the Marker window. This capture shows a signal source of 50 kHz with harmonic components.
 
 _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
@@ -131,7 +131,7 @@ _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differen
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_python_terminal.png" width="600" hspace="40"/><br>
 
-This capture shows a signal source of 100 kHz with its harmonic components.
+This capture shows a signal source of 50 kHz with its harmonic components.
 
 _**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD4630. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 
