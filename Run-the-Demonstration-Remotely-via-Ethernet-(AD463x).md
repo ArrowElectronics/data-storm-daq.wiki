@@ -39,17 +39,16 @@ Follow the steps in the order shown below.
 * Attach PC via ethernet cable
 * Attach the Micro USB cable
 * Connect the Signal Generator to the EVAL-AD4630-24FMCZ SMA connectors (channel 0)
-* Ensure that Jumper JP11 is at position B to give onboard 5V reference, Jumper JP8 is in position A to give VADJ from FMC connector, Jumper JP7 is in position A to supply LDOin with AVDD.
+* Ensure that Jumper JP1 is at EN position as shown below
 
-
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/source_jumpers.png" hspace="20" width="300" />
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad469x_hw_jumpers.png" hspace="20" width="300" />
 
 * Connect the power supply to the DataStorm DAQ
 * Plug the AC-DC adapter into an AC outlet
 
 ## Signal Source
 
-AD463x is two channel multiplexed ADC, but on EVAL-AD4630-24FMCZ has only two channel viz ch0 and ch1 is available to give a external signal source. rest of the channel from ch2 to ch15 is given a onboard fixed dc supply. For details refer product [link]. For channel ch0 and ch1 expects a differential signal but chx(-) channel is effectively grounded on EVAL-AD4630-24FMCZ. So EVAL-AD4630-24FMCZ ch0 and ch1 requires a signal within range of 0V to Vref i.e 5V , negative supply signal need to be bias or offset to make in range of 0-5V signal.
+The AD463x requires a differential signal from a signal source. The EVAL-AD4630-24FMCZ, in its default configuration, requires the input signal to be centered around VCM=2.5V (as in yellow tag #5 below). Connect the Differential signal source to IN0+/IN1+ and IN0-/IN1- inputs of EVAL-AD4630-24FMCZ.
 
 The Analog Discovery 2 is used as a signal generator to drive the AD463x input.
 
@@ -63,7 +62,7 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> Select __Type__ as Sine   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> Select __Frequency__ or __Period__  
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> Set __Amplitude__ to 1V   \
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> Set __Offset__ to 1V   \
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> Set __Offset__ to 2.5V   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> For Channel 2, Match the Channel 1 settings   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> Select the __Phase__ to 180 degrees for Inverse signal   \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click on __No synchronization__ and select __Synchronized__ \
@@ -137,7 +136,7 @@ Change the capture mode to Frequency Domain. Select an FFT Size and Average. Pre
 
 Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Press the Capture / Stop button to begin the capture process with markers.
 
-Note the information in the Marker window. This capture shows a signal source of 100 kHz with harmonic components.
+Note the information in the Marker window. This capture shows a signal source of 50 kHz with harmonic components.
  
 _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
@@ -183,7 +182,7 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_remote_python_terminal.png" width="700" hspace="40"/><br>
 
-This capture shows a signal source of 100 kHz with harmonic components.
+This capture shows a signal source of 50 kHz with harmonic components.
 
 _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
@@ -258,7 +257,7 @@ There are a few software components that need to be installed in order to run th
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_matlab_timescope.png" width="700" hspace="40"/><br>
 
-This capture shows a signal source of 100 kHz with harmonic components.
+This capture shows a signal source of 50 kHz with harmonic components.
 
 _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
