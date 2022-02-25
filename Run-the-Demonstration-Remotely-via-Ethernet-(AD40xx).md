@@ -42,7 +42,7 @@ Follow the steps in the order shown below.
   - Connect the power supply to the DataStorm DAQ
   - Plug the AC-DC adapter into an AC outlet
 
-### Signal Source
+## Signal Source
 
 The AD4020 requires a Differential signal from a signal source. The EVAL-AD4020FMCZ, in its default configuration, requires the input signal to be centered around VCM=2.5V (as in yellow tag #5 below). Connect the Differential signal source to VIN+ and VIN- input of EVAL-AD4020FMCZ.
 
@@ -62,7 +62,7 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click on __No synchronization__ and select __Synchronized__ \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> Click __Run All__
 
-
+## Run the Demonstration Remotely
 
 ### Software for remote IIO Oscilloscope access via ethernet
 
