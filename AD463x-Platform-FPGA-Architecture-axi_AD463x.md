@@ -41,11 +41,10 @@ This module receives two channels of conversion data from the AD463x at a time o
 | CS_N | Active low chip select from FPGA for enabling ADC communication |
 | SDO | Serial Data out from FPGA for `SPI` |
 | SDI | Serial Data in for FPGA for `SPI` bus . `NUM_OF_SDI` parameter sets number of input serial data in channels |
-| ADC_DATA_PACKED| ADC conversion DATA packed. `ADC_RESOLUTION` and `NUM_OF_CHANNELS` sets the width in this bus |
-| ADC_EN_PACKED| Active high signal indicating valid ADC data on `ADC_DATA` bus for `FIFO interface` on dma |
-| ADC_SYNC_PACKED| Active high syncing signal for `FIFO interface` on dma |
+| adc_data| ADC conversion DATA packed. `ADC_RESOLUTION` and `NUM_OF_CHANNELS` sets the width in this bus |
+| adc_valid| Active high signal indicating valid ADC data on `ADC_DATA` bus for `FIFO interface` on dma |
+| adc_ready| Active high syncing signal for `FIFO interface` on dma |
 | IRQ | `IRQ` signal for processor  from SPI engine integrated within `axi_ad463x_if` module. (refer block diagram below)|
-| ENABLE_IN| Input signal from axi_adc_core to select and output required channel on adc_data_packed|
 | SPI_CLK | Clock source for SPI engine integrated within `axi_ad463x_if` module. (refer block diagram below)|
 
 ## Configuration register
@@ -53,7 +52,7 @@ This module receives two channels of conversion data from the AD463x at a time o
 |Address ||Name |Description |
 | --- | --- | --- | --- |
 |DWORD |BYTE | | |
-|0x0404 |0x0101 |up_data_seq| tells axi_ad463x_if about the sequence of AD463x mux in standard sequence only. works when adc_data_mode is set 1|
+|0x0404 |0x0101 |up_data_seq| tells axi_ad463x_if about the sequence of AD463x ,works when up_rreq is set 1|
 |0x0408 |0x0102 |up_cnv_rate  | Sets the timer for internal pulse counter |
 |0x040C |0x0103 |{adc_data_mode, up_cnv_en, up_resetn} | to enable internal pulse counter and output cnv pulse , adc_data_mode sets the data mode|
 |0x041C |0x0107 |CNV_PULSE_WIDTH| Sets the pulse width of cnv pulse |
@@ -73,19 +72,24 @@ This module receives two channels of conversion data from the AD463x at a time o
   
 ### Theory of Operation   
 
-The data and control stream from the processor is received through the `s-axi` interface which is then simplified into a simple microprocessor bus through `up_axi` module. The microprocessor bus is shared by both the `spi_engine` module and the internal configuration registers of `axi_ad463x_if` module. A internal pulse counter generates a `cnv` periodically as set by the `up_cnv_rate` register. The `cnv` pulse width is adjusted by the `CNV_PULSE_WIDTH` register. This cnv pulse acts as a trigger signal for the spi_engine module. The `adc_data_mode` sets the data mode for the manner in which adc data is captured, based on which output waveform changes on IIOscope.
-`adc_data_mode` if set then only standard sequencing mode is supported and if `adc_data_mode` both standard and advance sequencing mode is supported of AD463x.
+The data and control stream from the processor is received through the `s-axi` interface which is then simplified into a simple microprocessor bus through `up_axi` module. The microprocessor bus is shared by both the `spi_engine` module and the internal configuration registers of `axi_ad463x_if` module. A internal pulse counter generates a `cnv` periodically as set by the `up_cnv` register. The `cnv` pulse width is adjusted by the `CNV_PULSE_WIDTH` register. This cnv pulse acts as a trigger signal for the spi_engine module. The `adc_data` sets the data mode for the manner in which adc data is captured, based on which output waveform changes on IIOscope.
+
+| | 1 Lane per channel | 2 Lane per channel | 4 Lane per channel |
+| :--------- | :----- | :----- | :------ |
+| SPI Mode | SDR | SDR | SDR |
+| Echo Clock Mode | SDR & DDR | SDR & DDR | SDR & DDR |
+| Master Clock Mode | SDR | SDR | SDR |
+
 
 
 ### ADC DATA interface  
 
-The ADC data `adc_data_packed` from enable channel through `enable_in` is packed in 24bit data width. The data width is set by `NUM_OF_CHANNEL` and `ADC_RESOLUTION` parameters. With data `adc_en_packed` and `adc_sync_packed` signal is generated which act as valid signal and sync signal for `FIFO` interface on dma module.
+The ADC data `adc_data` from enable channel through `DDR_EN` is in 24bit data width. The data width is set by `NUM_OF_CHANNEL` and `ADC_RESOLUTION` parameters. With data `data_in_e` and `data_valid_e` signal is generated which act as valid signal and sync signal for `FIFO` interface on dma module.
 
 #### AD463x interface
 
-In AD463x `SPI` Bus is available  which is controlled by [SPI Engine] module. It take spi command stream and data from processor and executed in spi format to able to communicate _to_ and _fro_ with ADC AD463x. It is used for SPI register read and write from AD463x. There is `offload engine` which is used to execute ADC data read automatically whenever external trigger signal like  `trigger_s` is given to its trigger input. The Data received is then bypassed from main bus as `offload_sdi_data` and further interface with a `valid` and `ready` signal to `demux block`. 24bit ADC data is collected in multiplexed manner with 8 bit status bit appended to 16 bit data for each channel. For details refer [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4630-24.pdf). 
+In AD463x `SPI` Bus is available  which is controlled by [SPI Engine] module. It take spi command stream and data from processor and executed in spi format to able to communicate _to_ and _fro_ with ADC AD463x. It is used for SPI register read and write from AD463x. There is `offload engine` which is used to execute ADC data read automatically whenever external trigger signal like  `trigger_s` is given to its trigger input. The Data received is then bypassed from main bus as `offload_sdi_data` and further interface with a `valid` and `ready` . 24bit ADC data is collected in multiplexed manner with 16-bit differential data + 8-bit common mode data for each channel. For details refer [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4630-24.pdf). 
 
-_Note_: This design is supported for only single SDO mode of AD463x.
 
 
 ***
