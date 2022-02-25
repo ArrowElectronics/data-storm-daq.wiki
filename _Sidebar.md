@@ -10,8 +10,8 @@
 &nbsp;&nbsp;[AD7606B Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD7606B-Platform-User-Guide)    
 &nbsp;&nbsp;[AD738x Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD738x-Platform-User-Guide)    
 &nbsp;&nbsp;[AD469x Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD469x-Platform-User-Guide)    
+&nbsp;&nbsp;[AD463x Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-User-Guide)    
 &nbsp;&nbsp;[ADRV9001/2 Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/ADRV9002-Platform-User-Guide)  
-&nbsp;&nbsp;[AD463x Platform User Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-User-Guide)
 
 
 [Purchase Platform Boards](https://github.com/ArrowElectronics/data-storm-daq/wiki/Platform-Boards-for-purchase)  
