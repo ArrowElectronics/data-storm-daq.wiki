@@ -68,6 +68,18 @@ Open the __WaveForms__ App and Click on __Wavegen__ in the left margin which ope
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> Click on __No synchronization__ and select __Synchronized__ \
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> Click __Run All__
 
+## Supported Design Configurations
+
+The HDL design supports the following interface and clock mode configurations:
+
+| | 1 Lane per channel | 2 Lane per channel | 4 Lane per channel |
+| :--------- | :----- | :----- | :------ |
+| SPI Mode | SDR | SDR | SDR |
+| Echo Clock Mode | SDR & DDR | SDR & DDR | SDR & DDR |
+| Master Clock Mode | SDR | SDR | SDR |
+
+## Run the Demonstration Remotely
+
 ### Software for remote IIO Oscilloscope access via ethernet
 
 There are a few software components that need to be installed in order to run this demo successfully:
@@ -263,16 +275,6 @@ _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differen
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_matlab_fft.png" width="700" hspace="40"/><br>
 <br>
-
-## Supported Design Configurations
-
-The HDL design supports the following interface and clock mode configurations:
-
-| | 1 Lane per channel | 2 Lane per channel | 4 Lane per channel |
-| :--------- | :----- | :----- | :------ |
-| SPI Mode | SDR | SDR | SDR |
-| Echo Clock Mode | SDR & DDR | SDR & DDR | SDR & DDR |
-| Master Clock Mode | SDR | SDR | SDR |
 
 ### Shutting down the demo
 
