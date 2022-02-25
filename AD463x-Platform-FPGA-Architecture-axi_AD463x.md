@@ -56,7 +56,7 @@ This module receives two channels of conversion data from the AD463x at a time o
 |0x0408 |0x0102 |up_cnv_rate  | Sets the timer for internal pulse counter |
 |0x040C |0x0103 |{adc_data_mode, up_cnv_en, up_resetn} | to enable internal pulse counter and output cnv pulse , adc_data_mode sets the data mode|
 |0x041C |0x0107 |CNV_PULSE_WIDTH| Sets the pulse width of cnv pulse |
-|0x0410 |0x0104 |up_scratch; |scratch pad register |
+|0x0410 |0x0104 |up_scratch |scratch pad register |
 
 
 <br>
