@@ -5,7 +5,7 @@ The DataStorm DAQ development kit can be run as a standalone desktop computer. T
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_platform_architecture.png" width="1000"/>
 
 The AD463x demonstration uses AD4630&reg; Evaluation Platform in this configuration which is comprised of the following components:
-* Analog Devices [EVAL-AD4630] (also known as EVAL-AD4630-24FMCZ) data converter board
+* Analog Devices [EVAL-AD4630-24] (also known as EVAL-AD4630-24FMCZ) data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
 * Digilent&reg; [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
@@ -25,7 +25,7 @@ Select the SD card as the boot source for the processor.
 
 ### Configure FMC_VADJ DIP Switches
 
-The FMC_VADJ power rails provide power to the EVAL-AD4630FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
+The FMC_VADJ power rails provide power to the EVAL-AD4630-24FMCZ via the FMC interface. This is an adjustable voltage. It must be set to 3.3V. Modify the VID_SW DIP switch settings to select 3.3V.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/vid_sw_3p3.png" width="700" hspace="40"/>
 
@@ -36,10 +36,10 @@ The FMC_VADJ power rails provide power to the EVAL-AD4630FMCZ via the FMC interf
 Follow the steps in the order shown below.
 
 * Insert the Micro SD card into the SD card slot
-* Insert the EVAL-AD4630-24-FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
+* Insert the EVAL-AD4630-24FMCZ FMC connector into the FMC mating connector on the DataStorm DAQ board
 * Attach the monitor to the DataStorm DAQ using an HDMI cable
 * Attach the keyboard and mouse to the DataStorm DAQ using any of the 4 USB ports
-* Connect the Signal Generator to the EVAL-AD4630-24-FMCZ SMA connectors
+* Connect the Signal Generator to the EVAL-AD4630-24FMCZ SMA connectors
 * Ensure that Jumper JP11 is at position B to give onboard 5V reference, Jumper JP8 is in position A to give VADJ from FMC connector, Jumper JP7 is in position A to supply LDO in with AVDD.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad469x/source_jumpers.png" hspace="20" width="300" />
@@ -79,7 +79,7 @@ _IIO Oscilloscope_ automatically launches during the Linux boot process. No furt
 
 ### Enable voltage0 ADC channel
 
-Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on axi-ad463x-adc in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
+Select a Plot Channel to be displayed in _IIO Oscilloscope_. Click on the check box in the Plot Channel window adjacent to voltage0. Right click on ad4630 in the Plot Channels window. Select voltage0 and rising edge as the trigger parameters. 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad4630_local_iioscope_chan_trigger.png" width="700" hspace="40"/><br>
 
