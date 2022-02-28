@@ -17,7 +17,7 @@ The AD4630-24 is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS succes
  ## Interfaces
 
 * [axi_ad463x_if](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-axi_AD463x)
-* [AD463x dma](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-AD463x-dma)
+* [ad463x_dma](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-AD463x-dma)
 
   
 <br>  
