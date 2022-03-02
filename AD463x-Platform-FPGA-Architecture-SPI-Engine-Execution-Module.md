@@ -85,7 +85,6 @@ _Note_ : The AD463x design uses The [*SPI Engine Execution Module_1*][1] which i
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad738x/spi_engine_1.png" width="700" hspace="150" align="bottom"  alt="SPI Engine"></a>  
 <p align="center"><i><b>SPI Engine</i></b></p>
 
-_Note_ : Blue colour represents addition & red represents deletion for modification done in SPI Engine Execution Module for AD463x.
 
   
 
