@@ -87,7 +87,7 @@ The toplevel ports for the fpga are as follows:
 | cec_clk         | output | Consumer Electronics Control Clk |
 | fmc_scl         | inout | FMC I2C clock |
 | fcm sda         | inout | FMC I2C data | 
-| ad463x_cnv     | output | ADC start of conversion signal for AD469x ADC |
+| ad463x_cnv     | output | ADC start of conversion signal for AD463x ADC |
 | ad463x_csn     | output | Active-low SPI chip select |
 | ad463x_sclk    | output | SPI Clock to AD463x ADC |
 | ad463x_sdo     | output | SPI data out to AD463x ADC |
