@@ -9,7 +9,7 @@ The AD463x demonstration uses AD4630&reg; Evaluation Platform in this configurat
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
 * Digilent&reg; [Analog Discovery 2] Signal Generator with dual outputs 
 * Digilent [Discovery BNC adapter board]
-* One (1) [BNC Male to SMB Female] Cable
+* Two (2) [BNC Male to SMA Male] Cable
 * Monitor with HDMI input
 * HDMI cable
 * Keyboard and Mouse with USB connectors
@@ -197,7 +197,7 @@ __[Return to AD463x Quick Start Guide](https://github.com/ArrowElectronics/data-
 [EVAL-AD4630-24]: <https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD4630-24.html#eb-overview>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
-[BNC male to SMB Female]: <https://www.amazon.com/DHT-Electronics-coaxial-assembly-female/dp/B00CSBL4PY/ref=sr_1_6?dchild=1&keywords=bnc+male+to+smb+female&qid=1630694557&sr=8-6>
+[BNC male to SMA Male]: <https://www.amazon.com/SUPERBAT-Coaxial-Pigtail-90-Degree-RFCoaxial/dp/B087Q4SK3M/ref=sr_1_2_sspa?crid=LQSG3VRLX5X6&keywords=bnc+male+to+sma+male&qid=1646397004&sprefix=bnc+male+to+sma+ma%2Caps%2C329&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExTFk4TkswNUhRNzc1JmVuY3J5cHRlZElkPUEwMjE0Njg2MlM3SVVZM0dIMEJIQyZlbmNyeXB0ZWRBZElkPUEwMDc2NTc1VTE2QTYyUUMwQlZPJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==>
 [Digilent WaveForms]: <https://digilent.com/shop/software/digilent-waveforms/>
 [Analog Discovery 2]: <https://digilent.com/shop/analog-discovery-2-100ms-s-usb-oscilloscope-logic-analyzer-and-variable-power-supply/>
 [Discovery BNC adapter board]: <https://digilent.com/shop/bnc-adapter-for-analog-discovery/>
