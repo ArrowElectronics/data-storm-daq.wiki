@@ -10,7 +10,6 @@ This module receives conversion data from the AD463x at a time on the `spi` bus 
 | Name |  Description | 
 |:--|:--|  
 | [axi_ad463x_data_capture.v][2] | Verilog source | 
-| [axi_ad463x_data_capture_hw.tcl][3] | Platform designer tcl file for AD463x IP subsystem |
 
 
 <br>  
@@ -69,3 +68,6 @@ __[Return to AD463x FPGA Architecture](https://github.com/ArrowElectronics/data-
 
 <table><tr><td border="0"><i>Information on this site was obtained from</i></td><td>
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
+
+[2]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad469x_if/ad463x_data_capture.v
+
