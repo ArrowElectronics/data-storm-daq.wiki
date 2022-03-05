@@ -91,7 +91,9 @@ The toplevel ports for the fpga are as follows:
 | ad463x_csn     | output | Active-low SPI chip select |
 | ad463x_sclk    | output | SPI Clock to AD463x ADC |
 | ad463x_sdo     | output | SPI data out to AD463x ADC |
-| ad463x_sdi     | input  | SPI data in from AD463x ADC |
+| ad463x_sdi     | input  | SPI data in 8lanes from AD463x ADC |
+| ad463x_echo     | input  | echo clock input from AD463x ADC |
+| ad463x_busy     | input  | multiplexed busy and master clock input from AD463x ADC |
 | fmc_pg_c2m | inout | |
 | fmc_prsnt_m2c | inout | |
 | cpu_gpio_0 | inout | |
