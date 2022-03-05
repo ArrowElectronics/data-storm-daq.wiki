@@ -82,12 +82,11 @@ The major components of the DataStorm DAQ (Trenz Cyclone-V SoC Development Kit) 
 
 ## [Analog Devices AD463x  Development Board](https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD4630-24.html#eb-overview)
 
-The AD4695/AD4696 are low power, 16-channel, 16-bit, 500 kSPS/1 MSPS, multiplexed, precision SAR analog-to-digital converter (ADC) that enables
-high performance data acquisition of multiple signals in a small form factor
+The AD4630-24 is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS successive approximation register (SAR) analog-to digital converter (ADC) that enables high performance data acquisition of multiple signals in a small form factor
 
-The EVAL-AD469x-FMCZ is an evaluation board that allows the user to evaluate the features of the ADC.
+The EVAL-AD4630-FMCZ is an evaluation board that allows the user to evaluate the features of the ADC.
 
-Full specifications on the AD469x are available in the product data sheet, which should be consulted in conjunction with this user guide when working with the evaluation board.
+Full specifications on the AD4630 are available in the product data sheet, which should be consulted in conjunction with this user guide when working with the evaluation board.
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
@@ -101,12 +100,11 @@ Full descriptions of these products are available in their respective data sheet
 
 
 ### Analog Devices AD463x Block Diagram
-The AD4630-24 is a low noise, low power, high speed, dual 24-bit SAR ADC. The AD4630-24 is capable of converting 2,000,000
-samples per second (2 MSPS).
+The block diagram of the EVAL-AD4630-FMCZ® Eval board (below) shows the major components. Each analog input is differential input with each input having a ADA4896 amplifier with a gain of 1 as a buffer followed by ADA4895 amplifier for amplification. Conversion results from the AD7606B are communicated to the FPGA via the FMC-LPC connector using 8-channel SDO pin via SPI in serial interface mode along with BUSY_ECHO and CNV which are be used as control function in ad4630.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_board_arch_1.png" hspace="40" width="500" />
 
-The AD4630-24 is a low power, 24-bit, 2-channel, 24-bit precision SAR ADC that supports up to 2 MSPS per channel.
+The AD4630 is a respectively 24bit, pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs). It incorporates the ADA4896 rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. VCC and VIO is supplied though LT3042 and LTC1763 regulator respectively. and external reference voltage of +3.3V can be given through LTC6655. The AD738x expects the input signals in range between GND and VCC ,differential input full voltage swing equal to Vref. IO voltage supported by AD6430 is 1.8V however on board level shifter FXLH4224 converts 3.3V to 1.8V. The multiplexed signal BUSY_ECHO from AD4630 is demultiplexed using FXL2T245L as BUSY_FMC and SCK_OUT_FMC respectively.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_board_arch_2.png" hspace="20" width="900" />
 
