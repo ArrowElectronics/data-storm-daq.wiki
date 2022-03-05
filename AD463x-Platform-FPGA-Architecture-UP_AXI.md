@@ -4,7 +4,7 @@ All the FPGA IP cores contains multiple AXI register map modules, which control 
 ## Files 
 | Name |  Description | 
 |:--|:--|  
-| [uo_axi.v][2] | Verilog source | 
+| [up_axi.v][2] | Verilog source | 
 
 
 ## Interfaces
