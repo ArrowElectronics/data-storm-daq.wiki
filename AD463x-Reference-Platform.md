@@ -24,6 +24,9 @@ The [AD4630-24] include features that simplify the design requirements of periph
    * Semiconductor manufacturing
    * Scientific instrumentation
 
+## Supported Devices
+   * [AD4630-24]
+
 ## Evaluation Boards
 
    * [EVAL-AD4630-24FMCZ]
