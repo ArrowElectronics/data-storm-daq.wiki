@@ -100,7 +100,9 @@ Full descriptions of these products are available in their respective data sheet
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [FXLH42245MPX] - Low Voltage, Dual Supply.<br> 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> [FXL2T245L10X] - 2-bit,Signal translator with configurable voltage supply.<br> 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> [LT1763CS8] - 500mA, Low Noise, LDO Micropower Regulators.<br> 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> [LT8640SIV] - 42V, 6A Synchronous Step-Down Silent Switcher.<br> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> [LT8640SIV] - 42V, 6A Synchronous Step-Down Silent Switcher.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_8.png" valign="middle" /> [LT3093IDD] -Ultralow Noise, Ultrahigh PSRR Negative Linear Regulator.<br> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_9.png" valign="middle" /> [M24C02-DRDW8TP] -2-Kbit serial I²C bus EEPROM .<br> 
 
 
 ### Analog Devices AD463x Block Diagram
@@ -131,6 +133,8 @@ __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/Arrow
 [FXL2T245L10X]: <https://www.onsemi.com/pdf/datasheet/fxl2t245-d.pdf> 
 [LT1763CS8]: <https://www.mouser.in/datasheet/2/609/1763fh-1271318.pdf>
 [LT8640SIV]: <https://www.analog.com/media/en/technical-documentation/data-sheets/lt8640s-8643s.pdf>
+[LT3093IDD]: <https://www.analog.com/media/en/technical-documentation/data-sheets/lt3093.pdf> 
+[M24C02-DRDW8TP]: <https://www.digikey.com/en/products/detail/stmicroelectronics/M24C02-DRDW8TP-K/5175392>
 
 
 
