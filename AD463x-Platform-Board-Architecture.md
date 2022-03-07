@@ -96,7 +96,11 @@ Full descriptions of these products are available in their respective data sheet
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" /> [AD4630-24]&reg; - Precision two channel 24-bit SAR ADC.<br>
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" /> [LTC6655] - Low noise amplifier driver.<br>
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADA4945-1] - High Speed Fully Differential ADC Driver.<br>  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_3.png" valign="middle" /> [ADA4945-1] - High Speed Fully Differential ADC Driver.<br>
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_4.png" valign="middle" /> [FXLH42245MPX] - Low Voltage, Dual Supply.<br> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_5.png" valign="middle" /> [FXL2T245L10X] - 2-bit,Signal translator with configurable voltage supply.<br> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_6.png" valign="middle" /> [LT1763CS8] - 500mA, Low Noise, LDO Micropower Regulators.<br> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_7.png" valign="middle" /> [LT8640SIV] - 42V, 6A Synchronous Step-Down Silent Switcher.<br> 
 
 
 ### Analog Devices AD463x Block Diagram
@@ -123,4 +127,10 @@ __[Return to Data Storm DAQ Platform Table of Contents](https://github.com/Arrow
 [AD4630-24]: <https://www.analog.com/en/products/AD4630-24.html#product-overview>
 [LTC6655]: <https://www.analog.com/en/products/ltc6655.html>
 [ADA4945-1]: <https://www.analog.com/en/products/ADA4945-1.html>
+[FXLH42245MPX]: <https://www.onsemi.com/pdf/datasheet/fxlh42245-d.pdf>
+[FXL2T245L10X]: <https://www.onsemi.com/pdf/datasheet/fxl2t245-d.pdf> 
+[LT1763CS8]: <https://www.mouser.in/datasheet/2/609/1763fh-1271318.pdf>
+[LT8640SIV]: <https://www.analog.com/media/en/technical-documentation/data-sheets/lt8640s-8643s.pdf>
+
+
 
