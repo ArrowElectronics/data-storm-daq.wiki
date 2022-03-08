@@ -111,8 +111,8 @@ __[Return to AD463x Platform  FPGA Architecture](https://github.com/ArrowElectro
 <a href="https://wiki.analog.com/"><img src="https://github.com/ArrowElectronics/arrow-adi-intel-psg/blob/master/images/ADI_Wiki.PNG" width="200" align="middle"/></a></td></tr></table>
 
 [4]: https://www.analog.com/media/en/technical-documentation/data-sheets/ad4630-24.pdf
-[2]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad469x_if/axi_ad469x_if.v
-[3]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad469x_if/axi_ad469x_if_hw.tcl
+[2]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad463x_if/axi_ad463x_if.v
+[3]: https://github.com/ArrowElectronics/hdl/blob/R20.1_TE_DSD_1.0/library/axi_ad463x_if/axi_ad463x_if_hw.tcl
 [SPI Engine]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-SPI-Engine
 [UP_AXI]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-UP_AXI
 [Data_Capture]: https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-FPGA-Architecture-Data_Capture
