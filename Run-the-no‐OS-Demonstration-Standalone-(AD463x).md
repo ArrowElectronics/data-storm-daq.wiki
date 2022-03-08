@@ -99,7 +99,7 @@ Simply power up the unit. No additional configuration is required. The bare meta
 #### ADC Mode Register Configuration
 The initial mode parameter variables shown below will allow the no-OS application to configure the ADC to sample data in the respective mode.
 
-_**NOTE**: This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+_**NOTE**: This demo has AD463x configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_baremetal_mode_sel.png" width="600"/><br>
 
