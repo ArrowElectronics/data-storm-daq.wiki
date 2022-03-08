@@ -150,7 +150,7 @@ Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Pre
 
 Note the information in the Marker window. This capture shows a signal source of 50 kHz with harmonic components.
  
-_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+_**NOTE:** This demo has AD463x configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/remote_iioscope_fft_markers.png" width="900" hspace="40"/><br>
 
@@ -196,9 +196,9 @@ There are a few software components that need to be installed in order to run th
 
 This capture shows a signal source of 50 kHz with harmonic components.
 
-_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+_**NOTE:** This demo has AD463x configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
-_The following image shows the output data from Channel 0 of the 2 available channels in AD4630. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_The following image shows the output data from Channel 0 of the 2 available channels in AD463x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_remote_python_output.png" width="500" hspace="40"/><br>
@@ -226,9 +226,9 @@ There are a few software components that need to be installed in order to run th
 
         $ ./ad4630-iiostream ip:192.168.0.2
 
-_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+_**NOTE:** This demo has AD463x configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
-_The following image shows the output data from Channel 0 of the 2 available channels in AD4630. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_The following image shows the output data from Channel 0 of the 2 available channels in AD463x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_remote_c_output.png" width="700" hspace="40"/><br>
@@ -271,7 +271,7 @@ There are a few software components that need to be installed in order to run th
 
 This capture shows a signal source of 50 kHz with harmonic components.
 
-_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+_**NOTE:** This demo has AD463x configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_matlab_fft.png" width="700" hspace="40"/><br>
 <br>
