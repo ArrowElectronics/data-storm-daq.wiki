@@ -4,7 +4,7 @@ The DataStorm DAQ development kit can be run as a standalone desktop computer. T
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_platform_architecture.png" width="1000"/>
 
-The AD463x demonstration uses AD4630&reg; Evaluation Platform in this configuration which is comprised of the following components:
+The AD463x demonstration uses AD4630-24&reg; Evaluation Platform in this configuration which is comprised of the following components:
 * Analog Devices [EVAL-AD4630-24] (also known as EVAL-AD4630-24FMCZ) data converter board
 * DataStorm DAQ (Trenz Intel&reg; Cyclone&reg; V SoC [TEI0022 Development Board]) (includes 12VDC power supply) 
 * Digilent&reg; [Analog Discovery 2] Signal Generator with dual outputs 
@@ -132,7 +132,7 @@ The LibIIO library API enables access to the converter data from C code, Python 
         - Double click on the file ad4630.py to review in the text editor
         - Select your preferred channel to obtain readings from that specific channel
 
-_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+_**NOTE:** This demo has AD463x configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_python_file_explorer.png" width="900" hspace="40"/><br>
 
@@ -144,7 +144,7 @@ _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differen
 
 This capture shows a signal source of 50 kHz with its harmonic components.
 
-_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD4630. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD463x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_python_output.png" width="600" hspace="40"/><br>
 
@@ -162,7 +162,7 @@ _**NOTE**: The following image shows the output data from Channel 0 of the 2 ava
         - Double click on the file ad4630-iiostream.c to review in the text editor
         - Select your preferred channel in the CHANNEL_NUMBER constant to obtain readings from that specific channel
 
-_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+_**NOTE:** This demo has AD463x configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_c_file_explorer.png" width="900" hspace="40"/><br>
 
@@ -176,7 +176,7 @@ _**NOTE:** This demo has AD4630 configured by default to receive 24-bit differen
 
         $ sudo ./ad4630-iiostream
 
-_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD4630. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
+_**NOTE**: The following image shows the output data from Channel 0 of the 2 available channels in AD463x. The outputs from other channels can be obtained in a similar method by defining the relevant channel number in the given source code._
 <br>
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_local_c_output.png" width="600" hspace="40"/><br>
