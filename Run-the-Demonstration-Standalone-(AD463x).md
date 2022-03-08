@@ -110,7 +110,7 @@ Right click in the _IIO Oscilloscope_ plot area. Select Single Tone markers. Pre
 
 Note the information in the Marker window. This capture shows a signal source of 50 kHz with harmonic components.
 
-_**NOTE:** This demo has AD4630 configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
+_**NOTE:** This demo has AD463x configured by default to receive 24-bit differential and 8-bit common mode data over 4-Lane on SPI Mode._
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad4630_local_iioscope_chan_fft_markers.png" width="900" hspace="40"/><br>
 
