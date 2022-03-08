@@ -3,7 +3,7 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_1.png" valign="middle" />  [DataStorm DAQ (Trenz Cyclone-V SoC Development Kit (TEI0022))](#datastorm-daq-trenz-cyclone-v-soc-development-kit-pn-tei0022)
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD463x-FMCZ  Development Board](#analog-devices-ad463x--development-board)  
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/dot_2.png" valign="middle" />  [Analog Devices EVAL-AD4630-24FMCZ  Development Board](#analog-devices-ad463x--development-board)  
  
 <br>
 
@@ -11,7 +11,7 @@
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_board_arch_3.png" width="800"/>
 
-The AD463x Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD463x-FMCZ board connects via an FMC interface.
+The AD463x Platform uses 2 boards. The Cyclone-V SoC Development Kit, and the EVAL-AD4630-24FMCZ board connects via an FMC interface.
 
 
 <br><br>
@@ -84,9 +84,9 @@ The major components of the DataStorm DAQ (Trenz Cyclone-V SoC Development Kit) 
 
 The AD4630-24 is a two-channel, simultaneous sampling, Easy Drive, 2 MSPS successive approximation register (SAR) analog-to digital converter (ADC) that enables high performance data acquisition of multiple signals in a small form factor
 
-The EVAL-AD4630-FMCZ is an evaluation board that allows the user to evaluate the features of the ADC.
+The EVAL-AD4630-24FMCZ is an evaluation board that allows the user to evaluate the features of the ADC.
 
-Full specifications on the AD4630 are available in the product data sheet, which should be consulted in conjunction with this user guide when working with the evaluation board.
+Full specifications on the AD4630-24 are available in the product data sheet, which should be consulted in conjunction with this user guide when working with the evaluation board.
 
 Full descriptions of these products are available in their respective data sheets, which must be consulted when using the corresponding evaluation board. 
 
@@ -106,11 +106,11 @@ Full descriptions of these products are available in their respective data sheet
 
 
 ### Analog Devices AD463x Block Diagram
-The block diagram of the EVAL-AD4630-FMCZ® Eval board (below) shows the major components. Each analog input is differential input with each input having a ADA4896 amplifier with a gain of 1 as a buffer followed by ADA4895 amplifier for amplification. Conversion results from the AD7606B are communicated to the FPGA via the FMC-LPC connector using 8-channel SDO pin via SPI in serial interface mode along with BUSY_ECHO and CNV which are be used as control function in ad4630.
+The block diagram of the EVAL-AD4630-24FMCZ® Eval board (below) shows the major components. Each analog input is differential input with each input having a ADA4896 amplifier with a gain of 1 as a buffer followed by ADA4895 amplifier for amplification. Conversion results from the AD4630-24 are communicated to the FPGA via the FMC-LPC connector using 8-channel SDO pin via SPI in serial interface mode along with BUSY_ECHO and CNV which are be used as control function in AD4630-24.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_board_arch_1.png" hspace="40" width="500" />
 
-The AD4630 is a respectively 24bit, pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs). It incorporates the ADA4896 rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. VCC and VIO is supplied though LT3042 and LTC1763 regulator respectively. and external reference voltage of +3.3V can be given through LTC6655. The AD738x expects the input signals in range between GND and VCC ,differential input full voltage swing equal to Vref. IO voltage supported by AD6430 is 1.8V however on board level shifter FXLH4224 converts 3.3V to 1.8V. The multiplexed signal BUSY_ECHO from AD4630 is demultiplexed using FXL2T245L as BUSY_FMC and SCK_OUT_FMC respectively.
+The AD4630-24 is a respectively 24bit, pin-compatible family of dual simultaneous sampling, high speed, low power, successive approximation register (SAR) analog-to-digital converters (ADCs). It incorporates the ADA4896 rail-to-rail output amplifier with Gain=1 to buffer the input signals before applying them to the ADC inputs. VCC and VIO is supplied though LT3042 and LTC1763 regulator respectively. and external reference voltage of +3.3V can be given through LTC6655. The AD4630-24 expects the input signals in range between GND and VCC, differential input full voltage swing equal to Vref. IO voltage supported by AD6430 is 1.8V however on board level shifter FXLH4224 converts 3.3V to 1.8V. The multiplexed signal BUSY_ECHO from AD4630-24 is demultiplexed using FXL2T245L as BUSY_FMC and SCK_OUT_FMC respectively.
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ad463x/ad463x_board_arch_2.png" hspace="20" width="900" />
 
