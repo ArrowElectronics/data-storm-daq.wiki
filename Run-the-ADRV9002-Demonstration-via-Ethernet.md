@@ -349,7 +349,7 @@ There are a few software components that need to be installed in order to run th
 - Download and run the LibIIO installer from the GitHub releases page [here](https://github.com/analogdevicesinc/libiio/releases/tag/v0.21)
 
 ### Run MATLAB
-- Download the [MATLAB source](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/adrv9002_dds_singletone) from the github repository
+- Download the MATLAB source for [DDS Single Tone](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/adrv9002_dds_singletone) demo from the github repository. Demo examples for [DAC/DMA Buffer](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/adrv9002_dma) and [DDS Dual Tone](https://github.com/ArrowElectronics/libiio-matlab/tree/2021_R1/examples/adrv9002_dds_dualtone) signals are also available on the respective links as per desired application.
 
 - Open the Simulink model DAQ9002.slx file
 
@@ -373,7 +373,7 @@ The following capture shows the FFT output of the I channel of Channel 1 at 5kHz
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/adrv9002/adrv9002_remote_matlab_fft_channel1.png" width="600" hspace="40"/><br>
 
-**NOTE**: Output shown here is of only the DDS generated single tone waveforms. Examples for DMA/DAC Buffer and DDS Dual Tone signals have also been provided that can be utilised based on the desired application.
+**NOTE**: Output shown here is of only the DDS generated single tone waveforms. Examples for DMA/DAC Buffer and DDS Dual Tone signals have also been provided that can be utilized based on the desired application.
 
 ### Shutting down the demo
 
