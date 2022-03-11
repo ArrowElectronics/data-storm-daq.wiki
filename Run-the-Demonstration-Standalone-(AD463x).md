@@ -194,7 +194,7 @@ _**NOTE**: The following image shows the output data from Channel 0 of the 2 ava
 __[Return to AD463x Quick Start Guide](https://github.com/ArrowElectronics/data-storm-daq/wiki/AD463x-Platform-Quick-Start-Guide)__
 <br>
 
-[EVAL-AD4630-24]: <https://www.arrow.com/en/products/search?cat=&q=eval-ad4630-24&r=true>
+[EVAL-AD4630-24]: <https://www.arrow.com/en/products/eval-ad4630-24fmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC male to SMA Male]: <https://www.amazon.com/SUPERBAT-Coaxial-Pigtail-90-Degree-RFCoaxial/dp/B087Q4SK3M/ref=sr_1_2_sspa?crid=LQSG3VRLX5X6&keywords=bnc+male+to+sma+male&qid=1646397004&sprefix=bnc+male+to+sma+ma%2Caps%2C329&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUExTFk4TkswNUhRNzc1JmVuY3J5cHRlZElkPUEwMjE0Njg2MlM3SVVZM0dIMEJIQyZlbmNyeXB0ZWRBZElkPUEwMDc2NTc1VTE2QTYyUUMwQlZPJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==>
