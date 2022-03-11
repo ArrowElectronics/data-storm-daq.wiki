@@ -116,7 +116,7 @@ __[Return to AD463x Quick Start Guide](https://github.com/ArrowElectronics/data-
 
 <br>
 
-[EVAL-AD4630-24]: https://www.analog.com/en/design-center/evaluation-hardware-and-software/evaluation-boards-kits/EVAL-AD4630-24.html
+[EVAL-AD4630-24]: <https://www.arrow.com/en/products/eval-ad4630-24fmcz/analog-devices>
 [TEI0022 Development Board]: <https://www.arrow.com/en/products/datastormdaq/trenz-electronic-gmbh>
 
 [BNC male to SMA Male]: <https://www.amazon.com/SUPERBAT-Coaxial-Pigtail-90-Degree-RFCoaxial/dp/B087Q4SK3M/ref=sr_1_2_sspa?crid=1WHBNDCX8XCU&keywords=bnc+male+to+sma+male&qid=1646397219&sprefix=bnc+male+to+sma+male%2Caps%2C291&sr=8-2-spons&psc=1&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEySzVQM0o5MFZTTUc2JmVuY3J5cHRlZElkPUEwNjEyNzQwM0lIV1JRQzJSUkxMVSZlbmNyeXB0ZWRBZElkPUEwMDc2NTc1VTE2QTYyUUMwQlZPJndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==>
