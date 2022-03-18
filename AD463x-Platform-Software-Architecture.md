@@ -11,12 +11,11 @@ Linux provides an [Industrial I/O (IIO) subsystem](https://wiki.analog.com/softw
 The following third party tools have APIs that support IIO.
 
 * Python
-* LabVIEW
 * MATLAB
 * IIO Oscilloscope
 * ACE
 
-<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/iio_3rd_party_support2.PNG" width="500" /> 
+<img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/images/iio_3rd_party_support3.png" width="500" /> 
 
 ## Python support for IIO
 
