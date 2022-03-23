@@ -46,7 +46,7 @@ This module receives one of 16 channels of conversion data from the AD469x at a 
 | ADC_EN_PACKED| Active high signal indicating valid ADC data on `ADC_DATA` bus for `FIFO interface` on dma |
 | ADC_SYNC_PACKED|Active high syncing signal for `FIFO interface` on dma|
 | IRQ | `IRQ` signal for processor  from SPI engine integrated within `axi_ad469x_if` module. (refer block diagram below)|
-| ENABLE_IN| Input signal from axi_adc_core to select and output required channel on adc_data_packed|
+| ENABLE_IN| Input signal from axi_adc_core to select the required channel on adc_data_packed|
 | SPI_CLK | Clock source for SPI engine integrated within `axi_ad469x_if` module. (refer block diagram below)|
 
 ## Configuration register
@@ -75,17 +75,17 @@ This module receives one of 16 channels of conversion data from the AD469x at a 
 
 The data and control stream from the processor is received through the `s-axi` interface which is then simplified into a simple microprocessor bus through `up_axi` module. The microprocessor bus is shared by both the `spi_engine` module and the internal configuration registers of `axi_ad469x_if` module. A internal pulse counter generates a `cnv` periodically as set by the `up_cnv_rate` register. The `cnv` pulse width is adjusted by the `CNV_PULSE_WIDTH` register. This `cnv` pulse acts as a trigger signal for the spi_engine module. 
 
-The `adc_data_mode` sets the manner in which the ADC data is captured. Setting the `adc_data_mode` directly corresponds to a change in the output waveform seen on the IIO Oscilloscope asw . Only the Standard Sequencing mode is supported when the `adc_data_mode` is enabled. When the `adc_data_mode` is disabled, both Standard as well as the Advanced Sequencing Modes are supported. The ADC data is then demultiplexed into respective channels by the channel ID present in the first four bits of the status bits appended with the incoming ADC data. Hence, for proper operation the `STATUS_EN` bit in the setup register `0x20` must be set to **1** in the AD469x internal register configuration (for details refer [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf)).
+The `adc_data_mode` sets the manner in which the ADC data is captured. Setting the `adc_data_mode` directly corresponds to a change in the output waveform seen on the IIO Oscilloscope as well. Only the Standard Sequencing mode is supported when the `adc_data_mode` is enabled. When the `adc_data_mode` is disabled, both Standard as well as the Advanced Sequencing Modes are supported. The ADC data is then demultiplexed into respective channels by the channel ID present in the first four bits of the status bits appended with the incoming ADC data. Hence, for proper operation the `STATUS_EN` bit in the setup register `0x20` must be set to **1** in the AD469x internal register configuration (for details refer [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf)).
 
 
 
 ### ADC DATA interface  
 
-The ADC data `adc_data_packed` from enable channel through `enable_in` is packed in 256bit data width  by a cpack module . The data width is set by `NUM_OF_CHANNEL` and `ADC_RESOLUTION` parameters. With data `adc_en_packed` and `adc_sync_packed` signal is generated which act as valid signal and sync signal for `FIFO` interface on dma module.
+The required channel is enabled by using the `enable_in` signal. The ADC data from the enabled channel `adc_data_packed` is packed in 256bit data width by a cpack module. This data width is set by the `NUM_OF_CHANNEL` and `ADC_RESOLUTION` parameters. The signals `adc_en_packed` and `adc_sync_packed` are generated along with the ADC data, which act as valid and sync signals respectively for `FIFO` interface of DMA module.
 
 #### AD469x interface
 
-In AD469x `SPI` Bus is available  which is controlled by [SPI Engine] module. It take spi command stream and data from processor via `up_axi` and executed in spi format to able to communicate _to_ and _fro_ with ADC AD469x. It is used for SPI register read and write from AD469x. There is `offload engine` which is used to execute ADC data read automatically whenever external trigger signal like  `trigger_s` is given to its trigger input. The Data received is then bypassed from main bus as `offload_sdi_data` and further interface with a `valid` and `ready` signal to `demux block`. 24bit ADC data is collected in multiplexed manner with 8 bit status bit appended to 16 bit data for each channel. For details refer [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf). The `demux` block outputs 16 bit data parallel for each channel to `cpack` module  with `adc_valid` signal.
+In AD469x `SPI` bus is available which is controlled by [SPI Engine] module. It takes the spi command stream and data from processor via the `up_axi` module and executes in spi format to be able to communicate _to_ and _fro_ with the AD469x. It is used for SPI register read and write operations with AD469x. There is an `offload engine` which is used to execute ADC data read automatically whenever an external trigger signal like `trigger_s` is given to its trigger input. The 24bit ADC data is collected in a multiplexed manner with 8 bits of status bits appended to the 16 bit data for each available channel (for details refer [datasheet](https://www.analog.com/media/en/technical-documentation/data-sheets/ad4695_4696.pdf)). This data is then bypassed from main bus as `offload_sdi_data` along with a `valid` and `ready` signal to a `demux` block. The `demux` block gives a 16 bit parallel data output for each channel into the `cpack` module along with an `adc_valid` signal.
 
 _Note_: This design is supported for only single SDO mode of AD469x.
 
