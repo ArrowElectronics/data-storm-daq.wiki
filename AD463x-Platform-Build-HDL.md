@@ -19,7 +19,7 @@ Create a directory where all the project repositories can be cloned from github.
 
         $ ~/intelFPGA_lite/20.1/nios2eds/nios2_command_shell.sh
 
-### 2 - Clone the HDL repository  
+### 3 - Clone the HDL repository  
 - navigate to the directory where the project will be stored  
   
         $ cd ad463x
@@ -30,7 +30,7 @@ Create a directory where all the project repositories can be cloned from github.
         $ cd hdl  
         $ git checkout R20.1_TE_DSD_1.0
 
-### 3 - Execute the build  
+### 4 - Execute the build  
 
         $ cd projects/ad463x_fmc/tei0022/   
         $ make  
