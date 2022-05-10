@@ -21,7 +21,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 <br>   
   
 - Rename it in the System Contents tab to **hdmi_pll** by right click the name -> Rename,
-- Under **sys_hps**, connect its **refclk** port to the **h2f_user0_clock** spine,
+- Under **sys_hps**, connect its **refclk** port to the **h2f_user1_clock** spine,
 - Under **sys_hps**, connect its **reset** port to the **h2f_reset** spine,  
   
 <br>  
@@ -47,7 +47,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 <br>  
 
 - Rename it in the System Contents tab to __hdmi_dmac_0__ by right clicking the name -> **Rename**,
-- Under **sys_hps**, connect its __s_axi_clock__, __m_src_axi_clock__, and __if_m_axis_aclk__ ports to the __h2f_user0_clock__ port. 
+- Under **sys_hps**, connect its __s_axi_clock__, __m_src_axi_clock__, and __if_m_axis_aclk__ ports to the __h2f_user1_clock__ port. 
 - Under **sys_clk**, connect its __s_axi_reset__, and __m_src_axi_reset__  ports to the __h2f_reset__ spine. 
 - Under **sys_hps**, connect its __s_axi__ bus to the __h2f_lw_axi_master__ port. 
 - Under **sys_hps**, connect its __interrupt_sender__ port to both the __f2h_irq0__ and __f2h_irq1__ ports.
