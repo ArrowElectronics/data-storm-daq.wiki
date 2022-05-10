@@ -13,20 +13,16 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
    - In the **General** tab, insure the **Reference Clock Frequency** is set to 100.0 MHz,
    - Un-check the **Enable locked output port**,
    - Change the **outclk0** **Desired Frequency** to 148.5 MHz,
-   - Click **Finish**.  
-  
-<br>  
+   - Click **Finish**.   
 
 
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/hdmi_pll_VM.png" width="500" />  
   
-<br>  
-<br>  
+<br>   
   
-
 - Rename it in the System Contents tab to **hdmi_pll** by right click the name -> Rename,
-- Under **sys_hps**, connect its **refclk** port to the **h2f_user1_clock** spine,
-- Under **sys_hps**, connect its **reset** port to the **clk_reset** spine,  
+- Under **sys_hps**, connect its **refclk** port to the **h2f_user0_clock** spine,
+- Under **sys_hps**, connect its **reset** port to the **h2f_reset** spine,  
   
 <br>  
   
@@ -37,7 +33,7 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 ###  Add HDMI DMA IP
 - Type `axi_dmac` in the _IP Catalog_ search bar to find it in the ___Analog Devices___ Library,
 - Double click it to add it to the **System Contents**,
-- In the wizard, make the following settings and click **Finish**:
+- In the wizard, make the following settings then click **Finish**:
    - Change the __Source__ Type to ___Memory-Mapped AXI___
    - Change the __Destination__ Type to ___Streaming AXI___
    - Check the __Features__ boxes for __Cyclic Transfer Support__ and __2D Transfer Support__, 
@@ -49,12 +45,10 @@ The [HDMI](https://en.wikipedia.org/wiki/HDMI) interface requires multiple IP co
 <img src="https://github.com/ArrowElectronics/data-storm-daq/blob/master/ghrd_images/axi_dmac_VM.png" width="500" />  
   
 <br>  
-<br>  
-  
 
 - Rename it in the System Contents tab to __hdmi_dmac_0__ by right clicking the name -> **Rename**,
-- Under **sys_hps**, connect its __s_axi_clock__, __m_src_axi_clock__, and __if_m_axis_aclk__ ports to the __h2f_user1_clock__ port. 
-- Under **sys_clk**, connect its __s_axi_reset__, and __m_src_axi_reset__  ports to the __clk_reset__ spine. 
+- Under **sys_hps**, connect its __s_axi_clock__, __m_src_axi_clock__, and __if_m_axis_aclk__ ports to the __h2f_user0_clock__ port. 
+- Under **sys_clk**, connect its __s_axi_reset__, and __m_src_axi_reset__  ports to the __h2f_reset__ spine. 
 - Under **sys_hps**, connect its __s_axi__ bus to the __h2f_lw_axi_master__ port. 
 - Under **sys_hps**, connect its __interrupt_sender__ port to both the __f2h_irq0__ and __f2h_irq1__ ports.
 - Under **sys_hps**, connect is __m_src_axi__ bus to the __f2h_sdram0_data__ bus.
